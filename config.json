@@ -1,11 +1,14 @@
 {
   "timezone": "Africa/Cairo",
   "post_hours": [9, 21],
-  "clips": 4,
+  "clips": 3,
   "language": "English",
   "style": "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces",
-  "content": "short funny skits: one place, 2 characters, one absurd everyday problem, deadpan dialogue, a punchline in the last clip",
+  "cast": "MOON: a calm, deadpan young mechanic with messy dark hair, round glasses and navy overalls, who says absurd things completely seriously. BOB: a short, round, very dramatic man with a big mustache and a yellow shirt, always the customer and always one second from panic.",
   "search_terms": "funny 3d animation short",
+  "min_views": 1000000,
+  "youtube_handle": "@seamoon_animations",
+  "auto_min_score": 9,
   "gemini_models": ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"],
   "youtube_category_id": "23"
 }
