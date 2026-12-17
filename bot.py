@@ -584,7 +584,7 @@ def publish(s):
 
 
 # ---------------- commands ----------------
-HELP = """Commands:
+HELP = """Commands (or press the buttons, /menu shows them):
 /new - make a video now
 /auto on - publish good videos without asking me
 /auto off - always ask me before publishing
@@ -594,6 +594,28 @@ HELP = """Commands:
 /redo - delete the clips and send them again
 /cancel - throw this idea away
 /status - where are we?"""
+
+
+MENU_ROWS = [["🎬 New video", "📊 Status"], ["✅ Publish", "🔁 Make again"], ["🔄 Retry", "✋ Manual"],
+             ["🤖 Auto ON", "🤖 Auto OFF"], ["❌ Cancel video"]]
+BUTTONS = {"🎬 New video": "/new", "📊 Status": "/status", "✅ Publish": "/ok", "🔁 Make again": "/redo",
+           "🔄 Retry": "/retry", "✋ Manual": "/manual", "🤖 Auto ON": "/auto on", "🤖 Auto OFF": "/auto off",
+           "❌ Cancel video": "/cancel"}
+SURE = {"/ok": "publish this video now", "/cancel": "throw this video away", "/redo": "make the clips again"}
+MENU_COMMANDS = [("menu", "Show the buttons"), ("new", "Make a video now"), ("status", "Where are we?"),
+                 ("ok", "Publish the video"), ("redo", "Make the clips again"), ("retry", "Try the clips again"),
+                 ("manual", "I make the clips myself"), ("auto", "Use: /auto on or /auto off"), ("cancel", "Throw this idea away")]
+YES, NO = "✔️ Yes", "↩️ No, go back"
+
+
+def menu(text="Pick a button 👇"):
+    kb = {"keyboard": MENU_ROWS, "resize_keyboard": True, "is_persistent": True}
+    tg("sendMessage", chat_id=env("TELEGRAM_CHAT_ID"), text=text, reply_markup=json.dumps(kb))
+
+
+def ask_sure(what):
+    kb = {"keyboard": [[YES, NO]], "resize_keyboard": True, "one_time_keyboard": True}
+    tg("sendMessage", chat_id=env("TELEGRAM_CHAT_ID"), text=f"Are you sure you want to {what}?", reply_markup=json.dumps(kb))
 
 
 def handle(s, msg):
@@ -608,8 +630,21 @@ def handle(s, msg):
             job["clips"].append(vid["file_id"])
             say(f"Got clip {len(job['clips'])}/{CFG['clips']}")
         return
-    cmd = (msg.get("text") or "").strip().split("@")[0].lower()
-    if cmd == "/new":
+    raw = (msg.get("text") or "").strip()
+    pending = s.pop("ask", None)
+    if raw == YES and pending:
+        raw = pending
+    elif raw == NO:
+        return menu("OK, nothing changed.")
+    elif raw in BUTTONS:
+        raw = BUTTONS[raw]
+        if raw in SURE and not (raw == "/cancel" and not job):
+            s["ask"] = raw
+            return ask_sure(SURE[raw])
+    cmd = raw.split("@")[0].lower()
+    if cmd in ("/menu", "/start"):
+        menu()
+    elif cmd == "/new":
         if job:
             return say("There is already a video in progress. Finish it, or /cancel first.")
         new_job(s)
@@ -662,6 +697,7 @@ def handle(s, msg):
             say(f"“{job['idea']['title']}” — waiting for your /ok, /redo or /cancel.")
     else:
         say(HELP)
+        menu()
 
 
 def guarded(fn, *a):
@@ -681,6 +717,10 @@ def main():
         if not env(k):
             sys.exit(f"Missing secret: {k}")
     s = load()
+    try:
+        tg("setMyCommands", commands=json.dumps([{"command": c, "description": d} for c, d in MENU_COMMANDS]))
+    except Exception:
+        traceback.print_exc()
     for u in tg("getUpdates", offset=s["offset"], timeout=0):
         s["offset"] = u["update_id"] + 1
         msg = u.get("message")
