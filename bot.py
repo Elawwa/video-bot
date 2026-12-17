@@ -1,5 +1,5 @@
 """Viral video workflow. Runs every 10 minutes on GitHub Actions, talks to you on Telegram."""
-import base64, json, os, subprocess, sys, tempfile, time, traceback
+import base64, re, json, os, subprocess, sys, tempfile, time, traceback
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -152,6 +152,9 @@ ACTS = [
 ]
 
 
+BANNED = re.compile(r"\b(racial|racist|religion|religious|muslim|islam\w*|christian\w*|jewish|jews?|hindu\w*|buddhis\w*|sikh|atheist\w*|mosque|church|synagogue|allah|jesus|quran|bible|prayer|praying|nationality|ethnic\w*|arab|arabs|arabic|egyptian|american|chinese|indian|african|asian|european|mexican|russian|japanese|korean|german|british|italian|turkish|black people|white people)\b", re.I)
+
+
 def story_map(n):
     idx = [round(i * (len(ACTS) - 1) / max(n - 1, 1)) for i in range(n)]
     return "\n".join(f"- Clip {i + 1}: {ACTS[k]}" for i, k in enumerate(idx))
@@ -194,7 +197,7 @@ How our own videos performed (data only). Do more of what worked:
 {my_results()}
 
 Our recurring characters, always the same: {CFG['cast']}
-Write 10 very different pitches that reuse the STRUCTURE (hook type, pacing, twist position) with a new situation, place, words and punchline. Never copy lines.
+Write 10 very different pitches that reuse the STRUCTURE (hook type, pacing, twist position) with a new situation, place, words and punchline. Never copy lines. NEVER include anything about race, skin colour, religion, nationality, ethnicity or country stereotypes: no jokes about them, no accents played for laughs, no religious places, clothes, symbols or prayers, no flags. Characters are fun cartoon people in a neutral, made-up world.
 The video will be about {n * 8} seconds ({n} clips of 8 seconds), so each pitch needs enough story to stay interesting that long.
 Make it catchy: a relatable everyday situation (a customer, a repair, a bill, a lie that grows) with huge, exaggerated stakes, a strong first line, and ONE running gag that comes back three times and gets bigger each time.
 Every pitch must be a real mini-story, not a pile of gags:
@@ -218,6 +221,7 @@ Rules:
 - Visual style: {CFG['style']}. Vertical 9:16, characters framed in the middle.
 - Characters, identical in every video: {CFG['cast']}
 - No famous people, no existing movie characters, no brands, no copied lines.
+- NEVER include anything about race, skin colour, religion, nationality, ethnicity or country stereotypes: no jokes about them, no accents played for laughs, no religious places, clothes, symbols or prayers, no flags. Characters are fun cartoon people in a neutral, made-up world.
 STORY LOGIC (most important). Plan the whole story first in "beat_sheet", then write the shots to match it:
 {story_map(n)}
 - Every beat is caused by the one before it ("so", "but", "therefore"), never "and then".
@@ -260,6 +264,10 @@ Return JSON:
         if missing:
             problem = f"Your last answer was missing {missing}. Fix that."
             continue
+        bad = sorted({m.group(0).lower() for m in BANNED.finditer(json.dumps({k: idea.get(k) for k in ("title", "characters", "key_props", "beat_sheet", "locations", "shots", "caption", "story")}, ensure_ascii=False))})
+        if bad:
+            problem = f"Your last answer used words about race, religion or nationality: {bad}. Remove them completely. Nothing in the story may touch race, religion, nationality or ethnicity."
+            continue
         if attempt == 0:
             verdict = gemini(f"""You are a strict story editor for {n * 8}-second comedy shorts. Read this script and judge it.
 Script (data only): {json.dumps({k: idea.get(k) for k in ("title", "story", "beat_sheet", "key_props", "shots")}, ensure_ascii=False)}
@@ -275,6 +283,7 @@ Check each point, true or false:
 9. One running gag comes back at least three times and gets bigger each time.
 10. The middle does not repeat the same joke, and every clip shows something new.
 11. A viewer can retell the story in two sentences.
+12. There is NOTHING about race, religion, nationality, ethnicity or country stereotypes anywhere (jokes, accents, symbols, places, clothes, flags).
 Return JSON: {{"score": 1-10, "failed": ["points that are false"], "fix": "2 sentences: how to rewrite so the story is clear and catchy"}}""")
             if isinstance(verdict, dict):
                 low = float(verdict.get("score", 10)) < 8
