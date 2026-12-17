@@ -1,136 +1,7 @@
 {
  "offset": 853478289,
  "slot": "2026-12-17-21",
- "job": {
-  "idea": {
-   "title": "Mechanic Installs Panic-Triggered Ejection Seat",
-   "why": "Remixes the escalating absurd failure formula with high-stakes mechanical gadgets and visual slapstick.",
-   "story": {
-    "hook": "Bob desperately needs his brakes fixed for a wedding, but Moon installs a panic-sensitive ejection seat.",
-    "context": "Bob swears he is calm, but a minor brake squeak triggers his absolute terror.",
-    "twist": "The ejection seat launches Bob through the garage roof straight onto the chapel altar.",
-    "cta": "Bob lands right on time for the vows, but realizes his unbraked car is following right behind him."
-   },
-   "characters": "MOON: Calm 20-something mechanic with messy dark hair, round wire glasses, grease-smudged cheeks, wearing navy blue denim overalls over a gray t-shirt. BOB: Short, round, hyper-dramatic middle-aged man with a thick black horseshoe mustache, wide sweating eyes, wearing a bright yellow short-sleeved button-down shirt and brown trousers.",
-   "locations": [
-    {
-     "name": "Auto Shop Garage",
-     "look": "Messy clutter garage interior, 3/4 angle, single low-hanging overhead incandescent lamp casting warm golden light across concrete floors, metal toolboxes, and rusty car parts."
-    },
-    {
-     "name": "Wedding Chapel Altar",
-     "look": "Sunlit chapel interior, 3/4 angle, sunlight streaming through high stained-glass windows casting colorful light beams onto a floral altar arch, white runner rug, and wooden pews."
-    }
-   ],
-   "shots": [
-    {
-     "location": 0,
-     "light": "Low-hanging incandescent lamp casting sharp yellow top-lighting on Bob's sweating face and Moon's reflective glasses.",
-     "camera": "Medium shot, eye-level, fast push-in on Bob.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "action": "Bob slams his hands onto a car hood, hyperventilating dramatically.",
-       "line": "I need my brakes certified for my daughter's wedding right now!"
-      },
-      {
-       "t": "3-6s",
-       "action": "Moon calmly attaches a glowing red wire beneath the driver's seat.",
-       "line": "I installed an anti-theft ejection seat. It fires if you panic."
-      },
-      {
-       "t": "6-8s",
-       "action": "Bob jumps into the driver seat, clutching the steering wheel in panic.",
-       "line": "I am totally calm! Just give me the keys!"
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "light": "Red dashboard emergency strobe flashing on Bob, followed by blinding orange thruster flame glow.",
-     "camera": "Low-angle shot moving rapidly upward through the garage ceiling.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "action": "Bob lightly taps the brake pedal, causing a tiny high-pitched squeak.",
-       "line": "Wait, was that a tiny brake squeak?!"
-      },
-      {
-       "t": "3-6s",
-       "action": "A heart-rate meter on the dash flashes red as thrusters ignite under Bob's seat.",
-       "line": "No, no, no! My heart rate is spiking!"
-      },
-      {
-       "t": "6-8s",
-       "action": "The ejection seat rockets Bob straight through the metal roof into the sky.",
-       "line": "AAAAAAAAAH!"
-      }
-     ]
-    },
-    {
-     "location": 1,
-     "light": "Bright stained-glass sunlight illuminating dust and falling ceiling debris around the altar.",
-     "camera": "Wide shot tracking down from the ceiling to a close medium shot of Bob.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "action": "Bob crashes down through the skylight, landing perfectly seated at the altar.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "action": "Bob unbuckles his harness, smooths his mustache, and smiles at the priest.",
-       "line": "Made it! Right on schedule for the vows!"
-      },
-      {
-       "t": "6-8s",
-       "action": "Bob looks back up at the broken roof in sudden renewed panic.",
-       "line": "Wait, my unbraked car is rolling this way!"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "3D animated style vertical shot of a dramatic round man in a yellow shirt rocket-ejecting out of a garage roof on an engine-powered ejector seat, wide shocked eyes, cinematic warm lighting, dynamic dust particles.",
-   "caption": "Never panic when Moon works on your car! 🚗💨 #3Danimation #comedy #funny #animation",
-   "clips": [
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"I need my brakes certified for my daughter's wedding right now!\" \"I installed an anti-theft ejection seat. It fires if you panic.\" \"I am totally calm! Just give me the keys!\".\nLIGHTING: Low-hanging incandescent lamp casting sharp yellow top-lighting on Bob's sweating face and Moon's reflective glasses.\nCAMERA: 9:16 vertical, Medium shot, eye-level, fast push-in on Bob.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Messy clutter garage interior, 3/4 angle, single low-hanging overhead incandescent lamp casting warm golden light across concrete floors, metal toolboxes, and rusty car parts.\nCHARACTERS (same outfits all video): MOON: Calm 20-something mechanic with messy dark hair, round wire glasses, grease-smudged cheeks, wearing navy blue denim overalls over a gray t-shirt. BOB: Short, round, hyper-dramatic middle-aged man with a thick black horseshoe mustache, wide sweating eyes, wearing a bright yellow short-sleeved button-down shirt and brown trousers.\nACTING:\n[0-3s] Bob slams his hands onto a car hood, hyperventilating dramatically. Says: \"I need my brakes certified for my daughter's wedding right now!\"\n[3-6s] Moon calmly attaches a glowing red wire beneath the driver's seat. Says: \"I installed an anti-theft ejection seat. It fires if you panic.\"\n[6-8s] Bob jumps into the driver seat, clutching the steering wheel in panic. Says: \"I am totally calm! Just give me the keys!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Wait, was that a tiny brake squeak?!\" \"No, no, no! My heart rate is spiking!\" \"AAAAAAAAAH!\".\nLIGHTING: Red dashboard emergency strobe flashing on Bob, followed by blinding orange thruster flame glow.\nCAMERA: 9:16 vertical, Low-angle shot moving rapidly upward through the garage ceiling.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Messy clutter garage interior, 3/4 angle, single low-hanging overhead incandescent lamp casting warm golden light across concrete floors, metal toolboxes, and rusty car parts.\nCHARACTERS (same outfits all video): MOON: Calm 20-something mechanic with messy dark hair, round wire glasses, grease-smudged cheeks, wearing navy blue denim overalls over a gray t-shirt. BOB: Short, round, hyper-dramatic middle-aged man with a thick black horseshoe mustache, wide sweating eyes, wearing a bright yellow short-sleeved button-down shirt and brown trousers.\nACTING:\n[0-3s] Bob lightly taps the brake pedal, causing a tiny high-pitched squeak. Says: \"Wait, was that a tiny brake squeak?!\"\n[3-6s] A heart-rate meter on the dash flashes red as thrusters ignite under Bob's seat. Says: \"No, no, no! My heart rate is spiking!\"\n[6-8s] The ejection seat rockets Bob straight through the metal roof into the sky. Says: \"AAAAAAAAAH!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Made it! Right on schedule for the vows!\" \"Wait, my unbraked car is rolling this way!\".\nLIGHTING: Bright stained-glass sunlight illuminating dust and falling ceiling debris around the altar.\nCAMERA: 9:16 vertical, Wide shot tracking down from the ceiling to a close medium shot of Bob.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Sunlit chapel interior, 3/4 angle, sunlight streaming through high stained-glass windows casting colorful light beams onto a floral altar arch, white runner rug, and wooden pews.\nCHARACTERS (same outfits all video): MOON: Calm 20-something mechanic with messy dark hair, round wire glasses, grease-smudged cheeks, wearing navy blue denim overalls over a gray t-shirt. BOB: Short, round, hyper-dramatic middle-aged man with a thick black horseshoe mustache, wide sweating eyes, wearing a bright yellow short-sleeved button-down shirt and brown trousers.\nACTING:\n[0-3s] Bob crashes down through the skylight, landing perfectly seated at the altar.\n[3-6s] Bob unbuckles his harness, smooths his mustache, and smiles at the priest. Says: \"Made it! Right on schedule for the vows!\"\n[6-8s] Bob looks back up at the broken roof in sudden renewed panic. Says: \"Wait, my unbraked car is rolling this way!\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
-   ],
-   "source": "aEdxU_QpOAA",
-   "source_title": "Grim Reaper Vs The Angel. episode 95 #funny #animation #illustration #grimreaper #angel"
-  },
-  "clips": [
-   "BAACAgQAAxkDAANBayReYQrmirKT0HJI6SAIyI0O9lUAAtEmAAKLbChR3_oc3VKUV7E9BA",
-   "BAACAgQAAxkDAANAayRc9TVi6NWSEzHmZDEZHxPlk3sAAtAmAAKLbChRvSAzTvzOSYs9BA",
-   "BAACAgQAAxkDAANMayRn8gbHzpLYQCv43fwtSCV2ZvoAAtcmAAKLbChRKmtvf6W1Q1I9BA"
-  ],
-  "status": "review",
-  "posted": [],
-  "gen": [
-   {
-    "id": "task_hScEe2vigTavi3g4x8GyiPuVKVN5Hk57",
-    "file": "BAACAgQAAxkDAANBayReYQrmirKT0HJI6SAIyI0O9lUAAtEmAAKLbChR3_oc3VKUV7E9BA"
-   },
-   {
-    "id": "task_rjHZkn1CmIAGlqVh2wEfk03gowz0apy7",
-    "file": "BAACAgQAAxkDAANAayRc9TVi6NWSEzHmZDEZHxPlk3sAAtAmAAKLbChRvSAzTvzOSYs9BA"
-   },
-   {
-    "id": "task_JIrbcxSHXgiTxh17F5DJfdJBV4yOo2gT",
-    "file": "BAACAgQAAxkDAANMayRn8gbHzpLYQCv43fwtSCV2ZvoAAtcmAAKLbChRKmtvf6W1Q1I9BA"
-   }
-  ],
-  "assets": {
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_ZgEaoN7V7UftUsIPc5lDeWy0ZpeLLQmd/output_f9b672e8ce724faab9bf6c3001b06e9d.png",
-   "locs": [
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_HOkECsddrxY1Aeq4s7ta9ok2KiWdFxJo/output_7e1f2d48e40147e789b3caf02b709d1b.png",
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_u7zzL81GIdmmycob5czVElzcvcJbq3ML/output_6eb0af06eccf4f6e8764c734406c1f8d.png"
-   ]
-  },
-  "video": "BAACAgQAAxkDAANOayRodGu2JlQDDqobVXKxsRzeIw0AAtkmAAKLbChRdihyZIjQJR89BA",
-  "good": false
- },
+ "job": null,
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -138,5 +9,6 @@
   "Mechanic Installs Panic-Triggered Ejection Seat",
   "aEdxU_QpOAA"
  ],
- "auto": true
+ "auto": true,
+ "start_now": true
 }

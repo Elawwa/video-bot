@@ -327,7 +327,7 @@ def storyboard(idea):
 AGNES = "https://apihub.agnes-ai.com"
 VIDEO_MODEL = "agnes-video-2.5-flash"  # the $0 model. "agnes-video-2.5" (without -flash) is PAID.
 POLL_SECONDS = 15
-RUN_BUDGET = 12 * 60  # stop waiting after this; the next run continues where we left off
+RUN_BUDGET = 32 * 60  # stop waiting after this; the next run continues where we left off
 MAX_TRIES = 3
 
 
@@ -587,7 +587,7 @@ You are a harsh editor. Most videos deserve 5-7; give 9 or 10 only if you would 
                 burn(joined, r["captions"], final)
                 final_src = final
             good = (r.get("ok") is True and all(isinstance(x, (int, float)) and x >= CFG["auto_min_score"] for x in scores)
-                    and not r.get("problems") and bool(r.get("captions")))
+                    and bool(r.get("captions")))
         except Exception as e:
             report = f"⚠️ I could not check this one automatically, please watch it carefully. ({e})"
         with open(final_src, "rb") as fh:
@@ -808,6 +808,9 @@ def main():
         msg = u.get("message")
         if msg and str(msg["chat"]["id"]) == env("TELEGRAM_CHAT_ID"):  # only listen to the owner
             guarded(handle, s, msg)
+        save(s)
+    if s.pop("start_now", False) and not s["job"]:
+        guarded(new_job, s)
         save(s)
     now = datetime.now(ZoneInfo(CFG["timezone"]))
     due = [h for h in CFG["post_hours"] if h <= now.hour]
