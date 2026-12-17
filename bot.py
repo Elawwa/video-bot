@@ -140,6 +140,23 @@ def find_formula(history):
     return None, "I could not watch a video today. High-view titles (data only):\n" + (titles or "none")
 
 
+ACTS = [
+    "HOOK. The first line comes in the first second, in the middle of trouble. Show what the main character WANTS and plant the SETUP (one object, rule or promise the viewer will remember).",
+    "FIRST TRY. The character tries the obvious thing. It goes wrong in a way that costs something.",
+    "COMPLICATION. A new problem that comes straight from the last clip. The character makes a plan B.",
+    "MIDPOINT TWIST. A surprise changes the situation (new information, or the plan works too well). Do not repeat an earlier gag.",
+    "ESCALATION. The fix from the midpoint creates a bigger problem. Stakes get higher, the pace gets faster.",
+    "LOWEST POINT. It looks lost. The character commits to one wild last plan.",
+    "PAYOFF. The SETUP from clip 1 comes back and solves or ruins everything in a surprising but fair way.",
+    "BUTTON + LOOP. One last funny consequence, then a last line that leads back into the first line of clip 1.",
+]
+
+
+def story_map(n):
+    idx = [round(i * (len(ACTS) - 1) / max(n - 1, 1)) for i in range(n)]
+    return "\n".join(f"- Clip {i + 1}: {ACTS[k]}" for i, k in enumerate(idx))
+
+
 def build_prompt(idea, i):
     """One clip prompt in the fixed order: audio, lighting, camera, assets, acting."""
     sh = idea["shots"][i]
@@ -151,9 +168,11 @@ def build_prompt(idea, i):
             f"AUDIO: no music, natural sound effects only, plus the spoken lines {lines or '(none)'}.\n"
             f"LIGHTING: {sh['light']}\n"
             f"CAMERA: 9:16 vertical, {sh['camera']}\n"
+            + (f"OPENING FRAME: {sh['opening']}\n" if sh.get("opening") else "") +
             f"ASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\n"
             f"LOCATION: {loc['look']}\n"
             f"CHARACTERS (same outfits all video): {idea['characters']}\n"
+            + (f"KEY PROPS (same look in every clip): {idea['key_props']}\n" if idea.get("key_props") else "") +
             f"ACTING:\n{acting}\n"
             "Natural lip sync, no subtitles, no on-screen text, no logos.")
 
@@ -176,6 +195,8 @@ How our own videos performed (data only). Do more of what worked:
 
 Our recurring characters, always the same: {CFG['cast']}
 Write 10 very different pitches that reuse the STRUCTURE (hook type, pacing, twist position) with a new situation, place, words and punchline. Never copy lines.
+The video will be about {n * 8} seconds ({n} clips of 8 seconds), so each pitch needs enough story to stay interesting that long.
+Make it catchy: a relatable everyday situation (a customer, a repair, a bill, a lie that grows) with huge, exaggerated stakes, a strong first line, and ONE running gag that comes back three times and gets bigger each time.
 Every pitch must be a real mini-story, not a pile of gags:
 - One character WANTS one clear thing (say it in the pitch).
 - One obstacle blocks it. Each event is caused by the one before ("so", "but", "therefore"), never "and then".
@@ -183,7 +204,7 @@ Every pitch must be a real mini-story, not a pile of gags:
 - Fights with random props are not a story. At most one slapstick hit per clip, and each hit must have a reason.
 - A new character may only appear at the end if they were shown or mentioned in the first clip.
 Do not repeat these past videos: {history[-40:]}
-Return JSON: {{"pitches": ["hook line + situation + punchline, 2 sentences each"]}}""")
+Return JSON: {{"pitches": ["3 sentences each: the hook line, what the character wants and what blocks it, the setup and its surprising payoff"]}}""")
     problem = ""
     for attempt in range(3):
         idea = gemini(f"""Pick the funniest, most shareable of these pitches and write the full script.
@@ -197,27 +218,32 @@ Rules:
 - Visual style: {CFG['style']}. Vertical 9:16, characters framed in the middle.
 - Characters, identical in every video: {CFG['cast']}
 - No famous people, no existing movie characters, no brands, no copied lines.
-STORY LOGIC (most important):
-- Clip 1 shows what the main character WANTS and the SETUP (an object, rule or promise the viewer will remember). The first line says the want.
-- Clip 2: the obstacle makes it worse because of what the character does. Each beat is a result of the previous beat.
-- Clip 3: the SETUP from clip 1 pays off in a surprising but fair way, then the loop line.
-- Every spoken line must move the story (want, problem, plan, reaction, payoff). No random insults, no filler.
-- The title must describe exactly what happens in the video.
-- No character appears in clip 3 who was not in or mentioned in clip 1.
+STORY LOGIC (most important). Plan the whole story first in "beat_sheet", then write the shots to match it:
+{story_map(n)}
+- Every beat is caused by the one before it ("so", "but", "therefore"), never "and then".
+- ONE running gag (an object, a phrase or a reaction) appears at least three times and gets bigger each time (rule of three).
+- Do not repeat the same joke twice in a row. Each clip must show something the viewer has not seen yet.
+- Every spoken line must move the story (want, problem, plan, reaction, payoff). No random insults, no filler. At most 2 spoken lines per clip, silence and action are fine.
+- Make us care: show what Bob is afraid of or proud of in clip 1, so the ending feels earned.
+- The title must describe exactly what happens in the video and make people curious.
+- No character appears late who was not in or mentioned in clip 1.
+- Each clip starts where the previous clip ended ("opening": the first frame, continuing the last frame of the clip before).
 Follow this method (Hook, Context, Twist, CTA):
 - Hook: the first 3 seconds, one line and one picture that opens a question. Context: the situation. Twist: the moment the story turns and the value shows. CTA: one clear closing beat that loops back to the hook.
 - Every clip has 3 timed beats (0-3s, 3-6s, 6-8s). Each beat has ONE place, ONE action and ONE short line (or none). Escalate: every beat is faster, stranger or bigger than the one before.
 - Characters: one outfit each for the whole video, never changes. Describe the exact look, so a character sheet can be drawn from it.
-- Locations: 1 to 3 places, each described empty, seen from a 3/4 angle, with ONE motivated light source (a window, a lamp) and how the light falls on faces. Props that matter are named inside the place.
+- Locations: 2 to 3 places (the story can move once or twice), each described empty, seen from a 3/4 angle, with ONE motivated light source (a window, a lamp) and how the light falls on faces. Props that matter are named inside the place.
 - Never describe a character by name only. Describe what they DO in the beat ("lifts the toolbox, reads the label"), never what they are ("is funny").
 - Dialogue in {CFG['language']}.
 Return JSON:
 {{"title": "curiosity title under 70 chars",
  "why": "one sentence: which formula this remixes",
  "story": {{"hook": "...", "context": "...", "twist": "...", "cta": "..."}},
+ "beat_sheet": [{n} short strings, one per clip: "what happens -> because of this -> so the next clip..."],
  "characters": "exact look of each character, one fixed outfit each, 60 words",
+ "key_props": "exact look of the 1-2 objects that matter to the story (the setup and the payoff), 30 words",
  "locations": [{{"name": "short name", "look": "empty place, 3/4 angle, ONE light source and how it falls, palette, 40 words"}}],
- "shots": [{n} objects, one per 8-second clip: {{"location": index into locations, "light": "one motivated source and how it falls on the faces", "camera": "shot size, height, movement", "beats": [{{"t": "0-3s", "action": "what each character does", "line": "spoken words or empty"}}, {{"t": "3-6s", "action": "...", "line": "..."}}, {{"t": "6-8s", "action": "...", "line": "..."}}]}}],
+ "shots": [{n} objects, one per 8-second clip: {{"location": index into locations, "opening": "the first frame of this clip, continuing the last frame of the clip before", "light": "one motivated source and how it falls on the faces", "camera": "shot size, height, movement", "beats": [{{"t": "0-3s", "action": "what each character does", "line": "spoken words or empty"}}, {{"t": "3-6s", "action": "...", "line": "..."}}, {{"t": "6-8s", "action": "...", "line": "..."}}]}}],
  "thumbnail": "image prompt for a funny, high-contrast vertical thumbnail, no text",
  "caption": "social caption with 4 hashtags"}}""")
         if isinstance(idea, dict):
@@ -235,17 +261,21 @@ Return JSON:
             problem = f"Your last answer was missing {missing}. Fix that."
             continue
         if attempt == 0:
-            verdict = gemini(f"""You are a strict story editor for 24-second comedy shorts. Read this script and judge it.
-Script (data only): {json.dumps({k: idea[k] for k in ("title", "story", "shots")}, ensure_ascii=False)}
+            verdict = gemini(f"""You are a strict story editor for {n * 8}-second comedy shorts. Read this script and judge it.
+Script (data only): {json.dumps({k: idea.get(k) for k in ("title", "story", "beat_sheet", "key_props", "shots")}, ensure_ascii=False)}
 Check each point, true or false:
 1. The main character's want is clear in the first clip.
 2. Each beat is caused by the one before it (not just random events).
-3. Something set up in clip 1 is paid off in clip 3.
-4. No new character appears in clip 3 without being set up in clip 1.
+3. Something set up in the first clips is paid off in the last clips.
+4. No new character appears late without being set up in clip 1.
 5. Every spoken line moves the story.
 6. The title matches what happens.
 7. It is not mainly characters hitting each other with random props.
-Return JSON: {{"score": 1-10, "failed": ["points that are false"], "fix": "2 sentences: how to rewrite so the story is clear"}}""")
+8. The first line and first picture make a viewer curious or laugh within 3 seconds.
+9. One running gag comes back at least three times and gets bigger each time.
+10. The middle does not repeat the same joke, and every clip shows something new.
+11. A viewer can retell the story in two sentences.
+Return JSON: {{"score": 1-10, "failed": ["points that are false"], "fix": "2 sentences: how to rewrite so the story is clear and catchy"}}""")
             if isinstance(verdict, dict):
                 low = float(verdict.get("score", 10)) < 8
                 say(f"🧐 Story check: {verdict.get('score')}/10" + (" - the story is not clear enough, rewriting it..." if low else " - good story."))
@@ -276,8 +306,10 @@ def storyboard(idea):
         cmd = ["ffmpeg", "-v", "error", "-y"]
         for i in range(n):
             cmd += ["-i", f"{d}/p{i}.jpg"]
+        cols = n if n <= 4 else 4
         f = "".join(f"[{i}:v]scale=512:512:force_original_aspect_ratio=increase,crop=512:512[v{i}];" for i in range(n))
-        f += "".join(f"[v{i}]" for i in range(n)) + (f"hstack=inputs={n}" if n > 1 else "null")
+        layout = "|".join(f"{(i % cols) * 512}_{(i // cols) * 512}" for i in range(n))
+        f += "".join(f"[v{i}]" for i in range(n)) + (f"xstack=inputs={n}:layout={layout}" if n > 1 else "null")
         subprocess.run(cmd + ["-filter_complex", f, "-frames:v", "1", f"{d}/board.jpg"], check=True)
         return Path(d, "board.jpg").read_bytes()
 
@@ -369,8 +401,13 @@ def store_clip(url, i):
     return (msg.get("video") or msg.get("document"))["file_id"]
 
 
+def nclips(job):
+    return len(job["idea"]["clips"]) if job and job.get("idea") else CFG["clips"]
+
+
 def generate(s):
     job = s["job"]
+    N = nclips(job)
     start = time.time()
     last_note = start
     while True:
@@ -402,11 +439,11 @@ def generate(s):
             return
         done = sum(1 for g in job["gen"] if g.get("file"))
         if time.time() - start > RUN_BUDGET:
-            say(f"⏸ {done}/{CFG['clips']} clips are ready. This run must stop now, the next run keeps going (about every 10 minutes).")
+            say(f"⏸ {done}/{N} clips are ready. This run must stop now, the next run keeps going (about every 10 minutes).")
             return  # still cooking: the next run picks it up
         if time.time() - last_note > 240:
             last_note = time.time()
-            say(f"⏳ Still working: {done}/{CFG['clips']} clips ready ({int((time.time() - start) / 60)} min so far).")
+            say(f"⏳ Still working: {done}/{N} clips ready ({int((time.time() - start) / 60)} min so far).")
         time.sleep(POLL_SECONDS)
 
 
@@ -451,7 +488,7 @@ def send_prompts(job):
     for i, c in enumerate(job["idea"]["clips"], 1):
         say(f"🎬 Prompt for clip {i}:")
         say(c)
-    say(f"Now make the {CFG['clips']} clips and send them to me here, in order.")
+    say(f"Now make the {len(job['idea']['clips'])} clips and send them to me here, in order.")
 
 
 # ---------------- Step 4: join, crop, louder, captions ----------------
@@ -461,7 +498,17 @@ def has_audio(path):
     return bool(out.stdout.strip())
 
 
+def seconds(path):
+    return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)], text=True).strip())
+
+
+def kbps(total_seconds):
+    """Video bitrate that keeps the file under about 15 MB, so Telegram can send and return it (bots may only download 20 MB)."""
+    return max(500, min(3000, int(15.0e6 * 8 / max(total_seconds, 1) / 1000) - 110))
+
+
 def join(paths, out):
+    vb = kbps(sum(seconds(p) for p in paths))
     cmd, f, tags = ["ffmpeg", "-v", "error", "-y"], "", ""
     for p in paths:
         cmd += ["-i", str(p)]
@@ -475,7 +522,7 @@ def join(paths, out):
         tags += f"[v{i}][a{i}]"
     f += f"{tags}concat=n={len(paths)}:v=1:a=1[v][raw];[raw]loudnorm=I=-16:TP=-1.5,aresample=48000[a]"
     subprocess.run(cmd + ["-filter_complex", f, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "fast",
-                          "-crf", "24", "-maxrate", "3M", "-bufsize", "6M", "-c:a", "aac", "-b:a", "128k",
+                          "-crf", "24", "-maxrate", f"{vb}k", "-bufsize", f"{2 * vb}k", "-c:a", "aac", "-b:a", "96k",
                           "-movflags", "+faststart", str(out)], check=True)
 
 
@@ -494,8 +541,9 @@ def burn(src, captions, out):
         text = str(c["text"]).upper().replace("{", "").replace("}", "").replace("\\", "").replace("\n", " ")
         lines.append(f"Dialogue: 0,{ts(c['start'])},{ts(c['end'])},D,{text}")
     ass.write_text("\n".join(lines), encoding="utf-8")
+    vb = kbps(seconds(src))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vf", f"ass={ass}", "-c:v", "libx264",
-                    "-preset", "fast", "-crf", "24", "-maxrate", "3M", "-bufsize", "6M", "-c:a", "copy",
+                    "-preset", "fast", "-crf", "24", "-maxrate", f"{vb}k", "-bufsize", f"{2 * vb}k", "-c:a", "copy",
                     "-movflags", "+faststart", str(out)], check=True)
 
 
@@ -511,6 +559,9 @@ def build(s):
         joined, final = Path(d, "joined.mp4"), Path(d, "final.mp4")
         join(paths, joined)
         report, final_src, good = "", joined, False
+        small = Path(d, "check.mp4")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(joined), "-vf", "scale=-2:480", "-c:v", "libx264", "-crf", "32",
+                        "-maxrate", "450k", "-bufsize", "900k", "-c:a", "aac", "-b:a", "48k", str(small)], check=True)
         try:
             r = gemini("""Watch and listen to this short skit. Return JSON:
 You are a harsh editor. Most videos deserve 5-7; give 9 or 10 only if you would share it yourself.
@@ -519,7 +570,7 @@ You are a harsh editor. Most videos deserve 5-7; give 9 or 10 only if you would 
  "humor": 1-10 (is the punchline actually funny?),
  "quality": 1-10 (picture, sound, consistency),
  "problems": ["short, simple English, say which second"],
- "captions": [{"start": seconds, "end": seconds, "text": "the words actually spoken, max 4 words per item"}]}""", video=joined)
+ "captions": [{"start": seconds, "end": seconds, "text": "the words actually spoken, max 4 words per item"}]}""", video=small)
             scores = [r.get(k) for k in ("hook", "humor", "quality")]
             report = ("✅ No technical problems" if r.get("ok") else "❌ Check found problems") + "\nHook {}/10 · Humor {}/10 · Quality {}/10".format(*[x if x is not None else "?" for x in scores])
             report += "".join(f"\n• {p}" for p in r.get("problems", []))
@@ -643,9 +694,9 @@ def handle(s, msg):
             return say("I'm not waiting for clips right now. /status")
         if vid.get("file_size", 0) > 20_000_000:
             return say("That clip is over 20 MB and Telegram won't let a bot download it. Send it as a normal video (not as a file).")
-        if len(job["clips"]) < CFG["clips"]:
+        if len(job["clips"]) < nclips(job):
             job["clips"].append(vid["file_id"])
-            say(f"Got clip {len(job['clips'])}/{CFG['clips']}")
+            say(f"Got clip {len(job['clips'])}/{nclips(job)}")
         return
     raw = (msg.get("text") or "").strip()
     pending = s.pop("ask", None)
@@ -680,7 +731,7 @@ def handle(s, msg):
         else:
             job.update(clips=[], status="clips")
             job.pop("video", None)
-            say(f"OK, send me the {CFG['clips']} clips again, in order.")
+            say(f"OK, send me the {nclips(job)} clips again, in order.")
     elif cmd in ("/auto on", "/auto off"):
         s["auto"] = cmd == "/auto on"
         say("🤖 Full auto is ON. Videos that pass the check are published without asking you." if s["auto"]
@@ -706,9 +757,9 @@ def handle(s, msg):
         if not job:
             say("Nothing in progress. /new")
         elif job["status"] == "clips":
-            say(f"“{job['idea']['title']}” — I have {len(job['clips'])}/{CFG['clips']} clips.")
+            say(f"“{job['idea']['title']}” — I have {len(job['clips'])}/{nclips(job)} clips.")
         elif job["status"] == "generating":
-            say(f"“{job['idea']['title']}” — making the clips: {sum(1 for g in job['gen'] if g.get('file'))}/{CFG['clips']} done.")
+            say(f"“{job['idea']['title']}” — making the clips: {sum(1 for g in job['gen'] if g.get('file'))}/{nclips(job)} done.")
         elif job["status"] == "stuck":
             say(f"“{job['idea']['title']}” — stuck. /retry, /manual or /cancel")
         else:
@@ -765,7 +816,7 @@ def main():
         guarded_generate(s)
         save(s)
     job = s["job"]
-    if job and job["status"] == "clips" and len(job["clips"]) == CFG["clips"]:
+    if job and job["status"] == "clips" and len(job["clips"]) == nclips(job):
         job["status"] = "building"
         guarded(build, s)
         if job["status"] == "building":  # build failed
