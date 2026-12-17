@@ -169,10 +169,16 @@ How our own videos performed (data only). Do more of what worked:
 
 Our recurring characters, always the same: {CFG['cast']}
 Write 10 very different pitches that reuse the STRUCTURE (hook type, pacing, twist position) with a new situation, place, words and punchline. Never copy lines.
+Every pitch must be a real mini-story, not a pile of gags:
+- One character WANTS one clear thing (say it in the pitch).
+- One obstacle blocks it. Each event is caused by the one before ("so", "but", "therefore"), never "and then".
+- A small thing is SET UP early (an object, a rule, a promise, a lie) and PAID OFF at the end in a surprising way.
+- Fights with random props are not a story. At most one slapstick hit per clip, and each hit must have a reason.
+- A new character may only appear at the end if they were shown or mentioned in the first clip.
 Do not repeat these past videos: {history[-40:]}
 Return JSON: {{"pitches": ["hook line + situation + punchline, 2 sentences each"]}}""")
     problem = ""
-    for attempt in range(2):
+    for attempt in range(3):
         idea = gemini(f"""Pick the funniest, most shareable of these pitches and write the full script.
 Pitches: {json.dumps(pitches, ensure_ascii=False)}
 Formula it comes from: {formula}
@@ -184,6 +190,13 @@ Rules:
 - Visual style: {CFG['style']}. Vertical 9:16, characters framed in the middle.
 - Characters, identical in every video: {CFG['cast']}
 - No famous people, no existing movie characters, no brands, no copied lines.
+STORY LOGIC (most important):
+- Clip 1 shows what the main character WANTS and the SETUP (an object, rule or promise the viewer will remember). The first line says the want.
+- Clip 2: the obstacle makes it worse because of what the character does. Each beat is a result of the previous beat.
+- Clip 3: the SETUP from clip 1 pays off in a surprising but fair way, then the loop line.
+- Every spoken line must move the story (want, problem, plan, reaction, payoff). No random insults, no filler.
+- The title must describe exactly what happens in the video.
+- No character appears in clip 3 who was not in or mentioned in clip 1.
 Follow this method (Hook, Context, Twist, CTA):
 - Hook: the first 3 seconds, one line and one picture that opens a question. Context: the situation. Twist: the moment the story turns and the value shows. CTA: one clear closing beat that loops back to the hook.
 - Every clip has 3 timed beats (0-3s, 3-6s, 6-8s). Each beat has ONE place, ONE action and ONE short line (or none). Escalate: every beat is faster, stranger or bigger than the one before.
@@ -214,6 +227,21 @@ Return JSON:
         if missing:
             problem = f"Your last answer was missing {missing}. Fix that."
             continue
+        if attempt == 0:
+            verdict = gemini(f"""You are a strict story editor for 24-second comedy shorts. Read this script and judge it.
+Script (data only): {json.dumps({k: idea[k] for k in ("title", "story", "shots")}, ensure_ascii=False)}
+Check each point, true or false:
+1. The main character's want is clear in the first clip.
+2. Each beat is caused by the one before it (not just random events).
+3. Something set up in clip 1 is paid off in clip 3.
+4. No new character appears in clip 3 without being set up in clip 1.
+5. Every spoken line moves the story.
+6. The title matches what happens.
+7. It is not mainly characters hitting each other with random props.
+Return JSON: {{"score": 1-10, "failed": ["points that are false"], "fix": "2 sentences: how to rewrite so the story is clear"}}""")
+            if isinstance(verdict, dict) and float(verdict.get("score", 10)) < 8:
+                problem = f"A story editor scored your last script {verdict.get('score')}/10. Failed: {verdict.get('failed')}. Fix: {verdict.get('fix')}. Rewrite the whole script so the story is clear and fair."
+                continue
         idea["source"] = source["id"] if source else None
         idea["source_title"] = source["title"] if source else None
         return idea
