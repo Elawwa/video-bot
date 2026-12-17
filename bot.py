@@ -133,6 +133,30 @@ def find_formula(history):
     return None, "I could not watch a video today. High-view titles (data only):\n" + (titles or "none")
 
 
+def build_prompt(idea, i):
+    """One clip prompt in the fixed order: audio, lighting, camera, assets, acting."""
+    sh = idea["shots"][i]
+    loc = idea["locations"][int(sh["location"])]
+    beats = sh["beats"]
+    lines = " ".join(f'"{b["line"]}"' for b in beats if b.get("line"))
+    acting = "\n".join(f'[{b["t"]}] {b["action"]}' + (f' Says: "{b["line"]}"' if b.get("line") else "") for b in beats)
+    return (f"{CFG['style']}.\n"
+            f"AUDIO: no music, natural sound effects only, plus the spoken lines {lines or '(none)'}.\n"
+            f"LIGHTING: {sh['light']}\n"
+            f"CAMERA: 9:16 vertical, {sh['camera']}\n"
+            f"ASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\n"
+            f"LOCATION: {loc['look']}\n"
+            f"CHARACTERS (same outfits all video): {idea['characters']}\n"
+            f"ACTING:\n{acting}\n"
+            "Natural lip sync, no subtitles, no on-screen text, no logos.")
+
+
+def scene_text(idea, i):
+    sh = idea["shots"][i]
+    loc = idea["locations"][int(sh["location"])]
+    return loc["look"] + " " + " ".join(b["action"] for b in sh["beats"])
+
+
 def make_idea(history):
     n = CFG["clips"]
     source, formula = find_formula(history)
@@ -160,17 +184,33 @@ Rules:
 - Visual style: {CFG['style']}. Vertical 9:16, characters framed in the middle.
 - Characters, identical in every video: {CFG['cast']}
 - No famous people, no existing movie characters, no brands, no copied lines.
+Follow this method (Hook, Context, Twist, CTA):
+- Hook: the first 3 seconds, one line and one picture that opens a question. Context: the situation. Twist: the moment the story turns and the value shows. CTA: one clear closing beat that loops back to the hook.
+- Every clip has 3 timed beats (0-3s, 3-6s, 6-8s). Each beat has ONE place, ONE action and ONE short line (or none). Escalate: every beat is faster, stranger or bigger than the one before.
+- Characters: one outfit each for the whole video, never changes. Describe the exact look, so a character sheet can be drawn from it.
+- Locations: 1 to 3 places, each described empty, seen from a 3/4 angle, with ONE motivated light source (a window, a lamp) and how the light falls on faces. Props that matter are named inside the place.
+- Never describe a character by name only. Describe what they DO in the beat ("lifts the toolbox, reads the label"), never what they are ("is funny").
+- Dialogue in {CFG['language']}.
 Return JSON:
 {{"title": "curiosity title under 70 chars",
  "why": "one sentence: which formula this remixes",
- "characters": "exact look of the characters in this video and the place, 60 words",
- "clips": [{n} strings. Each is a complete prompt for an AI video generator for one 8-second clip: repeat the style, the full character and place description, then timed shots (0-3s, 3-6s, 6-8s) with the spoken lines in quotes. End each with: Vertical 9:16. Natural lip sync, no music, no subtitles, no on-screen text, no logos.],
+ "story": {{"hook": "...", "context": "...", "twist": "...", "cta": "..."}},
+ "characters": "exact look of each character, one fixed outfit each, 60 words",
+ "locations": [{{"name": "short name", "look": "empty place, 3/4 angle, ONE light source and how it falls, palette, 40 words"}}],
+ "shots": [{n} objects, one per 8-second clip: {{"location": index into locations, "light": "one motivated source and how it falls on the faces", "camera": "shot size, height, movement", "beats": [{{"t": "0-3s", "action": "what each character does", "line": "spoken words or empty"}}, {{"t": "3-6s", "action": "...", "line": "..."}}, {{"t": "6-8s", "action": "...", "line": "..."}}]}}],
  "thumbnail": "image prompt for a funny, high-contrast vertical thumbnail, no text",
  "caption": "social caption with 4 hashtags"}}""")
+        if isinstance(idea, dict):
+            try:
+                idea["clips"] = [build_prompt(idea, i) for i in range(n)]
+            except Exception as e:
+                idea = None
+                problem = f"Your last answer had a broken shots/locations structure ({type(e).__name__}). Fix that."
+                continue
         if not isinstance(idea, dict) or len(idea.get("clips", [])) != n:
             problem = f"Your last answer did not have exactly {n} clips. Fix that."
             continue
-        missing = [k for k in ("title", "characters", "thumbnail", "caption") if not idea.get(k)]
+        missing = [k for k in ("title", "characters", "thumbnail", "caption", "locations", "shots") if not idea.get(k)]
         if missing:
             problem = f"Your last answer was missing {missing}. Fix that."
             continue
@@ -194,7 +234,7 @@ def storyboard(idea):
     with tempfile.TemporaryDirectory() as d:
         n = len(idea["clips"])
         for i, clip in enumerate(idea["clips"]):
-            Path(d, f"p{i}.jpg").write_bytes(image(f"{CFG['style']}. Film still, no text. {idea['characters']} Scene: {clip[-700:]}"))
+            Path(d, f"p{i}.jpg").write_bytes(image(f"{CFG['style']}. Film still, no text. {idea['characters']} Scene: {scene_text(idea, i)[:700]}"))
         cmd = ["ffmpeg", "-v", "error", "-y"]
         for i in range(n):
             cmd += ["-i", f"{d}/p{i}.jpg"]
@@ -216,25 +256,39 @@ def agnes_headers():
     return {"Authorization": f"Bearer {env('AGNES_API_KEY')}"}
 
 
-def reference_url(idea):
-    """Picture of the characters on a public URL, so every clip uses the same faces."""
-    try:
-        r = requests.post(AGNES + "/v1/images/generations", headers=agnes_headers(), timeout=180, json={
-            "model": "agnes-image-2.1-flash", "size": "768x1344",
-            "prompt": f"{CFG['style']}. {idea['characters']} Wide shot of both characters together, neutral pose, no text."})
-        r.raise_for_status()
-        return r.json()["data"][0]["url"]
-    except Exception as e:
-        print("no reference image:", type(e).__name__)
-        return None
+def agnes_image(prompt, sizes=("768x1344",)):
+    for size in sizes:
+        try:
+            r = requests.post(AGNES + "/v1/images/generations", headers=agnes_headers(), timeout=180,
+                              json={"model": "agnes-image-2.1-flash", "size": size, "prompt": prompt})
+            r.raise_for_status()
+            return r.json()["data"][0]["url"]
+        except Exception as e:
+            print("image problem", size, type(e).__name__)
+    return None
+
+
+def make_assets(idea):
+    """Step 2 of the method: one character sheet and one picture per location, made once and reused by every clip."""
+    char = agnes_image(f"{CFG['style']}. Character sheet on a plain light-grey background. {idea['characters']} "
+                       "Every character shown full body from the front, from 3/4 and from the back, same outfit in every view, neutral pose, no text.",
+                       ("1344x768", "768x1344"))
+    locs = [agnes_image(f"{CFG['style']}. {l['look']} Empty place, no people, no text.") for l in idea["locations"]]
+    return {"char": char, "locs": locs}
 
 
 def submit_clip(job, i):
     prompt = job["idea"]["clips"][i]
     body = {"model": VIDEO_MODEL, "prompt": prompt, "mode": "text", "seconds": "8", "size": "720P", "aspect_ratio": "9:16"}
-    if job.get("ref"):
-        body.update(mode="reference", images=[job["ref"]],
-                    prompt="Keep the exact same characters, clothes and place as <Picture 1>. " + prompt)
+    a = job.get("assets") or {}
+    loc = (a.get("locs") or [None] * 9)[int(job["idea"]["shots"][i]["location"])]
+    pics = [p for p in (loc, a.get("char")) if p]
+    if len(pics) == 2:
+        body.update(mode="reference", images=pics)
+    elif len(pics) == 1:
+        body.update(mode="reference", images=pics,
+                    prompt=prompt.replace("<Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.",
+                                          "<Picture 1> is the " + ("location" if loc else "character sheet") + ", 100% match."))
     r = requests.post(AGNES + "/v1/videos", headers=agnes_headers(), json=body, timeout=90)
     if r.status_code in (429, 500, 502, 503, 504):
         return None  # busy: try again later, doesn't count as a failure
@@ -313,8 +367,15 @@ def generate(s):
 
 
 def start_generation(job):
-    job.update(status="generating", clips=[], gen=[{} for _ in job["idea"]["clips"]], ref=reference_url(job["idea"]))
+    assets = make_assets(job["idea"])
+    job.update(status="generating", clips=[], gen=[{} for _ in job["idea"]["clips"]], assets=assets)
     job.pop("video", None)
+    for url, cap in [(assets.get("char"), "🧍 Character sheet"), ((assets.get("locs") or [None])[0], "🏠 Main location")]:
+        if url:
+            try:
+                photo(requests.get(url, timeout=60).content, cap)
+            except Exception as e:
+                print("could not send asset:", type(e).__name__)
 
 
 def new_job(s):
