@@ -33,11 +33,18 @@ def tg(method, files=None, **data):
     return r.json()["result"]
 
 
+SENT = [0]  # how many messages this run sent to Telegram
+RUN_NO = os.environ.get("GITHUB_RUN_NUMBER", "?")
+T0 = time.time()
+
+
 def say(text):
+    SENT[0] += 1
     tg("sendMessage", chat_id=env("TELEGRAM_CHAT_ID"), text=text[:4000])
 
 
 def photo(data, caption):
+    SENT[0] += 1
     tg("sendPhoto", files={"photo": ("image.jpg", data)}, chat_id=env("TELEGRAM_CHAT_ID"), caption=caption)
 
 
@@ -239,6 +246,9 @@ Check each point, true or false:
 6. The title matches what happens.
 7. It is not mainly characters hitting each other with random props.
 Return JSON: {{"score": 1-10, "failed": ["points that are false"], "fix": "2 sentences: how to rewrite so the story is clear"}}""")
+            if isinstance(verdict, dict):
+                low = float(verdict.get("score", 10)) < 8
+                say(f"🧐 Story check: {verdict.get('score')}/10" + (" - the story is not clear enough, rewriting it..." if low else " - good story."))
             if isinstance(verdict, dict) and float(verdict.get("score", 10)) < 8:
                 problem = f"A story editor scored your last script {verdict.get('score')}/10. Failed: {verdict.get('failed')}. Fix: {verdict.get('fix')}. Rewrite the whole script so the story is clear and fair."
                 continue
@@ -362,6 +372,7 @@ def store_clip(url, i):
 def generate(s):
     job = s["job"]
     start = time.time()
+    last_note = start
     while True:
         for i, g in enumerate(job["gen"]):
             if g.get("file"):
@@ -389,12 +400,18 @@ def generate(s):
             job["clips"] = [g["file"] for g in job["gen"]]
             job["status"] = "clips"
             return
+        done = sum(1 for g in job["gen"] if g.get("file"))
         if time.time() - start > RUN_BUDGET:
+            say(f"⏸ {done}/{CFG['clips']} clips are ready. This run must stop now, the next run keeps going (about every 10 minutes).")
             return  # still cooking: the next run picks it up
+        if time.time() - last_note > 240:
+            last_note = time.time()
+            say(f"⏳ Still working: {done}/{CFG['clips']} clips ready ({int((time.time() - start) / 60)} min so far).")
         time.sleep(POLL_SECONDS)
 
 
 def start_generation(job):
+    say("🧍 Drawing the character sheet and the location (1-2 minutes)...")
     assets = make_assets(job["idea"])
     job.update(status="generating", clips=[], gen=[{} for _ in job["idea"]["clips"]], assets=assets)
     job.pop("video", None)
@@ -685,6 +702,7 @@ def handle(s, msg):
         s["job"] = None
         say("Cancelled.")
     elif cmd == "/status":
+        say(f"📡 The bot is awake (GitHub run #{RUN_NO}). Auto-publish: {'ON' if s['auto'] else 'OFF'}.")
         if not job:
             say("Nothing in progress. /new")
         elif job["status"] == "clips":
@@ -721,7 +739,11 @@ def main():
         tg("setMyCommands", commands=json.dumps([{"command": c, "description": d} for c, d in MENU_COMMANDS]))
     except Exception:
         traceback.print_exc()
-    for u in tg("getUpdates", offset=s["offset"], timeout=0):
+    updates = tg("getUpdates", offset=s["offset"], timeout=0)
+    mine = [u for u in updates if u.get("message") and str(u["message"]["chat"]["id"]) == env("TELEGRAM_CHAT_ID")]
+    if mine:
+        say(f"👀 Run #{RUN_NO}: I got your {len(mine)} message(s). Working on them now...")
+    for u in updates:
         s["offset"] = u["update_id"] + 1
         msg = u.get("message")
         if msg and str(msg["chat"]["id"]) == env("TELEGRAM_CHAT_ID"):  # only listen to the owner
@@ -757,6 +779,11 @@ def main():
             guarded(publish, s)
         save(s)
     save(s)
+    if SENT[0]:
+        job = s["job"]
+        state = {"review": "waiting for your OK", "generating": "clips still being made", "stuck": "stuck, needs you",
+                 "clips": "waiting for clips"}.get(job["status"], job["status"]) if job else "no video in progress"
+        say(f"🏁 Run #{RUN_NO} finished in {max(1, int((time.time() - T0) / 60))} min. Now: {state}.")
 
 
 def guarded_generate(s):
@@ -772,4 +799,16 @@ def guarded_generate(s):
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except BaseException as e:
+        if not isinstance(e, SystemExit):
+            text = f"{type(e).__name__}: {e}"
+            for k in ("TELEGRAM_TOKEN", "AGNES_API_KEY", "GEMINI_API_KEY", "YOUTUBE_API_KEY", "CF_API_TOKEN", "BUFFER_API_KEY"):
+                if env(k):
+                    text = text.replace(env(k), "***")
+            try:
+                say(f"❌ Run #{RUN_NO} crashed:\n{text[:1500]}")
+            except Exception:
+                pass
+        raise
