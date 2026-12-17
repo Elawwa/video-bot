@@ -1,5 +1,5 @@
 {
- "offset": 853478285,
+ "offset": 853478289,
  "slot": "2026-12-17-21",
  "job": {
   "idea": {
@@ -100,8 +100,12 @@
    "source": "aEdxU_QpOAA",
    "source_title": "Grim Reaper Vs The Angel. episode 95 #funny #animation #illustration #grimreaper #angel"
   },
-  "clips": [],
-  "status": "generating",
+  "clips": [
+   "BAACAgQAAxkDAANBayReYQrmirKT0HJI6SAIyI0O9lUAAtEmAAKLbChR3_oc3VKUV7E9BA",
+   "BAACAgQAAxkDAANAayRc9TVi6NWSEzHmZDEZHxPlk3sAAtAmAAKLbChRvSAzTvzOSYs9BA",
+   "BAACAgQAAxkDAANMayRn8gbHzpLYQCv43fwtSCV2ZvoAAtcmAAKLbChRKmtvf6W1Q1I9BA"
+  ],
+  "status": "review",
   "posted": [],
   "gen": [
    {
@@ -113,7 +117,8 @@
     "file": "BAACAgQAAxkDAANAayRc9TVi6NWSEzHmZDEZHxPlk3sAAtAmAAKLbChRvSAzTvzOSYs9BA"
    },
    {
-    "id": "task_JIrbcxSHXgiTxh17F5DJfdJBV4yOo2gT"
+    "id": "task_JIrbcxSHXgiTxh17F5DJfdJBV4yOo2gT",
+    "file": "BAACAgQAAxkDAANMayRn8gbHzpLYQCv43fwtSCV2ZvoAAtcmAAKLbChRKmtvf6W1Q1I9BA"
    }
   ],
   "assets": {
@@ -122,7 +127,9 @@
     "https://platform-outputs.agnes-ai.space/images/t2i/task_HOkECsddrxY1Aeq4s7ta9ok2KiWdFxJo/output_7e1f2d48e40147e789b3caf02b709d1b.png",
     "https://platform-outputs.agnes-ai.space/images/t2i/task_u7zzL81GIdmmycob5czVElzcvcJbq3ML/output_6eb0af06eccf4f6e8764c734406c1f8d.png"
    ]
-  }
+  },
+  "video": "BAACAgQAAxkDAANOayRodGu2JlQDDqobVXKxsRzeIw0AAtkmAAKLbChRdihyZIjQJR89BA",
+  "good": false
  },
  "history": [
   "When you accidentally activate car vengeance mode",
@@ -131,5 +138,5 @@
   "Mechanic Installs Panic-Triggered Ejection Seat",
   "aEdxU_QpOAA"
  ],
- "auto": false
+ "auto": true
 }
