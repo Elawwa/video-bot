@@ -1,7 +1,175 @@
 {
- "offset": 853478296,
+ "offset": 853478299,
  "slot": "2026-12-18-9",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "When he laughed at the rusty tow truck",
+   "why": "Remixes the Karma Reversal formula where an arrogant driver mocks an old vehicle, only to need that exact vehicle to rescue him after his own careless mistake.",
+   "story": {
+    "shape": "1",
+    "hook": "Rex mocks Bob's rusty tow truck Big Betty at the gas station with 'Does that thing even run?'",
+    "turn": "Rex's sports car breaks down because he mistakenly pumped diesel into its tank.",
+    "callback": "Lina leans out of Big Betty's window as they tow Rex away and asks: 'Does that thing even run?'"
+   },
+   "beat_sheet": [
+    "Rex loudly mocks Bob's tow truck Big Betty at the gas pump -> Lina rolls her eyes while Rex carelessly hangs up the fuel nozzle -> so Rex hops in expecting to speed away.",
+    "Rex turns the ignition but the sports car sputters and dies -> Rex panics and sweats cranking the key -> so Moon calmly inspects what went wrong from the truck.",
+    "Moon pushes up his glasses and spots the pump nozzle -> a close-up reveals Rex pumped diesel into a gasoline sports car -> so Bob and Moon realize Rex disabled his own car.",
+    "Big Betty's winch hooks onto the stranded sports car -> Lina leans out of the truck window returning Rex's exact mocking question -> so Big Betty tows him away leaving Rex humbled."
+   ],
+   "characters": "Moon: slim young man, about 22, messy dark-brown hair falling over his forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes, wearing a yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile, wearing a red zip jacket over a white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses pushed onto his head, tailored white suit jacket, arrogant smirk.",
+   "music": "fun",
+   "key_props": "A bright green diesel fuel pump nozzle resting in a pump holster labeled DIESEL ONLY, and Big Betty's heavy steel tow hook clamped to a red bumper.",
+   "locations": [
+    {
+     "name": "Harbor Gas Station",
+     "look": "Concrete forecourt viewed from a 3/4 angle, two retro fuel islands under a white fluorescent canopy, wet pavement reflecting bright overhead light against the dark sea, cool navy and vivid white palette.",
+     "light": "Overhead white canopy lights casting clean, sharp downward illumination across the wet pavement and car hoods."
+    }
+   ],
+   "shots": [
+    {
+     "location": 0,
+     "opening": "Wide shot of Harbor Gas Station at night, orange tow truck Big Betty parked beside a glossy red sports car.",
+     "light": "Direct downward fluorescent canopy light highlighting the polished red paint and Big Betty's weathered orange hood.",
+     "camera": "Locked tripod with crisp, balanced staging.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Wide shot of the two pump bays with Rex leaning smugly on his sports car.",
+       "action": "Rex gestures dismissively at Bob's orange tow truck Big Betty and laughs.",
+       "line": "Does that thing even run?"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium over-the-shoulder shot behind Rex looking at Bob and Lina.",
+       "action": "Bob clutches his suspenders in theatrical outrage while Lina folds her arms and rolls her eyes.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up on Rex's hand slamming the car fuel cap shut.",
+       "action": "Rex carelessly clicks the fuel door shut and twirls his keys toward the driver door.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Interior view through the windshield of the red sports car as Rex slides into the leather driver seat.",
+     "light": "Cool ambient blue glow from the dashboard mixed with harsh white overhead light from outside.",
+     "camera": "Handheld vibration inside the cabin tracking Rex's frantic movements.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium shot of Rex turning the key in the ignition.",
+       "action": "The engine gives a violent stuttering choke and instantly stalls dead.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Close-up of Rex's face beading with sweat as he frantically cranks the key.",
+       "action": "Rex grits his teeth and pounds the steering wheel in rising panic.",
+       "line": "Come on, start!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Medium shot through the windshield showing Moon outside.",
+       "action": "Moon stands quietly by Big Betty's bumper, observing the coughing engine with a calm half-smile.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Close-up on Moon stepping toward the fuel station island.",
+     "light": "Crisp overhead white light casting sharp shadows along Moon's face and glasses frames.",
+     "camera": "Smooth slow push-in focusing on Moon's realization.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up of Moon's face.",
+       "action": "Moon pushes his round black glasses up his nose with one index finger, glancing at the pump holster.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Extreme close-up insert of the fuel pump nozzle handle.",
+       "action": "The camera frames the bright green handle sitting under bold yellow lettering that reads DIESEL ONLY.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Medium shot of Moon pointing toward the green nozzle as Bob steps up.",
+       "action": "Bob's eyes widen, his mustache twitches, and he erupts into hearty, pointing laughter.",
+       "line": "Diesel in a racer?"
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Low-angle shot beneath the sports car bumper as a thick metal hook is clamped into place.",
+     "light": "Bright canopy floodlight reflecting off the chrome winch cable and wet asphalt.",
+     "camera": "Dynamic low-angle panning to follow the tow truck pulling out.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Low-angle close-up of Big Betty's tow winch locking onto the red sports car frame.",
+       "action": "The heavy steel hook snaps tightly onto the front tow loop with a heavy metallic clink.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Close-up of Lina leaning out of Big Betty's passenger window.",
+       "action": "Lina rests her chin on her arm and flashes a beaming, playful grin right at Rex.",
+       "line": "Does that thing even run?"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Wide tracking shot of Big Betty chugging smoothly down Harbor Road.",
+       "action": "The orange tow truck easily hauls the silent red sports car away, leaving Rex standing empty-handed under the pumps.",
+       "line": ""
+      }
+     ]
+    }
+   ],
+   "thumbnail": "High-contrast 3D animated scene at night under bright gas station lights where a red-haired young woman in a red jacket leans out of an orange tow truck grinning, while a flashy blond man in a white suit stands sweatily beside his broken red sports car hooked to a winch.",
+   "caption": "Never laugh at an old tow truck until you're sure you won't need one! ⛽️🚜 #Moonport #InstantKarma #CarHumor #Animation",
+   "clips": [
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Does that thing even run?\".\nLIGHTING: Direct downward fluorescent canopy light highlighting the polished red paint and Big Betty's weathered orange hood.\nCAMERA: 9:16 vertical, cinematic, Locked tripod with crisp, balanced staging.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot of Harbor Gas Station at night, orange tow truck Big Betty parked beside a glossy red sports car.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Concrete forecourt viewed from a 3/4 angle, two retro fuel islands under a white fluorescent canopy, wet pavement reflecting bright overhead light against the dark sea, cool navy and vivid white palette.\nCHARACTERS (same outfits all video): Moon: slim young man, about 22, messy dark-brown hair falling over his forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes, wearing a yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile, wearing a red zip jacket over a white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses pushed onto his head, tailored white suit jacket, arrogant smirk.\nKEY PROPS (same look in every clip): A bright green diesel fuel pump nozzle resting in a pump holster labeled DIESEL ONLY, and Big Betty's heavy steel tow hook clamped to a red bumper.\nACTING:\n[0-3s] SHOT: Wide shot of the two pump bays with Rex leaning smugly on his sports car.. Rex gestures dismissively at Bob's orange tow truck Big Betty and laughs. Says: \"Does that thing even run?\"\n[3-6s] SHOT: Medium over-the-shoulder shot behind Rex looking at Bob and Lina.. Bob clutches his suspenders in theatrical outrage while Lina folds her arms and rolls her eyes.\n[6-8s] SHOT: Close-up on Rex's hand slamming the car fuel cap shut.. Rex carelessly clicks the fuel door shut and twirls his keys toward the driver door.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Come on, start!\".\nLIGHTING: Cool ambient blue glow from the dashboard mixed with harsh white overhead light from outside.\nCAMERA: 9:16 vertical, cinematic, Handheld vibration inside the cabin tracking Rex's frantic movements.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Interior view through the windshield of the red sports car as Rex slides into the leather driver seat.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Concrete forecourt viewed from a 3/4 angle, two retro fuel islands under a white fluorescent canopy, wet pavement reflecting bright overhead light against the dark sea, cool navy and vivid white palette.\nCHARACTERS (same outfits all video): Moon: slim young man, about 22, messy dark-brown hair falling over his forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes, wearing a yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile, wearing a red zip jacket over a white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses pushed onto his head, tailored white suit jacket, arrogant smirk.\nKEY PROPS (same look in every clip): A bright green diesel fuel pump nozzle resting in a pump holster labeled DIESEL ONLY, and Big Betty's heavy steel tow hook clamped to a red bumper.\nACTING:\n[0-3s] SHOT: Medium shot of Rex turning the key in the ignition.. The engine gives a violent stuttering choke and instantly stalls dead.\n[3-6s] SHOT: Close-up of Rex's face beading with sweat as he frantically cranks the key.. Rex grits his teeth and pounds the steering wheel in rising panic. Says: \"Come on, start!\"\n[6-8s] SHOT: Medium shot through the windshield showing Moon outside.. Moon stands quietly by Big Betty's bumper, observing the coughing engine with a calm half-smile.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Diesel in a racer?\".\nLIGHTING: Crisp overhead white light casting sharp shadows along Moon's face and glasses frames.\nCAMERA: 9:16 vertical, cinematic, Smooth slow push-in focusing on Moon's realization.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up on Moon stepping toward the fuel station island.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Concrete forecourt viewed from a 3/4 angle, two retro fuel islands under a white fluorescent canopy, wet pavement reflecting bright overhead light against the dark sea, cool navy and vivid white palette.\nCHARACTERS (same outfits all video): Moon: slim young man, about 22, messy dark-brown hair falling over his forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes, wearing a yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile, wearing a red zip jacket over a white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses pushed onto his head, tailored white suit jacket, arrogant smirk.\nKEY PROPS (same look in every clip): A bright green diesel fuel pump nozzle resting in a pump holster labeled DIESEL ONLY, and Big Betty's heavy steel tow hook clamped to a red bumper.\nACTING:\n[0-3s] SHOT: Close-up of Moon's face.. Moon pushes his round black glasses up his nose with one index finger, glancing at the pump holster.\n[3-6s] SHOT: Extreme close-up insert of the fuel pump nozzle handle.. The camera frames the bright green handle sitting under bold yellow lettering that reads DIESEL ONLY.\n[6-8s] SHOT: Medium shot of Moon pointing toward the green nozzle as Bob steps up.. Bob's eyes widen, his mustache twitches, and he erupts into hearty, pointing laughter. Says: \"Diesel in a racer?\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Does that thing even run?\".\nLIGHTING: Bright canopy floodlight reflecting off the chrome winch cable and wet asphalt.\nCAMERA: 9:16 vertical, cinematic, Dynamic low-angle panning to follow the tow truck pulling out.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Low-angle shot beneath the sports car bumper as a thick metal hook is clamped into place.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Concrete forecourt viewed from a 3/4 angle, two retro fuel islands under a white fluorescent canopy, wet pavement reflecting bright overhead light against the dark sea, cool navy and vivid white palette.\nCHARACTERS (same outfits all video): Moon: slim young man, about 22, messy dark-brown hair falling over his forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes, wearing a yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile, wearing a red zip jacket over a white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses pushed onto his head, tailored white suit jacket, arrogant smirk.\nKEY PROPS (same look in every clip): A bright green diesel fuel pump nozzle resting in a pump holster labeled DIESEL ONLY, and Big Betty's heavy steel tow hook clamped to a red bumper.\nACTING:\n[0-3s] SHOT: Low-angle close-up of Big Betty's tow winch locking onto the red sports car frame.. The heavy steel hook snaps tightly onto the front tow loop with a heavy metallic clink.\n[3-6s] SHOT: Close-up of Lina leaning out of Big Betty's passenger window.. Lina rests her chin on her arm and flashes a beaming, playful grin right at Rex. Says: \"Does that thing even run?\"\n[6-8s] SHOT: Wide tracking shot of Big Betty chugging smoothly down Harbor Road.. The orange tow truck easily hauls the silent red sports car away, leaving Rex standing empty-handed under the pumps.\nNatural lip sync, no subtitles, no on-screen text, no logos."
+   ],
+   "lib_id": 1,
+   "source": null,
+   "source_title": null
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": null
+   },
+   {
+    "id": null
+   },
+   {
+    "id": "task_vXeZHq638jnVmTurOv9bKiT6ddZg7QZ0",
+    "file": "BAACAgQAAxkDAAPCayV9Cvf2FLgxG9ej4Zo6MEzk0ooAApoiAALtQzFRAuHltEe-Wkk9BA"
+   },
+   {
+    "id": null
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_6qo1aOPO21R1m8LTF4evW00lcLQGPVbd/output_b32b70a0bfad4233995d1dfbd829af78.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_Bls3pdjd2EvWJyC0XM9x6m5F5bTZMC6o/output_a0dfc91f4b2a4157bb89e9be788a1450.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -11,7 +179,8 @@
   "When Your Mechanic Finds a Kraken in Your Engine",
   "R5W6Wljb96g",
   "When the rude contractor mocked the wrong clerk",
-  "VHbEoYuCAgI"
+  "VHbEoYuCAgI",
+  "When he laughed at the rusty tow truck"
  ],
  "auto": true,
  "full_auto_v1": true,
@@ -26,5 +195,8 @@
    "org": "6b2445af130a2d64b3bef51b"
   }
  ],
- "later_wait": 1797626538.9863672
+ "later_wait": 1797626538.9863672,
+ "used_ideas": [
+  1
+ ]
 }
