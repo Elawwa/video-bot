@@ -1,14 +1,290 @@
 {
- "offset": 853478289,
+ "offset": 853478293,
  "slot": "2026-12-17-21",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "When Your Mechanic Finds a Kraken in Your Engine",
+   "why": "Remixes the extreme sports intervention formula by turning a routine car maintenance job into an escalating biological emergency thwarted by deadpan garage tools.",
+   "story": {
+    "hook": "Bob rushes into Moon's shop for a fast oil change before his meter expires, only for Moon to pull a live glowing squid from the dipstick.",
+    "context": "Bob is terrified of getting a parking ticket from the meter maid outside, but Moon insists the car's engine has formed a fragile deep-sea ecosystem that cannot be moved.",
+    "twist": "Moon uses a squeaky rubber duck to coax the creatures out, accidentally summoning a colossal kraken that takes over the vehicle.",
+    "cta": "The meter maid tickets the squid driver instead of Bob, leading right back to Bob's panic over his appointment time."
+   },
+   "beat_sheet": [
+    "Bob demands a quick oil change before his meter runs out, but Moon pulls a glowing squid from the dipstick ->",
+    "Bob tries to slam the hood and flee, but Moon squeaks a rubber duck and the creature inks Bob's windshield shut ->",
+    "The meter maid arrives outside Bob's bumper, so Moon forbids starting the engine to prevent a radiator explosion ->",
+    "Bob tries forcing the oil cap open, but Moon's double-squeak triggers an inflated pufferfish eruption from the radiator ->",
+    "Bob runs toward the curb to stall the officer, but whale sounds rumble beneath the chassis as Moon grabs giant tongs ->",
+    "The tailpipe swells to burst, so Moon gives one mega-squeak that unleashes a colossal kraken tentacle across the shop ->",
+    "The giant kraken slides into the driver's seat, prompting the meter maid to slap the parking ticket onto its tentacle ->",
+    "The kraken drives away with the car, leaving Bob screaming about his oil appointment as the loop resets."
+   ],
+   "characters": "MOON: Calm, deadpan 20s mechanic, messy black hair, round wire glasses, navy blue denim overalls over a gray henley shirt, thick rubber boots. BOB: Short, round 50s man, dramatic expressive eyebrows, bushy walrus mustache, bright yellow short-sleeve button-down shirt, brown slacks with dark suspenders, polished loafers.",
+   "key_props": "A squeaky bright yellow rubber duck with an oil-stained beak, and heavy-duty four-foot chrome mechanic tongs used to extract bioluminescent marine life.",
+   "locations": [
+    {
+     "name": "Auto Shop Bay",
+     "look": "Cluttered concrete workshop seen from a 3/4 angle, tool pegboards, tire stacks, open bay door to the street. A single overhead mercury-vapor industrial lamp casts warm amber rim light across metallic surfaces."
+    },
+    {
+     "name": "Street Curb",
+     "look": "Urban sidewalk viewed at a 3/4 angle beside an asphalt road, featuring an old red mechanical parking meter and yellow curb lines. Hard afternoon sunlight creates sharp diagonal shadows across the pavement."
+    }
+   ],
+   "shots": [
+    {
+     "location": 0,
+     "opening": "Bob gripping his mustache beside his open station wagon hood while Moon pulls out the chrome dipstick.",
+     "light": "Overhead mercury-vapor lamp casting warm directional glow on Bob's panicked eyes and Moon's glasses.",
+     "camera": "Medium shot, eye level, static center frame.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "action": "Moon lifts the dipstick, dangling a squirming neon-purple glowing baby squid.",
+       "line": "Moon, I only paid for a fifteen-minute oil change!"
+      },
+      {
+       "t": "3-6s",
+       "action": "Moon deadpan inspects the squid, retrieving a squeaky yellow rubber duck from his pocket.",
+       "line": "Your engine block has evolved into a coral reef."
+      },
+      {
+       "t": "6-8s",
+       "action": "Bob points past the bay door at the sidewalk meter flashing red expiration bars.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Bob leaning over the radiator to forcefully slam the hood shut as Moon steps back.",
+     "light": "Warm mercury light overhead with purple bioluminescent reflection bouncing off the car grill.",
+     "camera": "Close-up, waist height, slight upward tilt.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "action": "Bob pushes down hard on the metal hood with both hands.",
+       "line": "I'm leaving before the meter maid sees me!"
+      },
+      {
+       "t": "3-6s",
+       "action": "Moon squeezes the rubber duck once, producing a sharp squeak that startles the engine.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "action": "The oil port shoots a stream of black ink directly across Bob's yellow shirt.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 1,
+     "opening": "The meter maid's boots stepping onto the curb beside Bob's bumper, viewed from inside the bay.",
+     "light": "Direct afternoon sunlight cutting through the open bay door into the dimly lit workshop floor.",
+     "camera": "Wide shot, low angle looking out from garage floor toward sidewalk.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "action": "The meter maid unholsters a digital parking ticket scanner at the red meter.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "action": "Bob hops in place in agony, pointing through the door frame.",
+       "line": "She's scanning my bumper right now!"
+      },
+      {
+       "t": "6-8s",
+       "action": "Moon steps forward, holding four-foot chrome shop tongs defensively.",
+       "line": "Drive now, and your radiator kraken detonates."
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Bob grabbing a socket wrench from Moon's tool cart and lunging toward the radiator cap.",
+     "light": "Harsh overhead workshop lamp casting crisp shadows of tools onto Bob's stained yellow shirt.",
+     "camera": "Medium shot, chest height, quick whip-pan tracking Bob's wrench.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "action": "Bob fits the wrench over the cap, bracing his feet against the bumper.",
+       "line": "There is no kraken in a sedan!"
+      },
+      {
+       "t": "3-6s",
+       "action": "Moon squeezes the yellow duck twice in rapid succession.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "action": "The radiator cap blasts off, launching a spiky glowing pufferfish that knocks Bob's wrench away.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "The station wagon bouncing rhythmically on its suspension as deep aquatic hums shake the floor.",
+     "light": "Flickering mercury light mixing with rhythmic pulses of cyan glow from underneath the vehicle.",
+     "camera": "Medium-wide shot, knee height, subtle camera rumble effect.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "action": "Bob stumbles backward toward the open garage doorway, waving his hands frantically outside.",
+       "line": "Wait! Don't print that ticket!"
+      },
+      {
+       "t": "3-6s",
+       "action": "Water pools around Bob's shoes as low submarine whale groans echo through the garage.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "action": "Moon pulls heavy welding gloves over his hands and raises the giant tongs.",
+       "line": "The mother heard the duck."
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "The car's chrome tailpipe bulging outward like an overfilled black balloon.",
+     "light": "Vibrant cyan and magenta bioluminescence flooding the garage from behind the rear bumper.",
+     "camera": "Low angle, ground level, tracking backward rapidly.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "action": "Bob freezes in terror as the exhaust pipe trembles and expands.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "action": "Moon firmly clamps the rubber duck, creating one ear-splitting mega-squeak.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "action": "A colossal glowing blue tentacle erupts from the tailpipe, sweeping Bob completely off his feet.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 1,
+     "opening": "The station wagon's open driver side window at the curb as the giant tentacle coils around the wheel.",
+     "light": "Bright sunny daylight illuminating the glossy wet suction cups of the glowing tentacle.",
+     "camera": "Over-the-shoulder shot from behind the meter maid facing the driver's window.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "action": "The glowing kraken sits upright in the driver seat, gripping the steering wheel confidently.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "action": "The meter maid blankly tears off a paper violation slip without blinking.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "action": "The meter maid sticks the ticket directly onto a suction cup on the kraken's forehead.",
+       "line": "You're ticketing the cephalopod?!"
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Bob on his knees at the shop threshold watching his car peel out into traffic with a screech.",
+     "light": "Warm overhead mercury garage light framing Bob in silhouette against the bright road.",
+     "camera": "Medium shot, eye level, centering Bob and Moon inside the bay.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "action": "Tires screech offscreen as Bob clutches his face in dramatic despair.",
+       "line": "My car! My clean record!"
+      },
+      {
+       "t": "3-6s",
+       "action": "Moon walks up and gently balances the squeaky yellow duck atop Bob's head.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "action": "Moon uncaps a brand-new jug of motor oil and taps Bob's shoulder.",
+       "line": "Relax, Bob. Your appointment just started."
+      }
+     ]
+    }
+   ],
+   "thumbnail": "3D animated style, low-angle shot inside a garage: a deadpan mechanic with round glasses pulls a glowing bioluminescent purple octopus out of a car engine while an outraged mustachioed man in a yellow shirt screams in horror.",
+   "caption": "Never ignore the check engine light... or the deep sea ecosystem inside it. 🐙🚗 #Animation #ComedyShorts #MechanicLife #Cartoon",
+   "clips": [
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Moon, I only paid for a fifteen-minute oil change!\" \"Your engine block has evolved into a coral reef.\".\nLIGHTING: Overhead mercury-vapor lamp casting warm directional glow on Bob's panicked eyes and Moon's glasses.\nCAMERA: 9:16 vertical, Medium shot, eye level, static center frame.\nOPENING FRAME: Bob gripping his mustache beside his open station wagon hood while Moon pulls out the chrome dipstick.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cluttered concrete workshop seen from a 3/4 angle, tool pegboards, tire stacks, open bay door to the street. A single overhead mercury-vapor industrial lamp casts warm amber rim light across metallic surfaces.\nCHARACTERS (same outfits all video): MOON: Calm, deadpan 20s mechanic, messy black hair, round wire glasses, navy blue denim overalls over a gray henley shirt, thick rubber boots. BOB: Short, round 50s man, dramatic expressive eyebrows, bushy walrus mustache, bright yellow short-sleeve button-down shirt, brown slacks with dark suspenders, polished loafers.\nKEY PROPS (same look in every clip): A squeaky bright yellow rubber duck with an oil-stained beak, and heavy-duty four-foot chrome mechanic tongs used to extract bioluminescent marine life.\nACTING:\n[0-3s] Moon lifts the dipstick, dangling a squirming neon-purple glowing baby squid. Says: \"Moon, I only paid for a fifteen-minute oil change!\"\n[3-6s] Moon deadpan inspects the squid, retrieving a squeaky yellow rubber duck from his pocket. Says: \"Your engine block has evolved into a coral reef.\"\n[6-8s] Bob points past the bay door at the sidewalk meter flashing red expiration bars.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"I'm leaving before the meter maid sees me!\".\nLIGHTING: Warm mercury light overhead with purple bioluminescent reflection bouncing off the car grill.\nCAMERA: 9:16 vertical, Close-up, waist height, slight upward tilt.\nOPENING FRAME: Bob leaning over the radiator to forcefully slam the hood shut as Moon steps back.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cluttered concrete workshop seen from a 3/4 angle, tool pegboards, tire stacks, open bay door to the street. A single overhead mercury-vapor industrial lamp casts warm amber rim light across metallic surfaces.\nCHARACTERS (same outfits all video): MOON: Calm, deadpan 20s mechanic, messy black hair, round wire glasses, navy blue denim overalls over a gray henley shirt, thick rubber boots. BOB: Short, round 50s man, dramatic expressive eyebrows, bushy walrus mustache, bright yellow short-sleeve button-down shirt, brown slacks with dark suspenders, polished loafers.\nKEY PROPS (same look in every clip): A squeaky bright yellow rubber duck with an oil-stained beak, and heavy-duty four-foot chrome mechanic tongs used to extract bioluminescent marine life.\nACTING:\n[0-3s] Bob pushes down hard on the metal hood with both hands. Says: \"I'm leaving before the meter maid sees me!\"\n[3-6s] Moon squeezes the rubber duck once, producing a sharp squeak that startles the engine.\n[6-8s] The oil port shoots a stream of black ink directly across Bob's yellow shirt.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"She's scanning my bumper right now!\" \"Drive now, and your radiator kraken detonates.\".\nLIGHTING: Direct afternoon sunlight cutting through the open bay door into the dimly lit workshop floor.\nCAMERA: 9:16 vertical, Wide shot, low angle looking out from garage floor toward sidewalk.\nOPENING FRAME: The meter maid's boots stepping onto the curb beside Bob's bumper, viewed from inside the bay.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Urban sidewalk viewed at a 3/4 angle beside an asphalt road, featuring an old red mechanical parking meter and yellow curb lines. Hard afternoon sunlight creates sharp diagonal shadows across the pavement.\nCHARACTERS (same outfits all video): MOON: Calm, deadpan 20s mechanic, messy black hair, round wire glasses, navy blue denim overalls over a gray henley shirt, thick rubber boots. BOB: Short, round 50s man, dramatic expressive eyebrows, bushy walrus mustache, bright yellow short-sleeve button-down shirt, brown slacks with dark suspenders, polished loafers.\nKEY PROPS (same look in every clip): A squeaky bright yellow rubber duck with an oil-stained beak, and heavy-duty four-foot chrome mechanic tongs used to extract bioluminescent marine life.\nACTING:\n[0-3s] The meter maid unholsters a digital parking ticket scanner at the red meter.\n[3-6s] Bob hops in place in agony, pointing through the door frame. Says: \"She's scanning my bumper right now!\"\n[6-8s] Moon steps forward, holding four-foot chrome shop tongs defensively. Says: \"Drive now, and your radiator kraken detonates.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"There is no kraken in a sedan!\".\nLIGHTING: Harsh overhead workshop lamp casting crisp shadows of tools onto Bob's stained yellow shirt.\nCAMERA: 9:16 vertical, Medium shot, chest height, quick whip-pan tracking Bob's wrench.\nOPENING FRAME: Bob grabbing a socket wrench from Moon's tool cart and lunging toward the radiator cap.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cluttered concrete workshop seen from a 3/4 angle, tool pegboards, tire stacks, open bay door to the street. A single overhead mercury-vapor industrial lamp casts warm amber rim light across metallic surfaces.\nCHARACTERS (same outfits all video): MOON: Calm, deadpan 20s mechanic, messy black hair, round wire glasses, navy blue denim overalls over a gray henley shirt, thick rubber boots. BOB: Short, round 50s man, dramatic expressive eyebrows, bushy walrus mustache, bright yellow short-sleeve button-down shirt, brown slacks with dark suspenders, polished loafers.\nKEY PROPS (same look in every clip): A squeaky bright yellow rubber duck with an oil-stained beak, and heavy-duty four-foot chrome mechanic tongs used to extract bioluminescent marine life.\nACTING:\n[0-3s] Bob fits the wrench over the cap, bracing his feet against the bumper. Says: \"There is no kraken in a sedan!\"\n[3-6s] Moon squeezes the yellow duck twice in rapid succession.\n[6-8s] The radiator cap blasts off, launching a spiky glowing pufferfish that knocks Bob's wrench away.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Wait! Don't print that ticket!\" \"The mother heard the duck.\".\nLIGHTING: Flickering mercury light mixing with rhythmic pulses of cyan glow from underneath the vehicle.\nCAMERA: 9:16 vertical, Medium-wide shot, knee height, subtle camera rumble effect.\nOPENING FRAME: The station wagon bouncing rhythmically on its suspension as deep aquatic hums shake the floor.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cluttered concrete workshop seen from a 3/4 angle, tool pegboards, tire stacks, open bay door to the street. A single overhead mercury-vapor industrial lamp casts warm amber rim light across metallic surfaces.\nCHARACTERS (same outfits all video): MOON: Calm, deadpan 20s mechanic, messy black hair, round wire glasses, navy blue denim overalls over a gray henley shirt, thick rubber boots. BOB: Short, round 50s man, dramatic expressive eyebrows, bushy walrus mustache, bright yellow short-sleeve button-down shirt, brown slacks with dark suspenders, polished loafers.\nKEY PROPS (same look in every clip): A squeaky bright yellow rubber duck with an oil-stained beak, and heavy-duty four-foot chrome mechanic tongs used to extract bioluminescent marine life.\nACTING:\n[0-3s] Bob stumbles backward toward the open garage doorway, waving his hands frantically outside. Says: \"Wait! Don't print that ticket!\"\n[3-6s] Water pools around Bob's shoes as low submarine whale groans echo through the garage.\n[6-8s] Moon pulls heavy welding gloves over his hands and raises the giant tongs. Says: \"The mother heard the duck.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Vibrant cyan and magenta bioluminescence flooding the garage from behind the rear bumper.\nCAMERA: 9:16 vertical, Low angle, ground level, tracking backward rapidly.\nOPENING FRAME: The car's chrome tailpipe bulging outward like an overfilled black balloon.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cluttered concrete workshop seen from a 3/4 angle, tool pegboards, tire stacks, open bay door to the street. A single overhead mercury-vapor industrial lamp casts warm amber rim light across metallic surfaces.\nCHARACTERS (same outfits all video): MOON: Calm, deadpan 20s mechanic, messy black hair, round wire glasses, navy blue denim overalls over a gray henley shirt, thick rubber boots. BOB: Short, round 50s man, dramatic expressive eyebrows, bushy walrus mustache, bright yellow short-sleeve button-down shirt, brown slacks with dark suspenders, polished loafers.\nKEY PROPS (same look in every clip): A squeaky bright yellow rubber duck with an oil-stained beak, and heavy-duty four-foot chrome mechanic tongs used to extract bioluminescent marine life.\nACTING:\n[0-3s] Bob freezes in terror as the exhaust pipe trembles and expands.\n[3-6s] Moon firmly clamps the rubber duck, creating one ear-splitting mega-squeak.\n[6-8s] A colossal glowing blue tentacle erupts from the tailpipe, sweeping Bob completely off his feet.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"You're ticketing the cephalopod?!\".\nLIGHTING: Bright sunny daylight illuminating the glossy wet suction cups of the glowing tentacle.\nCAMERA: 9:16 vertical, Over-the-shoulder shot from behind the meter maid facing the driver's window.\nOPENING FRAME: The station wagon's open driver side window at the curb as the giant tentacle coils around the wheel.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Urban sidewalk viewed at a 3/4 angle beside an asphalt road, featuring an old red mechanical parking meter and yellow curb lines. Hard afternoon sunlight creates sharp diagonal shadows across the pavement.\nCHARACTERS (same outfits all video): MOON: Calm, deadpan 20s mechanic, messy black hair, round wire glasses, navy blue denim overalls over a gray henley shirt, thick rubber boots. BOB: Short, round 50s man, dramatic expressive eyebrows, bushy walrus mustache, bright yellow short-sleeve button-down shirt, brown slacks with dark suspenders, polished loafers.\nKEY PROPS (same look in every clip): A squeaky bright yellow rubber duck with an oil-stained beak, and heavy-duty four-foot chrome mechanic tongs used to extract bioluminescent marine life.\nACTING:\n[0-3s] The glowing kraken sits upright in the driver seat, gripping the steering wheel confidently.\n[3-6s] The meter maid blankly tears off a paper violation slip without blinking.\n[6-8s] The meter maid sticks the ticket directly onto a suction cup on the kraken's forehead. Says: \"You're ticketing the cephalopod?!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"My car! My clean record!\" \"Relax, Bob. Your appointment just started.\".\nLIGHTING: Warm overhead mercury garage light framing Bob in silhouette against the bright road.\nCAMERA: 9:16 vertical, Medium shot, eye level, centering Bob and Moon inside the bay.\nOPENING FRAME: Bob on his knees at the shop threshold watching his car peel out into traffic with a screech.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cluttered concrete workshop seen from a 3/4 angle, tool pegboards, tire stacks, open bay door to the street. A single overhead mercury-vapor industrial lamp casts warm amber rim light across metallic surfaces.\nCHARACTERS (same outfits all video): MOON: Calm, deadpan 20s mechanic, messy black hair, round wire glasses, navy blue denim overalls over a gray henley shirt, thick rubber boots. BOB: Short, round 50s man, dramatic expressive eyebrows, bushy walrus mustache, bright yellow short-sleeve button-down shirt, brown slacks with dark suspenders, polished loafers.\nKEY PROPS (same look in every clip): A squeaky bright yellow rubber duck with an oil-stained beak, and heavy-duty four-foot chrome mechanic tongs used to extract bioluminescent marine life.\nACTING:\n[0-3s] Tires screech offscreen as Bob clutches his face in dramatic despair. Says: \"My car! My clean record!\"\n[3-6s] Moon walks up and gently balances the squeaky yellow duck atop Bob's head.\n[6-8s] Moon uncaps a brand-new jug of motor oil and taps Bob's shoulder. Says: \"Relax, Bob. Your appointment just started.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+   ],
+   "source": "R5W6Wljb96g",
+   "source_title": "Grim Reaper Vs The Angel. episode 88 #funny #animation #illustration #grimreaper #angel"
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": "task_4mKPEeHVovUkuYBUnbJ4QZ3u2MHZl5i7",
+    "file": "BAACAgQAAxkDAANkayRyMVK2FAuNQcrLLKzhaLnkRYMAAucmAAKLbChReYGrUvpno3I9BA"
+   },
+   {
+    "id": "task_aB1NMBtrWDrate4eBrvZvwYrogIbFymB",
+    "file": "BAACAgQAAxkDAANmayRzK1lRFT5xRec4aGrb24JwteAAAuomAAKLbChRXu286cQAAV1OPQQ"
+   },
+   {
+    "id": "task_sWjJr2mWEcKffNXTg3Z7HZiqu8NsmaHu",
+    "file": "BAACAgQAAxkDAANoayR0D4GkPN0rVCMTM27Br04AAam3AALrJgACi2woUbQiRAsOdJ7pPQQ"
+   },
+   {
+    "id": "task_Dsz8EKjfB1J2TFGg5379u9eYdOiyRa9g",
+    "file": "BAACAgQAAxkDAANqayR0ux_hsJZ_XmRi1I1SRJqrFUIAAuwmAAKLbChRPakSRwEoMDM9BA"
+   },
+   {
+    "id": "task_lvJXBZGnjH6pSWu20AMlhV0hyH07oQZA",
+    "file": "BAACAgQAAxkDAANrayR1cQVOx9BEluvL8K_ntw3h4TYAAu0mAAKLbChRcnZJ0y1fWIM9BA"
+   },
+   {
+    "id": "task_U6nQArz2Dh8eXSn12hnUlX9VhWbEE3Bx",
+    "file": "BAACAgQAAxkDAANwayR40uj1PtghB6ThywJG_LjHAooAAvEmAAKLbChRWgABJPbqyOc-PQQ"
+   },
+   {
+    "id": null
+   },
+   {
+    "id": "task_sUSnbmResxzWGeSHh3HfxpmUIWhsg7jX"
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_r7N4lNqpzAq1rxA1TzUi13vnjHFVuad5/output_530cd7bccf004296832458b47dc0bc41.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_rru5Z3MTunY1OwQLpv56C7MSxhKi4xjK/output_015a16fcb1934b559bff90d13efecfe1.png",
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_eiRawEBvbD5EkfwuNyW7CFjZSVW20VNa/output_acc071cc6c71425db4daefa8a470a578.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
   "lqkR-jDliBM",
   "Mechanic Installs Panic-Triggered Ejection Seat",
-  "aEdxU_QpOAA"
+  "aEdxU_QpOAA",
+  "When Your Mechanic Finds a Kraken in Your Engine",
+  "R5W6Wljb96g"
  ],
- "auto": true,
- "start_now": true
+ "auto": true
 }
