@@ -142,16 +142,24 @@
    "source": "VHbEoYuCAgI",
    "source_title": "Terompet tahun barunya bener bener berbeda sih😂⁉️ #shorts #roblox #robloxshorts"
   },
-  "clips": [],
-  "status": "generating",
-  "posted": [],
+  "clips": [
+   "BAACAgQAAxkDAAOTayUU7InpAWcYI9XQw15mu_Zgt3cAAmgiAALtQylRQ052QlLuM5I9BA",
+   "BAACAgQAAxkDAAOkayUjMbtXDol2w6-fHvM92DFCKdEAAoEiAALtQylR1JwP8SQvfPs9BA",
+   "BAACAgQAAxkDAAOfayUdsQTXIOJae64GcLi-KjDxRYUAAnQiAALtQylROdZVcdzJPmI9BA",
+   "BAACAgQAAxkDAAOXayUXtU3o4KuBq7MULQMQPuNo1zgAAm4iAALtQylRHOwJzhYwQWc9BA"
+  ],
+  "status": "review",
+  "posted": [
+   "6b244ac9b77058c04001f0fc"
+  ],
   "gen": [
    {
     "id": "task_wPKUCXVB7hmYstzFNRKyboazGO9dUof0",
     "file": "BAACAgQAAxkDAAOTayUU7InpAWcYI9XQw15mu_Zgt3cAAmgiAALtQylRQ052QlLuM5I9BA"
    },
    {
-    "id": "task_cq7ZUp2n2ocEtoOdNK4fzFvm1wcerykU"
+    "id": "task_cq7ZUp2n2ocEtoOdNK4fzFvm1wcerykU",
+    "file": "BAACAgQAAxkDAAOkayUjMbtXDol2w6-fHvM92DFCKdEAAoEiAALtQylR1JwP8SQvfPs9BA"
    },
    {
     "id": "task_dVKQcFnxicEbzq9wEQbgYkDgkJ9p7a81",
@@ -167,7 +175,10 @@
    "locs": [
     "https://platform-outputs.agnes-ai.space/images/t2i/task_ZkB73CDnjJjcceNesBHJoI0YIr8pYGlM/output_c437e16c2faf4badae8af43c2cf768ee.png"
    ]
-  }
+  },
+  "video": "BAACAgQAAxkDAAOmayUkQU7d68xingcvqEIpVBrtsfUAAoQiAALtQylReDPr1O5mgwE9BA",
+  "good": false,
+  "unsafe": false
  },
  "history": [
   "When you accidentally activate car vengeance mode",
