@@ -1,7 +1,7 @@
 name: video-bot
 on:
-  # schedule:  (switched on after all keys are added)
-  #   - cron: "*/10 * * * *"
+  schedule:
+    - cron: "*/10 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -40,3 +40,11 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -qm "update state"
           git pull --rebase -q && git push -q
+      - name: Tell Telegram if GitHub failed
+        if: failure() || cancelled()
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          curl -s -o /dev/null -X POST "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" --data-urlencode "text=❌ GitHub run #${{ github.run_number }} failed or was stopped. Details: ${RUN_URL}"
