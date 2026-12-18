@@ -352,7 +352,7 @@ def storyboard(idea):
 AGNES = "https://apihub.agnes-ai.com"
 VIDEO_MODEL = "agnes-video-2.5-flash"  # the $0 model. "agnes-video-2.5" (without -flash) is PAID.
 POLL_SECONDS = 15
-RUN_BUDGET = 32 * 60  # stop waiting after this; the next run continues where we left off
+RUN_BUDGET = 20 * 60  # stop waiting after this; the next run continues where we left off
 MAX_TRIES = 3
 
 
