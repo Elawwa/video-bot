@@ -17,6 +17,9 @@ def load():
     else:
         s = {"offset": 0, "slot": "", "job": None, "history": []}
     s.setdefault("auto", False)
+    if not s.get("full_auto_v1"):  # one time: the owner asked for full auto (post without asking)
+        s["auto"] = True
+        s["full_auto_v1"] = True
     return s
 
 
@@ -567,7 +570,7 @@ def build(s):
             download(fid, paths[-1])
         joined, final = Path(d, "joined.mp4"), Path(d, "final.mp4")
         join(paths, joined)
-        report, final_src, good = "", joined, False
+        report, final_src, good, unsafe = "", joined, False, False
         small = Path(d, "check.mp4")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(joined), "-vf", "scale=-2:480", "-c:v", "libx264", "-crf", "32",
                         "-maxrate", "450k", "-bufsize", "900k", "-c:a", "aac", "-b:a", "48k", str(small)], check=True)
@@ -578,9 +581,11 @@ You are a harsh editor. Most videos deserve 5-7; give 9 or 10 only if you would 
  "hook": 1-10 (would a viewer stay after the first second?),
  "humor": 1-10 (is the punchline actually funny?),
  "quality": 1-10 (picture, sound, consistency),
+ "unsafe": true or false (true ONLY if it shows violence, adult content, or anything about race, religion, nationality or ethnicity),
  "problems": ["short, simple English, say which second"],
  "captions": [{"start": seconds, "end": seconds, "text": "the words actually spoken, max 4 words per item"}]}""", video=small)
             scores = [r.get(k) for k in ("hook", "humor", "quality")]
+            unsafe = r.get("unsafe") is True
             report = ("✅ No technical problems" if r.get("ok") else "❌ Check found problems") + "\nHook {}/10 · Humor {}/10 · Quality {}/10".format(*[x if x is not None else "?" for x in scores])
             report += "".join(f"\n• {p}" for p in r.get("problems", []))
             if r.get("captions"):
@@ -596,6 +601,7 @@ You are a harsh editor. Most videos deserve 5-7; give 9 or 10 only if you would 
     job["video"] = (msg.get("video") or msg.get("document"))["file_id"]
     job["status"] = "review"
     job["good"] = good
+    job["unsafe"] = unsafe
 
 
 # ---------------- Step 6: publish ----------------
@@ -663,7 +669,7 @@ def publish(s):
 # ---------------- commands ----------------
 HELP = """Commands (or press the buttons, /menu shows them):
 /new - make a video now
-/auto on - publish good videos without asking me
+/auto on - publish every video without asking me
 /auto off - always ask me before publishing
 /retry - try to make the clips again
 /manual - I'll make the clips myself
@@ -743,7 +749,7 @@ def handle(s, msg):
             say(f"OK, send me the {nclips(job)} clips again, in order.")
     elif cmd in ("/auto on", "/auto off"):
         s["auto"] = cmd == "/auto on"
-        say("🤖 Full auto is ON. Videos that pass the check are published without asking you." if s["auto"]
+        say("🤖 Full auto is ON. Every video is published without asking you (only videos the check marks unsafe wait for you)." if s["auto"]
             else "OK, I'll ask you before publishing.")
     elif cmd == "/retry":
         if not job or job["status"] != "stuck":
@@ -838,8 +844,28 @@ def main():
             say("I couldn't join the clips. " + ("/retry, /manual or /cancel" if job.get("gen") else "Please send them again, or /cancel."))
             for g in job.get("gen", []):
                 g.clear()
-        elif s["auto"] and job.get("good") and job["status"] == "review":
+        save(s)
+    job = s["job"]
+    if s["auto"] and job and job["status"] == "review":
+        if job.get("unsafe"):
+            if not job.get("unsafe_told"):
+                job["unsafe_told"] = True
+                say("🛑 Full auto: the check says this video may be unsafe, so I did NOT post it. /ok to post anyway, /cancel to drop it.")
+        else:
             guarded(publish, s)
+        save(s)
+    job = s["job"]
+    if s["auto"] and job and job["status"] == "stuck":
+        job["auto_retries"] = job.get("auto_retries", 0) + 1
+        if job["auto_retries"] <= 2:
+            for g in job.get("gen", []):
+                if not g.get("file"):
+                    g.clear()
+            job["status"] = "generating"
+            say(f"🔄 Full auto: trying the clips again (try {job['auto_retries']}/2).")
+        else:
+            s["job"] = None
+            say("🗑 Full auto: this idea kept failing, so I dropped it. A new one starts at the next posting time.")
         save(s)
     save(s)
     if SENT[0]:
