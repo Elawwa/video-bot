@@ -1,7 +1,8 @@
 name: video-bot
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    # every 10 minutes, off the busy :00 mark
+    - cron: "3,13,23,33,43,53 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
