@@ -1,5 +1,5 @@
 {
- "offset": 853478295,
+ "offset": 853478296,
  "slot": "2026-12-18-9",
  "job": {
   "idea": {
@@ -151,10 +151,11 @@
     "file": "BAACAgQAAxkDAAOTayUU7InpAWcYI9XQw15mu_Zgt3cAAmgiAALtQylRQ052QlLuM5I9BA"
    },
    {
-    "id": null
+    "id": "task_cq7ZUp2n2ocEtoOdNK4fzFvm1wcerykU"
    },
    {
-    "id": null
+    "id": "task_dVKQcFnxicEbzq9wEQbgYkDgkJ9p7a81",
+    "file": "BAACAgQAAxkDAAOfayUdsQTXIOJae64GcLi-KjDxRYUAAnQiAALtQylROdZVcdzJPmI9BA"
    },
    {
     "id": "task_ktMOgzttlpv2nG0eEUS54lJqvCMLv8JZ",
@@ -179,5 +180,6 @@
   "When the rude contractor mocked the wrong clerk",
   "VHbEoYuCAgI"
  ],
- "auto": false
+ "auto": true,
+ "full_auto_v1": true
 }
