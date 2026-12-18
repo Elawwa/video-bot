@@ -1,7 +1,173 @@
 {
- "offset": 853478293,
- "slot": "2026-12-17-21",
- "job": null,
+ "offset": 853478295,
+ "slot": "2026-12-18-9",
+ "job": {
+  "idea": {
+   "title": "When the rude contractor mocked the wrong clerk",
+   "why": "This remixes Shape 4 (Wholesome Reveal), where an ordinary-looking worker turns out to be the hidden boss.",
+   "story": {
+    "shape": "4",
+    "hook": "A rude contractor insults a humble hardware store clerk bundling scrap wood.",
+    "turn": "The contractor tries to run a massive corporate order, but his account is abruptly declined.",
+    "callback": "The clerk looks up, reveals his true identity as the founder, and stamps the invoice with a famous callback."
+   },
+   "beat_sheet": [
+    "A rude contractor mocks an elderly clerk bundling scrap wood -> because he thinks scrap is worthless -> so he insults the clerk.",
+    "The contractor swaggers to the register with a huge lumber order -> but his corporate account instantly declines -> so he demands an explanation.",
+    "The clerk turns around to face the portrait on the wall -> where the founder's face matches the clerk -> so the contractor's face drops in terror.",
+    "The clerk calmly cancels the entire order -> because the business was built from humble beginnings -> so he delivers the final callback line."
+   ],
+   "characters": "ARTHUR: A seventy-year-old hardware clerk with kind crinkled eyes, a neat grey beard, wearing a faded brown work apron over a plaid flannel shirt. MARCUS: A forty-year-old swaggering contractor with slicked-back dark hair, wearing a tight designer vest over a crisp dress shirt and heavy tool belt.",
+   "key_props": "SCRAP BUNDLE: A neat stack of small pine offcuts tied neatly with rough twine. COMPANY PORTRAIT: A heavy framed vintage photograph on the wall showing a young Arthur opening the first store.",
+   "locations": [
+    {
+     "name": "Hardware Store Interior",
+     "look": "A cramped, dusty aisle of a traditional hardware store, seen from a three-quarter angle. Warm morning sunlight streams through high side windows, casting soft golden highlights across wooden shelves stacked with tools and metal parts."
+    }
+   ],
+   "shots": [
+    {
+     "location": 0,
+     "opening": "Wide view of the cluttered hardware counter with Arthur meticulously tying small pieces of scrap wood together.",
+     "light": "Warm morning sunlight filtering through dust motes across the counter surface.",
+     "camera": "Steady, slow push-in emphasizing the contrast between the tidy scrap bundle and the messy shop.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium over-the-shoulder shot from Arthur's perspective",
+       "action": "Marcus leans heavily against the counter, sneering down at the small wooden bundles with a dismissive smirk.",
+       "line": "Scrap is for losers."
+      },
+      {
+       "t": "3-6s",
+       "shot": "Close-up on Arthur's calm, unbothered face",
+       "action": "Arthur calmly finishes tying the knot without breaking eye contact or letting the insult affect him.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Wide shot of Marcus dropping a huge stack of expensive lumber invoices onto the counter",
+       "action": "Marcus taps his credit card aggressively on the terminal, demanding immediate processing.",
+       "line": "Process this right now."
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Close-up of the credit card terminal screen glowing red with an error message.",
+     "light": "Harsh, cold red LED light reflecting off Marcus's suddenly sweating forehead.",
+     "camera": "Handheld jitter adding sudden tension to the transaction failure.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Extreme close-up on the card reader screen",
+       "action": "The terminal screen flashes red and displays 'DECLINED' in bold digital letters.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium shot of Marcus staring at the screen in disbelief",
+       "action": "Marcus taps the reader again frantically, his confident smile instantly vanishing into panic.",
+       "line": "That must be wrong."
+      },
+      {
+       "t": "6-8s",
+       "shot": "Over-the-shoulder shot looking past Marcus toward the back wall",
+       "action": "Arthur slowly stands up to his full height, turning his gaze upward toward the office wall.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Medium shot of the framed historical portrait hanging directly above the cash register.",
+     "light": "Soft golden spotlight hitting the vintage framed photograph, highlighting Arthur's younger face.",
+     "camera": "Smooth vertical tilt upward from the counter to the framed portrait.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Extreme close-up insert of the company portrait",
+       "action": "The vintage photograph shows a young, smiling Arthur holding a bundle of scrap wood outside the very first storefront.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Close-up on Marcus's horrified face",
+       "action": "Marcus glances back and forth between the vintage photo and the humble clerk, his eyes widening in pure shock.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Medium shot of Arthur standing tall behind the counter",
+       "action": "Arthur picks up a heavy brass stamp, his expression entirely neutral and authoritative.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Medium shot of Arthur pressing the heavy brass stamp firmly onto Marcus's invoice papers.",
+     "light": "Warm, direct morning light illuminating Arthur's calm, satisfied expression.",
+     "camera": "Locked-off wide shot framing the entire counter interaction cleanly.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up of the invoice paper",
+       "action": "The heavy brass stamp strikes the paper with a loud thud, imprinting 'CANCELLED' in bright red ink.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium shot of Marcus retreating backward",
+       "action": "Marcus slowly gathers his declined cards and stumbles backward toward the exit, completely humbled.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Medium close-up of Arthur looking directly forward with a gentle smile",
+       "action": "Arthur adjusts his apron strap, picks up his scrap wood bundle, and delivers the final line.",
+       "line": "Scrap built this company."
+      }
+     ]
+    }
+   ],
+   "thumbnail": "A close-up of an elderly hardware clerk calmly stamping an invoice while a shocked contractor stares at a framed historical portrait on the wall behind him.",
+   "caption": "Never judge someone by the work they do. #Karma #HardWork #LifeLesson #Satisfying",
+   "clips": [
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Scrap is for losers.\" \"Process this right now.\".\nLIGHTING: Warm morning sunlight filtering through dust motes across the counter surface.\nCAMERA: 9:16 vertical, cinematic, Steady, slow push-in emphasizing the contrast between the tidy scrap bundle and the messy shop.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide view of the cluttered hardware counter with Arthur meticulously tying small pieces of scrap wood together.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: A cramped, dusty aisle of a traditional hardware store, seen from a three-quarter angle. Warm morning sunlight streams through high side windows, casting soft golden highlights across wooden shelves stacked with tools and metal parts.\nCHARACTERS (same outfits all video): ARTHUR: A seventy-year-old hardware clerk with kind crinkled eyes, a neat grey beard, wearing a faded brown work apron over a plaid flannel shirt. MARCUS: A forty-year-old swaggering contractor with slicked-back dark hair, wearing a tight designer vest over a crisp dress shirt and heavy tool belt.\nKEY PROPS (same look in every clip): SCRAP BUNDLE: A neat stack of small pine offcuts tied neatly with rough twine. COMPANY PORTRAIT: A heavy framed vintage photograph on the wall showing a young Arthur opening the first store.\nACTING:\n[0-3s] SHOT: Medium over-the-shoulder shot from Arthur's perspective. Marcus leans heavily against the counter, sneering down at the small wooden bundles with a dismissive smirk. Says: \"Scrap is for losers.\"\n[3-6s] SHOT: Close-up on Arthur's calm, unbothered face. Arthur calmly finishes tying the knot without breaking eye contact or letting the insult affect him.\n[6-8s] SHOT: Wide shot of Marcus dropping a huge stack of expensive lumber invoices onto the counter. Marcus taps his credit card aggressively on the terminal, demanding immediate processing. Says: \"Process this right now.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"That must be wrong.\".\nLIGHTING: Harsh, cold red LED light reflecting off Marcus's suddenly sweating forehead.\nCAMERA: 9:16 vertical, cinematic, Handheld jitter adding sudden tension to the transaction failure.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up of the credit card terminal screen glowing red with an error message.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: A cramped, dusty aisle of a traditional hardware store, seen from a three-quarter angle. Warm morning sunlight streams through high side windows, casting soft golden highlights across wooden shelves stacked with tools and metal parts.\nCHARACTERS (same outfits all video): ARTHUR: A seventy-year-old hardware clerk with kind crinkled eyes, a neat grey beard, wearing a faded brown work apron over a plaid flannel shirt. MARCUS: A forty-year-old swaggering contractor with slicked-back dark hair, wearing a tight designer vest over a crisp dress shirt and heavy tool belt.\nKEY PROPS (same look in every clip): SCRAP BUNDLE: A neat stack of small pine offcuts tied neatly with rough twine. COMPANY PORTRAIT: A heavy framed vintage photograph on the wall showing a young Arthur opening the first store.\nACTING:\n[0-3s] SHOT: Extreme close-up on the card reader screen. The terminal screen flashes red and displays 'DECLINED' in bold digital letters.\n[3-6s] SHOT: Medium shot of Marcus staring at the screen in disbelief. Marcus taps the reader again frantically, his confident smile instantly vanishing into panic. Says: \"That must be wrong.\"\n[6-8s] SHOT: Over-the-shoulder shot looking past Marcus toward the back wall. Arthur slowly stands up to his full height, turning his gaze upward toward the office wall.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Soft golden spotlight hitting the vintage framed photograph, highlighting Arthur's younger face.\nCAMERA: 9:16 vertical, cinematic, Smooth vertical tilt upward from the counter to the framed portrait.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Medium shot of the framed historical portrait hanging directly above the cash register.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: A cramped, dusty aisle of a traditional hardware store, seen from a three-quarter angle. Warm morning sunlight streams through high side windows, casting soft golden highlights across wooden shelves stacked with tools and metal parts.\nCHARACTERS (same outfits all video): ARTHUR: A seventy-year-old hardware clerk with kind crinkled eyes, a neat grey beard, wearing a faded brown work apron over a plaid flannel shirt. MARCUS: A forty-year-old swaggering contractor with slicked-back dark hair, wearing a tight designer vest over a crisp dress shirt and heavy tool belt.\nKEY PROPS (same look in every clip): SCRAP BUNDLE: A neat stack of small pine offcuts tied neatly with rough twine. COMPANY PORTRAIT: A heavy framed vintage photograph on the wall showing a young Arthur opening the first store.\nACTING:\n[0-3s] SHOT: Extreme close-up insert of the company portrait. The vintage photograph shows a young, smiling Arthur holding a bundle of scrap wood outside the very first storefront.\n[3-6s] SHOT: Close-up on Marcus's horrified face. Marcus glances back and forth between the vintage photo and the humble clerk, his eyes widening in pure shock.\n[6-8s] SHOT: Medium shot of Arthur standing tall behind the counter. Arthur picks up a heavy brass stamp, his expression entirely neutral and authoritative.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Scrap built this company.\".\nLIGHTING: Warm, direct morning light illuminating Arthur's calm, satisfied expression.\nCAMERA: 9:16 vertical, cinematic, Locked-off wide shot framing the entire counter interaction cleanly.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Medium shot of Arthur pressing the heavy brass stamp firmly onto Marcus's invoice papers.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: A cramped, dusty aisle of a traditional hardware store, seen from a three-quarter angle. Warm morning sunlight streams through high side windows, casting soft golden highlights across wooden shelves stacked with tools and metal parts.\nCHARACTERS (same outfits all video): ARTHUR: A seventy-year-old hardware clerk with kind crinkled eyes, a neat grey beard, wearing a faded brown work apron over a plaid flannel shirt. MARCUS: A forty-year-old swaggering contractor with slicked-back dark hair, wearing a tight designer vest over a crisp dress shirt and heavy tool belt.\nKEY PROPS (same look in every clip): SCRAP BUNDLE: A neat stack of small pine offcuts tied neatly with rough twine. COMPANY PORTRAIT: A heavy framed vintage photograph on the wall showing a young Arthur opening the first store.\nACTING:\n[0-3s] SHOT: Close-up of the invoice paper. The heavy brass stamp strikes the paper with a loud thud, imprinting 'CANCELLED' in bright red ink.\n[3-6s] SHOT: Medium shot of Marcus retreating backward. Marcus slowly gathers his declined cards and stumbles backward toward the exit, completely humbled.\n[6-8s] SHOT: Medium close-up of Arthur looking directly forward with a gentle smile. Arthur adjusts his apron strap, picks up his scrap wood bundle, and delivers the final line. Says: \"Scrap built this company.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+   ],
+   "source": "VHbEoYuCAgI",
+   "source_title": "Terompet tahun barunya bener bener berbeda sih😂⁉️ #shorts #roblox #robloxshorts"
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": "task_wPKUCXVB7hmYstzFNRKyboazGO9dUof0",
+    "file": "BAACAgQAAxkDAAOTayUU7InpAWcYI9XQw15mu_Zgt3cAAmgiAALtQylRQ052QlLuM5I9BA"
+   },
+   {
+    "id": null
+   },
+   {
+    "id": null
+   },
+   {
+    "id": "task_ktMOgzttlpv2nG0eEUS54lJqvCMLv8JZ",
+    "file": "BAACAgQAAxkDAAOXayUXtU3o4KuBq7MULQMQPuNo1zgAAm4iAALtQylRHOwJzhYwQWc9BA"
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_Aj87UVkOQwuXweN8bZnoKzQE2m1EhDzL/output_38ee78f281334895be3ed315be2719e1.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_ZkB73CDnjJjcceNesBHJoI0YIr8pYGlM/output_c437e16c2faf4badae8af43c2cf768ee.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -9,8 +175,9 @@
   "Mechanic Installs Panic-Triggered Ejection Seat",
   "aEdxU_QpOAA",
   "When Your Mechanic Finds a Kraken in Your Engine",
-  "R5W6Wljb96g"
+  "R5W6Wljb96g",
+  "When the rude contractor mocked the wrong clerk",
+  "VHbEoYuCAgI"
  ],
- "auto": false,
- "start_now": true
+ "auto": false
 }
