@@ -159,7 +159,13 @@ STORY_BIBLE = """HOW THE BEST AI CARTOON CHANNELS TELL STORIES (follow this exac
 - 2 to 4 characters, normal people with everyday clothes and realistic proportions. Faces are very expressive.
 - Dialogue is tiny: 2 to 6 words per line, the way real people talk. Most of the story is told by faces, actions and objects.
 - The ending is a callback: a line or object from the start comes back with a new meaning. The last shot is a strong image (someone driving away, a hug, a wink).
-- No slapstick hitting, no screaming, no cringe. Smart and satisfying beats loud."""
+- No slapstick hitting, no screaming, no cringe. Smart and satisfying beats loud.
+EXAMPLE OF THE LEVEL WE WANT (do not copy it, only match its quality):
+Clip 1: Gas station at night. A young man in a shiny suit leans on his new sports car and laughs at an old man fixing his rusty pickup. "Need a tow, grandpa?" Close-up: the old man's worn keychain, a tiny checkered racing flag.
+Clip 2: The young man's sports car will not start. He tries again and again, sweat on his face. The old man quietly watches, wiping his hands.
+Clip 3: The old man walks over and lifts the hood. The young man scoffs. Insert: a faded racing champion patch on the old man's jacket. The young man's face drops.
+Clip 4: The old man hooks the sports car to his rusty pickup. He leans out of the window and smiles: "Need a tow, kid?" Wide shot: the pickup pulls away towing the shiny car, the young man left standing.
+Why it works: real place, understood in 3 seconds, a quiet hero, a believable reveal, and his own words come back at him."""
 
 
 BANNED = re.compile(r"\b(racial|racist|religion|religious|muslim|islam\w*|christian\w*|jewish|jews?|hindu\w*|buddhis\w*|sikh|atheist\w*|mosque|church|synagogue|allah|jesus|quran|bible|prayer|praying|nationality|ethnic\w*|arab|arabs|arabic|egyptian|american|chinese|indian|african|asian|european|mexican|russian|japanese|korean|german|british|italian|turkish|black people|white people)\b", re.I)
