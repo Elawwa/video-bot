@@ -691,6 +691,41 @@ def upload(path, org):
     return r.json()["id"]
 
 
+def post_to(c, asset, title, caption):
+    meta = ({"instagram": {"type": "reel", "shouldShareToFeed": True}} if c["service"] == "instagram" else
+            {"youtube": {"title": title[:100], "categoryId": CFG["youtube_category_id"]}})
+    return buffer_gql("""mutation P($i: CreatePostInput!) { createPost(input: $i) {
+        __typename ... on PostActionSuccess { post { id } } ... on MutationError { message } } }""",
+        {"i": {"text": caption, "channelId": c["id"], "schedulingType": "automatic",
+               "mode": "shareNow", "metadata": meta, "assets": [{"video": {"id": asset}}]}})["createPost"]
+
+
+def day_limit(res):
+    m = str(res.get("message", "")).lower()
+    return "maximum number of posts" in m or "in a day" in m or "per day" in m
+
+
+def post_later(s):
+    """Videos that hit a platform's daily limit wait here and go out one by one later."""
+    later = s.get("later") or []
+    if not later or time.time() < s.get("later_wait", 0):
+        return
+    item = later[0]
+    c = {"id": item["channel"], "service": item["service"], "name": item["name"], "org": item["org"]}
+    with tempfile.TemporaryDirectory() as d:
+        path = Path(d, "video.mp4")
+        download(item["video"], path)
+        res = post_to(c, upload(path, c["org"]), item["title"], item["caption"])
+    if res["__typename"] == "PostActionSuccess":
+        later.pop(0)
+        say(f"✅ Sent to {c['service']} from the waiting line: {item['title']}" + (f" ({len(later)} still waiting)" if later else ""))
+    else:
+        s["later_wait"] = time.time() + 3 * 3600  # try again in 3 hours
+        if not day_limit(res):
+            say(f"⚠️ {c['service']} refused a waiting video: {res.get('message', res['__typename'])}. I will try again in 3 hours.")
+    save(s)
+
+
 def publish(s):
     job = s["job"]
     idea = job["idea"]
@@ -704,13 +739,15 @@ def publish(s):
                 continue  # already done on an earlier try: never post twice
             if c["org"] not in assets:
                 assets[c["org"]] = upload(path, c["org"])
-            meta = ({"instagram": {"type": "reel", "shouldShareToFeed": True}} if c["service"] == "instagram" else
-                    {"youtube": {"title": idea["title"][:100], "categoryId": CFG["youtube_category_id"]}})
-            res = buffer_gql("""mutation P($i: CreatePostInput!) { createPost(input: $i) {
-                __typename ... on PostActionSuccess { post { id } } ... on MutationError { message } } }""",
-                {"i": {"text": idea["caption"], "channelId": c["id"], "schedulingType": "automatic",
-                       "mode": "shareNow", "metadata": meta, "assets": [{"video": {"id": assets[c["org"]]}}]}})["createPost"]
+            res = post_to(c, assets[c["org"]], idea["title"], idea["caption"])
             if res["__typename"] != "PostActionSuccess":
+                if day_limit(res):
+                    s.setdefault("later", []).append({"video": job["video"], "title": idea["title"], "caption": idea["caption"],
+                                                      "channel": c["id"], "service": c["service"], "name": c["name"], "org": c["org"]})
+                    job["posted"].append(c["id"])
+                    save(s)
+                    say(f"⏳ {c['service']} allows only a few posts per day right now. This video waits in line and goes to {c['service']} later by itself.")
+                    continue
                 raise RuntimeError(f"{c['service']}: {res.get('message', res['__typename'])}\nFix it and send /ok to try again.")
             job["posted"].append(c["id"])
             save(s)
@@ -867,6 +904,8 @@ def main():
         if msg and str(msg["chat"]["id"]) == env("TELEGRAM_CHAT_ID"):  # only listen to the owner
             guarded(handle, s, msg)
         save(s)
+    if s.get("later") and s["auto"]:
+        guarded(post_later, s)
     if s.pop("start_now", False) and not s["job"]:
         guarded(new_job, s)
         save(s)
