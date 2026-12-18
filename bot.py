@@ -159,7 +159,7 @@ STORY_BIBLE = """HOW THE BEST AI CARTOON CHANNELS TELL STORIES (follow this exac
   4. WHOLESOME REVEAL: an ordinary person turns out to be connected to something big (the dad was the old star, the customer gives the barber a huge tip).
 - The viewer must understand the situation in 3 seconds with no explanation.
 - One clear emotion per story: satisfaction (karma) or warmth (kindness). Real feelings, not random jokes.
-- MOON and BOB star in EVERY video, always with the same faces, hair, glasses and mustache. The world and their jobs can change (stadium, restaurant, school, street...), and their clothes can fit that world, but Moon always wears something navy and Bob always wears something yellow. Add 0 to 2 side characters if the story needs them. Moon is usually the calm, clever, quiet hero. Bob is the dramatic one: he can be the one who brags and learns, the one who gets wronged, or the one who gets the happy surprise.
+- MOON, BOB and LINA star in EVERY video, always with the same faces and hair (Moon's glasses, Bob's mustache, Lina's red ponytail and freckles). The world and their jobs can change (stadium, restaurant, school, street...), and their clothes can fit that world, but Moon always wears something navy, Bob something yellow and Lina something red. Add 0 to 2 side characters if the story needs them. Moon is usually the calm, clever, quiet hero. Bob is the dramatic one: he can be the one who brags and learns, the one who gets wronged, or the one who gets the happy surprise. Lina is Bob's daughter and Moon's best friend: quick, confident and kind; she often notices the truth first or delivers the final line. Lina is never shown in a romantic or sexy way.
 - Realistic proportions and everyday clothes. Faces are very expressive.
 - Dialogue is tiny: 2 to 6 words per line, the way real people talk. Most of the story is told by faces, actions and objects.
 - The ending is a callback: a line or object from the start comes back with a new meaning. The last shot is a strong image (someone driving away, a hug, a wink).
@@ -239,7 +239,7 @@ Rules:
 - DIRECTION like a movie: every clip has 3 SHOTS (0-3s, 3-6s, 6-8s) joined by hard cuts. Mix: a wide shot to show the place, over-the-shoulder shots for talking, big close-ups for reactions, and an extreme close-up insert of the key object (a ticket, an envelope, cash, a logo, a key). Never 3 wide shots in a row.
 - Each shot has ONE action and at most ONE line of 2 to 6 words (or none).
 - The title says what happens in a curious way, like "When the new guy got laughed at" or "He gave his barber $10,000".
-- Characters: one outfit each for the whole video. In "characters", first copy Moon's and Bob's face and body description exactly, then their outfit for this story, then any side characters.
+- Characters: one outfit each for the whole video. In "characters", first copy Moon's, Bob's and Lina's face and body description exactly, then their outfit for this story, then any side characters.
 - Locations: 1 to 2 places, each described empty, seen from a 3/4 angle, with ONE motivated light source and how it falls on faces.
 - Describe what characters DO and how their FACE reacts, never what they are.
 - Dialogue in {CFG['language']}.
@@ -248,7 +248,7 @@ Return JSON:
  "why": "one sentence: which formula this remixes",
  "story": {{"shape": "1-4", "hook": "...", "turn": "...", "callback": "..."}},
  "beat_sheet": [{n} short strings, one per clip: "what happens -> because of this -> so the next clip..."],
- "characters": "Moon and Bob exactly as described (face, hair, body) plus this story's outfits, then side characters, 90 words",
+ "characters": "Moon, Bob and Lina exactly as described (face, hair, body) plus this story's outfits, then side characters, 120 words",
  "music": "warm (kindness, wholesome, emotional) or fun (karma, funny, underdog)",
  "key_props": "exact look of the 1-2 objects that matter to the story (the setup and the payoff), 30 words",
  "locations": [{{"name": "short name", "look": "empty place, 3/4 angle, ONE light source and how it falls, palette, 40 words"}}],
