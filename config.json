@@ -1,14 +1,39 @@
 {
   "timezone": "Africa/Cairo",
-  "post_hours": [9, 21],
+  "post_hours": [
+    9,
+    21
+  ],
   "clips": 4,
   "language": "English",
   "style": "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces",
-  "cast": "MOON: a calm, deadpan young mechanic with messy dark hair, round glasses and navy overalls, who says absurd things completely seriously. BOB: a short, round, very dramatic man with a big mustache and a yellow shirt, always the customer and always one second from panic.",
+  "cast": "MOON: a slim young man, about 22, messy dark-brown hair that falls over his forehead, round black glasses, thin face, calm half-smile, always wears something navy (navy mechanic overalls over a grey long-sleeve shirt when he works). Calm, clever, says little. BOB: a short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes, always wears something yellow (a yellow short-sleeve shirt with brown suspenders by default). Very dramatic and emotional.",
   "search_terms": "funny 3d animation short",
   "min_views": 1000000,
   "youtube_handle": "@seamoon_animations",
   "auto_min_score": 7,
-  "gemini_models": ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"],
-  "youtube_category_id": "23"
+  "gemini_models": [
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash-lite"
+  ],
+  "youtube_category_id": "23",
+  "music": {
+    "warm": [
+      "https://cdn.freesound.org/previews/572/572547_11740799-hq.mp3",
+      "https://cdn.freesound.org/previews/572/572449_11740799-hq.mp3",
+      "https://cdn.freesound.org/previews/590/590056_11740799-hq.mp3",
+      "https://cdn.freesound.org/previews/661/661267_11740799-hq.mp3",
+      "https://cdn.freesound.org/previews/567/567165_12505132-hq.mp3",
+      "https://cdn.freesound.org/previews/624/624650_746442-hq.mp3"
+    ],
+    "fun": [
+      "https://cdn.freesound.org/previews/713/713065_15403889-hq.mp3",
+      "https://cdn.freesound.org/previews/520/520845_10962806-hq.mp3",
+      "https://cdn.freesound.org/previews/512/512340_5332360-hq.mp3",
+      "https://cdn.freesound.org/previews/506/506495_6628165-hq.mp3",
+      "https://cdn.freesound.org/previews/731/731179_15555277-hq.mp3"
+    ]
+  },
+  "music_volume": 0.22
 }
