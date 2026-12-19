@@ -161,7 +161,7 @@
     "file": "BAACAgQAAxkDAAPCayV9Cvf2FLgxG9ej4Zo6MEzk0ooAApoiAALtQzFRAuHltEe-Wkk9BA"
    },
    {
-    "id": null
+    "id": "task_QNWVGWTvJq8wTmvDNXb5Cy4dIHUNlZBc"
    }
   ],
   "assets": {
@@ -185,17 +185,7 @@
  ],
  "auto": true,
  "full_auto_v1": true,
- "later": [
-  {
-   "video": "BAACAgQAAxkDAAOmayUkQU7d68xingcvqEIpVBrtsfUAAoQiAALtQylReDPr1O5mgwE9BA",
-   "title": "When the rude contractor mocked the wrong clerk",
-   "caption": "Never judge someone by the work they do. #Karma #HardWork #LifeLesson #Satisfying",
-   "channel": "6b244636b77058c04001c056",
-   "service": "youtube",
-   "name": "Sea Moon",
-   "org": "6b2445af130a2d64b3bef51b"
-  }
- ],
+ "later": [],
  "later_wait": 1797639636.1794124,
  "used_ideas": [
   1
