@@ -1,0 +1,757 @@
+[
+ {
+  "id": 1,
+  "title": "Why your phone charges fast to 80%, then slow",
+  "question": "Why does charging slow down at the end?"
+ },
+ {
+  "id": 2,
+  "title": "How a touchscreen knows where your finger is",
+  "question": "How does glass feel your finger?"
+ },
+ {
+  "id": 3,
+  "title": "How Wi-Fi sends data through walls",
+  "question": "How do invisible waves carry your videos?"
+ },
+ {
+  "id": 4,
+  "title": "What really happens when you press Send",
+  "question": "Where does a message travel in one second?"
+ },
+ {
+  "id": 5,
+  "title": "How GPS knows where you are",
+  "question": "How do satellites find you without seeing you?"
+ },
+ {
+  "id": 6,
+  "title": "Why airplane mode exists",
+  "question": "Can a phone really disturb a plane?"
+ },
+ {
+  "id": 7,
+  "title": "How noise-cancelling headphones make silence",
+  "question": "How do you erase sound with more sound?"
+ },
+ {
+  "id": 8,
+  "title": "How a microwave heats food",
+  "question": "Why does the plate stay cold?"
+ },
+ {
+  "id": 9,
+  "title": "How your phone camera sees in the dark",
+  "question": "How can a tiny lens shoot at night?"
+ },
+ {
+  "id": 10,
+  "title": "How Face ID knows it is really you",
+  "question": "Why can't a photo unlock your phone?"
+ },
+ {
+  "id": 11,
+  "title": "How a computer chip is made",
+  "question": "How do you build billions of switches on sand?"
+ },
+ {
+  "id": 12,
+  "title": "What a CPU actually does",
+  "question": "What is the brain of a computer really doing?"
+ },
+ {
+  "id": 13,
+  "title": "CPU vs GPU, explained",
+  "question": "Why do games need a different chip?"
+ },
+ {
+  "id": 14,
+  "title": "How RAM is different from storage",
+  "question": "Why does your computer forget when it turns off?"
+ },
+ {
+  "id": 15,
+  "title": "How an SSD stores files without moving parts",
+  "question": "How do you save data in tiny traps of electrons?"
+ },
+ {
+  "id": 16,
+  "title": "How a hard drive reads data",
+  "question": "How does a needle read music made of magnets?"
+ },
+ {
+  "id": 17,
+  "title": "How the internet crosses oceans",
+  "question": "Is the internet really in the sky?"
+ },
+ {
+  "id": 18,
+  "title": "How undersea cables are laid",
+  "question": "How do ships put a cable across an ocean?"
+ },
+ {
+  "id": 19,
+  "title": "What a router really does",
+  "question": "Why does every home need this box?"
+ },
+ {
+  "id": 20,
+  "title": "How 5G is faster than 4G",
+  "question": "What makes 5G so fast and so short-range?"
+ },
+ {
+  "id": 21,
+  "title": "How a SIM card works",
+  "question": "What is inside that tiny gold chip?"
+ },
+ {
+  "id": 22,
+  "title": "How Bluetooth connects devices",
+  "question": "How do your earbuds find your phone?"
+ },
+ {
+  "id": 23,
+  "title": "How wireless charging works",
+  "question": "How does power jump through air?"
+ },
+ {
+  "id": 24,
+  "title": "How a QR code stores information",
+  "question": "How do black squares hold a link?"
+ },
+ {
+  "id": 25,
+  "title": "How barcodes are read at the shop",
+  "question": "How does a red line read black stripes?"
+ },
+ {
+  "id": 26,
+  "title": "How contactless payment works",
+  "question": "How does a tap pay in one second?"
+ },
+ {
+  "id": 27,
+  "title": "How your password is stored safely",
+  "question": "Why can't the website see your password?"
+ },
+ {
+  "id": 28,
+  "title": "How encryption keeps chats private",
+  "question": "How can a message travel open and stay secret?"
+ },
+ {
+  "id": 29,
+  "title": "How two-factor login protects you",
+  "question": "Why does a code beat a hacker?"
+ },
+ {
+  "id": 30,
+  "title": "How hackers guess passwords",
+  "question": "Why is 'password123' cracked in a second?"
+ },
+ {
+  "id": 31,
+  "title": "How a VPN works",
+  "question": "How do you hide your road on the internet?"
+ },
+ {
+  "id": 32,
+  "title": "How cookies follow you online",
+  "question": "Why do ads know what you looked at?"
+ },
+ {
+  "id": 33,
+  "title": "How search engines find answers so fast",
+  "question": "How do you search billions of pages in half a second?"
+ },
+ {
+  "id": 34,
+  "title": "How YouTube recommends videos",
+  "question": "Why does it know what you want next?"
+ },
+ {
+  "id": 35,
+  "title": "How video streaming does not freeze",
+  "question": "How does a movie play while it downloads?"
+ },
+ {
+  "id": 36,
+  "title": "How video compression works",
+  "question": "How does a 4K movie fit through your Wi-Fi?"
+ },
+ {
+  "id": 37,
+  "title": "How a pixel makes colors",
+  "question": "How do three tiny lights make every color?"
+ },
+ {
+  "id": 38,
+  "title": "OLED vs LCD screens",
+  "question": "Why is OLED black so black?"
+ },
+ {
+  "id": 39,
+  "title": "How a refresh rate makes things smooth",
+  "question": "Why does 120 Hz feel faster?"
+ },
+ {
+  "id": 40,
+  "title": "How a smartwatch measures your heart",
+  "question": "How does green light count your heartbeat?"
+ },
+ {
+  "id": 41,
+  "title": "How step counters count steps",
+  "question": "How does a phone feel you walking?"
+ },
+ {
+  "id": 42,
+  "title": "How a phone knows which way is up",
+  "question": "What turns the screen when you rotate?"
+ },
+ {
+  "id": 43,
+  "title": "How a fingerprint sensor works",
+  "question": "How does a phone read the lines on your finger?"
+ },
+ {
+  "id": 44,
+  "title": "How lithium batteries can catch fire",
+  "question": "Why do some batteries swell and burn?"
+ },
+ {
+  "id": 45,
+  "title": "Why phones get slower over time",
+  "question": "Is your old phone really slower?"
+ },
+ {
+  "id": 46,
+  "title": "How fast charging does not burn the battery",
+  "question": "How do you push power fast and safely?"
+ },
+ {
+  "id": 47,
+  "title": "How solar panels make electricity",
+  "question": "How does sunlight push electrons?"
+ },
+ {
+  "id": 48,
+  "title": "How electric cars are charged",
+  "question": "Why are some chargers ten times faster?"
+ },
+ {
+  "id": 49,
+  "title": "How a power bank works",
+  "question": "How does a small box fill your phone?"
+ },
+ {
+  "id": 50,
+  "title": "How USB-C carries power and data",
+  "question": "Why can one cable do everything?"
+ },
+ {
+  "id": 51,
+  "title": "How a laptop stays cool",
+  "question": "Where does all the heat go?"
+ },
+ {
+  "id": 52,
+  "title": "Why computers use binary",
+  "question": "Why only 0 and 1?"
+ },
+ {
+  "id": 53,
+  "title": "How a computer adds numbers",
+  "question": "How do switches do math?"
+ },
+ {
+  "id": 54,
+  "title": "How code becomes an app",
+  "question": "How do words turn into buttons?"
+ },
+ {
+  "id": 55,
+  "title": "How apps get updates",
+  "question": "What changes when your app updates?"
+ },
+ {
+  "id": 56,
+  "title": "How the cloud really works",
+  "question": "Where is 'the cloud' actually?"
+ },
+ {
+  "id": 57,
+  "title": "Inside a data center",
+  "question": "What is in the buildings that run the internet?"
+ },
+ {
+  "id": 58,
+  "title": "How data centers stay cool",
+  "question": "How do you cool a million computers?"
+ },
+ {
+  "id": 59,
+  "title": "How AI chatbots write answers",
+  "question": "How does an AI choose the next word?"
+ },
+ {
+  "id": 60,
+  "title": "How AI recognizes images",
+  "question": "How does a computer know it's a cat?"
+ },
+ {
+  "id": 61,
+  "title": "How voice assistants hear you",
+  "question": "How does it hear 'hey' in a noisy room?"
+ },
+ {
+  "id": 62,
+  "title": "How speech becomes text",
+  "question": "How are sounds turned into words?"
+ },
+ {
+  "id": 63,
+  "title": "How translation apps work",
+  "question": "How does a phone translate a menu instantly?"
+ },
+ {
+  "id": 64,
+  "title": "How deepfakes are made",
+  "question": "How can a video show something that never happened?"
+ },
+ {
+  "id": 65,
+  "title": "How spam filters catch junk email",
+  "question": "How does your inbox know it's spam?"
+ },
+ {
+  "id": 66,
+  "title": "How email travels",
+  "question": "How does an email find one person among billions?"
+ },
+ {
+  "id": 67,
+  "title": "How a domain name works",
+  "question": "How does typing a name open the right site?"
+ },
+ {
+  "id": 68,
+  "title": "What an IP address is",
+  "question": "Does every device have an address?"
+ },
+ {
+  "id": 69,
+  "title": "How a website loads",
+  "question": "What happens in the second after you press Enter?"
+ },
+ {
+  "id": 70,
+  "title": "Why websites have https",
+  "question": "What does the little lock really mean?"
+ },
+ {
+  "id": 71,
+  "title": "How online maps show traffic",
+  "question": "How does the map know the road is red?"
+ },
+ {
+  "id": 72,
+  "title": "How ride apps match drivers",
+  "question": "How does it find the nearest car so fast?"
+ },
+ {
+  "id": 73,
+  "title": "How online shops predict what you buy",
+  "question": "Why does it show the exact thing you wanted?"
+ },
+ {
+  "id": 74,
+  "title": "How a printer prints",
+  "question": "How do tiny drops make a sharp photo?"
+ },
+ {
+  "id": 75,
+  "title": "How 3D printers build objects",
+  "question": "How do you print a solid thing?"
+ },
+ {
+  "id": 76,
+  "title": "How a mouse senses movement",
+  "question": "How does a light under the mouse see motion?"
+ },
+ {
+  "id": 77,
+  "title": "How a keyboard knows which key you press",
+  "question": "How does it read 100 keys at once?"
+ },
+ {
+  "id": 78,
+  "title": "How speakers make sound",
+  "question": "How does electricity become music?"
+ },
+ {
+  "id": 79,
+  "title": "How a microphone catches your voice",
+  "question": "How does sound become a signal?"
+ },
+ {
+  "id": 80,
+  "title": "How digital music is stored",
+  "question": "How do you save a song as numbers?"
+ },
+ {
+  "id": 81,
+  "title": "How a camera sensor turns light into a photo",
+  "question": "How do millions of buckets catch light?"
+ },
+ {
+  "id": 82,
+  "title": "How portrait mode blurs the background",
+  "question": "How does a phone fake a big lens?"
+ },
+ {
+  "id": 83,
+  "title": "How image stabilization stops shaking",
+  "question": "How does a camera cancel your hand shake?"
+ },
+ {
+  "id": 84,
+  "title": "How zoom lenses work in thin phones",
+  "question": "How do you fit a long lens in a flat phone?"
+ },
+ {
+  "id": 85,
+  "title": "How night mode photos are made",
+  "question": "How do ten photos become one bright picture?"
+ },
+ {
+  "id": 86,
+  "title": "How HDR photos work",
+  "question": "How do you see the sky and the shadows together?"
+ },
+ {
+  "id": 87,
+  "title": "How satellites stay in orbit",
+  "question": "Why don't satellites fall down?"
+ },
+ {
+  "id": 88,
+  "title": "How satellite internet works",
+  "question": "How do you get internet from space?"
+ },
+ {
+  "id": 89,
+  "title": "How a radar sees planes",
+  "question": "How do echoes find a plane in the clouds?"
+ },
+ {
+  "id": 90,
+  "title": "How a self-driving car sees the road",
+  "question": "How does a car see without eyes?"
+ },
+ {
+  "id": 91,
+  "title": "How lidar measures distance",
+  "question": "How do lasers draw a 3D map?"
+ },
+ {
+  "id": 92,
+  "title": "How drones stay steady in the air",
+  "question": "How do four propellers balance perfectly?"
+ },
+ {
+  "id": 93,
+  "title": "How robot vacuums map your home",
+  "question": "How does it know where it already cleaned?"
+ },
+ {
+  "id": 94,
+  "title": "How a smart home talks to devices",
+  "question": "How does one app control your lights?"
+ },
+ {
+  "id": 95,
+  "title": "How a thermostat saves energy",
+  "question": "How does a box learn your schedule?"
+ },
+ {
+  "id": 96,
+  "title": "How an elevator knows where to stop",
+  "question": "How does it choose which floor first?"
+ },
+ {
+  "id": 97,
+  "title": "How traffic lights are timed",
+  "question": "Why does the light turn red just for you?"
+ },
+ {
+  "id": 98,
+  "title": "How a car's touchscreen controls the car",
+  "question": "How many computers are inside a car?"
+ },
+ {
+  "id": 99,
+  "title": "How keyless car entry works",
+  "question": "How does the car know the key is in your pocket?"
+ },
+ {
+  "id": 100,
+  "title": "How ABS brakes stop skidding",
+  "question": "How do brakes pump faster than you can?"
+ },
+ {
+  "id": 101,
+  "title": "How airbags open so fast",
+  "question": "How does a bag inflate in a blink?"
+ },
+ {
+  "id": 102,
+  "title": "How electric motors spin",
+  "question": "How do magnets make a car move?"
+ },
+ {
+  "id": 103,
+  "title": "How a battery stores energy",
+  "question": "What really happens inside a battery?"
+ },
+ {
+  "id": 104,
+  "title": "How a fuse protects your home",
+  "question": "Why does a tiny wire save your house?"
+ },
+ {
+  "id": 105,
+  "title": "How a power grid keeps the lights on",
+  "question": "How does power reach your plug instantly?"
+ },
+ {
+  "id": 106,
+  "title": "How a smart meter reads your power",
+  "question": "How does the company know what you used?"
+ },
+ {
+  "id": 107,
+  "title": "How an LED makes light",
+  "question": "Why do LEDs barely get hot?"
+ },
+ {
+  "id": 108,
+  "title": "How fiber optic cables carry light",
+  "question": "How does light travel around corners?"
+ },
+ {
+  "id": 109,
+  "title": "How a modem talks to your provider",
+  "question": "What does the blinking box do?"
+ },
+ {
+  "id": 110,
+  "title": "How the internet survives broken cables",
+  "question": "Why doesn't the internet stop when a cable breaks?"
+ },
+ {
+  "id": 111,
+  "title": "How a mesh Wi-Fi system works",
+  "question": "How do many boxes act like one network?"
+ },
+ {
+  "id": 112,
+  "title": "Why Wi-Fi is slower far from the router",
+  "question": "Why does one room get bad Wi-Fi?"
+ },
+ {
+  "id": 113,
+  "title": "How phone calls travel",
+  "question": "How does your voice reach another country?"
+ },
+ {
+  "id": 114,
+  "title": "How video calls work",
+  "question": "How do two faces meet live across the world?"
+ },
+ {
+  "id": 115,
+  "title": "How emojis work on every phone",
+  "question": "Why does the same emoji look different?"
+ },
+ {
+  "id": 116,
+  "title": "How autocorrect guesses your words",
+  "question": "How does it know what you meant?"
+ },
+ {
+  "id": 117,
+  "title": "How keyboard prediction learns you",
+  "question": "Why does it suggest your favorite words?"
+ },
+ {
+  "id": 118,
+  "title": "How app stores check apps",
+  "question": "How do they catch bad apps?"
+ },
+ {
+  "id": 119,
+  "title": "How a computer virus spreads",
+  "question": "How does one click infect a computer?"
+ },
+ {
+  "id": 120,
+  "title": "How antivirus finds viruses",
+  "question": "How do you catch something you've never seen?"
+ },
+ {
+  "id": 121,
+  "title": "How phishing tricks people",
+  "question": "Why do fake emails look so real?"
+ },
+ {
+  "id": 122,
+  "title": "How a captcha knows you're human",
+  "question": "Why do you click on traffic lights?"
+ },
+ {
+  "id": 123,
+  "title": "How a computer boots up",
+  "question": "What happens before you see the logo?"
+ },
+ {
+  "id": 124,
+  "title": "How an operating system shares the CPU",
+  "question": "How does a computer run 100 apps at once?"
+ },
+ {
+  "id": 125,
+  "title": "How multitasking on phones saves battery",
+  "question": "Why do apps freeze in the background?"
+ },
+ {
+  "id": 126,
+  "title": "How memory cards fit so much",
+  "question": "How does a fingernail hold 1000 photos?"
+ },
+ {
+  "id": 127,
+  "title": "How a smart TV gets apps",
+  "question": "Is your TV a computer?"
+ },
+ {
+  "id": 128,
+  "title": "How game consoles make graphics",
+  "question": "How do games draw a world 60 times a second?"
+ },
+ {
+  "id": 129,
+  "title": "How ray tracing makes light look real",
+  "question": "How do games copy real light?"
+ },
+ {
+  "id": 130,
+  "title": "How online games stay in sync",
+  "question": "How do 100 players see the same moment?"
+ },
+ {
+  "id": 131,
+  "title": "Why ping matters in games",
+  "question": "What is lag really?"
+ },
+ {
+  "id": 132,
+  "title": "How VR headsets fool your eyes",
+  "question": "How does a screen feel like a room?"
+ },
+ {
+  "id": 133,
+  "title": "How AR puts objects in your room",
+  "question": "How does a phone place a chair on your floor?"
+ },
+ {
+  "id": 134,
+  "title": "How a smart speaker plays music anywhere",
+  "question": "How do speakers in different rooms stay in sync?"
+ },
+ {
+  "id": 135,
+  "title": "How noise is removed from calls",
+  "question": "How does your friend not hear the wind?"
+ },
+ {
+  "id": 136,
+  "title": "How music apps identify songs",
+  "question": "How does an app name a song in three seconds?"
+ },
+ {
+  "id": 137,
+  "title": "How subtitles are made automatically",
+  "question": "How do videos write their own captions?"
+ },
+ {
+  "id": 138,
+  "title": "How a calculator does square roots",
+  "question": "How does a cheap chip do hard math?"
+ },
+ {
+  "id": 139,
+  "title": "How clocks stay exact on your phone",
+  "question": "Why is your phone time always right?"
+ },
+ {
+  "id": 140,
+  "title": "How atomic clocks keep the world's time",
+  "question": "How does an atom keep time?"
+ },
+ {
+  "id": 141,
+  "title": "How a vending machine knows your coins",
+  "question": "How does it spot a fake coin?"
+ },
+ {
+  "id": 142,
+  "title": "How ATMs know your card",
+  "question": "How does a machine trust a plastic card?"
+ },
+ {
+  "id": 143,
+  "title": "How online payments stay safe",
+  "question": "How does your card number stay hidden?"
+ },
+ {
+  "id": 144,
+  "title": "How cryptocurrency transactions are checked",
+  "question": "Who checks a payment with no bank?"
+ },
+ {
+  "id": 145,
+  "title": "How a supercomputer is different",
+  "question": "What makes a computer 'super'?"
+ },
+ {
+  "id": 146,
+  "title": "How quantum computers are different",
+  "question": "What makes a quantum bit so strange?"
+ },
+ {
+  "id": 147,
+  "title": "How a smartphone is built",
+  "question": "What is inside the phone in your hand?"
+ },
+ {
+  "id": 148,
+  "title": "How phone screens survive drops",
+  "question": "Why doesn't the glass break every time?"
+ },
+ {
+  "id": 149,
+  "title": "How waterproof phones keep water out",
+  "question": "How can a phone swim?"
+ },
+ {
+  "id": 150,
+  "title": "How a phone works with no signal for emergencies",
+  "question": "How can you call for help with no bars?"
+ },
+ {
+  "id": 151,
+  "title": "How the future of batteries looks",
+  "question": "What could charge your phone in one minute?"
+ }
+]
