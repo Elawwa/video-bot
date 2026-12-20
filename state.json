@@ -1,146 +1,144 @@
 {
- "offset": 853478303,
- "slot": "2026-12-20-9",
+ "offset": 853478306,
+ "slot": "2026-12-20-21",
  "job": {
   "idea": {
-   "title": "When the rival tried to buy junk",
-   "why": "Karma Reversal formula where an arrogant rival tries to swindle a lowball price and gets his own words turned right back on him.",
+   "title": "When Toby caught the championship football shirt",
+   "why": "Remixes the wholesome reveal formula where an ordinary dad is revealed to be a legendary former champion.",
    "story": {
-    "shape": "1",
-    "hook": "Victor spots Bob cleaning a dusty vintage carburetor on his workbench and slams down ten dollars, calling it worthless junk.",
-    "turn": "Moon wipes off the grime to reveal a rare championship racing crest, prompting Victor to frantically offer a thousand dollars.",
-    "callback": "Lina slides Victor's ten-dollar bill back into his jacket pocket with a bright smile: 'Ten dollars, final offer.'"
+    "shape": "4",
+    "hook": "A football star throws his match-winning number 7 jersey into the stadium crowd, and little Toby catches it.",
+    "turn": "A commemorative championship wall photo reveals young Bob wearing the exact same jersey thirty years ago.",
+    "callback": "\"Dad, that's your shirt!\""
    },
    "beat_sheet": [
-    "Victor spots Bob cleaning a dusty carburetor on Bob's workbench and slaps down an insulting $10 bill -> Bob looks crestfallen and reaches to take it -> so Moon steps in.",
-    "Moon stops Bob's hand and lifts the dusty carburetor to inspect it -> Victor mocks Moon for inspecting trash -> so Moon grabs a polishing rag.",
-    "Moon wipes away heavy grease to reveal a priceless vintage racing logo -> Victor panics and pulls out a fat roll of cash offering $1,000 -> so Lina steps in to finish the deal.",
-    "Lina stuffs Victor's original $10 bill back into his pocket with a cheery callback -> Victor storms out humiliated and empty-handed -> Moon, Bob, and Lina laugh together."
+    "At Moonport Stadium, the star striker tosses his number 7 jersey into the crowd where Toby snatches it -> because the jersey is massive on Toby, he shows it to Bob who stares at the stitched crest in shock -> so Lina notices the concourse Wall of Legends photo showing a young Bob wearing the exact number 7 jersey -> therefore the players salute Bob from the pitch while Lina delivers the revelation and Bob cries happy tears."
    ],
-   "characters": "MOON: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, warm confident smile, wearing red zip jacket over white T-shirt and blue jeans. VICTOR: rival garage owner, tall, slicked-back grey hair, sharp sneering face, wearing a shiny black leather jacket.",
-   "music": "fun",
-   "key_props": "A dusty, grease-blackened vintage carburetor concealing a gleaming gold embossed racing championship eagle crest, and a crumpled green ten-dollar bill.",
+   "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing a navy windbreaker jacket over a grey tee. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow collared stadium polo and brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip hoodie over white tee. TOBY: 9-year-old neighbor boy, enthusiastic, wearing a faded blue football jersey.",
+   "music": "warm",
+   "key_props": "Moonport Waves number 7 royal blue jersey with a golden embroidered retro lightning bolt stitched over the left crest.",
    "locations": [
     {
-     "name": "Bob's Garage",
-     "look": "Old brick garage interior seen from a 3/4 angle, wooden workbench lined with wrenches, wide open bay doors showing Harbor Road, golden afternoon sunlight cutting across dusty floorboards."
+     "name": "Moonport Stadium Stands",
+     "look": "Empty concrete stadium tier with blue plastic seats, steel railings, viewed at 3/4 angle. High floodlights cast crisp golden-white beams across seats.",
+     "palette": "electric stadium blue, warm golden floodlight glow, cool twilight evening"
     }
    ],
    "shots": [
     {
      "location": 0,
-     "opening": "Bob standing behind his wooden workbench gently dusting off a heavy cast-iron carburetor under the warm workshop light.",
-     "light": "Golden late-afternoon sun streaming through the garage bay onto the workbench.",
-     "camera": "Dynamic locked-off framing with crisp focus on character expressions.",
+     "opening": "Wide stadium floodlights beaming down onto the lower tier seats as crowd cheers echo.",
+     "light": "Blinding overhead stadium floodlights spilling warm rim light across heads and railings.",
+     "camera": "Handheld stadium dynamic tracking, quick cuts on action.",
      "beats": [
       {
        "t": "0-3s",
-       "shot": "wide shot of the garage interior",
-       "action": "Bob wipes the dusty carburetor on his bench as Victor strides in arrogantly from the street.",
+       "shot": "Wide shot from the pitch looking up into the grandstand railing",
+       "action": "The Waves star player hurls his bundled blue jersey high into the front row seats.",
        "line": ""
       },
       {
        "t": "3-6s",
-       "shot": "over-the-shoulder shot past Victor toward Bob",
-       "action": "Victor slams a crumpled ten-dollar bill onto the workbench right next to the carburetor with a mocking sneer.",
-       "line": "This junk? Ten dollars."
+       "shot": "Medium shot of front row seats",
+       "action": "Toby leaps up with wide open arms, snatching the jersey out of the air right beside Bob.",
+       "line": "I caught it!"
       },
       {
        "t": "6-8s",
-       "shot": "close-up on Bob's face",
-       "action": "Bob's mustache droops and his rosy cheeks fall in hurt dejection as he stares at the bill.",
+       "shot": "Extreme close-up on the caught jersey",
+       "action": "Toby's small hands grip the heavy fabric, showing bold white number 7 and a gold lightning crest.",
        "line": ""
       }
      ]
     },
     {
      "location": 0,
-     "opening": "Bob's hesitant hand reaching down toward the crumpled ten-dollar bill on the wooden bench surface.",
-     "light": "Warm horizontal sunlight highlighting the grease marks on the workbench.",
-     "camera": "Snappy cut to tight character interaction and subtle gestures.",
+     "opening": "Toby pulling the oversized jersey against his small chest in front of Bob's yellow polo.",
+     "light": "Angled warm floodlight illuminating Bob's stunned, softening expression.",
+     "camera": "Intimate eye-level medium shots with shallow depth of field.",
      "beats": [
       {
        "t": "0-3s",
-       "shot": "close-up of Bob's hand on the workbench",
-       "action": "Bob's fingers touch the bill, but Moon's slender navy-sleeved hand firmly grips Bob's wrist, stopping him.",
-       "line": ""
+       "shot": "Medium close-up of Toby holding the shirt against himself",
+       "action": "The hem drapes down past Toby's knees; Toby giggles and looks up at Bob.",
+       "line": "Too big for me."
       },
       {
        "t": "3-6s",
-       "shot": "medium shot of Moon standing beside Bob",
-       "action": "Moon pushes his round glasses up with one finger, wearing a calm half-smile, and lifts the heavy carburetor.",
+       "shot": "Close-up on Bob's face and trembling hands",
+       "action": "Bob touches the golden stitched lightning bolt emblem on the fabric, eyes wide with misty nostalgia.",
        "line": ""
       },
       {
        "t": "6-8s",
-       "shot": "close-up of Victor laughing",
-       "action": "Victor throws his head back with a loud, smug smirk, crossing his black leather arms.",
-       "line": "Kid, it is scrap."
+       "shot": "Close-up of Moon beside them",
+       "action": "Moon pushes his round glasses up with one index finger, glancing from Bob to the concourse wall.",
+       "line": ""
       }
      ]
     },
     {
      "location": 0,
-     "opening": "Moon holding the greasy carburetor under the beam of sunlight with a white cotton rag ready.",
-     "light": "Bright golden beam illuminating the metallic edge of the carburetor.",
-     "camera": "Cinematic close-up glide into macro detail.",
+     "opening": "Lina following Moon's gaze toward the framed heritage board on the tunnel wall behind their seats.",
+     "light": "Direct overhead gallery spotlight focusing onto framed historical glass.",
+     "camera": "Slow rack focus from Lina's curious eyes to the framed archival photo.",
      "beats": [
       {
        "t": "0-3s",
-       "shot": "close-up of Moon's hands",
-       "action": "Moon firmly drags the rag across the carburetor's side housing, wiping away thick black grime.",
+       "shot": "Over-the-shoulder shot past Lina looking at the concourse wall",
+       "action": "Lina notices a large gold-framed vintage team photograph mounted under the tunnel archway.",
        "line": ""
       },
       {
        "t": "3-6s",
-       "shot": "macro insert of the carburetor surface",
-       "action": "Beneath the black grease, a gleaming gold-plated Grand Prix championship racing eagle logo reflects the sunlight.",
+       "shot": "Extreme close-up insert of the black-and-gold framed vintage photo",
+       "action": "A young, lean Bob with his mustache beams proudly, wearing this exact #7 lightning jersey, hoisting a trophy.",
        "line": ""
       },
       {
        "t": "6-8s",
-       "shot": "close-up of Victor's face",
-       "action": "Victor's jaw drops in sheer panic; he hastily yanks a thick wad of cash from his jacket.",
-       "line": "Wait! One thousand dollars!"
+       "shot": "Close-up on Lina's face",
+       "action": "Lina's green eyes widen in pure shock and delight as she gasps softly.",
+       "line": "No way..."
       }
      ]
     },
     {
      "location": 0,
-     "opening": "Victor holding out a fanned stack of green bills toward Moon with desperate, wide eyes.",
-     "light": "Rich golden sunset casting long shadows across the garage floor.",
-     "camera": "Eye-level medium shot following character movement, settling on a wide triumphant finish.",
+     "opening": "Wide shot from the pitch where the Waves team lines up along the touchline, looking toward the seats.",
+     "light": "Full golden floodlight glow washing over Bob's emotional face.",
+     "camera": "Low angle heroic close-up shifting into a warm group embrace.",
      "beats": [
       {
        "t": "0-3s",
-       "shot": "medium shot of Lina stepping in front of Moon",
-       "action": "Lina sweeps past Moon, smoothly plucking Victor's original ten-dollar bill off the workbench.",
+       "shot": "Wide view from grandstand toward the pitch",
+       "action": "The star player and teammates look up toward Bob's row and applaud respectfully.",
        "line": ""
       },
       {
        "t": "3-6s",
-       "shot": "over-the-shoulder shot facing Victor",
-       "action": "Lina slips the crumpled ten-dollar bill neatly into Victor's leather chest pocket with a dazzling, cheerful smile.",
-       "line": "Ten dollars, final offer."
+       "shot": "Medium shot of Lina gripping Bob's shoulder proudly",
+       "action": "Lina points excitedly from the framed photo back to the jersey in Toby's arms.",
+       "line": "Dad, that's your shirt!"
       },
       {
        "t": "6-8s",
-       "shot": "wide shot of the garage bay",
-       "action": "Victor scowls and stomps out empty-handed into Harbor Road as Bob high-fives Lina and Moon smiles.",
+       "shot": "Close-up of Bob tears streaming down his rosy cheeks",
+       "action": "Bob pulls Toby and Lina into a tight, emotional hug under the glowing lights, crying happily.",
        "line": ""
       }
      ]
     }
    ],
-   "thumbnail": "Close-up dramatic face-off in a warm sunlit garage where a clever young woman in a red jacket slides a ten-dollar bill into a shocked rival's leather coat pocket beside a gleaming gold racing carburetor.",
-   "caption": "Never try to swindle Bob's Garage! 🏁💰 #Karma #BobsGarage #Moonport #InstantKarma",
+   "thumbnail": "High-contrast vertical shot of an emotional middle-aged man with a black mustache weeping tears of joy under stadium floodlights as his red-haired daughter proudly points at a vintage framed champion jersey.",
+   "caption": "He never bragged about his glory days... until tonight. ⚽🥹 #MoonportWaves #WholesomeStory #DadHero #FamilyMoments",
    "clips": [
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"This junk? Ten dollars.\".\nLIGHTING: Golden late-afternoon sun streaming through the garage bay onto the workbench.\nCAMERA: 9:16 vertical, cinematic, Dynamic locked-off framing with crisp focus on character expressions.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob standing behind his wooden workbench gently dusting off a heavy cast-iron carburetor under the warm workshop light.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage interior seen from a 3/4 angle, wooden workbench lined with wrenches, wide open bay doors showing Harbor Road, golden afternoon sunlight cutting across dusty floorboards.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, warm confident smile, wearing red zip jacket over white T-shirt and blue jeans. VICTOR: rival garage owner, tall, slicked-back grey hair, sharp sneering face, wearing a shiny black leather jacket.\nKEY PROPS (same look in every clip): A dusty, grease-blackened vintage carburetor concealing a gleaming gold embossed racing championship eagle crest, and a crumpled green ten-dollar bill.\nACTING:\n[0-3s] SHOT: wide shot of the garage interior. Bob wipes the dusty carburetor on his bench as Victor strides in arrogantly from the street.\n[3-6s] SHOT: over-the-shoulder shot past Victor toward Bob. Victor slams a crumpled ten-dollar bill onto the workbench right next to the carburetor with a mocking sneer. Says: \"This junk? Ten dollars.\"\n[6-8s] SHOT: close-up on Bob's face. Bob's mustache droops and his rosy cheeks fall in hurt dejection as he stares at the bill.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Kid, it is scrap.\".\nLIGHTING: Warm horizontal sunlight highlighting the grease marks on the workbench.\nCAMERA: 9:16 vertical, cinematic, Snappy cut to tight character interaction and subtle gestures.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob's hesitant hand reaching down toward the crumpled ten-dollar bill on the wooden bench surface.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage interior seen from a 3/4 angle, wooden workbench lined with wrenches, wide open bay doors showing Harbor Road, golden afternoon sunlight cutting across dusty floorboards.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, warm confident smile, wearing red zip jacket over white T-shirt and blue jeans. VICTOR: rival garage owner, tall, slicked-back grey hair, sharp sneering face, wearing a shiny black leather jacket.\nKEY PROPS (same look in every clip): A dusty, grease-blackened vintage carburetor concealing a gleaming gold embossed racing championship eagle crest, and a crumpled green ten-dollar bill.\nACTING:\n[0-3s] SHOT: close-up of Bob's hand on the workbench. Bob's fingers touch the bill, but Moon's slender navy-sleeved hand firmly grips Bob's wrist, stopping him.\n[3-6s] SHOT: medium shot of Moon standing beside Bob. Moon pushes his round glasses up with one finger, wearing a calm half-smile, and lifts the heavy carburetor.\n[6-8s] SHOT: close-up of Victor laughing. Victor throws his head back with a loud, smug smirk, crossing his black leather arms. Says: \"Kid, it is scrap.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Wait! One thousand dollars!\".\nLIGHTING: Bright golden beam illuminating the metallic edge of the carburetor.\nCAMERA: 9:16 vertical, cinematic, Cinematic close-up glide into macro detail.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon holding the greasy carburetor under the beam of sunlight with a white cotton rag ready.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage interior seen from a 3/4 angle, wooden workbench lined with wrenches, wide open bay doors showing Harbor Road, golden afternoon sunlight cutting across dusty floorboards.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, warm confident smile, wearing red zip jacket over white T-shirt and blue jeans. VICTOR: rival garage owner, tall, slicked-back grey hair, sharp sneering face, wearing a shiny black leather jacket.\nKEY PROPS (same look in every clip): A dusty, grease-blackened vintage carburetor concealing a gleaming gold embossed racing championship eagle crest, and a crumpled green ten-dollar bill.\nACTING:\n[0-3s] SHOT: close-up of Moon's hands. Moon firmly drags the rag across the carburetor's side housing, wiping away thick black grime.\n[3-6s] SHOT: macro insert of the carburetor surface. Beneath the black grease, a gleaming gold-plated Grand Prix championship racing eagle logo reflects the sunlight.\n[6-8s] SHOT: close-up of Victor's face. Victor's jaw drops in sheer panic; he hastily yanks a thick wad of cash from his jacket. Says: \"Wait! One thousand dollars!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Ten dollars, final offer.\".\nLIGHTING: Rich golden sunset casting long shadows across the garage floor.\nCAMERA: 9:16 vertical, cinematic, Eye-level medium shot following character movement, settling on a wide triumphant finish.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Victor holding out a fanned stack of green bills toward Moon with desperate, wide eyes.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage interior seen from a 3/4 angle, wooden workbench lined with wrenches, wide open bay doors showing Harbor Road, golden afternoon sunlight cutting across dusty floorboards.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, warm confident smile, wearing red zip jacket over white T-shirt and blue jeans. VICTOR: rival garage owner, tall, slicked-back grey hair, sharp sneering face, wearing a shiny black leather jacket.\nKEY PROPS (same look in every clip): A dusty, grease-blackened vintage carburetor concealing a gleaming gold embossed racing championship eagle crest, and a crumpled green ten-dollar bill.\nACTING:\n[0-3s] SHOT: medium shot of Lina stepping in front of Moon. Lina sweeps past Moon, smoothly plucking Victor's original ten-dollar bill off the workbench.\n[3-6s] SHOT: over-the-shoulder shot facing Victor. Lina slips the crumpled ten-dollar bill neatly into Victor's leather chest pocket with a dazzling, cheerful smile. Says: \"Ten dollars, final offer.\"\n[6-8s] SHOT: wide shot of the garage bay. Victor scowls and stomps out empty-handed into Harbor Road as Bob high-fives Lina and Moon smiles.\nNatural lip sync, no subtitles, no on-screen text, no logos."
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"I caught it!\".\nLIGHTING: Blinding overhead stadium floodlights spilling warm rim light across heads and railings.\nCAMERA: 9:16 vertical, cinematic, Handheld stadium dynamic tracking, quick cuts on action.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide stadium floodlights beaming down onto the lower tier seats as crowd cheers echo.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty concrete stadium tier with blue plastic seats, steel railings, viewed at 3/4 angle. High floodlights cast crisp golden-white beams across seats.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing a navy windbreaker jacket over a grey tee. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow collared stadium polo and brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip hoodie over white tee. TOBY: 9-year-old neighbor boy, enthusiastic, wearing a faded blue football jersey.\nKEY PROPS (same look in every clip): Moonport Waves number 7 royal blue jersey with a golden embroidered retro lightning bolt stitched over the left crest.\nACTING:\n[0-3s] SHOT: Wide shot from the pitch looking up into the grandstand railing. The Waves star player hurls his bundled blue jersey high into the front row seats.\n[3-6s] SHOT: Medium shot of front row seats. Toby leaps up with wide open arms, snatching the jersey out of the air right beside Bob. Says: \"I caught it!\"\n[6-8s] SHOT: Extreme close-up on the caught jersey. Toby's small hands grip the heavy fabric, showing bold white number 7 and a gold lightning crest.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Too big for me.\".\nLIGHTING: Angled warm floodlight illuminating Bob's stunned, softening expression.\nCAMERA: 9:16 vertical, cinematic, Intimate eye-level medium shots with shallow depth of field.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Toby pulling the oversized jersey against his small chest in front of Bob's yellow polo.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty concrete stadium tier with blue plastic seats, steel railings, viewed at 3/4 angle. High floodlights cast crisp golden-white beams across seats.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing a navy windbreaker jacket over a grey tee. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow collared stadium polo and brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip hoodie over white tee. TOBY: 9-year-old neighbor boy, enthusiastic, wearing a faded blue football jersey.\nKEY PROPS (same look in every clip): Moonport Waves number 7 royal blue jersey with a golden embroidered retro lightning bolt stitched over the left crest.\nACTING:\n[0-3s] SHOT: Medium close-up of Toby holding the shirt against himself. The hem drapes down past Toby's knees; Toby giggles and looks up at Bob. Says: \"Too big for me.\"\n[3-6s] SHOT: Close-up on Bob's face and trembling hands. Bob touches the golden stitched lightning bolt emblem on the fabric, eyes wide with misty nostalgia.\n[6-8s] SHOT: Close-up of Moon beside them. Moon pushes his round glasses up with one index finger, glancing from Bob to the concourse wall.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"No way...\".\nLIGHTING: Direct overhead gallery spotlight focusing onto framed historical glass.\nCAMERA: 9:16 vertical, cinematic, Slow rack focus from Lina's curious eyes to the framed archival photo.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Lina following Moon's gaze toward the framed heritage board on the tunnel wall behind their seats.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty concrete stadium tier with blue plastic seats, steel railings, viewed at 3/4 angle. High floodlights cast crisp golden-white beams across seats.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing a navy windbreaker jacket over a grey tee. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow collared stadium polo and brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip hoodie over white tee. TOBY: 9-year-old neighbor boy, enthusiastic, wearing a faded blue football jersey.\nKEY PROPS (same look in every clip): Moonport Waves number 7 royal blue jersey with a golden embroidered retro lightning bolt stitched over the left crest.\nACTING:\n[0-3s] SHOT: Over-the-shoulder shot past Lina looking at the concourse wall. Lina notices a large gold-framed vintage team photograph mounted under the tunnel archway.\n[3-6s] SHOT: Extreme close-up insert of the black-and-gold framed vintage photo. A young, lean Bob with his mustache beams proudly, wearing this exact #7 lightning jersey, hoisting a trophy.\n[6-8s] SHOT: Close-up on Lina's face. Lina's green eyes widen in pure shock and delight as she gasps softly. Says: \"No way...\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Dad, that's your shirt!\".\nLIGHTING: Full golden floodlight glow washing over Bob's emotional face.\nCAMERA: 9:16 vertical, cinematic, Low angle heroic close-up shifting into a warm group embrace.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot from the pitch where the Waves team lines up along the touchline, looking toward the seats.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty concrete stadium tier with blue plastic seats, steel railings, viewed at 3/4 angle. High floodlights cast crisp golden-white beams across seats.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing a navy windbreaker jacket over a grey tee. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow collared stadium polo and brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip hoodie over white tee. TOBY: 9-year-old neighbor boy, enthusiastic, wearing a faded blue football jersey.\nKEY PROPS (same look in every clip): Moonport Waves number 7 royal blue jersey with a golden embroidered retro lightning bolt stitched over the left crest.\nACTING:\n[0-3s] SHOT: Wide view from grandstand toward the pitch. The star player and teammates look up toward Bob's row and applaud respectfully.\n[3-6s] SHOT: Medium shot of Lina gripping Bob's shoulder proudly. Lina points excitedly from the framed photo back to the jersey in Toby's arms. Says: \"Dad, that's your shirt!\"\n[6-8s] SHOT: Close-up of Bob tears streaming down his rosy cheeks. Bob pulls Toby and Lina into a tight, emotional hug under the glowing lights, crying happily.\nNatural lip sync, no subtitles, no on-screen text, no logos."
    ],
-   "lib_id": 3,
+   "lib_id": 4,
    "source": null,
    "source_title": null
   },
@@ -149,23 +147,22 @@
   "posted": [],
   "gen": [
    {
-    "id": "task_5kSBt2qI0KVby5tZkfTlH0jK431aCcbp"
-   },
-   {
-    "id": "task_toO0o0JhSE9sAAJzEC2xOJGKcf7kDWeJ",
-    "file": "BAACAgQAAxkDAAIBOGsoFGtYJK3EVHy1_CHn5tu8uOgrAAJpIwACf8lBUZ_uwBWQlzfhPQQ"
+    "id": null
    },
    {
     "id": null
    },
    {
     "id": null
+   },
+   {
+    "id": "task_m1tJfputNJlEOPdOfeerpIWKcXBbLBrF"
    }
   ],
   "assets": {
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_DvSmU0DmhocfKhjwF3tP8i2aGezuAaW5/output_ecf58ffa5590451192b9e02829c90532.png",
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_dgYxBmlHkOvmKAFDA1gSN3AIaaBn2Imk/output_5ff1bcf404cf4798a604b2029d2a99eb.png",
    "locs": [
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_iZvI40ImYZsQyab8vK2F9p0NwGqJJp09/output_25d76cff6b07439bb850aaa0c92a0008.png"
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_kqpsTW998UoSxMlsUs6adjIcvvIuAddj/output_28fc6aa17c4d4d19b06a3f69d88aa351.png"
    ]
   }
  },
@@ -181,7 +178,8 @@
   "VHbEoYuCAgI",
   "When he laughed at the rusty tow truck",
   "The Ice Cream Truck That Died on the Hottest Day",
-  "When the rival tried to buy junk"
+  "When the rival tried to buy junk",
+  "When Toby caught the championship football shirt"
  ],
  "auto": true,
  "full_auto_v1": true,
@@ -190,7 +188,7 @@
  "used_ideas": [
   1,
   2,
-  3
- ],
- "ask": "/cancel"
+  3,
+  4
+ ]
 }
