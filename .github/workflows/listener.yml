@@ -25,20 +25,28 @@ jobs:
         run: |
           set -euo pipefail
           tell() { curl -s -o /dev/null "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" --data-urlencode "text=$1"; }
-          trap 'tell "❌ Listener setup failed. Check the listener-setup run on GitHub."' ERR
+          trap 'echo "FAILED at line $LINENO"; tell "❌ Listener setup failed (line $LINENO). I am looking at it."' ERR
           [ -n "$GH_TOKEN" ] || { tell "❌ Listener setup: the GH_DISPATCH_TOKEN secret is missing on GitHub."; exit 1; }
           CF=https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}
           AUTH="Authorization: Bearer ${CLOUDFLARE_API_TOKEN}"
           # 1. the free key-value store that holds your messages until the bot reads them
-          KV=$(curl -s -H "$AUTH" "$CF/storage/kv/namespaces?per_page=100" | jq -r '.result[]? | select(.title=="seamoon-queue") | .id')
+          echo "step 1: message store"
+          curl -s -H "$AUTH" "$CF/storage/kv/namespaces?per_page=100" > /tmp/kvl.json || true
+          jq -c '{success, errors}' /tmp/kvl.json || head -c 300 /tmp/kvl.json
+          KV=$(jq -r '.result[]? | select(.title=="seamoon-queue") | .id' /tmp/kvl.json 2>/dev/null || true)
           if [ -z "$KV" ]; then
             KV=$(curl -s -H "$AUTH" -H "content-type: application/json" -X POST "$CF/storage/kv/namespaces" -d '{"title":"seamoon-queue"}' | tee /tmp/kv.json | jq -r '.result.id // empty')
             [ -n "$KV" ] || { cat /tmp/kv.json; tell "❌ Listener setup: Cloudflare refused to make the message store. The Cloudflare key needs 'Workers KV Storage: Edit'."; exit 1; }
           fi
           # 2. the free workers.dev address
-          SUB=$(curl -s -H "$AUTH" "$CF/workers/subdomain" | jq -r '.result.subdomain // empty')
+          echo "step 2: workers.dev address"
+          curl -s -H "$AUTH" "$CF/workers/subdomain" > /tmp/sub.json || true
+          jq -c '{success, errors, result}' /tmp/sub.json || head -c 300 /tmp/sub.json
+          SUB=$(jq -r '.result.subdomain // empty' /tmp/sub.json 2>/dev/null || true)
           if [ -z "$SUB" ]; then
-            SUB=$(curl -s -H "$AUTH" -H "content-type: application/json" -X PUT "$CF/workers/subdomain" -d '{"subdomain":"seamoon-toons"}' | jq -r '.result.subdomain // empty')
+            curl -s -H "$AUTH" -H "content-type: application/json" -X PUT "$CF/workers/subdomain" -d '{"subdomain":"seamoon-toons"}' > /tmp/sub2.json || true
+            jq -c '{success, errors, result}' /tmp/sub2.json || true
+            SUB=$(jq -r '.result.subdomain // empty' /tmp/sub2.json 2>/dev/null || true)
           fi
           [ -n "$SUB" ] || { tell "❌ Listener setup: no workers.dev address. The Cloudflare key needs 'Workers Scripts: Edit'."; exit 1; }
           cd worker
@@ -54,11 +62,13 @@ jobs:
           crons = ["*/10 * * * *"]
           EOF
           sed -i 's/^ *//' wrangler.toml
+          echo "step 3: deploy"
           npx -y wrangler@4 deploy
           # 3. the listener's secrets (copied from GitHub's secrets, never printed)
           python3 -c 'import json,os; json.dump({k: os.environ[k] for k in ("TELEGRAM_TOKEN","TELEGRAM_CHAT_ID","GEMINI_API_KEY","GH_TOKEN")}, open("/tmp/s.json","w"))'
           npx -y wrangler@4 secret bulk /tmp/s.json
           rm -f /tmp/s.json
+          echo "step 4: connect Telegram"
           URL="https://seamoon-listener.${SUB}.workers.dev"
           for i in 1 2 3 4 5 6; do curl -sf "$URL" | grep -q running && break; sleep 10; done
           # 4. Telegram now sends your messages to the listener (instant answers)
