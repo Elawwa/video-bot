@@ -70,3 +70,21 @@ Lesson: a REAL story with stakes ("seconds before the biggest earthquake") beats
 - From app.engineering: dark isometric world, live HUD panel + context chip, glowing self-drawing lines, pulsing rings,
   caption pill, and telling tech through real events ("In 2011 Japan cut the power to 33 bullet trains...").
 - Themes: "Iso Night" (app.engineering-like) and "Studio Black" (mkgohary-like) become 2 of our rotating themes.
+
+# Reference 3: speedy_devv (English, verified) - "How does Find My really work under the hood?" 10K likes, 98 comments
+## Look
+- A cartoon MASCOT of the creator (sunglasses, red T-shirt) stands at the bottom of the frame and reacts to every line:
+  points up, pinches fingers for "small", holds a phone, points at the part. It gives the channel a face and personality.
+- Exploded views: a phone split into layers floating in space (glass, screen, board, battery, back) with thin callout
+  lines to white uppercase labels (SCREEN, BATTERY, PROCESSOR).
+- Macro zoom into the board: the chip that matters GLOWS gold, everything else stays dark.
+- 3D city map at night with a phone icon in rings, a glowing gold arc (signal path), big numbers ("24", "UP TO HOURS").
+- Text: 1-3 words at a time in the upper third, thin grey + bold white mix ("Your **phone**"), blur-in / blur-out per word.
+- Small honest note bottom-left: "Illustration, parts simplified" (good for trust and for YouTube's rules).
+- Background: very dark charcoal with a faint grid.
+
+## What we take
+- An ORIGINAL Tech Myths mascot (our own character, made once as a pose set: point, explain, shocked, pinch "tiny",
+  thumbs up, thinking, holding phone, facepalm for myths). Cut out with a transparent background, placed bottom-right,
+  switching pose with the script. Builds recognition and follows -> people follow characters, not just facts.
+- Exploded-view template, glowing-part zoom, word-by-word headline, and the "Illustration, simplified" note.
