@@ -1,4 +1,4 @@
-# Under hood style guide (studied from 5 mkgohary reels, Dec 2026)
+# Tech Myths style guide (studied from 5 mkgohary reels, Dec 2026)
 
 ## What performed best (likes)
 1. 136K: "You keep braking ON the speed bump? You're ruining your suspension!"  (you're doing it wrong)
@@ -29,7 +29,7 @@ Our English versions: "Charging to 100% every night is killing your battery", "C
 ## Intro (first ~1.5 s)
 - Series sticker title in a 3D/outlined white "sticker" font + a day counter that rolls (05 -> 06 -> 07) in yellow,
   "Day" under it, a pill "Season 2" at the bottom. It builds the habit of coming back daily.
-- For us: "UNDER HOOD" sticker + "DAY 07" roller. Must be fast (<1.5 s): the hook must start immediately.
+- For us: "TECH MYTHS" sticker + "DAY 07" roller. Must be fast (<1.5 s): the hook must start immediately.
 
 ## Rhythm
 - A new visual or headline every 1.5-3 s. Camera slowly orbits / pushes in on the 3D object all the time.

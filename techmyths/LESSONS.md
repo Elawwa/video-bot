@@ -1,12 +1,12 @@
-# Lessons from Sea Moon -> applied to Under hood from day 1
+# Lessons from Sea Moon -> applied to Tech Myths from day 1
 
-| # | Problem we had on Sea Moon | How Under hood avoids it from the start |
+| # | Problem we had on Sea Moon | How Tech Myths avoids it from the start |
 |---|---|---|
 | 1 | GitHub's own timer ran every 3-5 h, not every 10 min | Started only by the Cloudflare listener (every 10 min); GitHub cron is a backup only |
 | 2 | Telegram bot ignored the owner (only read messages during runs) | Same instant listener: answers in ~1 s, questions answered by Gemini, commands queued and pulled every minute |
 | 3 | Videos were made only at posting time, so posts came hours late | Make ahead: keep 1-2 finished episodes on a ready shelf, post exactly at 18:00 |
 | 4 | YouTube via Buffer allowed only 1 post/day | Channel phone-verified before launch; 1 Short per day + 1 weekly long episode; a daily-limit error never creates a growing waiting line |
-| 5 | A video was lost when two runs saved memory at the same time | One concurrency group per workflow, save with pull --rebase and retry, separate state file (uh_state.json) |
+| 5 | A video was lost when two runs saved memory at the same time | One concurrency group per workflow, save with pull --rebase and retry, separate state file (tm_state.json) |
 | 6 | An AI task that never finished blocked everything for 11 h | Every external call has a time limit and a retry; after 3 fails the step is skipped and Telegram is told |
 | 7 | Run crashed silently / logs were empty | Every step prints to the GitHub log and Telegram; crash alert with the error (keys hidden) |
 | 8 | Run hit the 40-min GitHub limit | Work is split into resumable steps with a time budget (20 min) and continues in the next run |
@@ -31,6 +31,6 @@
 ## Launch checklist (in order)
 1. Build templates + themes, render a local test episode, owner approves look and voice.
 2. Accounts: Gmail -> YouTube channel (phone verified) -> Instagram (professional/creator) -> Buffer (new free account, connect IG + YT).
-3. Secrets: BUFFER_UH_KEY in GitHub (owner pastes). Everything else reuses existing secrets.
-4. Workflow uh.yml + listener update (wake Under hood too), one real run, check Telegram + both apps.
+3. Secrets: BUFFER_TM_KEY in GitHub (owner pastes). Everything else reuses existing secrets.
+4. Workflow tm.yml + listener update (wake Tech Myths too), one real run, check Telegram + both apps.
 5. Turn on daily posting at 18:00 Cairo; first weekly episode the next Sunday.
