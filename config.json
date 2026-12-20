@@ -52,5 +52,9 @@
   "ahead": {
     "single": 1,
     "series": 1
+  },
+  "weekly": {
+    "weekday": 6,
+    "hour": 15
   }
 }

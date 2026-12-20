@@ -896,6 +896,113 @@ You are a harsh editor. Most videos deserve 5-7; give 9 or 10 only if you would 
     job["unsafe"] = unsafe
 
 
+# ---------------- Weekly long episode for YouTube ----------------
+def card(text, sub, secs, out, vb):
+    """A dark title card with big text, same format as the episode."""
+    ass = Path(out).with_suffix(".ass")
+    clean = lambda x: str(x).replace("{", "").replace("}", "").replace("\\", "")
+    ass.write_text("\n".join([
+        "[Script Info]", "ScriptType: v4.00+", "PlayResX: 1280", "PlayResY: 720", "", "[V4+ Styles]",
+        "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV",
+        "Style: A,DejaVu Sans,64,&H0000E5FF,&H00000000,-1,1,4,2,5,80,80,0",
+        "Style: B,DejaVu Sans,34,&H00FFFFFF,&H00000000,0,1,2,0,2,80,80,170", "", "[Events]", "Format: Layer, Start, End, Style, Text",
+        f"Dialogue: 0,0:00:00.00,{ts(secs)},A,{{\\fad(250,250)}}{clean(text).upper()}",
+        f"Dialogue: 0,0:00:00.00,{ts(secs)},B,{{\\fad(250,250)}}{clean(sub)}"]), encoding="utf-8")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"color=c=0x0b1d3a:s=1280x720:d={secs}:r=24",
+                    "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", str(secs), "-vf", f"ass={ass}",
+                    "-c:v", "libx264", "-preset", "veryfast", "-b:v", f"{vb}k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "96k",
+                    "-ar", "48000", "-ac", "2", str(out)], check=True)
+
+
+def widescreen(src, out, vb):
+    """Vertical story -> 16:9 with a soft blurred copy behind it (looks right on TVs and computers)."""
+    a = "[0:a]aresample=48000,aformat=channel_layouts=stereo[a]" if has_audio(src) else "anullsrc=r=48000:cl=stereo[a]"
+    f = ("[0:v]fps=24,split[x][y];[x]scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,boxblur=24:2,eq=brightness=-0.12[bg];"
+         "[y]scale=-2:720[fg];[bg][fg]overlay=(W-w)/2:0,setsar=1,format=yuv420p[v];" + a)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-filter_complex", f, "-map", "[v]", "-map", "[a]", "-shortest",
+                    "-c:v", "libx264", "-preset", "veryfast", "-b:v", f"{vb}k", "-maxrate", f"{int(vb * 1.4)}k", "-bufsize", f"{2 * vb}k",
+                    "-c:a", "aac", "-b:a", "96k", "-ar", "48000", "-ac", "2", str(out)], check=True)
+
+
+def week_order(items):
+    """Series parts together and in order (Part 1, 2, 3), then the single stories."""
+    series = {}
+    for it in items:
+        if it.get("series"):
+            series.setdefault(it["series"]["id"], []).append(it)
+    out = []
+    for sid in sorted(series, key=lambda k: min(i["at"] for i in series[k])):
+        out += sorted(series[sid], key=lambda i: i["series"]["part"])
+    return out + sorted([i for i in items if not i.get("series")], key=lambda i: i["at"])
+
+
+def compile_week(s):
+    """Every week: join the week's stories into one long 16:9 YouTube episode with chapters."""
+    items = [a for a in s.get("archive", []) if not a.get("compiled") and time.time() - a["at"] < 8 * 86400]
+    if len(items) < 4:
+        say(f"📺 Weekly episode skipped: only {len(items)} stories were posted this week (I need at least 4).")
+        return
+    items = week_order(items)[:20]
+    n = s.get("episode_no", 0) + 1
+    say(f"📺 Making this week's long YouTube episode #{n} from {len(items)} stories (about {len(items) // 2 + 1} minutes)...")
+    with tempfile.TemporaryDirectory() as d:
+        src = []
+        for i, it in enumerate(items):
+            src.append(Path(d, f"s{i}.mp4"))
+            download(it["video"], src[-1])
+        total = 4 + sum(seconds(p) + 2 for p in src) + 4
+        vb = max(350, min(1500, int(45e6 * 8 / total / 1000) - 110))  # keeps the file under Telegram's 50 MB
+        parts, chapters, clock = [], [], 0.0
+        parts.append(Path(d, "intro.mp4"))
+        card(f"Moonport Stories #{n}", f"{len(items)} stories with Moon, Bob and Lina", 4, parts[-1], vb)
+        chapters.append(("0:00", "Intro"))
+        clock += 4
+        for i, (it, p) in enumerate(zip(items, src)):
+            name = it["title"].split(" | ")[0]
+            sub = f"Part {it['series']['part']} of 3" if it.get("series") else "A Moonport story"
+            parts.append(Path(d, f"c{i}.mp4"))
+            card(name, sub, 2, parts[-1], vb)
+            label = name + (f" (Part {it['series']['part']})" if it.get("series") else "")
+            chapters.append((f"{int(clock // 60)}:{int(clock % 60):02}", label))
+            clock += 2
+            parts.append(Path(d, f"w{i}.mp4"))
+            widescreen(p, parts[-1], vb)
+            clock += seconds(parts[-1])
+        parts.append(Path(d, "outro.mp4"))
+        card("Subscribe for more", "A new Moonport story every day", 4, parts[-1], vb)
+        listing = Path(d, "list.txt")
+        listing.write_text("".join(f"file '{p}'\n" for p in parts))
+        final = Path(d, "episode.mp4")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(listing), "-c", "copy",
+                        "-movflags", "+faststart", str(final)], check=True)
+        mb = final.stat().st_size / 1e6
+        with open(final, "rb") as fh:
+            msg = tg("sendVideo", files={"video": ("episode.mp4", fh, "video/mp4")}, chat_id=env("TELEGRAM_CHAT_ID"),
+                     supports_streaming="true", caption=f"📺 Weekly episode #{n}: {len(items)} stories, {int(clock // 60)} min, {mb:.0f} MB")
+        file_id = (msg.get("video") or msg.get("document"))["file_id"]
+        title = f"Moonport Stories #{n}: {len(items)} Karma & Kindness Stories | 3D Animation"
+        desc = (f"{len(items)} stories from Moonport with Moon, Bob and Lina: karma, kindness and big surprises.\n"
+                "New Shorts every day. Subscribe so you don't miss the next episode!\n\nChapters:\n"
+                + "\n".join(f"{c} {l}" for c, l in chapters) + "\n\n#animation #karma #kindness #story")
+        yt = [c for c in buffer_channels() if c["service"] == "youtube"]
+        if not yt:
+            raise RuntimeError("No YouTube channel in Buffer")
+        c = yt[0]
+        res = post_to(c, upload(final, c["org"]), title, desc)
+    for it in items:
+        it["compiled"] = n
+    s["episode_no"] = n
+    if res["__typename"] == "PostActionSuccess":
+        say(f"✅ Weekly episode #{n} sent to YouTube.")
+    elif day_limit(res):
+        # never put it in the waiting line: that would push every series part a day later, forever
+        say("⚠️ YouTube allows only 1 post per day on this channel, so I could not post the weekly episode.\n"
+            "The episode is the video above: save it and upload it on YouTube yourself (title and chapters below), "
+            "or verify the channel with your phone (youtube.com/verify) so I can post it next week.\n\n" + title + "\n\n" + desc)
+    else:
+        raise RuntimeError(f"YouTube refused the weekly episode: {res.get('message', res['__typename'])}")
+
+
 # ---------------- Step 6: publish ----------------
 def buffer_gql(query, variables=None):
     r = requests.post("https://api.buffer.com", timeout=60, json={"query": query, "variables": variables or {}},
@@ -996,6 +1103,9 @@ def publish(s, item=None):
             job["posted"].append(c["id"])
             save(s)
             say(f"✅ Sent to {c['service']} ({c['name']})")
+    if job["posted"]:
+        s["archive"] = (s.get("archive", []) + [{"title": idea["title"], "video": job["video"], "kind": idea.get("kind", "single"),
+                                                 "series": idea.get("series"), "at": time.time()}])[-60:]
     if not job.get("advanced"):
         series_done_part(s, idea, job.get("assets"))
     if item:
@@ -1233,6 +1343,15 @@ def main():
             save(s)
     if s["auto"]:
         post_owed(s)
+    wk = CFG.get("weekly", {})
+    week = f"{now.isocalendar()[0]}-{now.isocalendar()[1]}"
+    weekly_done_now = False
+    if s["auto"] and wk and now.weekday() == wk.get("weekday", 6) and now.hour >= wk.get("hour", 15) and s.get("weekly_slot") != week:
+        s["weekly_slot"] = week
+        save(s)
+        guarded(compile_week, s)
+        weekly_done_now = True
+        save(s)
     if not s["job"] and s["auto"]:
         kind = choose_next(s)
         if kind:
@@ -1242,7 +1361,7 @@ def main():
         guarded(new_job, s, s["queue"].pop(0))
         save(s)
     job = s["job"]
-    if job and job["status"] == "generating":
+    if job and job["status"] == "generating" and not weekly_done_now:
         guarded_generate(s)
         save(s)
     job = s["job"]
