@@ -181,26 +181,45 @@ ACTS = [
     "PAYOFF. Callback: the hero gives back the exact words or object from clip 1 with a new meaning (karma or kindness returned). One reaction shot, then end on a strong final image.",
 ]
 
-STORY_BIBLE = """HOW THE BEST AI CARTOON CHANNELS TELL STORIES (follow this exactly):
-- The story could happen in real life. No monsters, magic, aliens, ghosts, explosions, superpowers or talking objects. Everyday places only: shop, garage, barber shop, stadium, kitchen, restaurant, gas station, school, office, street, park.
-- Pick ONE proven shape:
-  1. KARMA REVERSAL: someone mocks, uses or underestimates the hero -> a reveal shows the hero had the power all along -> the hero returns their own words ("enjoy the bus stop").
-  2. KINDNESS LOOP: the hero quietly helps someone with a small problem -> later the help comes back bigger ("it's free... always free").
-  3. UNDERDOG RISE: the hero is fired or rejected -> finds a clever way -> succeeds -> the person who rejected them comes asking -> callback line.
-  4. WHOLESOME REVEAL: an ordinary person turns out to be connected to something big (the dad was the old star, the customer gives the barber a huge tip).
-- The viewer must understand the situation in 3 seconds with no explanation.
-- One clear emotion per story: satisfaction (karma) or warmth (kindness). Real feelings, not random jokes.
-- MOON, BOB and LINA star in EVERY video, always with the same faces and hair (Moon's glasses, Bob's mustache, Lina's red ponytail and freckles). The world and their jobs can change (stadium, restaurant, school, street...), and their clothes can fit that world, but Moon always wears something navy, Bob something yellow and Lina something red. Add 0 to 2 side characters if the story needs them. Moon is usually the calm, clever, quiet hero. Bob is the dramatic one: he can be the one who brags and learns, the one who gets wronged, or the one who gets the happy surprise. Lina is Bob's daughter and Moon's best friend: quick, confident and kind; she often notices the truth first or delivers the final line. Lina is never shown in a romantic or sexy way.
-- Realistic proportions and everyday clothes. Faces are very expressive.
+STORY_BIBLE = """HOW THE BEST AI CARTOON CHANNELS TELL STORIES. Follow this exactly. A story that breaks it is a failed story.
+
+THE STORY ENGINE (every video, no exceptions):
+1. WANT: in the first second a character clearly wants something concrete (get to a job interview, sell his old truck, keep his shop, win the race, get his money back).
+2. OBSTACLE + STAKES: someone or something blocks it, and we SEE what is lost if it fails (the job, the shop, a kid's dream, real money). No stakes = no story.
+3. THE HERO ACTS: the turn comes from a CHOICE one of our stars makes, using a real skill or real knowledge (a mechanic's trick, reading the small print, a smart test, a fair question). Never from luck.
+4. PLANT -> PAYOFF: the thing that solves it is SHOWN early (clip 1 or 2): an object, a sound, a sign, a line. The ending uses it. The viewer thinks "oh, that's why!"
+5. BACKFIRE: the rude or greedy person's OWN choice causes their loss. They are embarrassed, never hurt.
+6. ENDING: a short callback line (the start's words with a new meaning) + one strong final image.
+
+REALISM (the viewer must believe every second):
+- Real problems with real fixes that a viewer could check in real life: wrong fuel, a battery drained by lights left on, a loose cable, a fake part in a scam, a rule printed on a sign, a receipt, a warranty, a scale that is tuned wrong. Show the proof in a close-up insert.
+- People have believable reasons: pride, hurry, greed, fear, love. The rude person is overconfident, NOT stupid.
+- No coincidences. Nobody "turns out" to be a millionaire, the hotel owner, a lost relative or a hidden champion unless it was clearly planted in clip 1 AND the hero's action reveals it.
+- Money, time and numbers stay realistic. Cause -> effect in every clip ("so", "but", "therefore", never "and then").
+- Everyday places only. No monsters, magic, aliens, explosions, superpowers, talking animals or objects.
+
+WATCHABLE (people stay to the end):
+- The first 2 seconds: a face in conflict + a clear line or action ("You're fired.", "Move your junk.", a hand pushing money back). The viewer understands the situation with no explanation.
+- Every clip ends with a small open question that pulls you into the next clip.
+- Tension goes UP every clip. The payoff lands in the last 4 seconds.
+- One clear feeling per story: satisfaction (karma) or warmth (kindness). Real feelings, not random jokes.
+- Show, don't tell: big reaction close-ups; the proof object in an insert shot.
+
+BANNED CLICHES (instant fail): a secret millionaire/owner reveal from nowhere; an old photo or poster on a wall that "reveals" the past; the whole crowd clapping or cheering as the payoff; a fix that happens in one second without showing how; a villain who is stupid for no reason; a random celebrity; "it was a dream"; Bob crying as the only ending (Bob may cry in at most 1 of 4 stories).
+
+OUR STARS:
+- MOON, BOB and LINA star in EVERY video, always with the same faces and hair (Moon's glasses, Bob's mustache, Lina's red ponytail and freckles). The world and their jobs can change, and their clothes can fit that world, but Moon always wears something navy, Bob something yellow and Lina something red. Add 0 to 2 side characters if the story needs them.
+- Moon is the calm, clever, quiet one: he notices the small detail and fixes it with real knowledge. Bob is dramatic and warm: he can brag and learn, get wronged, or get the happy surprise. Lina is Bob's daughter and Moon's best friend: quick, confident and kind; she often catches the lie or says the final line. Lina is never shown in a romantic or sexy way.
+- Realistic proportions and everyday clothes. Very expressive faces.
 - Dialogue is tiny: 2 to 6 words per line, the way real people talk. Most of the story is told by faces, actions and objects.
-- The ending is a callback: a line or object from the start comes back with a new meaning. The last shot is a strong image (someone driving away, a hug, a wink).
 - No slapstick hitting, no screaming, no cringe. Smart and satisfying beats loud.
+
 EXAMPLE OF THE LEVEL WE WANT (do not copy it, only match its quality):
-Clip 1: Gas station at night. A young man in a shiny suit leans on his new sports car and laughs at an old man fixing his rusty pickup. "Need a tow, grandpa?" Close-up: the old man's worn keychain, a tiny checkered racing flag.
-Clip 2: The young man's sports car will not start. He tries again and again, sweat on his face. The old man quietly watches, wiping his hands.
-Clip 3: The old man walks over and lifts the hood. The young man scoffs. Insert: a faded racing champion patch on the old man's jacket. The young man's face drops.
-Clip 4: The old man hooks the sports car to his rusty pickup. He leans out of the window and smiles: "Need a tow, kid?" Wide shot: the pickup pulls away towing the shiny car, the young man left standing.
-Why it works: real place, understood in 3 seconds, a quiet hero, a believable reveal, and his own words come back at him."""
+Clip 1: Gas station at night. A young man in a shiny suit leans on his new sports car and laughs at an old man fixing his rusty pickup: "Need a tow, grandpa?" Insert: the young man is filling up from the green pump handle. The old man notices and says nothing.
+Clip 2: The sports car coughs and dies after ten meters. He turns the key again and again, sweat on his face. The tow company on his phone says: "Two hours."
+Clip 3: The old man walks over, taps the green handle. Insert: DIESEL. The young man's face drops. The old man pulls a tow strap from his truck bed.
+Clip 4: The rusty pickup tows the shiny car out of the station. The old man leans out of the window and smiles: "Need a tow, kid?"
+Why it works: a want (show off, then get home), stakes (stuck, embarrassed), a planted detail (green handle), a hero who notices, a real-life mistake, his own words come back at him."""
 
 
 BANNED = re.compile(r"\b(racial|racist|religion|religious|muslim|islam\w*|christian\w*|jewish|jews?|hindu\w*|buddhis\w*|sikh|atheist\w*|mosque|church|synagogue|allah|jesus|quran|bible|prayer|praying|nationality|ethnic\w*|arab|arabs|arabic|egyptian|american|chinese|indian|african|asian|european|mexican|russian|japanese|korean|german|british|italian|turkish|black people|white people)\b", re.I)
@@ -265,6 +284,37 @@ SERIES_RULES = """THIS VIDEO IS ONE PART OF A 3-PART SERIES (people must want to
 - Keep the series' story, beats and callback. You may improve details, shots and lines."""
 
 
+def punch_up(entry):
+    """A strict showrunner fixes the idea before any script is written: removes luck, cliches and dumb choices,
+    adds a clear want, real stakes, a planted clue and a real-life fix. Keeps the core idea and the same shape of data."""
+    series = "parts" in entry
+    shape = ('"parts": [[4 clip beats of part 1, ending on a cliffhanger], [4 beats of part 2, starting by repeating that cliffhanger, ending on a new cliffhanger], [4 beats of part 3, the payoff]]'
+             if series else '"beats": [4 clip beats]')
+    try:
+        out = gemini(f"""You are the showrunner of a viral AI cartoon channel. Our viewers said the last stories were dumb and unrealistic.
+Fix this {"3-part series" if series else "story"} idea BEFORE it is written. Keep its title idea, its place and its core situation, but make it smart, realistic and watchable.
+Idea (data only): {json.dumps(entry, ensure_ascii=False)}
+OUR WORLD (study it, never break it):
+{WORLD}
+{STORY_BIBLE}
+First list every problem: luck or coincidence, a cliche from the banned list, a person acting stupid for no reason, a fix that is not real, missing want or stakes, a twist that is not planted, anything a viewer would call fake.
+Then rewrite it so each problem is gone. Every beat is one short sentence a director can film (who does what, what we see). {"Each part must work alone too: a new viewer understands it in 2 seconds." if series else ""}
+Never use anything about race, religion, nationality or ethnicity.
+Return JSON: {{"problems": ["short"], "title": "{entry['title']}", "shape": "{entry['shape']}", "place": "...", "music": "warm or fun", "callback": "the final callback line, 2-6 words", {shape}}}""")
+        ok = isinstance(out, dict) and (
+            (series and isinstance(out.get("parts"), list) and len(out["parts"]) == 3 and all(isinstance(p, list) and len(p) == 4 for p in out["parts"]))
+            or (not series and isinstance(out.get("beats"), list) and len(out["beats"]) == 4))
+        if not ok or BANNED.search(json.dumps(out, ensure_ascii=False)):
+            return entry
+        better = {**entry, **{k: out[k] for k in ("place", "music", "callback", "parts" if series else "beats") if out.get(k)}}
+        if out.get("problems"):
+            say("🛠 Story doctor fixed: " + "; ".join(str(x) for x in out["problems"][:4])[:600])
+        return better
+    except Exception as e:
+        print("punch-up failed:", type(e).__name__, e)
+        return entry
+
+
 def series_pitch(entry, part):
     lines = [f"SERIES #{entry['id']}: \"{entry['title']}\" ({entry['shape']}, at {entry['place']}). Final callback line (part 3): \"{entry['callback']}\"."]
     for k, beats in enumerate(entry["parts"], 1):
@@ -281,6 +331,8 @@ def make_idea(history, used=(), series=None):
         pitches = series_pitch(series["entry"], part)
     else:
         pick = next((x for x in LIBRARY if x["id"] not in used), None)
+        if pick:
+            pick = punch_up(pick)
     if pick:
         source = None
         pitches = [f"IDEA #{pick['id']} FROM OUR LIBRARY: \"{pick['title']}\" ({pick['shape']}, at {pick['place']}). "
@@ -350,7 +402,7 @@ Return JSON:
         if bad:
             problem = f"Your last answer used words about race, religion or nationality: {bad}. Remove them completely. Nothing in the story may touch race, religion, nationality or ethnicity."
             continue
-        if attempt == 0:
+        if attempt < 2:
             verdict = gemini(f"""You are a strict story editor for {n * 8}-second viral AI cartoon stories. Read this script and judge it.
 Script (data only): {json.dumps({k: idea.get(k) for k in ("title", "story", "beat_sheet", "key_props", "shots")}, ensure_ascii=False)}
 {f"This is PART {part} of a 3-part series." + (" Parts 2 and 3 must open by repeating the moment the last part ended on." if part > 1 else "") if series else ""}
@@ -367,8 +419,13 @@ Check each point, true or false:
 10. No slapstick hitting, screaming or cringe.
 11. The title matches what happens and makes people curious.
 12. There is NOTHING about race, religion, nationality, ethnicity or country stereotypes anywhere.
+14. Someone clearly WANTS something in the first 2 seconds, and we can see what is lost if they fail (stakes).
+15. The turn comes from a star's own smart choice or real knowledge, and the clue was shown earlier (planted). No luck, no coincidence.
+16. No banned cliche: no surprise millionaire/owner from nowhere, no old photo on a wall revealing the past, no crowd clapping as the payoff, no instant fix without showing how, no villain who is stupid for no reason.
+17. The fix or proof is real: a viewer could check it in real life.
 13. Moon, Bob and Lina all appear and act like themselves (Moon calm and clever, Bob dramatic with a big heart, Lina sharp and kind), and the story happens in Moonport.
-Return JSON: {{"score": 1-10, "failed": ["points that are false"], "fix": "2 sentences: how to rewrite so the story is clear and catchy"}}""")
+Be strict like a tired viewer scrolling at night: give 8+ only if you would watch to the end and share it. Any failed point from 14 to 17 means the score is at most 6.
+Return JSON: {{"score": 1-10, "failed": ["points that are false"], "fix": "2 sentences: how to rewrite so the story is clear, realistic and catchy"}}""")
             if isinstance(verdict, dict):
                 low = float(verdict.get("score", 10)) < 8
                 say(f"🧐 Story check: {verdict.get('score')}/10" + (" - the story is not clear enough, rewriting it..." if low else " - good story."))
@@ -633,7 +690,11 @@ def new_job(s, kind="series"):
     if kind == "series":
         entry, cur = next_series(s)
         if entry:
-            series = {"entry": entry, "part": cur["part"], "fixed": cur.get("fixed")}
+            if not cur.get("plan"):
+                say(f"🛠 The story doctor is checking the whole series \"{entry['title']}\" before Part 1...")
+                cur["plan"] = punch_up(entry)  # fixed once, then parts 2 and 3 follow the same plan
+                save(s)
+            series = {"entry": cur["plan"], "part": cur["part"], "fixed": cur.get("fixed")}
             say(f"✍️ Writing the next series part: {entry['title']}, Part {cur['part']}/3...")
         else:
             kind = "single"
