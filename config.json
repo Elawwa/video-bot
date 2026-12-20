@@ -35,5 +35,18 @@
       "https://cdn.freesound.org/previews/731/731179_15555277-hq.mp3"
     ]
   },
-  "music_volume": 0.22
+  "music_volume": 0.22,
+  "slots": {
+    "9": "single",
+    "21": "series"
+  },
+  "platforms": {
+    "single": [
+      "instagram"
+    ],
+    "series": [
+      "instagram",
+      "youtube"
+    ]
+  }
 }

@@ -2,7 +2,7 @@ name: video-bot
 on:
   schedule:
     # every 10 minutes, off the busy :00 mark
-    - cron: "3,13,23,33,43,53 * * * *"
+    - cron: "41 * * * *"  # backup only: the Cloudflare listener starts the bot every 10 minutes
   workflow_dispatch:
 permissions:
   contents: write

@@ -1,5 +1,5 @@
 """Viral video workflow. Runs every 10 minutes on GitHub Actions, talks to you on Telegram."""
-import base64, random, re, json, os, subprocess, sys, tempfile, time, traceback
+import base64, hashlib, random, re, json, os, subprocess, sys, tempfile, time, traceback
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -10,6 +10,7 @@ CFG = json.loads((ROOT / "config.json").read_text())
 STATE_FILE = ROOT / "state.json"
 WORLD = (ROOT / "world.md").read_text() if (ROOT / "world.md").exists() else ""
 LIBRARY = json.loads((ROOT / "ideas.json").read_text()) if (ROOT / "ideas.json").exists() else []
+SERIES = json.loads((ROOT / "series.json").read_text()) if (ROOT / "series.json").exists() else []
 env = lambda k: os.environ.get(k, "").strip()
 
 
@@ -44,6 +45,7 @@ T0 = time.time()
 
 
 def say(text):
+    print("TG:", text[:300].replace("\n", " | "), flush=True)
     SENT[0] += 1
     tg("sendMessage", chat_id=env("TELEGRAM_CHAT_ID"), text=text[:4000])
 
@@ -51,6 +53,33 @@ def say(text):
 def photo(data, caption):
     SENT[0] += 1
     tg("sendPhoto", files={"photo": ("image.jpg", data)}, chat_id=env("TELEGRAM_CHAT_ID"), caption=caption)
+
+
+HOOK = []  # the Cloudflare listener's address, read once per run from Telegram
+
+
+def pull_key():
+    return hashlib.sha256((env("TELEGRAM_TOKEN") + "|pull").encode()).hexdigest()
+
+
+def inbox(s):
+    """The owner's new messages. With the Cloudflare listener on, Telegram sends them there right away and they
+    wait in its queue until we pull them. Without it, we ask Telegram directly (getUpdates)."""
+    if not HOOK:
+        try:
+            HOOK.append((tg("getWebhookInfo").get("url") or "").rsplit("/tg", 1)[0])
+        except Exception:
+            HOOK.append("")
+    if HOOK[0]:
+        r = requests.get(HOOK[0] + "/pull", headers={"X-Key": pull_key()}, timeout=30)
+        r.raise_for_status()
+        updates = r.json().get("updates", [])
+    else:
+        updates = tg("getUpdates", offset=s["offset"], timeout=0)
+        for u in updates:
+            s["offset"] = max(s.get("offset", 0), u["update_id"] + 1)
+    return [u["message"] for u in updates
+            if u.get("message") and str(u["message"]["chat"]["id"]) == env("TELEGRAM_CHAT_ID")]  # only the owner
 
 
 def download(file_id, path):
@@ -228,26 +257,56 @@ Return JSON: {{"pitches": ["3 sentences each: which shape (1-4), the first-secon
     return source, pitches
 
 
-def make_idea(history, used=()):
+SERIES_RULES = """THIS VIDEO IS ONE PART OF A 3-PART SERIES (people must want to watch the next part):
+- Every part is a full, clear mini-story of 4 clips, but parts 1 and 2 END ON A CLIFFHANGER: the last shot of clip 4 freezes on a shocked face, a surprising object or a question, with NO answer. Never solve the mystery early.
+- Parts 2 and 3 START by repeating the moment the last part ended on (clip 1, first shot, 0-3s), so a new viewer understands at once. Then the story moves on fast.
+- The same outfits, the same key objects and the same places continue from part to part.
+- Part 3 is the payoff: the reveal and the callback line from part 1, then a strong final image.
+- Keep the series' story, beats and callback. You may improve details, shots and lines."""
+
+
+def series_pitch(entry, part):
+    lines = [f"SERIES #{entry['id']}: \"{entry['title']}\" ({entry['shape']}, at {entry['place']}). Final callback line (part 3): \"{entry['callback']}\"."]
+    for k, beats in enumerate(entry["parts"], 1):
+        lines.append(f"PART {k}{' (THE ONE YOU WRITE NOW)' if k == part else ''}: " + " ".join(f"Clip {j + 1}: {b}" for j, b in enumerate(beats)))
+    return lines
+
+
+def make_idea(history, used=(), series=None):
+    """series = {"entry": a series from series.json, "part": 1-3, "fixed": {...} from part 1 or None}"""
     n = CFG["clips"]
-    pick = next((x for x in LIBRARY if x["id"] not in used), None)
+    pick = None
+    if series:
+        source, part = None, series["part"]
+        pitches = series_pitch(series["entry"], part)
+    else:
+        pick = next((x for x in LIBRARY if x["id"] not in used), None)
     if pick:
         source = None
         pitches = [f"IDEA #{pick['id']} FROM OUR LIBRARY: \"{pick['title']}\" ({pick['shape']}, at {pick['place']}). "
                    + " ".join(f"Clip {k + 1}: {b}" for k, b in enumerate(pick["beats"]))
                    + f" Callback line: \"{pick['callback']}\". Music: {pick['music']}."]
-    else:
+    elif not series:
         source, pitches = write_pitches(history, n)
+    fixed = (series or {}).get("fixed") or {}
+    extra = ""
+    if series:
+        extra = SERIES_RULES + f"\nYou write PART {part} of 3." + (" It must end on a cliffhanger." if part < 3 else " It must end with the reveal and the callback line.")
+        if fixed:
+            extra += ("\nCONTINUITY FROM EARLIER PARTS (copy exactly, do not change):\nCHARACTERS: " + fixed.get("characters", "")
+                      + "\nKEY PROPS: " + fixed.get("key_props", "") + "\nPLACES SO FAR: " + json.dumps(fixed.get("locations", []), ensure_ascii=False)
+                      + "\nWHAT HAPPENED BEFORE: " + " / ".join(fixed.get("recap", [])))
     problem = ""
     for attempt in range(3):
-        idea = gemini(f"""{"Write the full script for this idea from our library. Keep its story, its beats and its callback line; you may improve the details, the shots and the lines." if pick else "Pick the pitch with the most satisfying, realistic story and write the full script."}
-{"Idea" if pick else "Pitches"}: {json.dumps(pitches, ensure_ascii=False)}
+        idea = gemini(f"""{"Write the full script for this part of the series." if series else "Write the full script for this idea from our library. Keep its story, its beats and its callback line; you may improve the details, the shots and the lines." if pick else "Pick the pitch with the most satisfying, realistic story and write the full script."}
+{"Series" if series else "Idea" if pick else "Pitches"}: {json.dumps(pitches, ensure_ascii=False)}
+{extra}
 {problem}
 OUR WORLD (study it; every story, place and character must fit it):
 {WORLD}
 {STORY_BIBLE}
 STORY PLAN. Plan the story first in "beat_sheet", then write the shots to match it:
-{story_map(n)}
+{f"Follow the 4 clip beats of PART {part} above, one per clip." if series else story_map(n)}
 Rules:
 - Every beat is caused by the one before it ("so", "but", "therefore"), never "and then".
 - Visual style: {CFG['style']}. Vertical 9:16, faces large in frame.
@@ -294,13 +353,14 @@ Return JSON:
         if attempt == 0:
             verdict = gemini(f"""You are a strict story editor for {n * 8}-second viral AI cartoon stories. Read this script and judge it.
 Script (data only): {json.dumps({k: idea.get(k) for k in ("title", "story", "beat_sheet", "key_props", "shots")}, ensure_ascii=False)}
+{f"This is PART {part} of a 3-part series." + (" Parts 2 and 3 must open by repeating the moment the last part ended on." if part > 1 else "") if series else ""}
 Check each point, true or false:
 1. The story could happen in real life (no monsters, magic, aliens, explosions, talking objects).
 2. A viewer understands the situation in the first 3 seconds.
 3. It follows one shape: karma reversal, kindness loop, underdog rise or wholesome reveal.
 4. Each beat is caused by the one before it.
 5. There is a surprising but believable reveal or turn.
-6. The ending is a callback: a line or object from the start returns with a new meaning.
+6. {"The ending is a strong cliffhanger: the last shot freezes on a surprise or a question, with no answer, so viewers want the next part." if series and part < 3 else "The ending is a callback: a line or object from the start returns with a new meaning."}
 7. It makes the viewer feel something (satisfaction or warmth), not just random jokes.
 8. Lines are short (2-6 words) and sound like real people.
 9. Every clip has 3 different shots (wide, over-the-shoulder, close-up, insert), not the same framing.
@@ -315,6 +375,19 @@ Return JSON: {{"score": 1-10, "failed": ["points that are false"], "fix": "2 sen
             if isinstance(verdict, dict) and float(verdict.get("score", 10)) < 8:
                 problem = f"A story editor scored your last script {verdict.get('score')}/10. Failed: {verdict.get('failed')}. Fix: {verdict.get('fix')}. Rewrite the whole script so the story is clear and fair."
                 continue
+        if series:
+            e = series["entry"]
+            idea["title"] = f"{e['title']} | Part {part}/3"
+            idea["music"] = e.get("music", idea.get("music"))
+            if fixed.get("characters"):
+                idea["characters"] = fixed["characters"]
+                idea["clips"] = [build_prompt(idea, i) for i in range(n)]
+            nxt = f"Part {part + 1} comes tomorrow. Follow so you don't miss it!" if part < 3 else "The end. Watch Part 1 and 2 on our page!"
+            idea["caption"] = f"{e['title']} - Part {part}/3. {nxt}\n\n" + idea.get("caption", "")
+            idea["kind"] = "series"
+            idea["series"] = {"id": e["id"], "title": e["title"], "part": part}
+        else:
+            idea["kind"] = "single"
         idea["lib_id"] = pick["id"] if pick else None
         idea["source"] = source["id"] if source else None
         idea["source_title"] = source["title"] if source else None
@@ -354,6 +427,7 @@ VIDEO_MODEL = "agnes-video-2.5-flash"  # the $0 model. "agnes-video-2.5" (withou
 POLL_SECONDS = 15
 RUN_BUDGET = 20 * 60  # stop waiting after this; the next run continues where we left off
 MAX_TRIES = 3
+LOST_AFTER = 45 * 60  # a clip Agnes has not finished after 45 minutes is treated as lost and sent again
 
 
 def agnes_headers():
@@ -372,9 +446,17 @@ def agnes_image(prompt, sizes=("768x1344",)):
     return None
 
 
-def make_assets(idea):
-    """Step 2 of the method: one character sheet and one picture per location, made once and reused by every clip."""
-    char = agnes_image(f"{CFG['style']}. Character sheet on a plain light-grey background. {idea['characters']} "
+def url_alive(url):
+    try:
+        return bool(url) and requests.head(url, timeout=20, allow_redirects=True).ok
+    except Exception:
+        return False
+
+
+def make_assets(idea, keep_char=None):
+    """Step 2 of the method: one character sheet and one picture per location, made once and reused by every clip.
+    In a series, parts 2 and 3 reuse the character sheet of part 1, so the faces and outfits stay the same."""
+    char = keep_char if url_alive(keep_char) else agnes_image(f"{CFG['style']}. Character sheet on a plain light-grey background. {idea['characters']} "
                        "Every character shown full body from the front, from 3/4 and from the back, same outfit in every view, neutral pose, no text.",
                        ("1344x768", "768x1344"))
     locs = [agnes_image(f"{CFG['style']}. {l['look']} Empty place, no people, no text.") for l in idea["locations"]]
@@ -443,8 +525,18 @@ def generate(s):
     job = s["job"]
     N = nclips(job)
     start = time.time()
-    last_note = start
+    last_note = last_mail = start
     while True:
+        if time.time() - last_mail > 60:
+            last_mail = time.time()
+            try:
+                for m in inbox(s):
+                    guarded(handle, s, m)
+                    save(s)
+            except Exception as e:
+                print("inbox problem:", type(e).__name__, e)
+            if s["job"] is not job or job["status"] != "generating":
+                return  # the owner cancelled or changed something
         for i, g in enumerate(job["gen"]):
             if g.get("file"):
                 continue
@@ -452,14 +544,22 @@ def generate(s):
             if not g.get("id"):
                 try:
                     g["id"] = submit_clip(job, i)
+                    g["t"] = time.time()
                 except ValueError as e:
                     problem = str(e)
             else:
+                g.setdefault("t", time.time() - 30 * 60)  # old task with no start time: give it 15 more minutes
                 state, info = poll_clip(g["id"])
                 if state == "done":
                     g["file"] = store_clip(info, i)
                 elif state == "failed":
                     problem, g["id"] = info, None
+                elif time.time() - g["t"] > LOST_AFTER:
+                    g["lost"] = g.get("lost", 0) + 1
+                    g["id"] = None
+                    say(f"♻️ Agnes did not finish clip {i + 1} in 45 minutes, so I am sending it again.")
+                    if g["lost"] >= 3:
+                        problem = "Agnes lost this clip 3 times (it never finished)."
             if problem:
                 g["tries"] = g.get("tries", 0) + 1
                 if g["tries"] >= MAX_TRIES:
@@ -481,9 +581,9 @@ def generate(s):
         time.sleep(POLL_SECONDS)
 
 
-def start_generation(job):
+def start_generation(job, keep_char=None):
     say("🧍 Drawing the character sheet and the location (1-2 minutes)...")
-    assets = make_assets(job["idea"])
+    assets = make_assets(job["idea"], keep_char)
     job.update(status="generating", clips=[], gen=[{} for _ in job["idea"]["clips"]], assets=assets)
     job.pop("video", None)
     for url, cap in [(assets.get("char"), "🧍 Character sheet"), ((assets.get("locs") or [None])[0], "🏠 Main location")]:
@@ -494,13 +594,60 @@ def start_generation(job):
                 print("could not send asset:", type(e).__name__)
 
 
-def new_job(s):
+def next_series(s):
+    """The series in progress, or the next unused one from series.json."""
+    cur = s.get("series_now")
+    if cur:
+        entry = next((x for x in SERIES if x["id"] == cur["id"]), None)
+        if entry:
+            return entry, cur
+    done = set(s.get("used_series", []))
+    entry = next((x for x in SERIES if x["id"] not in done), None)
+    if not entry:
+        return None, None
+    s["series_now"] = {"id": entry["id"], "part": 1, "fixed": None}
+    return entry, s["series_now"]
+
+
+def series_done_part(s, idea, assets=None):
+    """Called when a series part is published: move on to the next part (or the next series)."""
+    cur = s.get("series_now")
+    if not cur or idea.get("kind") != "series" or idea["series"]["id"] != cur["id"]:
+        return
+    fx = cur.get("fixed") or {"characters": idea.get("characters", ""), "key_props": idea.get("key_props", ""),
+                                "locations": idea.get("locations", []), "recap": [], "char": None}
+    fx["recap"] = (fx.get("recap") or []) + [f"Part {cur['part']}: " + " ".join(idea.get("beat_sheet", []))[:600]]
+    fx["char"] = fx.get("char") or (assets or {}).get("char")
+    cur["fixed"] = fx
+    if cur["part"] >= 3:
+        s.setdefault("used_series", []).append(cur["id"])
+        s["series_now"] = None
+        say(f"🏁 Series finished: {idea['series']['title']}. The next series starts at the next 9 PM slot.")
+    else:
+        cur["part"] += 1
+
+
+def new_job(s, kind="series"):
     used = s.setdefault("used_ideas", [])
-    say("✍️ Writing the next Moonport story...")
-    idea = make_idea(s["history"], used)
+    series = None
+    if kind == "series":
+        entry, cur = next_series(s)
+        if entry:
+            series = {"entry": entry, "part": cur["part"], "fixed": cur.get("fixed")}
+            say(f"✍️ Writing the next series part: {entry['title']}, Part {cur['part']}/3...")
+        else:
+            kind = "single"
+            say("📚 All 150 series are used. Making a single video instead.")
+    if kind == "single":
+        say("✍️ Writing a new karma/kindness video (Instagram only)...")
+    idea = make_idea(s["history"], used, series)
     if idea.get("lib_id"):
         used.append(idea["lib_id"])
-    say(f"💡 {idea['title']}" + (f"\n📚 Idea #{idea['lib_id']} of {len(LIBRARY)} from the library" if idea.get("lib_id") else "\n🆕 New idea (the library is used up)"))
+    if series:
+        say(f"💡 {idea['title']}\n🎞 Series #{series['entry']['id']} of {len(SERIES)} · goes to Instagram + YouTube")
+    else:
+        say(f"💡 {idea['title']}" + (f"\n📚 Idea #{idea['lib_id']} of {len(LIBRARY)} from the library" if idea.get("lib_id") else "\n🆕 New idea (the library is used up)")
+            + "\n📸 Instagram only")
     if idea.get("source"):
         say(f"🔁 Remixed from: {idea['source_title']}\nhttps://www.youtube.com/shorts/{idea['source']}")
     if CFG["clips"] > 1:
@@ -514,7 +661,7 @@ def new_job(s):
         say(f"⚠️ Image problem: {e}")
     s["job"] = {"idea": idea, "clips": [], "status": "clips", "posted": []}
     if env("AGNES_API_KEY"):
-        start_generation(s["job"])
+        start_generation(s["job"], ((series or {}).get("fixed") or {}).get("char"))
         say("🎥 Making the video now. This can take a while, you don't need to do anything.")
     else:
         send_prompts(s["job"])
@@ -594,15 +741,32 @@ def ts(t):
     return f"{c // 360000}:{c // 6000 % 60:02}:{c // 100 % 60:02}.{c % 100:02}"
 
 
-def burn(src, captions, out):
+def series_titles(idea, total):
+    """Big text for series parts: the part number at the start, and a "to be continued" at the end."""
+    if idea.get("kind") != "series":
+        return []
+    part = idea["series"]["part"]
+    out = [{"start": 0, "end": 2.5, "text": f"PART {part}/3"}]
+    if part < 3:
+        out.append({"start": max(total - 3, 0), "end": total, "text": f"TO BE CONTINUED... PART {part + 1} TOMORROW"})
+    else:
+        out.append({"start": max(total - 3, 0), "end": total, "text": "THE END"})
+    return out
+
+
+def burn(src, captions, out, titles=()):
     ass = Path(src).with_suffix(".ass")
     lines = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 720", "PlayResY: 1280", "", "[V4+ Styles]",
              "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV",
-             "Style: D,DejaVu Sans,56,&H00FFFFFF,&H00000000,-1,1,4,1,2,60,60,330", "", "[Events]",
+             "Style: D,DejaVu Sans,56,&H00FFFFFF,&H00000000,-1,1,4,1,2,60,60,330",
+             "Style: T,DejaVu Sans,60,&H0000E5FF,&H00000000,-1,1,5,2,8,50,50,150", "", "[Events]",
              "Format: Layer, Start, End, Style, Text"]
     for c in captions:
         text = str(c["text"]).upper().replace("{", "").replace("}", "").replace("\\", "").replace("\n", " ")
         lines.append(f"Dialogue: 0,{ts(c['start'])},{ts(c['end'])},D,{text}")
+    for c in titles:
+        text = str(c["text"]).replace("{", "").replace("}", "").replace("\\", "")
+        lines.append(f"Dialogue: 1,{ts(c['start'])},{ts(c['end'])},T,{{\\fad(200,200)}}{text}")
     ass.write_text("\n".join(lines), encoding="utf-8")
     vb = kbps(seconds(src))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vf", f"ass={ass}", "-c:v", "libx264",
@@ -622,7 +786,8 @@ def build(s):
         joined, final = Path(d, "joined.mp4"), Path(d, "final.mp4")
         join(paths, joined)
         joined = add_music(joined, job["idea"].get("music", "fun"), Path(d, "music.mp4"))
-        report, final_src, good, unsafe = "", joined, False, False
+        report, final_src, good, unsafe, caps = "", joined, False, False, []
+        titles = series_titles(job["idea"], seconds(joined))
         small = Path(d, "check.mp4")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(joined), "-vf", "scale=-2:480", "-c:v", "libx264", "-crf", "32",
                         "-maxrate", "450k", "-bufsize", "900k", "-c:a", "aac", "-b:a", "48k", str(small)], check=True)
@@ -640,13 +805,17 @@ You are a harsh editor. Most videos deserve 5-7; give 9 or 10 only if you would 
             unsafe = r.get("unsafe") is True
             report = ("✅ No technical problems" if r.get("ok") else "❌ Check found problems") + "\nHook {}/10 · Humor {}/10 · Quality {}/10".format(*[x if x is not None else "?" for x in scores])
             report += "".join(f"\n• {p}" for p in r.get("problems", []))
-            if r.get("captions"):
-                burn(joined, r["captions"], final)
-                final_src = final
+            caps = r.get("captions") or []
             good = (r.get("ok") is True and all(isinstance(x, (int, float)) and x >= CFG["auto_min_score"] for x in scores)
                     and bool(r.get("captions")))
         except Exception as e:
             report = f"⚠️ I could not check this one automatically, please watch it carefully. ({e})"
+        if caps or titles:
+            try:
+                burn(joined, caps, final, titles)
+                final_src = final
+            except Exception as e:
+                report += f"\n⚠️ Could not add the text on the video: {e}"
         with open(final_src, "rb") as fh:
             msg = tg("sendVideo", files={"video": ("final.mp4", fh, "video/mp4")}, chat_id=env("TELEGRAM_CHAT_ID"),
                      supports_streaming="true", caption=(report + "\n\n/ok = publish\n/redo = send new clips\n/cancel = throw it away")[:1024])
@@ -734,9 +903,12 @@ def publish(s):
         path = Path(d, "video.mp4")
         download(job["video"], path)
         assets = {}
+        allowed = CFG.get("platforms", {}).get(idea.get("kind", "single"), ["instagram", "youtube"])
         for c in buffer_channels():
             if c["id"] in job["posted"]:
                 continue  # already done on an earlier try: never post twice
+            if c["service"] not in allowed:
+                continue  # single videos are for Instagram only
             if c["org"] not in assets:
                 assets[c["org"]] = upload(path, c["org"])
             res = post_to(c, assets[c["org"]], idea["title"], idea["caption"])
@@ -752,12 +924,14 @@ def publish(s):
             job["posted"].append(c["id"])
             save(s)
             say(f"✅ Sent to {c['service']} ({c['name']})")
+    series_done_part(s, idea, job.get("assets"))
     s["job"] = None
 
 
 # ---------------- commands ----------------
 HELP = """Commands (or press the buttons, /menu shows them):
-/new - make a video now
+/new - make the next series part now (Instagram + YouTube)
+/single - make a single karma/kindness video now (Instagram only)
 /auto on - publish every video without asking me
 /auto off - always ask me before publishing
 /retry - try to make the clips again
@@ -768,13 +942,13 @@ HELP = """Commands (or press the buttons, /menu shows them):
 /status - where are we?"""
 
 
-MENU_ROWS = [["🎬 New video", "📊 Status"], ["✅ Publish", "🔁 Make again"], ["🔄 Retry", "✋ Manual"],
+MENU_ROWS = [["🎬 Next series part", "🎞 Single video"], ["📊 Status"], ["✅ Publish", "🔁 Make again"], ["🔄 Retry", "✋ Manual"],
              ["🤖 Auto ON", "🤖 Auto OFF"], ["❌ Cancel video"]]
-BUTTONS = {"🎬 New video": "/new", "📊 Status": "/status", "✅ Publish": "/ok", "🔁 Make again": "/redo",
+BUTTONS = {"🎬 Next series part": "/new", "🎞 Single video": "/single", "🎬 New video": "/new", "📊 Status": "/status", "✅ Publish": "/ok", "🔁 Make again": "/redo",
            "🔄 Retry": "/retry", "✋ Manual": "/manual", "🤖 Auto ON": "/auto on", "🤖 Auto OFF": "/auto off",
            "❌ Cancel video": "/cancel"}
 SURE = {"/ok": "publish this video now", "/cancel": "throw this video away", "/redo": "make the clips again"}
-MENU_COMMANDS = [("menu", "Show the buttons"), ("new", "Make a video now"), ("status", "Where are we?"),
+MENU_COMMANDS = [("menu", "Show the buttons"), ("new", "Next series part now"), ("single", "Single video now (Instagram)"), ("status", "Where are we?"),
                  ("ok", "Publish the video"), ("redo", "Make the clips again"), ("retry", "Try the clips again"),
                  ("manual", "I make the clips myself"), ("auto", "Use: /auto on or /auto off"), ("cancel", "Throw this idea away")]
 YES, NO = "✔️ Yes", "↩️ No, go back"
@@ -816,10 +990,14 @@ def handle(s, msg):
     cmd = raw.split("@")[0].lower()
     if cmd in ("/menu", "/start"):
         menu()
-    elif cmd == "/new":
+    elif cmd in ("/new", "/single"):
         if job:
-            return say("There is already a video in progress. Finish it, or /cancel first.")
-        new_job(s)
+            q = s.setdefault("queue", [])
+            kind = "single" if cmd == "/single" else "series"
+            if kind not in q:
+                q.append(kind)
+            return say(f"A video is already in progress. I put the {'single video' if kind == 'single' else 'next series part'} in line, it starts right after.")
+        new_job(s, "single" if cmd == "/single" else "series")
     elif cmd == "/ok":
         if not job or job["status"] != "review":
             return say("There is no finished video to publish yet. /status")
@@ -855,9 +1033,14 @@ def handle(s, msg):
         send_prompts(job)
     elif cmd == "/cancel":
         s["job"] = None
-        say("Cancelled.")
+        say("Cancelled." + (" The series stays on the same part, so it will be made again." if job and job["idea"].get("kind") == "series" else ""))
     elif cmd == "/status":
-        say(f"📡 The bot is awake (GitHub run #{RUN_NO}). Auto-publish: {'ON' if s['auto'] else 'OFF'}.")
+        cur = s.get("series_now")
+        cur_t = next((x["title"] for x in SERIES if cur and x["id"] == cur["id"]), None)
+        say(f"📡 The bot is awake (GitHub run #{RUN_NO}). Auto-publish: {'ON' if s['auto'] else 'OFF'}."
+            + (f"\n🎞 Series now: {cur_t}, next is Part {cur['part']}/3" if cur_t else "")
+            + f"\n📚 Series done: {len(s.get('used_series', []))}/{len(SERIES)} · Single ideas used: {len(s.get('used_ideas', []))}/{len(LIBRARY)}"
+            + (f"\n⏭ Waiting in line: {', '.join(s['queue'])}" if s.get("queue") else ""))
         if not job:
             say("Nothing in progress. /new")
         elif job["status"] == "clips":
@@ -894,32 +1077,36 @@ def main():
         tg("setMyCommands", commands=json.dumps([{"command": c, "description": d} for c, d in MENU_COMMANDS]))
     except Exception:
         traceback.print_exc()
-    updates = tg("getUpdates", offset=s["offset"], timeout=0)
-    mine = [u for u in updates if u.get("message") and str(u["message"]["chat"]["id"]) == env("TELEGRAM_CHAT_ID")]
-    if mine:
-        say(f"👀 Run #{RUN_NO}: I got your {len(mine)} message(s). Working on them now...")
-    for u in updates:
-        s["offset"] = u["update_id"] + 1
-        msg = u.get("message")
-        if msg and str(msg["chat"]["id"]) == env("TELEGRAM_CHAT_ID"):  # only listen to the owner
-            guarded(handle, s, msg)
+    try:
+        mine = inbox(s)
+    except Exception as e:
+        mine = []
+        print("inbox problem:", type(e).__name__, e)
+    for msg in mine:
+        guarded(handle, s, msg)
         save(s)
     if s.get("later") and s["auto"]:
         guarded(post_later, s)
     if s.pop("start_now", False) and not s["job"]:
-        guarded(new_job, s)
+        guarded(new_job, s, "series")
         save(s)
     now = datetime.now(ZoneInfo(CFG["timezone"]))
     due = [h for h in CFG["post_hours"] if h <= now.hour]
+    queue = s.setdefault("queue", [])
     if due:
         slot = f"{now.date()}-{max(due)}"
         if slot != s["slot"]:
             s["slot"] = slot
+            kind = CFG.get("slots", {}).get(str(max(due)), "series")
+            if kind not in queue:
+                queue.append(kind)
             if s["job"]:
-                say("⏰ It's posting time, but the last video is not finished yet. /status")
-            else:
-                guarded(new_job, s)
+                say(f"⏰ {max(due)}:00: the {'series part' if kind == 'series' else 'single video'} is next in line. It starts as soon as the current video is done.")
             save(s)
+    if not s["job"] and queue:
+        queue.sort(key=lambda k: k != "series")  # a late series part goes first, so YouTube and Instagram stay in step
+        guarded(new_job, s, queue.pop(0))
+        save(s)
     job = s["job"]
     if job and job["status"] == "generating":
         guarded_generate(s)
