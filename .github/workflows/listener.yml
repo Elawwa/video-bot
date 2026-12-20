@@ -1,0 +1,68 @@
+name: listener-setup
+# Puts the always-on Telegram listener on Cloudflare (free) and connects Telegram to it.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["worker/**", ".github/workflows/listener.yml"]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Deploy the listener and connect Telegram
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GH_TOKEN: ${{ secrets.GH_DISPATCH_TOKEN }}
+        run: |
+          set -euo pipefail
+          tell() { curl -s -o /dev/null "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" --data-urlencode "text=$1"; }
+          trap 'tell "❌ Listener setup failed. Check the listener-setup run on GitHub."' ERR
+          [ -n "$GH_TOKEN" ] || { tell "❌ Listener setup: the GH_DISPATCH_TOKEN secret is missing on GitHub."; exit 1; }
+          CF=https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}
+          AUTH="Authorization: Bearer ${CLOUDFLARE_API_TOKEN}"
+          # 1. the free key-value store that holds your messages until the bot reads them
+          KV=$(curl -s -H "$AUTH" "$CF/storage/kv/namespaces?per_page=100" | jq -r '.result[]? | select(.title=="seamoon-queue") | .id')
+          if [ -z "$KV" ]; then
+            KV=$(curl -s -H "$AUTH" -H "content-type: application/json" -X POST "$CF/storage/kv/namespaces" -d '{"title":"seamoon-queue"}' | tee /tmp/kv.json | jq -r '.result.id // empty')
+            [ -n "$KV" ] || { cat /tmp/kv.json; tell "❌ Listener setup: Cloudflare refused to make the message store. The Cloudflare key needs 'Workers KV Storage: Edit'."; exit 1; }
+          fi
+          # 2. the free workers.dev address
+          SUB=$(curl -s -H "$AUTH" "$CF/workers/subdomain" | jq -r '.result.subdomain // empty')
+          if [ -z "$SUB" ]; then
+            SUB=$(curl -s -H "$AUTH" -H "content-type: application/json" -X PUT "$CF/workers/subdomain" -d '{"subdomain":"seamoon-toons"}' | jq -r '.result.subdomain // empty')
+          fi
+          [ -n "$SUB" ] || { tell "❌ Listener setup: no workers.dev address. The Cloudflare key needs 'Workers Scripts: Edit'."; exit 1; }
+          cd worker
+          cat > wrangler.toml <<EOF
+          name = "seamoon-listener"
+          main = "index.js"
+          compatibility_date = "2026-12-01"
+          workers_dev = true
+          [[kv_namespaces]]
+          binding = "Q"
+          id = "${KV}"
+          [triggers]
+          crons = ["*/10 * * * *"]
+          EOF
+          sed -i 's/^ *//' wrangler.toml
+          npx -y wrangler@4 deploy
+          # 3. the listener's secrets (copied from GitHub's secrets, never printed)
+          python3 -c 'import json,os; json.dump({k: os.environ[k] for k in ("TELEGRAM_TOKEN","TELEGRAM_CHAT_ID","GEMINI_API_KEY","GH_TOKEN")}, open("/tmp/s.json","w"))'
+          npx -y wrangler@4 secret bulk /tmp/s.json
+          rm -f /tmp/s.json
+          URL="https://seamoon-listener.${SUB}.workers.dev"
+          for i in 1 2 3 4 5 6; do curl -sf "$URL" | grep -q running && break; sleep 10; done
+          # 4. Telegram now sends your messages to the listener (instant answers)
+          HOOK=$(python3 -c 'import hashlib,os; print(hashlib.sha256((os.environ["TELEGRAM_TOKEN"]+"|hook").encode()).hexdigest()[:64])')
+          curl -s "https://api.telegram.org/bot${TELEGRAM_TOKEN}/setWebhook" --data-urlencode "url=${URL}/tg" \
+            --data-urlencode "secret_token=${HOOK}" --data-urlencode 'allowed_updates=["message"]' | jq -e '.ok' > /dev/null
+          tell "✅ The instant listener is ON. I now answer in about 1 second, and I check for work every 10 minutes. Try: /status, or just ask me a question."
