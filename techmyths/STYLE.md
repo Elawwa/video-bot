@@ -44,3 +44,29 @@ Our English versions: "Charging to 100% every night is killing your battery", "C
   karaoke captions, day roller intro) = our own HTML/CSS/JS animation templates, rendered frame by frame
   with headless Chrome, then joined with the Kokoro voice in FFmpeg.
 - Themes rotate every 5 episodes (colour accents, fonts, background), the layout system stays the same.
+
+# Reference 2: app.engineering (English, verified)
+## Numbers
+- 275K likes, 1.4K comments: "Japan braked its bullet trains before the earthquake hit." (a real event that shows how tech works)
+- 557 likes (posted 20 h earlier): "Your car's screen is actually your phone." (CarPlay / Android Auto)
+Lesson: a REAL story with stakes ("seconds before the biggest earthquake") beats a plain explainer. Tell tech through real events.
+
+## Look (very achievable in code)
+- Low-poly ISOMETRIC 3D scenes, dark navy (#141c26) with a faint cyan grid floor; one accent cyan #35D3F5 (glow, lines),
+  orange #FFA02E for numbers, red #FF4D5E for danger (rings, waves).
+- HUD panel top-left (rounded dark glass box): small grey labels + big live values that change:
+  "POWER ● CUT / LIVE", "SPEED ~270 km/h", a mini slider "CASTING ●──── / IDLE". Values animate with the story.
+- Context chip under the HUD: "TOHOKU LINE · 2011", "NORTHEAST JAPAN · 2011" (place + year).
+- Glowing paths: cyan lines that draw themselves (rail line, signal from phone to screen), dotted arcs (signal jumps).
+- Danger: red concentric rings pulsing (epicentre), red waves spreading ("S-WAVE · SLOW, STRONG" pill label).
+- Map scenes: flat dark land shapes, cyan route, red ring; camera glides/rotates in 3D.
+- Caption pill near the lower third: dark rounded box, 2-5 words, spoken word bold white, the rest grey (karaoke),
+  keyword sometimes cyan. Font: rounded geometric bold (like Manrope / Rubik / Outfit).
+- Camera always moving slowly (isometric orbit / push), scenes cut every 3-5 s.
+
+## What we take from each reference
+- From mkgohary: myth / "you're doing it wrong" hooks, big top headline words in colour, callout lines with labels,
+  daily "DAY 07" series intro, practical tip at the end.
+- From app.engineering: dark isometric world, live HUD panel + context chip, glowing self-drawing lines, pulsing rings,
+  caption pill, and telling tech through real events ("In 2011 Japan cut the power to 33 bullet trains...").
+- Themes: "Iso Night" (app.engineering-like) and "Studio Black" (mkgohary-like) become 2 of our rotating themes.
