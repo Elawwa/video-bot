@@ -679,7 +679,7 @@ def series_done_part(s, idea, assets=None):
     if cur["part"] >= 3:
         s.setdefault("used_series", []).append(cur["id"])
         s["series_now"] = None
-        say(f"🏁 Series finished: {idea['series']['title']}. The next series starts at the next 9 PM slot.")
+        say(f"🏁 Series fully made: {idea['series']['title']}. The next series is next.")
     else:
         cur["part"] += 1
 
@@ -956,8 +956,9 @@ def post_later(s):
     save(s)
 
 
-def publish(s):
-    job = s["job"]
+def publish(s, item=None):
+    """Post one video. item = a finished video from the ready shelf; without it, the current job (/ok)."""
+    job = item or s["job"]
     idea = job["idea"]
     say("🚀 Publishing...")
     with tempfile.TemporaryDirectory() as d:
@@ -985,8 +986,12 @@ def publish(s):
             job["posted"].append(c["id"])
             save(s)
             say(f"✅ Sent to {c['service']} ({c['name']})")
-    series_done_part(s, idea, job.get("assets"))
-    s["job"] = None
+    if not job.get("advanced"):
+        series_done_part(s, idea, job.get("assets"))
+    if item:
+        s["ready"].remove(item)
+    else:
+        s["job"] = None
 
 
 # ---------------- commands ----------------
@@ -1101,7 +1106,9 @@ def handle(s, msg):
         say(f"📡 The bot is awake (GitHub run #{RUN_NO}). Auto-publish: {'ON' if s['auto'] else 'OFF'}."
             + (f"\n🎞 Series now: {cur_t}, next is Part {cur['part']}/3" if cur_t else "")
             + f"\n📚 Series done: {len(s.get('used_series', []))}/{len(SERIES)} · Single ideas used: {len(s.get('used_ideas', []))}/{len(LIBRARY)}"
-            + (f"\n⏭ Waiting in line: {', '.join(s['queue'])}" if s.get("queue") else ""))
+            + (f"\n⏭ Waiting in line: {', '.join(s['queue'])}" if s.get("queue") else "")
+            + "".join(f"\n📦 Ready: {r['idea']['title']}" for r in s.get("ready", []))
+            + (f"\n⏰ Late, posts as soon as ready: {', '.join(s['owed'])}" if s.get("owed") else ""))
         if not job:
             say("Nothing in progress. /new")
         elif job["status"] == "clips":
@@ -1129,6 +1136,56 @@ def guarded(fn, *a):
         say(f"⚠️ Something failed:\n{text}")
 
 
+def kind_of(idea):
+    return idea.get("kind") or "single"
+
+
+def shelve(s):
+    """A finished, checked video goes on the ready shelf. It is posted at its posting time (9:00 single, 21:00 series)."""
+    job = s["job"]
+    idea = job["idea"]
+    series_done_part(s, idea, job.get("assets"))  # the series moves on now, so the next part can be made early
+    s.setdefault("ready", []).append({"idea": idea, "video": job["video"], "posted": [], "assets": job.get("assets"),
+                                      "advanced": True, "made": time.time()})
+    s["job"] = None
+    hour = next((h for h, k in CFG.get("slots", {}).items() if k == kind_of(idea)), "?")
+    say(f"📦 Ready: “{idea['title']}”. It will be posted at {hour}:00" + (" (Instagram + YouTube)." if kind_of(idea) == "series" else " (Instagram)."))
+
+
+def next_slot_in(kind):
+    """Hours until this kind's next posting time."""
+    now = datetime.now(ZoneInfo(CFG["timezone"]))
+    hours = [int(h) for h, k in CFG.get("slots", {}).items() if k == kind]
+    return min(((h - now.hour - now.minute / 60) % 24) for h in hours) if hours else 99
+
+
+def choose_next(s):
+    """What to make next: a kind the shelf needs, the one that must be posted soonest first."""
+    queue = s.setdefault("queue", [])
+    if queue:
+        return queue.pop(0)
+    owed = s.get("owed", [])
+    ready = [kind_of(r["idea"]) for r in s.get("ready", [])]
+    ahead = CFG.get("ahead", {"single": 1, "series": 1})
+    need = [k for k in ahead if ready.count(k) < ahead[k] + owed.count(k)]
+    return min(need, key=lambda k: (k not in owed, next_slot_in(k))) if need else None
+
+
+def post_owed(s):
+    """Posting times that arrived: post the matching ready video (oldest first)."""
+    owed = s.setdefault("owed", [])
+    for kind in list(owed):
+        item = next((r for r in s.get("ready", []) if kind_of(r["idea"]) == kind), None)
+        if not item:
+            continue
+        say(f"🚀 Posting time: “{item['idea']['title']}”")
+        before = len(s["ready"])
+        guarded(publish, s, item)
+        if len(s["ready"]) < before:
+            owed.remove(kind)
+        save(s)
+
+
 def main():
     for k in ("TELEGRAM_TOKEN", "TELEGRAM_CHAT_ID"):
         if not env(k):
@@ -1153,20 +1210,26 @@ def main():
         save(s)
     now = datetime.now(ZoneInfo(CFG["timezone"]))
     due = [h for h in CFG["post_hours"] if h <= now.hour]
-    queue = s.setdefault("queue", [])
+    owed = s.setdefault("owed", [])
     if due:
         slot = f"{now.date()}-{max(due)}"
         if slot != s["slot"]:
             s["slot"] = slot
             kind = CFG.get("slots", {}).get(str(max(due)), "series")
-            if kind not in queue:
-                queue.append(kind)
-            if s["job"]:
-                say(f"⏰ {max(due)}:00: the {'series part' if kind == 'series' else 'single video'} is next in line. It starts as soon as the current video is done.")
+            if kind not in owed:
+                owed.append(kind)
+            if not any(kind_of(r["idea"]) == kind for r in s.get("ready", [])):
+                say(f"⏰ {max(due)}:00: the {'series part' if kind == 'series' else 'single video'} is not ready yet. I will post it the moment it is finished.")
             save(s)
-    if not s["job"] and queue:
-        queue.sort(key=lambda k: k != "series")  # a late series part goes first, so YouTube and Instagram stay in step
-        guarded(new_job, s, queue.pop(0))
+    if s["auto"]:
+        post_owed(s)
+    if not s["job"] and s["auto"]:
+        kind = choose_next(s)
+        if kind:
+            guarded(new_job, s, kind)
+            save(s)
+    elif not s["job"] and s.get("queue"):
+        guarded(new_job, s, s["queue"].pop(0))
         save(s)
     job = s["job"]
     if job and job["status"] == "generating":
@@ -1191,7 +1254,8 @@ def main():
                 job["unsafe_told"] = True
                 say("🛑 Full auto: the check says this video may be unsafe, so I did NOT post it. /ok to post anyway, /cancel to drop it.")
         else:
-            guarded(publish, s)
+            guarded(shelve, s)
+            post_owed(s)  # its posting time may already have passed
         save(s)
     job = s["job"]
     if s["auto"] and job and job["status"] == "stuck":
@@ -1204,7 +1268,7 @@ def main():
             say(f"🔄 Full auto: trying the clips again (try {job['auto_retries']}/2).")
         else:
             s["job"] = None
-            say("🗑 Full auto: this idea kept failing, so I dropped it. A new one starts at the next posting time.")
+            say("🗑 Full auto: this idea kept failing, so I dropped it. I start the next one now.")
         save(s)
     save(s)
     if SENT[0]:

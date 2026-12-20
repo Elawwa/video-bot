@@ -48,5 +48,9 @@
       "instagram",
       "youtube"
     ]
+  },
+  "ahead": {
+    "single": 1,
+    "series": 1
   }
 }
