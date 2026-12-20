@@ -322,7 +322,7 @@ def series_pitch(entry, part):
     return lines
 
 
-def make_idea(history, used=(), series=None):
+def make_idea(history, used=(), series=None, prefer=None):
     """series = {"entry": a series from series.json, "part": 1-3, "fixed": {...} from part 1 or None}"""
     n = CFG["clips"]
     pick = None
@@ -330,7 +330,8 @@ def make_idea(history, used=(), series=None):
         source, part = None, series["part"]
         pitches = series_pitch(series["entry"], part)
     else:
-        pick = next((x for x in LIBRARY if x["id"] not in used), None)
+        free = [x for x in LIBRARY if x["id"] not in used]
+        pick = next((x for x in free if x["shape"] == prefer), None) or next(iter(free), None)
         if pick:
             pick = punch_up(pick)
     if pick:
@@ -365,9 +366,11 @@ Rules:
 - Stars of every video, same faces always (the world and outfits can change): {CFG['cast']}
 - No famous people, no existing movie characters, no brands, no copied lines.
 - NEVER include anything about race, skin colour, religion, nationality, ethnicity or country stereotypes: no jokes about them, no accents played for laughs, no religious places, clothes, symbols or prayers, no flags.
+- THE FIRST SECOND DECIDES EVERYTHING (half of our viewers swipe away in the first second). Clip 1, shot 1 (0-3s) is NOT a calm wide shot: it starts in the middle of the conflict, close on a face (shock, anger, a smirk) or a hand doing the key action, with the first line spoken in the first second. The place is shown later.
 - DIRECTION like a movie: every clip has 3 SHOTS (0-3s, 3-6s, 6-8s) joined by hard cuts. Mix: a wide shot to show the place, over-the-shoulder shots for talking, big close-ups for reactions, and an extreme close-up insert of the key object (a ticket, an envelope, cash, a logo, a key). Never 3 wide shots in a row.
 - Each shot has ONE action and at most ONE line of 2 to 6 words (or none).
-- The title says what happens in a curious way, like "When the new guy got laughed at" or "He gave his barber $10,000".
+- The title says what happens in a curious way and uses words people search for (karma, kindness, mechanic, revenge, satisfying, wholesome), like "He laughed at her old truck... karma came fast" or "She paid for a stranger's coffee. Then this happened".
+- "hook_text" is 3 to 7 big words shown on screen in the first 3 seconds. It makes people NEED to see the end, without spoiling it: "He mocked the wrong mechanic", "She had no idea who he was", "Never laugh at an old truck".
 - Characters: one outfit each for the whole video. In "characters", first copy Moon's, Bob's and Lina's face and body description exactly, then their outfit for this story, then any side characters.
 - Locations: 1 to 2 places, each described empty, seen from a 3/4 angle, with ONE motivated light source and how it falls on faces.
 - Describe what characters DO and how their FACE reacts, never what they are.
@@ -383,7 +386,8 @@ Return JSON:
  "locations": [{{"name": "short name", "look": "empty place, 3/4 angle, ONE light source and how it falls, palette, 40 words"}}],
  "shots": [{n} objects, one per 8-second clip: {{"location": index into locations, "opening": "the first frame of this clip, continuing the last frame of the clip before", "light": "one motivated source and how it falls on the faces", "camera": "overall camera style for this clip", "beats": [{{"t": "0-3s", "shot": "shot size and angle, e.g. close-up on the boy's face", "action": "what happens and how the face reacts", "line": "2-6 spoken words or empty"}}, {{"t": "3-6s", "shot": "...", "action": "...", "line": "..."}}, {{"t": "6-8s", "shot": "...", "action": "...", "line": "..."}}]}}],
  "thumbnail": "image prompt for an emotional, high-contrast vertical thumbnail showing the key moment, no text",
- "caption": "social caption with 4 hashtags"}}""")
+ "hook_text": "3-7 words, see the rule above",
+ "caption": "line 1: a curiosity sentence about the story; line 2: a direct question that viewers want to answer in the comments (what would you do? / who was right?); line 3: 4 hashtags"}}""")
         if isinstance(idea, dict):
             try:
                 idea["clips"] = [build_prompt(idea, i) for i in range(n)]
@@ -701,9 +705,12 @@ def new_job(s, kind="series"):
             say("📚 All 150 series are used. Making a single video instead.")
     if kind == "single":
         say("✍️ Writing a new karma/kindness video (Instagram only)...")
-    idea = make_idea(s["history"], used, series)
+    # kindness stories were shared the most, so every other single video is a kindness story
+    prefer = "kindness" if kind == "single" and s.get("last_single_shape") != "kindness" else None
+    idea = make_idea(s["history"], used, series, prefer)
     if idea.get("lib_id"):
         used.append(idea["lib_id"])
+        s["last_single_shape"] = next((x["shape"] for x in LIBRARY if x["id"] == idea["lib_id"]), None)
     if series:
         say(f"💡 {idea['title']}\n🎞 Series #{series['entry']['id']} of {len(SERIES)} · goes to Instagram + YouTube")
     else:
@@ -804,12 +811,14 @@ def ts(t):
 
 def series_titles(idea, total):
     """Big text for series parts: the part number at the start, and a "to be continued" at the end."""
+    hook = str(idea.get("hook_text") or "").strip().upper()[:60]
+    hook_line = [{"start": 0, "end": 3, "text": hook, "style": "H"}] if hook else []
     if idea.get("kind") != "series":
-        return []
+        return hook_line
     part = idea["series"]["part"]
-    out = [{"start": 0, "end": 2.5, "text": f"PART {part}/3"}]
+    out = hook_line + [{"start": 0, "end": 2.5, "text": f"PART {part}/3"}]
     if part < 3:
-        out.append({"start": max(total - 3, 0), "end": total, "text": f"TO BE CONTINUED... PART {part + 1} TOMORROW"})
+        out.append({"start": max(total - 3, 0), "end": total, "text": f"TO BE CONTINUED... FOLLOW FOR PART {part + 1}"})
     else:
         out.append({"start": max(total - 3, 0), "end": total, "text": "THE END"})
     return out
@@ -820,14 +829,15 @@ def burn(src, captions, out, titles=()):
     lines = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 720", "PlayResY: 1280", "", "[V4+ Styles]",
              "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV",
              "Style: D,DejaVu Sans,56,&H00FFFFFF,&H00000000,-1,1,4,1,2,60,60,330",
-             "Style: T,DejaVu Sans,60,&H0000E5FF,&H00000000,-1,1,5,2,8,50,50,150", "", "[Events]",
+             "Style: T,DejaVu Sans,60,&H0000E5FF,&H00000000,-1,1,5,2,8,50,50,150",
+             "Style: H,DejaVu Sans,64,&H00FFFFFF,&H00000000,-1,1,6,2,8,50,50,240", "", "[Events]",
              "Format: Layer, Start, End, Style, Text"]
     for c in captions:
         text = str(c["text"]).upper().replace("{", "").replace("}", "").replace("\\", "").replace("\n", " ")
         lines.append(f"Dialogue: 0,{ts(c['start'])},{ts(c['end'])},D,{text}")
     for c in titles:
         text = str(c["text"]).replace("{", "").replace("}", "").replace("\\", "")
-        lines.append(f"Dialogue: 1,{ts(c['start'])},{ts(c['end'])},T,{{\\fad(200,200)}}{text}")
+        lines.append(f"Dialogue: 1,{ts(c['start'])},{ts(c['end'])},{c.get('style', 'T')},{{\\fad(0,200)}}{text}")
     ass.write_text("\n".join(lines), encoding="utf-8")
     vb = kbps(seconds(src))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vf", f"ass={ass}", "-c:v", "libx264",
