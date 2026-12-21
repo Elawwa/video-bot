@@ -42,11 +42,13 @@
   },
   "platforms": {
     "single": [
-      "instagram"
+      "instagram",
+      "tiktok"
     ],
     "series": [
       "instagram",
-      "youtube"
+      "youtube",
+      "tiktok"
     ]
   },
   "ahead": {

@@ -1019,7 +1019,7 @@ def buffer_channels():
     for o in orgs:
         q = "query C($i: ChannelsInput!) { channels(input: $i) { id service name } }"
         for c in buffer_gql(q, {"i": {"organizationId": o["id"]}})["channels"]:
-            if c["service"].lower() in ("instagram", "youtube"):
+            if c["service"].lower() in ("instagram", "youtube", "tiktok"):
                 found.append({**c, "service": c["service"].lower(), "org": o["id"]})
     if not found:
         raise RuntimeError("No Instagram or YouTube channel is connected in Buffer")
@@ -1040,11 +1040,55 @@ def upload(path, org):
 
 def post_to(c, asset, title, caption):
     meta = ({"instagram": {"type": "reel", "shouldShareToFeed": True}} if c["service"] == "instagram" else
-            {"youtube": {"title": title[:100], "categoryId": CFG["youtube_category_id"]}})
+            {"youtube": {"title": title[:100], "categoryId": CFG["youtube_category_id"]}} if c["service"] == "youtube" else None)
+    inp = {"text": caption, "channelId": c["id"], "schedulingType": "automatic", "mode": "shareNow",
+           "assets": [{"video": {"id": asset, "metadata": {"thumbnailOffset": 1500}}}] if c["service"] == "tiktok"
+           else [{"video": {"id": asset}}]}
+    if meta:
+        inp["metadata"] = meta
     return buffer_gql("""mutation P($i: CreatePostInput!) { createPost(input: $i) {
-        __typename ... on PostActionSuccess { post { id } } ... on MutationError { message } } }""",
-        {"i": {"text": caption, "channelId": c["id"], "schedulingType": "automatic",
-               "mode": "shareNow", "metadata": meta, "assets": [{"video": {"id": asset}}]}})["createPost"]
+        __typename ... on PostActionSuccess { post { id } } ... on MutationError { message } } }""", {"i": inp})["createPost"]
+
+
+TIKTOK_GAP = 3 * 3600  # old videos go to TikTok one by one, 3 hours apart, so TikTok does not see a flood
+
+
+def tiktok_backfill(s):
+    """Once: every old video already on Instagram is posted to TikTok too, oldest first, one at a time."""
+    bf = s.setdefault("tiktok_backfill", {"done": False, "sent": [], "wait": 0})
+    if bf["done"] or time.time() < bf.get("wait", 0):
+        return
+    chans = buffer_channels()
+    tt = next((c for c in chans if c["service"] == "tiktok"), None)
+    ig = next((c for c in chans if c["service"] == "instagram"), None)
+    if not tt or not ig:
+        return  # TikTok not connected in Buffer yet
+    bf["wait"] = time.time() + TIKTOK_GAP  # set first, so an error is not repeated every run
+    save(s)
+    q = """query P($i: PostsInput!) { posts(input: $i) { edges { node { id text createdAt
+           assets { mimeType source } } } } }"""
+    edges = buffer_gql(q, {"i": {"organizationId": ig["org"], "filter": {"status": ["sent"], "channelIds": [ig["id"]]}}})["posts"]["edges"]
+    old = sorted((e["node"] for e in edges), key=lambda n: n["createdAt"])
+    old = [n for n in old if n["id"] not in bf["sent"] and any("video" in (a.get("mimeType") or "") for a in n["assets"])]
+    if not old:
+        bf["done"] = True
+        save(s)
+        say("✅ TikTok: all the old videos are posted. From now on every new video goes to TikTok with Instagram.")
+        return
+    n = old[0]
+    url = next(a["source"] for a in n["assets"] if "video" in (a.get("mimeType") or ""))
+    with tempfile.TemporaryDirectory() as d:
+        path = Path(d, "video.mp4")
+        r = requests.get(url, timeout=180)
+        r.raise_for_status()
+        path.write_bytes(r.content)
+        res = post_to(tt, upload(path, tt["org"]), n["text"][:90], n["text"])
+    if res["__typename"] != "PostActionSuccess":
+        save(s)
+        return say(f"⚠️ TikTok refused an old video: {res.get('message', res['__typename'])}. I will try again in 3 hours.")
+    bf["sent"].append(n["id"])
+    save(s)
+    say(f"✅ TikTok: old video posted ({len(old) - 1} old ones left, next in 3 hours).")
 
 
 def day_limit(res):
@@ -1325,6 +1369,8 @@ def main():
         save(s)
     if s.get("later") and s["auto"]:
         guarded(post_later, s)
+    if s["auto"]:
+        guarded(tiktok_backfill, s)
     if s.pop("start_now", False) and not s["job"]:
         guarded(new_job, s, "series")
         save(s)
