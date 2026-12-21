@@ -1,6 +1,6 @@
 {
  "offset": 853478306,
- "slot": "2026-12-21-9",
+ "slot": "2026-12-21-21",
  "job": {
   "idea": {
    "title": "The diesel mistake | Part 3/3",
@@ -162,16 +162,16 @@
   "posted": [],
   "gen": [
    {
-    "id": null,
-    "t": 1797880274.2569456
+    "id": "task_Es2QaDgplV7IeqSLeg7yW709wcJvbEMn",
+    "t": 1797881706.282599
    },
    {
     "id": null,
-    "t": 1797880274.5530736
+    "t": 1797882106.1057773
    },
    {
     "id": null,
-    "t": 1797880274.880053
+    "t": 1797882106.367451
    },
    {
     "id": "task_CWIzqfzsSCmDWRYrUH0bG09wr4sWSk49",
@@ -208,7 +208,17 @@
  ],
  "auto": true,
  "full_auto_v1": true,
- "later": [],
+ "later": [
+  {
+   "video": "BAACAgQAAxkDAAICfGspEIVF-61jt9zUG1e46lVEBA44AAJILwACGWxJUT_9ffzNDSvYPQQ",
+   "title": "The diesel mistake | Part 1/3",
+   "caption": "The diesel mistake - Part 1/3. Part 2 comes tomorrow. Follow so you don't miss it!\n\nRex thought his flashy sports car gave him all the answers.\nWould you have warned him twice, or let him learn the hard way?\n#karma #mechanic #seamoon #animation",
+   "channel": "6b244636b77058c04001c056",
+   "service": "youtube",
+   "name": "Sea Moon",
+   "org": "6b2445af130a2d64b3bef51b"
+  }
+ ],
  "later_wait": 1797719138.8182297,
  "used_ideas": [
   1,
@@ -379,174 +389,6 @@
    },
    "advanced": true,
    "made": 1797844956.2777874
-  },
-  {
-   "idea": {
-    "title": "The diesel mistake | Part 1/3",
-    "why": "Remixes Formula 1 (Karma) where an arrogant sports car owner insults a humble tow truck and ignores advice, creating his own breakdown.",
-    "story": {
-     "shape": "1",
-     "hook": "Rex pulls up to Harbor Gas Station and mocks Bob's vintage tow truck.",
-     "turn": "Rex arrogantly ignores Lina's warning and pumps diesel directly into his high-performance petrol engine.",
-     "callback": "Does that thing even run?"
-    },
-    "beat_sheet": [
-     "Rex pulls alongside Big Betty at the gas station and insults Bob's tow truck -> Bob gets defensive while Moon observes Rex's careless posture -> Rex heads arrogantly toward the pump.",
-     "Lina notices Rex reaching for the incorrect nozzle and warns him -> Rex arrogantly dismisses her mechanical advice -> so Rex grabs the wrong nozzle without double-checking.",
-     "Rex jams the heavy diesel nozzle into his unleaded tank and pumps fuel -> Moon pushes his glasses up noting the catastrophic blunder -> Rex revs his engine and speeds away laughing.",
-     "Two hundred meters up Harbor Hill Road the engine sputters, chokes on diesel, and dies -> Rex frantically cranks the ignition while horns blare behind him -> freeze on his phone screen showing a three-hour tow wait with Rex in pure panic."
-    ],
-    "characters": "Moon: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident warm smile, wearing red zip jacket over white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses perched on forehead, loud arrogant smirk, wearing an immaculate white tailored blazer suit.",
-    "music": "fun",
-    "key_props": "Heavy black pump nozzle stamped with vibrant yellow DIESEL lettering; Rex's smartphone displaying a glowing roadside app notice reading 'Tow truck: 3 hours'.",
-    "locations": [
-     {
-      "name": "Harbor Gas Station",
-      "look": "Two modern fuel pumps under a bright fluorescent canopy, glistening damp asphalt, harbor docks in background, stark overhead white lighting creating sharp contrasts, cool navy and concrete palette.",
-      "palette": "white light, cool navy, reflective asphalt"
-     },
-     {
-      "name": "Harbor Hill Road",
-      "look": "Steep two-lane coastal asphalt road bordered by stone sea walls and palm trees, illuminated by warm low amber sunset light from the sea horizon casting long dramatic shadows.",
-      "palette": "amber sunset, deep ocean blue, grey asphalt"
-     }
-    ],
-    "shots": [
-     {
-      "location": 0,
-      "opening": "Rex's gleaming red sports car screeches to a halt directly beside Bob's dusty orange tow truck under the harsh canopy lights.",
-      "light": "Overhead bright fluorescent canopy light casting sharp downward highlights across windshields and polished car hoods.",
-      "camera": "Dynamic low-angle tracking cut to eye-level confrontations.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Close-up through convertible window on Rex's smirking face",
-        "action": "Rex pulls down his sunglasses, sneering across the lane at Bob's tow truck.",
-        "line": "Does that thing even run?"
-       },
-       {
-        "t": "3-6s",
-        "shot": "Medium over-the-shoulder shot past Rex onto Bob bristling at Big Betty's door",
-        "action": "Bob puffs out his cheeks and twitches his mustache indignantly while Moon watches calmly from the truck bed.",
-        "line": "She runs like a clock!"
-       },
-       {
-        "t": "6-8s",
-        "shot": "Wide shot showing the red sports car parked beside pump island",
-        "action": "Rex steps out in his sharp white suit, laughing dismissively as he struts toward the pumps.",
-        "line": ""
-       }
-      ]
-     },
-     {
-      "location": 0,
-      "opening": "Rex stands at the fuel terminal reaching blindly for a pump handle without looking at the color-coded labels.",
-      "light": "Direct overhead fluorescent beam reflecting off the metallic pump face and chrome fuel door.",
-      "camera": "Over-the-shoulder shot cutting into tight character reaction angles.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Medium shot on Lina stepping out from the station doorway pointing firmly",
-        "action": "Lina freezes mid-stride with wide eyes, pointing urgently at the pump labels.",
-        "line": "Wait! That's the wrong pump!"
-       },
-       {
-        "t": "3-6s",
-        "shot": "Medium close-up on Rex waving his hand dismissively with an arrogant scoff",
-        "action": "Rex turns half-way with an eye-roll, flicking his wrist to wave Lina away.",
-        "line": "Don't tell me how to fuel."
-       },
-       {
-        "t": "6-8s",
-        "shot": "Close-up on Moon leaning against the tow truck hood",
-        "action": "Moon pushes his round glasses up with one index finger, observing Rex silently with a knowing look.",
-        "line": ""
-       }
-      ]
-     },
-     {
-      "location": 0,
-      "opening": "Rex's hand wraps tightly around the heavy black pump handle, ignoring the bold warning text underneath.",
-      "light": "Harsh station floodlights illuminating pump lettering and polished paintwork.",
-      "camera": "Macro insert moving to a cinematic low departure shot.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Extreme close-up insert of the pump holster",
-        "action": "Rex's manicured hand yanks out the thick black handle clearly molded with bold yellow letters: DIESEL.",
-        "line": ""
-       },
-       {
-        "t": "3-6s",
-        "shot": "Close-up insert of the sports car's fuel port",
-        "action": "Rex jams the wide diesel nozzle into his unleaded filler neck and squeezes the trigger fully.",
-        "line": ""
-       },
-       {
-        "t": "6-8s",
-        "shot": "Low-angle medium shot of Rex slamming the gas cap shut and sliding into the driver seat",
-        "action": "Rex revs his loud exhaust proudly, tossing a mocking wave toward Bob as the car speeds out.",
-        "line": ""
-       }
-      ]
-     },
-     {
-      "location": 1,
-      "opening": "Rex's red sports car speeds up the steep coastal incline of Harbor Hill Road before suddenly lurching violently.",
-      "light": "Warm amber sunset glancing off sea spray, contrasting deep evening shadows along the cliff road.",
-      "camera": "Tracking shot from road level cutting inside the cabin to macro phone insert.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Wide tracking shot of the red sports car on Harbor Hill Road",
-        "action": "The sports car jerks hard, emits a thick puff of dark smoke from the tailpipe, and rolls to a dead stop.",
-        "line": ""
-       },
-       {
-        "t": "3-6s",
-        "shot": "Close-up on Rex inside the car furiously turning the ignition key",
-        "action": "The engine clatters and stalls repeatedly; Rex frantically smacks the steering wheel as warning lights blink.",
-        "line": "No, no! Come on!"
-       },
-       {
-        "t": "6-8s",
-        "shot": "Extreme close-up on Rex's phone screen freezing on his horrified face in the reflection",
-        "action": "The roadside app flashes in bright orange: 'Tow truck: 3 hours'; Rex's eyes go wide in total panic as horns honk.",
-        "line": ""
-       }
-      ]
-     }
-    ],
-    "thumbnail": "A flashy young man in a white suit panics inside a stalled red sports car on a steep hill road, holding a smartphone flashing an alert, warm sunset harbor background.",
-    "hook_text": "He mocked the wrong truck",
-    "caption": "The diesel mistake - Part 1/3. Part 2 comes tomorrow. Follow so you don't miss it!\n\nRex thought his flashy sports car gave him all the answers.\nWould you have warned him twice, or let him learn the hard way?\n#karma #mechanic #seamoon #animation",
-    "clips": [
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Does that thing even run?\" \"She runs like a clock!\".\nLIGHTING: Overhead bright fluorescent canopy light casting sharp downward highlights across windshields and polished car hoods.\nCAMERA: 9:16 vertical, cinematic, Dynamic low-angle tracking cut to eye-level confrontations.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex's gleaming red sports car screeches to a halt directly beside Bob's dusty orange tow truck under the harsh canopy lights.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Two modern fuel pumps under a bright fluorescent canopy, glistening damp asphalt, harbor docks in background, stark overhead white lighting creating sharp contrasts, cool navy and concrete palette.\nCHARACTERS (same outfits all video): Moon: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident warm smile, wearing red zip jacket over white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses perched on forehead, loud arrogant smirk, wearing an immaculate white tailored blazer suit.\nKEY PROPS (same look in every clip): Heavy black pump nozzle stamped with vibrant yellow DIESEL lettering; Rex's smartphone displaying a glowing roadside app notice reading 'Tow truck: 3 hours'.\nACTING:\n[0-3s] SHOT: Close-up through convertible window on Rex's smirking face. Rex pulls down his sunglasses, sneering across the lane at Bob's tow truck. Says: \"Does that thing even run?\"\n[3-6s] SHOT: Medium over-the-shoulder shot past Rex onto Bob bristling at Big Betty's door. Bob puffs out his cheeks and twitches his mustache indignantly while Moon watches calmly from the truck bed. Says: \"She runs like a clock!\"\n[6-8s] SHOT: Wide shot showing the red sports car parked beside pump island. Rex steps out in his sharp white suit, laughing dismissively as he struts toward the pumps.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Wait! That's the wrong pump!\" \"Don't tell me how to fuel.\".\nLIGHTING: Direct overhead fluorescent beam reflecting off the metallic pump face and chrome fuel door.\nCAMERA: 9:16 vertical, cinematic, Over-the-shoulder shot cutting into tight character reaction angles.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex stands at the fuel terminal reaching blindly for a pump handle without looking at the color-coded labels.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Two modern fuel pumps under a bright fluorescent canopy, glistening damp asphalt, harbor docks in background, stark overhead white lighting creating sharp contrasts, cool navy and concrete palette.\nCHARACTERS (same outfits all video): Moon: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident warm smile, wearing red zip jacket over white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses perched on forehead, loud arrogant smirk, wearing an immaculate white tailored blazer suit.\nKEY PROPS (same look in every clip): Heavy black pump nozzle stamped with vibrant yellow DIESEL lettering; Rex's smartphone displaying a glowing roadside app notice reading 'Tow truck: 3 hours'.\nACTING:\n[0-3s] SHOT: Medium shot on Lina stepping out from the station doorway pointing firmly. Lina freezes mid-stride with wide eyes, pointing urgently at the pump labels. Says: \"Wait! That's the wrong pump!\"\n[3-6s] SHOT: Medium close-up on Rex waving his hand dismissively with an arrogant scoff. Rex turns half-way with an eye-roll, flicking his wrist to wave Lina away. Says: \"Don't tell me how to fuel.\"\n[6-8s] SHOT: Close-up on Moon leaning against the tow truck hood. Moon pushes his round glasses up with one index finger, observing Rex silently with a knowing look.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Harsh station floodlights illuminating pump lettering and polished paintwork.\nCAMERA: 9:16 vertical, cinematic, Macro insert moving to a cinematic low departure shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex's hand wraps tightly around the heavy black pump handle, ignoring the bold warning text underneath.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Two modern fuel pumps under a bright fluorescent canopy, glistening damp asphalt, harbor docks in background, stark overhead white lighting creating sharp contrasts, cool navy and concrete palette.\nCHARACTERS (same outfits all video): Moon: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident warm smile, wearing red zip jacket over white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses perched on forehead, loud arrogant smirk, wearing an immaculate white tailored blazer suit.\nKEY PROPS (same look in every clip): Heavy black pump nozzle stamped with vibrant yellow DIESEL lettering; Rex's smartphone displaying a glowing roadside app notice reading 'Tow truck: 3 hours'.\nACTING:\n[0-3s] SHOT: Extreme close-up insert of the pump holster. Rex's manicured hand yanks out the thick black handle clearly molded with bold yellow letters: DIESEL.\n[3-6s] SHOT: Close-up insert of the sports car's fuel port. Rex jams the wide diesel nozzle into his unleaded filler neck and squeezes the trigger fully.\n[6-8s] SHOT: Low-angle medium shot of Rex slamming the gas cap shut and sliding into the driver seat. Rex revs his loud exhaust proudly, tossing a mocking wave toward Bob as the car speeds out.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"No, no! Come on!\".\nLIGHTING: Warm amber sunset glancing off sea spray, contrasting deep evening shadows along the cliff road.\nCAMERA: 9:16 vertical, cinematic, Tracking shot from road level cutting inside the cabin to macro phone insert.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex's red sports car speeds up the steep coastal incline of Harbor Hill Road before suddenly lurching violently.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Steep two-lane coastal asphalt road bordered by stone sea walls and palm trees, illuminated by warm low amber sunset light from the sea horizon casting long dramatic shadows.\nCHARACTERS (same outfits all video): Moon: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident warm smile, wearing red zip jacket over white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses perched on forehead, loud arrogant smirk, wearing an immaculate white tailored blazer suit.\nKEY PROPS (same look in every clip): Heavy black pump nozzle stamped with vibrant yellow DIESEL lettering; Rex's smartphone displaying a glowing roadside app notice reading 'Tow truck: 3 hours'.\nACTING:\n[0-3s] SHOT: Wide tracking shot of the red sports car on Harbor Hill Road. The sports car jerks hard, emits a thick puff of dark smoke from the tailpipe, and rolls to a dead stop.\n[3-6s] SHOT: Close-up on Rex inside the car furiously turning the ignition key. The engine clatters and stalls repeatedly; Rex frantically smacks the steering wheel as warning lights blink. Says: \"No, no! Come on!\"\n[6-8s] SHOT: Extreme close-up on Rex's phone screen freezing on his horrified face in the reflection. The roadside app flashes in bright orange: 'Tow truck: 3 hours'; Rex's eyes go wide in total panic as horns honk.\nNatural lip sync, no subtitles, no on-screen text, no logos."
-    ],
-    "kind": "series",
-    "series": {
-     "id": 1,
-     "title": "The diesel mistake",
-     "part": 1
-    },
-    "lib_id": null,
-    "source": null,
-    "source_title": null
-   },
-   "video": "BAACAgQAAxkDAAICfGspEIVF-61jt9zUG1e46lVEBA44AAJILwACGWxJUT_9ffzNDSvYPQQ",
-   "posted": [],
-   "assets": {
-    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_jZhOx723ZgCaPCJQsen8ACHklnamxSJI/output_fb6e8a511ec94552bce0d17ee6dc97ac.png",
-    "locs": [
-     "https://platform-outputs.agnes-ai.space/images/t2i/task_ANSqHf6vdzdlcBIelmgIwGn4uiBW798p/output_c8a7c29808ca492789675e6759b56532.png",
-     "https://platform-outputs.agnes-ai.space/images/t2i/task_Wl3FYMZW82RDz2Xp5nCnixPWy8ckjWob/output_411526ecbb6f48a1859914b62d1b05e3.png"
-    ]
-   },
-   "advanced": true,
-   "made": 1797853317.9268754
   },
   {
    "idea": {
@@ -782,6 +624,17 @@
    "kind": "single",
    "series": null,
    "at": 1797837686.376131
+  },
+  {
+   "title": "The diesel mistake | Part 1/3",
+   "video": "BAACAgQAAxkDAAICfGspEIVF-61jt9zUG1e46lVEBA44AAJILwACGWxJUT_9ffzNDSvYPQQ",
+   "kind": "series",
+   "series": {
+    "id": 1,
+    "title": "The diesel mistake",
+    "part": 1
+   },
+   "at": 1797880893.9899812
   }
  ]
 }
