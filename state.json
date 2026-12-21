@@ -1,7 +1,185 @@
 {
  "offset": 853478306,
  "slot": "2026-12-21-9",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "The diesel mistake | Part 2/3",
+   "why": "Part 2 of a 3-part karma series continuing the misfueling mistake on Harbor Hill Road.",
+   "story": {
+    "shape": "1",
+    "hook": "Rex's sports car blocks traffic while angry drivers honk.",
+    "turn": "Big Betty pulls up and Bob offers a tow.",
+    "callback": "Rex refuses help until a parking fine forces his hand."
+   },
+   "beat_sheet": [
+    "Rex's sports car stalls on Harbor Hill Road, blocking traffic -> angry drivers honk wildly -> so the traffic jam builds up fast.",
+    "Bob pulls up in Big Betty on his regular shop route -> Bob leans out offering a tow -> but Rex turns down help out of pure pride.",
+    "A traffic officer walks up with a ticket pad -> Rex panics as the officer starts writing a road-blocking fine -> so Rex quickly changes his mind.",
+    "Rex hands Bob cash for the tow -> Moon steps up to inspect the engine bay -> and spots the grave error, warning Rex to stop cranking."
+   ],
+   "characters": "Moon: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident warm smile, wearing red zip jacket over white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses perched on forehead, loud arrogant smirk, wearing an immaculate white tailored blazer suit.",
+   "music": "fun",
+   "key_props": "Heavy black pump nozzle stamped with vibrant yellow DIESEL lettering; Rex's smartphone displaying a glowing roadside app notice reading 'Tow truck: 3 hours'.",
+   "locations": [
+    {
+     "name": "Harbor Hill Road",
+     "look": "Steep two-lane coastal asphalt road bordered by stone sea walls and palm trees, illuminated by warm low amber sunset light from the sea horizon casting long dramatic shadows.",
+     "palette": "amber sunset, deep ocean blue, grey asphalt"
+    }
+   ],
+   "shots": [
+    {
+     "location": 0,
+     "opening": "Rex's red sports car sitting dead in the middle of Harbor Hill Road with hazard lights blinking.",
+     "light": "Warm amber sunset light casting long side shadows across the asphalt.",
+     "camera": "Dynamic handheld tracking shots shifting between angry drivers and Rex.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium over-the-shoulder shot behind Rex inside his dead car",
+       "action": "Rex glares at his phone screen showing the three-hour wait timer while horns blare outside.",
+       "line": "Three hours?"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Wide shot of Harbor Hill Road",
+       "action": "Cars queue behind the stalled sports car, drivers leaning on their horns in frustration.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up of Rex's face through the side window",
+       "action": "Rex presses the start button repeatedly while sweat beads on his forehead.",
+       "line": "Come on, start!"
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Big Betty's amber grill pulling up smoothly beside the stranded sports car.",
+     "light": "Low golden hour sunlight reflecting off Big Betty's polished orange hood.",
+     "camera": "Warm tracking shots highlighting Bob's humorous entrance.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium shot of Bob leaning out of Big Betty's window",
+       "action": "Bob rests his elbow on the door frame with a big, theatrical grin under his curled mustache.",
+       "line": "Need a tow, kid?"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Close-up on Rex's face looking out the car window",
+       "action": "Rex scoffs, crosses his arms, and waves Bob away in arrogant denial.",
+       "line": "I don't need your junk!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Wide shot of both vehicles on the coastal road",
+       "action": "Big Betty idles patiently while traffic backs up further behind them.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "A stern traffic officer walking purposefully toward the front of Rex's sports car.",
+     "light": "Gleaming sunset light catching the metal badge on the officer's uniform.",
+     "camera": "Tense close-ups building pressure on Rex's sudden panic.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium shot of the traffic officer",
+       "action": "The officer taps his pen against a yellow ticket book with a serious expression.",
+       "line": "You are blocking traffic."
+      },
+      {
+       "t": "3-6s",
+       "shot": "Close-up on Rex's panicked face inside the cabin",
+       "action": "Rex's eyes go wide as he watches the officer start writing the official fine.",
+       "line": "Wait, no, don't!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Over-the-shoulder shot from Rex looking at the ticket book",
+       "action": "The officer pulls the pink citation leaf off the pad firmly.",
+       "line": "That's a steep fine."
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Rex hurriedly opening his car door and pulling out a wad of cash.",
+     "light": "Deep amber sunset casting long shadows across the road pavement.",
+     "camera": "Fast-paced cuts ending on an extreme close-up of Moon's warning gesture.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium shot of Rex thrusting cash toward Bob",
+       "action": "Rex swallows his pride and shoves money into Bob's hand with an anxious grimace.",
+       "line": "Just tow me already!"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium shot of Moon stepping up to the open sports car hood",
+       "action": "Moon removes his round black glasses, peering closely down into the engine bay.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Extreme close-up of Moon's hand stopping the ignition key",
+       "action": "Moon holds up his hand with a calm half-smile, freezing the moment in sudden suspense.",
+       "line": "Stop cranking that key."
+      }
+     ]
+    }
+   ],
+   "thumbnail": "image prompt: Rex panics in his stalled sports car as Bob leans out of Big Betty smiling, vertical cinematic style",
+   "hook_text": "He refused help... then the officer showed up",
+   "caption": "The diesel mistake - Part 2/3. Part 3 comes tomorrow. Follow so you don't miss it!\n\nline 1: Pride comes right before an expensive traffic fine on Harbor Hill Road.\nline 2: Would you accept a tow from Bob or wait three hours?\nline 3: #karma #towtruck #mechanic #satisfying",
+   "clips": [
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Three hours?\" \"Come on, start!\".\nLIGHTING: Warm amber sunset light casting long side shadows across the asphalt.\nCAMERA: 9:16 vertical, cinematic, Dynamic handheld tracking shots shifting between angry drivers and Rex.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex's red sports car sitting dead in the middle of Harbor Hill Road with hazard lights blinking.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Steep two-lane coastal asphalt road bordered by stone sea walls and palm trees, illuminated by warm low amber sunset light from the sea horizon casting long dramatic shadows.\nCHARACTERS (same outfits all video): Moon: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident warm smile, wearing red zip jacket over white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses perched on forehead, loud arrogant smirk, wearing an immaculate white tailored blazer suit.\nKEY PROPS (same look in every clip): Heavy black pump nozzle stamped with vibrant yellow DIESEL lettering; Rex's smartphone displaying a glowing roadside app notice reading 'Tow truck: 3 hours'.\nACTING:\n[0-3s] SHOT: Medium over-the-shoulder shot behind Rex inside his dead car. Rex glares at his phone screen showing the three-hour wait timer while horns blare outside. Says: \"Three hours?\"\n[3-6s] SHOT: Wide shot of Harbor Hill Road. Cars queue behind the stalled sports car, drivers leaning on their horns in frustration.\n[6-8s] SHOT: Close-up of Rex's face through the side window. Rex presses the start button repeatedly while sweat beads on his forehead. Says: \"Come on, start!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Need a tow, kid?\" \"I don't need your junk!\".\nLIGHTING: Low golden hour sunlight reflecting off Big Betty's polished orange hood.\nCAMERA: 9:16 vertical, cinematic, Warm tracking shots highlighting Bob's humorous entrance.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Big Betty's amber grill pulling up smoothly beside the stranded sports car.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Steep two-lane coastal asphalt road bordered by stone sea walls and palm trees, illuminated by warm low amber sunset light from the sea horizon casting long dramatic shadows.\nCHARACTERS (same outfits all video): Moon: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident warm smile, wearing red zip jacket over white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses perched on forehead, loud arrogant smirk, wearing an immaculate white tailored blazer suit.\nKEY PROPS (same look in every clip): Heavy black pump nozzle stamped with vibrant yellow DIESEL lettering; Rex's smartphone displaying a glowing roadside app notice reading 'Tow truck: 3 hours'.\nACTING:\n[0-3s] SHOT: Medium shot of Bob leaning out of Big Betty's window. Bob rests his elbow on the door frame with a big, theatrical grin under his curled mustache. Says: \"Need a tow, kid?\"\n[3-6s] SHOT: Close-up on Rex's face looking out the car window. Rex scoffs, crosses his arms, and waves Bob away in arrogant denial. Says: \"I don't need your junk!\"\n[6-8s] SHOT: Wide shot of both vehicles on the coastal road. Big Betty idles patiently while traffic backs up further behind them.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"You are blocking traffic.\" \"Wait, no, don't!\" \"That's a steep fine.\".\nLIGHTING: Gleaming sunset light catching the metal badge on the officer's uniform.\nCAMERA: 9:16 vertical, cinematic, Tense close-ups building pressure on Rex's sudden panic.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: A stern traffic officer walking purposefully toward the front of Rex's sports car.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Steep two-lane coastal asphalt road bordered by stone sea walls and palm trees, illuminated by warm low amber sunset light from the sea horizon casting long dramatic shadows.\nCHARACTERS (same outfits all video): Moon: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident warm smile, wearing red zip jacket over white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses perched on forehead, loud arrogant smirk, wearing an immaculate white tailored blazer suit.\nKEY PROPS (same look in every clip): Heavy black pump nozzle stamped with vibrant yellow DIESEL lettering; Rex's smartphone displaying a glowing roadside app notice reading 'Tow truck: 3 hours'.\nACTING:\n[0-3s] SHOT: Medium shot of the traffic officer. The officer taps his pen against a yellow ticket book with a serious expression. Says: \"You are blocking traffic.\"\n[3-6s] SHOT: Close-up on Rex's panicked face inside the cabin. Rex's eyes go wide as he watches the officer start writing the official fine. Says: \"Wait, no, don't!\"\n[6-8s] SHOT: Over-the-shoulder shot from Rex looking at the ticket book. The officer pulls the pink citation leaf off the pad firmly. Says: \"That's a steep fine.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Just tow me already!\" \"Stop cranking that key.\".\nLIGHTING: Deep amber sunset casting long shadows across the road pavement.\nCAMERA: 9:16 vertical, cinematic, Fast-paced cuts ending on an extreme close-up of Moon's warning gesture.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex hurriedly opening his car door and pulling out a wad of cash.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Steep two-lane coastal asphalt road bordered by stone sea walls and palm trees, illuminated by warm low amber sunset light from the sea horizon casting long dramatic shadows.\nCHARACTERS (same outfits all video): Moon: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident warm smile, wearing red zip jacket over white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses perched on forehead, loud arrogant smirk, wearing an immaculate white tailored blazer suit.\nKEY PROPS (same look in every clip): Heavy black pump nozzle stamped with vibrant yellow DIESEL lettering; Rex's smartphone displaying a glowing roadside app notice reading 'Tow truck: 3 hours'.\nACTING:\n[0-3s] SHOT: Medium shot of Rex thrusting cash toward Bob. Rex swallows his pride and shoves money into Bob's hand with an anxious grimace. Says: \"Just tow me already!\"\n[3-6s] SHOT: Medium shot of Moon stepping up to the open sports car hood. Moon removes his round black glasses, peering closely down into the engine bay.\n[6-8s] SHOT: Extreme close-up of Moon's hand stopping the ignition key. Moon holds up his hand with a calm half-smile, freezing the moment in sudden suspense. Says: \"Stop cranking that key.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+   ],
+   "kind": "series",
+   "series": {
+    "id": 1,
+    "title": "The diesel mistake",
+    "part": 2
+   },
+   "lib_id": null,
+   "source": null,
+   "source_title": null
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": null,
+    "t": 1797855504.4011085
+   },
+   {
+    "id": null,
+    "t": 1797855504.669952
+   },
+   {
+    "id": null,
+    "t": 1797855504.9478827
+   },
+   {
+    "id": null,
+    "t": 1797855505.221564
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_jZhOx723ZgCaPCJQsen8ACHklnamxSJI/output_fb6e8a511ec94552bce0d17ee6dc97ac.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_dF2HAkh7y1ZX5feHE7w2yUL5L12YIYzf/output_40296396996c4ced8b59d81b41edbe8c.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -17,7 +195,8 @@
   "When the rival tried to buy junk",
   "When Toby caught the championship football shirt",
   "The diesel mistake | Part 1/3",
-  "Arrogant manager trashed the old smoker... instant regret"
+  "Arrogant manager trashed the old smoker... instant regret",
+  "The diesel mistake | Part 2/3"
  ],
  "auto": true,
  "full_auto_v1": true,
