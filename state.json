@@ -156,9 +156,18 @@
   "status": "generating",
   "posted": [],
   "gen": [
-   {},
-   {},
-   {},
+   {
+    "id": null,
+    "t": 1797861675.953614
+   },
+   {
+    "id": null,
+    "t": 1797861676.1953444
+   },
+   {
+    "id": null,
+    "t": 1797861676.3981352
+   },
    {
     "id": "task_qMZ1eGlZfjZduC4IHi8AgzNSIROzQ1NO",
     "t": 1797858187.66784,
