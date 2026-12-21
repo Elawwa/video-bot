@@ -156,21 +156,13 @@
   "status": "generating",
   "posted": [],
   "gen": [
-   {
-    "id": null,
-    "t": 1797858658.793663
-   },
-   {
-    "id": null,
-    "t": 1797858659.0745587
-   },
-   {
-    "id": null,
-    "t": 1797858659.382427
-   },
+   {},
+   {},
+   {},
    {
     "id": "task_qMZ1eGlZfjZduC4IHi8AgzNSIROzQ1NO",
-    "t": 1797858187.66784
+    "t": 1797858187.66784,
+    "file": "BAACAgQAAxkDAAICm2spJ8QAAZhmFwgrLFyu6XuKabxjiwACYS8AAhlsSVErHXMchtt3lD0E"
    }
   ],
   "assets": {
@@ -178,7 +170,8 @@
    "locs": [
     "https://platform-outputs.agnes-ai.space/images/t2i/task_dF2HAkh7y1ZX5feHE7w2yUL5L12YIYzf/output_40296396996c4ced8b59d81b41edbe8c.png"
    ]
-  }
+  },
+  "auto_retries": 1
  },
  "history": [
   "When you accidentally activate car vengeance mode",
