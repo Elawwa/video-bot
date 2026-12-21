@@ -50,8 +50,8 @@
     ]
   },
   "ahead": {
-    "single": 1,
-    "series": 1
+    "single": 3,
+    "series": 3
   },
   "weekly": {
     "weekday": 6,
