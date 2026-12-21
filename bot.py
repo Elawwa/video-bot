@@ -706,7 +706,7 @@ def new_job(s, kind="series"):
     if kind == "single":
         say("✍️ Writing a new karma/kindness video (Instagram only)...")
     # kindness stories were shared the most, so every other single video is a kindness story
-    prefer = "kindness" if kind == "single" and s.get("last_single_shape") != "kindness" else None
+    prefer = None  # owner: single videos go in library order (4, 5, 6, ...), no skipping
     idea = make_idea(s["history"], used, series, prefer)
     if idea.get("lib_id"):
         used.append(idea["lib_id"])
