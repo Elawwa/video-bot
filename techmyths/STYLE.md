@@ -83,8 +83,9 @@ Lesson: a REAL story with stakes ("seconds before the biggest earthquake") beats
 - Small honest note bottom-left: "Illustration, parts simplified" (good for trust and for YouTube's rules).
 - Background: very dark charcoal with a faint grid.
 
-## What we take
-- An ORIGINAL Tech Myths mascot (our own character, made once as a pose set: point, explain, shocked, pinch "tiny",
+## What we take (owner decision: NO mascot)
+- NOT used: the mascot presenter. Owner said no mascot.
+- (old idea, rejected) An ORIGINAL Tech Myths mascot (our own character, made once as a pose set: point, explain, shocked, pinch "tiny",
   thumbs up, thinking, holding phone, facepalm for myths). Cut out with a transparent background, placed bottom-right,
   switching pose with the script. Builds recognition and follows -> people follow characters, not just facts.
 - Exploded-view template, glowing-part zoom, word-by-word headline, and the "Illustration, simplified" note.
