@@ -1,6 +1,6 @@
 {
  "offset": 853478306,
- "slot": "2026-12-20-21",
+ "slot": "2026-12-21-9",
  "job": {
   "idea": {
    "title": "Arrogant manager trashed the old smoker... instant regret",
@@ -155,11 +155,11 @@
   "gen": [
    {
     "id": null,
-    "t": 1797837596.5603633
+    "t": 1797838899.8580523
    },
    {
     "id": null,
-    "t": 1797837596.8358586
+    "t": 1797838900.101203
    },
    {
     "id": "task_VHzaKursTpPOA5zvjJT455GY4T8dzBje",
@@ -210,160 +210,7 @@
  ],
  "queue": [],
  "owed": [],
- "ready": [
-  {
-   "idea": {
-    "title": "When Toby caught the championship football shirt",
-    "why": "Remixes the wholesome reveal formula where an ordinary dad is revealed to be a legendary former champion.",
-    "story": {
-     "shape": "4",
-     "hook": "A football star throws his match-winning number 7 jersey into the stadium crowd, and little Toby catches it.",
-     "turn": "A commemorative championship wall photo reveals young Bob wearing the exact same jersey thirty years ago.",
-     "callback": "\"Dad, that's your shirt!\""
-    },
-    "beat_sheet": [
-     "At Moonport Stadium, the star striker tosses his number 7 jersey into the crowd where Toby snatches it -> because the jersey is massive on Toby, he shows it to Bob who stares at the stitched crest in shock -> so Lina notices the concourse Wall of Legends photo showing a young Bob wearing the exact number 7 jersey -> therefore the players salute Bob from the pitch while Lina delivers the revelation and Bob cries happy tears."
-    ],
-    "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing a navy windbreaker jacket over a grey tee. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow collared stadium polo and brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip hoodie over white tee. TOBY: 9-year-old neighbor boy, enthusiastic, wearing a faded blue football jersey.",
-    "music": "warm",
-    "key_props": "Moonport Waves number 7 royal blue jersey with a golden embroidered retro lightning bolt stitched over the left crest.",
-    "locations": [
-     {
-      "name": "Moonport Stadium Stands",
-      "look": "Empty concrete stadium tier with blue plastic seats, steel railings, viewed at 3/4 angle. High floodlights cast crisp golden-white beams across seats.",
-      "palette": "electric stadium blue, warm golden floodlight glow, cool twilight evening"
-     }
-    ],
-    "shots": [
-     {
-      "location": 0,
-      "opening": "Wide stadium floodlights beaming down onto the lower tier seats as crowd cheers echo.",
-      "light": "Blinding overhead stadium floodlights spilling warm rim light across heads and railings.",
-      "camera": "Handheld stadium dynamic tracking, quick cuts on action.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Wide shot from the pitch looking up into the grandstand railing",
-        "action": "The Waves star player hurls his bundled blue jersey high into the front row seats.",
-        "line": ""
-       },
-       {
-        "t": "3-6s",
-        "shot": "Medium shot of front row seats",
-        "action": "Toby leaps up with wide open arms, snatching the jersey out of the air right beside Bob.",
-        "line": "I caught it!"
-       },
-       {
-        "t": "6-8s",
-        "shot": "Extreme close-up on the caught jersey",
-        "action": "Toby's small hands grip the heavy fabric, showing bold white number 7 and a gold lightning crest.",
-        "line": ""
-       }
-      ]
-     },
-     {
-      "location": 0,
-      "opening": "Toby pulling the oversized jersey against his small chest in front of Bob's yellow polo.",
-      "light": "Angled warm floodlight illuminating Bob's stunned, softening expression.",
-      "camera": "Intimate eye-level medium shots with shallow depth of field.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Medium close-up of Toby holding the shirt against himself",
-        "action": "The hem drapes down past Toby's knees; Toby giggles and looks up at Bob.",
-        "line": "Too big for me."
-       },
-       {
-        "t": "3-6s",
-        "shot": "Close-up on Bob's face and trembling hands",
-        "action": "Bob touches the golden stitched lightning bolt emblem on the fabric, eyes wide with misty nostalgia.",
-        "line": ""
-       },
-       {
-        "t": "6-8s",
-        "shot": "Close-up of Moon beside them",
-        "action": "Moon pushes his round glasses up with one index finger, glancing from Bob to the concourse wall.",
-        "line": ""
-       }
-      ]
-     },
-     {
-      "location": 0,
-      "opening": "Lina following Moon's gaze toward the framed heritage board on the tunnel wall behind their seats.",
-      "light": "Direct overhead gallery spotlight focusing onto framed historical glass.",
-      "camera": "Slow rack focus from Lina's curious eyes to the framed archival photo.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Over-the-shoulder shot past Lina looking at the concourse wall",
-        "action": "Lina notices a large gold-framed vintage team photograph mounted under the tunnel archway.",
-        "line": ""
-       },
-       {
-        "t": "3-6s",
-        "shot": "Extreme close-up insert of the black-and-gold framed vintage photo",
-        "action": "A young, lean Bob with his mustache beams proudly, wearing this exact #7 lightning jersey, hoisting a trophy.",
-        "line": ""
-       },
-       {
-        "t": "6-8s",
-        "shot": "Close-up on Lina's face",
-        "action": "Lina's green eyes widen in pure shock and delight as she gasps softly.",
-        "line": "No way..."
-       }
-      ]
-     },
-     {
-      "location": 0,
-      "opening": "Wide shot from the pitch where the Waves team lines up along the touchline, looking toward the seats.",
-      "light": "Full golden floodlight glow washing over Bob's emotional face.",
-      "camera": "Low angle heroic close-up shifting into a warm group embrace.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Wide view from grandstand toward the pitch",
-        "action": "The star player and teammates look up toward Bob's row and applaud respectfully.",
-        "line": ""
-       },
-       {
-        "t": "3-6s",
-        "shot": "Medium shot of Lina gripping Bob's shoulder proudly",
-        "action": "Lina points excitedly from the framed photo back to the jersey in Toby's arms.",
-        "line": "Dad, that's your shirt!"
-       },
-       {
-        "t": "6-8s",
-        "shot": "Close-up of Bob tears streaming down his rosy cheeks",
-        "action": "Bob pulls Toby and Lina into a tight, emotional hug under the glowing lights, crying happily.",
-        "line": ""
-       }
-      ]
-     }
-    ],
-    "thumbnail": "High-contrast vertical shot of an emotional middle-aged man with a black mustache weeping tears of joy under stadium floodlights as his red-haired daughter proudly points at a vintage framed champion jersey.",
-    "caption": "He never bragged about his glory days... until tonight. ⚽🥹 #MoonportWaves #WholesomeStory #DadHero #FamilyMoments",
-    "clips": [
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"I caught it!\".\nLIGHTING: Blinding overhead stadium floodlights spilling warm rim light across heads and railings.\nCAMERA: 9:16 vertical, cinematic, Handheld stadium dynamic tracking, quick cuts on action.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide stadium floodlights beaming down onto the lower tier seats as crowd cheers echo.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty concrete stadium tier with blue plastic seats, steel railings, viewed at 3/4 angle. High floodlights cast crisp golden-white beams across seats.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing a navy windbreaker jacket over a grey tee. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow collared stadium polo and brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip hoodie over white tee. TOBY: 9-year-old neighbor boy, enthusiastic, wearing a faded blue football jersey.\nKEY PROPS (same look in every clip): Moonport Waves number 7 royal blue jersey with a golden embroidered retro lightning bolt stitched over the left crest.\nACTING:\n[0-3s] SHOT: Wide shot from the pitch looking up into the grandstand railing. The Waves star player hurls his bundled blue jersey high into the front row seats.\n[3-6s] SHOT: Medium shot of front row seats. Toby leaps up with wide open arms, snatching the jersey out of the air right beside Bob. Says: \"I caught it!\"\n[6-8s] SHOT: Extreme close-up on the caught jersey. Toby's small hands grip the heavy fabric, showing bold white number 7 and a gold lightning crest.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Too big for me.\".\nLIGHTING: Angled warm floodlight illuminating Bob's stunned, softening expression.\nCAMERA: 9:16 vertical, cinematic, Intimate eye-level medium shots with shallow depth of field.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Toby pulling the oversized jersey against his small chest in front of Bob's yellow polo.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty concrete stadium tier with blue plastic seats, steel railings, viewed at 3/4 angle. High floodlights cast crisp golden-white beams across seats.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing a navy windbreaker jacket over a grey tee. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow collared stadium polo and brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip hoodie over white tee. TOBY: 9-year-old neighbor boy, enthusiastic, wearing a faded blue football jersey.\nKEY PROPS (same look in every clip): Moonport Waves number 7 royal blue jersey with a golden embroidered retro lightning bolt stitched over the left crest.\nACTING:\n[0-3s] SHOT: Medium close-up of Toby holding the shirt against himself. The hem drapes down past Toby's knees; Toby giggles and looks up at Bob. Says: \"Too big for me.\"\n[3-6s] SHOT: Close-up on Bob's face and trembling hands. Bob touches the golden stitched lightning bolt emblem on the fabric, eyes wide with misty nostalgia.\n[6-8s] SHOT: Close-up of Moon beside them. Moon pushes his round glasses up with one index finger, glancing from Bob to the concourse wall.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"No way...\".\nLIGHTING: Direct overhead gallery spotlight focusing onto framed historical glass.\nCAMERA: 9:16 vertical, cinematic, Slow rack focus from Lina's curious eyes to the framed archival photo.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Lina following Moon's gaze toward the framed heritage board on the tunnel wall behind their seats.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty concrete stadium tier with blue plastic seats, steel railings, viewed at 3/4 angle. High floodlights cast crisp golden-white beams across seats.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing a navy windbreaker jacket over a grey tee. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow collared stadium polo and brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip hoodie over white tee. TOBY: 9-year-old neighbor boy, enthusiastic, wearing a faded blue football jersey.\nKEY PROPS (same look in every clip): Moonport Waves number 7 royal blue jersey with a golden embroidered retro lightning bolt stitched over the left crest.\nACTING:\n[0-3s] SHOT: Over-the-shoulder shot past Lina looking at the concourse wall. Lina notices a large gold-framed vintage team photograph mounted under the tunnel archway.\n[3-6s] SHOT: Extreme close-up insert of the black-and-gold framed vintage photo. A young, lean Bob with his mustache beams proudly, wearing this exact #7 lightning jersey, hoisting a trophy.\n[6-8s] SHOT: Close-up on Lina's face. Lina's green eyes widen in pure shock and delight as she gasps softly. Says: \"No way...\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Dad, that's your shirt!\".\nLIGHTING: Full golden floodlight glow washing over Bob's emotional face.\nCAMERA: 9:16 vertical, cinematic, Low angle heroic close-up shifting into a warm group embrace.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot from the pitch where the Waves team lines up along the touchline, looking toward the seats.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty concrete stadium tier with blue plastic seats, steel railings, viewed at 3/4 angle. High floodlights cast crisp golden-white beams across seats.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing a navy windbreaker jacket over a grey tee. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow collared stadium polo and brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip hoodie over white tee. TOBY: 9-year-old neighbor boy, enthusiastic, wearing a faded blue football jersey.\nKEY PROPS (same look in every clip): Moonport Waves number 7 royal blue jersey with a golden embroidered retro lightning bolt stitched over the left crest.\nACTING:\n[0-3s] SHOT: Wide view from grandstand toward the pitch. The star player and teammates look up toward Bob's row and applaud respectfully.\n[3-6s] SHOT: Medium shot of Lina gripping Bob's shoulder proudly. Lina points excitedly from the framed photo back to the jersey in Toby's arms. Says: \"Dad, that's your shirt!\"\n[6-8s] SHOT: Close-up of Bob tears streaming down his rosy cheeks. Bob pulls Toby and Lina into a tight, emotional hug under the glowing lights, crying happily.\nNatural lip sync, no subtitles, no on-screen text, no logos."
-    ],
-    "lib_id": 4,
-    "source": null,
-    "source_title": null
-   },
-   "video": "BAACAgQAAxkDAAIBtWsohk5MvJB2hngYmcfrFkTh9h3AAALYIwACf8lBUToE3P7KZMGcPQQ",
-   "posted": [],
-   "assets": {
-    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_dgYxBmlHkOvmKAFDA1gSN3AIaaBn2Imk/output_5ff1bcf404cf4798a604b2029d2a99eb.png",
-    "locs": [
-     "https://platform-outputs.agnes-ai.space/images/t2i/task_kqpsTW998UoSxMlsUs6adjIcvvIuAddj/output_28fc6aa17c4d4d19b06a3f69d88aa351.png"
-    ]
-   },
-   "advanced": true,
-   "made": 1797817934.9157686
-  }
- ],
+ "ready": [],
  "series_now": {
   "id": 1,
   "part": 1,
@@ -407,5 +254,14 @@
    "6b272e72ba690c34a11086a7"
   ],
   "wait": 1797841859.7845833
- }
+ },
+ "archive": [
+  {
+   "title": "When Toby caught the championship football shirt",
+   "video": "BAACAgQAAxkDAAIBtWsohk5MvJB2hngYmcfrFkTh9h3AAALYIwACf8lBUToE3P7KZMGcPQQ",
+   "kind": "single",
+   "series": null,
+   "at": 1797837686.376131
+  }
+ ]
 }
