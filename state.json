@@ -1,193 +1,7 @@
 {
  "offset": 853478306,
  "slot": "2026-12-22-9",
- "job": {
-  "idea": {
-   "title": "Always free | Part 1/3",
-   "why": "Remixes the kindness formula where a community gives back to an everyday hero.",
-   "story": {
-    "shape": "2",
-    "hook": "Grandma Pearl's pink ice cream truck loses power on the hottest afternoon.",
-    "turn": "Moon's multimeter shows a burnt relay while inventory spoils.",
-    "callback": "Always free."
-   },
-   "beat_sheet": [
-    "Grandma Pearl's pink truck loses power -> so Toby's football team rushes over with coins -> so Pearl opens the service window to check.",
-    "The thermometer climbs past safety limits -> so condensation drips onto melted cartons -> so Moon slides under the chassis to investigate.",
-    "Moon pulls out a burnt-out relay -> so Pearl checks her daily ledger with a heavy heart -> so the main breaker completely trips in the silence.",
-    "The interior temperature readout goes completely blank -> so Pearl stares at the quarantined stock -> so all eyes freeze on the sudden total shutdown."
-   ],
-   "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.",
-   "music": "warm",
-   "key_props": "A burnt-out black plastic compressor relay switch with melted pins, and Grandma Pearl's leather-bound daily inventory ledger showing columns of red numbers.",
-   "locations": [
-    {
-     "name": "Football Field Side",
-     "look": "Empty asphalt parking lane beside a bright green football field, 3/4 angle, harsh midday sun casting sharp shadows, pale blue sky and distant palm trees, warm cinematic light on the pink truck."
-    },
-    {
-     "name": "Inside Ice Cream Truck",
-     "look": "Cramped stainless steel interior, 3/4 angle, warm LED under-cabinet strip light reflecting off glass sneeze guards and melting ice cream tubs, soft golden afternoon light from the side window."
-    }
-   ],
-   "shots": [
-    {
-     "location": 0,
-     "opening": "Wide shot of the pink ice cream truck parked by the football field under harsh midday sun.",
-     "light": "Harsh overhead midday sun casting deep shadows beneath the truck chassis.",
-     "camera": "Handheld documentary style, shifting focus from melting cones to anxious faces.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium close-up on Toby's anxious face",
-       "action": "Toby holds out a fistful of coins, staring in disbelief at the silent truck.",
-       "line": "The fridge stopped humming!"
-      },
-      {
-       "t": "3-6s",
-       "shot": "Over-the-shoulder from Pearl looking out",
-       "action": "Pearl opens the sliding service window slowly, her brow furrowing with worry.",
-       "line": " Oh no, not now."
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up insert of melting ice cream cartons",
-       "action": "Thick pink condensation drips down the cardboard carton edges.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 1,
-     "opening": "Interior shot of the stainless steel service counter with droplets of condensation falling.",
-     "light": "Warm internal LEDs mixed with harsh daylight spilling through the open window.",
-     "camera": "Tension-building steady shots moving closer to the control panel.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Extreme close-up of the digital thermometer",
-       "action": "The red numbers tick past the safety limit, flashing rapidly.",
-       "line": "It's getting too warm."
-      },
-      {
-       "t": "3-6s",
-       "shot": "Wide shot under the truck chassis",
-       "action": "Moon slides out from beneath the bumper holding a small black component.",
-       "line": "The relay fried completely."
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up on Pearl's hands",
-       "action": "Pearl flips open her daily inventory ledger, staring at the financial loss.",
-       "line": "All of today's stock..."
-      }
-     ]
-    },
-    {
-     "location": 1,
-     "opening": "Close-up of the ledger pages filled with handwritten inventory tallies and totals.",
-     "light": "Warm side light from the window catching the paper edges and Pearl's glasses.",
-     "camera": "Slow push-in emphasizing mounting pressure and quiet dread.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium close-up on Pearl's face",
-       "action": "Pearl looks up from the ledger, her lips pressed together tightly in quiet distress.",
-       "line": "We can't sell any of this."
-      },
-      {
-       "t": "3-6s",
-       "shot": "Close-up on the main electrical panel",
-       "action": "Moon presses his thumb against the toggle switch, trying to reset the system.",
-       "line": "Let me try this."
-      },
-      {
-       "t": "6-8s",
-       "shot": "Extreme close-up of the circuit breaker",
-       "action": "The heavy-duty breaker trips downward with a sharp, echoing snap.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Wide shot of the pink ice cream truck sitting silently under the glaring sun.",
-     "light": "Fading afternoon light casting long, dramatic shadows across the asphalt.",
-     "camera": "Locked-off dramatic wide shot holding steady on the silent, quarantined vehicle.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium shot of Moon and Pearl",
-       "action": "Moon pushes his glasses up with one finger, staring grimly at the dead control panel.",
-       "line": "The whole circuit is dead."
-      },
-      {
-       "t": "3-6s",
-       "shot": "Close-up on Toby's football team",
-       "action": "The kids lower their coins slowly, watching the truck with quiet disappointment.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up on Pearl's shocked face",
-       "action": "Pearl stares blankly at the red quarantine notice taped to her window.",
-       "line": "Quarantined?"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "image prompt: An elderly woman with a white bun looking shocked inside a pink ice cream truck while a young mechanic in navy overalls checks a dead panel under warm sunset light.",
-   "hook_text": "Her ice cream truck died... then this happened",
-   "caption": "Always free - Part 1/3. Part 2 comes tomorrow. Follow so you don't miss it!\n\nGrandma Pearl's truck lost power right when the kids needed her most. What would you do if your business stopped in an instant? \n\n#kindness #mechanic #wholesome #moonport",
-   "clips": [
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"The fridge stopped humming!\" \" Oh no, not now.\".\nLIGHTING: Harsh overhead midday sun casting deep shadows beneath the truck chassis.\nCAMERA: 9:16 vertical, cinematic, Handheld documentary style, shifting focus from melting cones to anxious faces.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot of the pink ice cream truck parked by the football field under harsh midday sun.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty asphalt parking lane beside a bright green football field, 3/4 angle, harsh midday sun casting sharp shadows, pale blue sky and distant palm trees, warm cinematic light on the pink truck.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): A burnt-out black plastic compressor relay switch with melted pins, and Grandma Pearl's leather-bound daily inventory ledger showing columns of red numbers.\nACTING:\n[0-3s] SHOT: Medium close-up on Toby's anxious face. Toby holds out a fistful of coins, staring in disbelief at the silent truck. Says: \"The fridge stopped humming!\"\n[3-6s] SHOT: Over-the-shoulder from Pearl looking out. Pearl opens the sliding service window slowly, her brow furrowing with worry. Says: \" Oh no, not now.\"\n[6-8s] SHOT: Close-up insert of melting ice cream cartons. Thick pink condensation drips down the cardboard carton edges.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"It's getting too warm.\" \"The relay fried completely.\" \"All of today's stock...\".\nLIGHTING: Warm internal LEDs mixed with harsh daylight spilling through the open window.\nCAMERA: 9:16 vertical, cinematic, Tension-building steady shots moving closer to the control panel.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Interior shot of the stainless steel service counter with droplets of condensation falling.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cramped stainless steel interior, 3/4 angle, warm LED under-cabinet strip light reflecting off glass sneeze guards and melting ice cream tubs, soft golden afternoon light from the side window.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): A burnt-out black plastic compressor relay switch with melted pins, and Grandma Pearl's leather-bound daily inventory ledger showing columns of red numbers.\nACTING:\n[0-3s] SHOT: Extreme close-up of the digital thermometer. The red numbers tick past the safety limit, flashing rapidly. Says: \"It's getting too warm.\"\n[3-6s] SHOT: Wide shot under the truck chassis. Moon slides out from beneath the bumper holding a small black component. Says: \"The relay fried completely.\"\n[6-8s] SHOT: Close-up on Pearl's hands. Pearl flips open her daily inventory ledger, staring at the financial loss. Says: \"All of today's stock...\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"We can't sell any of this.\" \"Let me try this.\".\nLIGHTING: Warm side light from the window catching the paper edges and Pearl's glasses.\nCAMERA: 9:16 vertical, cinematic, Slow push-in emphasizing mounting pressure and quiet dread.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up of the ledger pages filled with handwritten inventory tallies and totals.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cramped stainless steel interior, 3/4 angle, warm LED under-cabinet strip light reflecting off glass sneeze guards and melting ice cream tubs, soft golden afternoon light from the side window.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): A burnt-out black plastic compressor relay switch with melted pins, and Grandma Pearl's leather-bound daily inventory ledger showing columns of red numbers.\nACTING:\n[0-3s] SHOT: Medium close-up on Pearl's face. Pearl looks up from the ledger, her lips pressed together tightly in quiet distress. Says: \"We can't sell any of this.\"\n[3-6s] SHOT: Close-up on the main electrical panel. Moon presses his thumb against the toggle switch, trying to reset the system. Says: \"Let me try this.\"\n[6-8s] SHOT: Extreme close-up of the circuit breaker. The heavy-duty breaker trips downward with a sharp, echoing snap.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"The whole circuit is dead.\" \"Quarantined?\".\nLIGHTING: Fading afternoon light casting long, dramatic shadows across the asphalt.\nCAMERA: 9:16 vertical, cinematic, Locked-off dramatic wide shot holding steady on the silent, quarantined vehicle.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot of the pink ice cream truck sitting silently under the glaring sun.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty asphalt parking lane beside a bright green football field, 3/4 angle, harsh midday sun casting sharp shadows, pale blue sky and distant palm trees, warm cinematic light on the pink truck.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): A burnt-out black plastic compressor relay switch with melted pins, and Grandma Pearl's leather-bound daily inventory ledger showing columns of red numbers.\nACTING:\n[0-3s] SHOT: Medium shot of Moon and Pearl. Moon pushes his glasses up with one finger, staring grimly at the dead control panel. Says: \"The whole circuit is dead.\"\n[3-6s] SHOT: Close-up on Toby's football team. The kids lower their coins slowly, watching the truck with quiet disappointment.\n[6-8s] SHOT: Close-up on Pearl's shocked face. Pearl stares blankly at the red quarantine notice taped to her window. Says: \"Quarantined?\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
-   ],
-   "kind": "series",
-   "series": {
-    "id": 2,
-    "title": "Always free",
-    "part": 1
-   },
-   "lib_id": null,
-   "source": null,
-   "source_title": null
-  },
-  "clips": [],
-  "status": "generating",
-  "posted": [],
-  "gen": [
-   {
-    "id": "task_6Qy7eQojb6VDwtnU9T2FakVfdzOs6ZEb",
-    "t": 1797935666.0241833,
-    "file": "BAACAgQAAxkDAAID6WsqVA3icRv7xTZsKPgaJHkb88DkAAIpJQACGWxZUVGpFUoKa20SPQQ"
-   },
-   {
-    "id": "task_1O8oUynvGVwxjg0sEaQxNevRg5U2AEll",
-    "t": 1797945853.0060368,
-    "file": "BAACAgQAAxkDAAIEE2sqe9BhetuJ5qHsd4bNqyBDHBhwAAJ6JQACGWxZUQyVkRWFxcbWPQQ"
-   },
-   {
-    "id": "task_iKa37AcOsXsGIZ6BGTBvwdmuf9thpJPV",
-    "t": 1797948308.3064947
-   },
-   {
-    "id": "task_bmIN1FiUffqut39idFdjCwnLOeXvoU3Z",
-    "t": 1797946353.2697074,
-    "file": "BAACAgQAAxkDAAIEGGsqgFqE3iS0peBlKQoRlJY2h8ohAAKIJQACGWxZUdtp2SHsowmIPQQ"
-   }
-  ],
-  "assets": {
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_l0tjf2LPnBkT4lmZcQGRl2HEUZQ0S81v/output_50f7a87553504ad595799857ab4a9eb1.png",
-   "locs": [
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_UBhzZIMe7RsHDOkoIdpHH8UOlUDQ9NfB/output_6672be23238a4780be9cb7454f62ef76.png",
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_6klDsBMSCa1aiZs0YF5Pm08PXEvVijIb/output_928a400898ec44c48c8e0e447062cc24.png"
-   ]
-  },
-  "auto_retries": 2
- },
+ "job": null,
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -706,12 +520,195 @@
    },
    "advanced": true,
    "made": 1797933798.827084
+  },
+  {
+   "idea": {
+    "title": "Always free | Part 1/3",
+    "why": "Remixes the kindness formula where a community gives back to an everyday hero.",
+    "story": {
+     "shape": "2",
+     "hook": "Grandma Pearl's pink ice cream truck loses power on the hottest afternoon.",
+     "turn": "Moon's multimeter shows a burnt relay while inventory spoils.",
+     "callback": "Always free."
+    },
+    "beat_sheet": [
+     "Grandma Pearl's pink truck loses power -> so Toby's football team rushes over with coins -> so Pearl opens the service window to check.",
+     "The thermometer climbs past safety limits -> so condensation drips onto melted cartons -> so Moon slides under the chassis to investigate.",
+     "Moon pulls out a burnt-out relay -> so Pearl checks her daily ledger with a heavy heart -> so the main breaker completely trips in the silence.",
+     "The interior temperature readout goes completely blank -> so Pearl stares at the quarantined stock -> so all eyes freeze on the sudden total shutdown."
+    ],
+    "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.",
+    "music": "warm",
+    "key_props": "A burnt-out black plastic compressor relay switch with melted pins, and Grandma Pearl's leather-bound daily inventory ledger showing columns of red numbers.",
+    "locations": [
+     {
+      "name": "Football Field Side",
+      "look": "Empty asphalt parking lane beside a bright green football field, 3/4 angle, harsh midday sun casting sharp shadows, pale blue sky and distant palm trees, warm cinematic light on the pink truck."
+     },
+     {
+      "name": "Inside Ice Cream Truck",
+      "look": "Cramped stainless steel interior, 3/4 angle, warm LED under-cabinet strip light reflecting off glass sneeze guards and melting ice cream tubs, soft golden afternoon light from the side window."
+     }
+    ],
+    "shots": [
+     {
+      "location": 0,
+      "opening": "Wide shot of the pink ice cream truck parked by the football field under harsh midday sun.",
+      "light": "Harsh overhead midday sun casting deep shadows beneath the truck chassis.",
+      "camera": "Handheld documentary style, shifting focus from melting cones to anxious faces.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium close-up on Toby's anxious face",
+        "action": "Toby holds out a fistful of coins, staring in disbelief at the silent truck.",
+        "line": "The fridge stopped humming!"
+       },
+       {
+        "t": "3-6s",
+        "shot": "Over-the-shoulder from Pearl looking out",
+        "action": "Pearl opens the sliding service window slowly, her brow furrowing with worry.",
+        "line": " Oh no, not now."
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up insert of melting ice cream cartons",
+        "action": "Thick pink condensation drips down the cardboard carton edges.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 1,
+      "opening": "Interior shot of the stainless steel service counter with droplets of condensation falling.",
+      "light": "Warm internal LEDs mixed with harsh daylight spilling through the open window.",
+      "camera": "Tension-building steady shots moving closer to the control panel.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Extreme close-up of the digital thermometer",
+        "action": "The red numbers tick past the safety limit, flashing rapidly.",
+        "line": "It's getting too warm."
+       },
+       {
+        "t": "3-6s",
+        "shot": "Wide shot under the truck chassis",
+        "action": "Moon slides out from beneath the bumper holding a small black component.",
+        "line": "The relay fried completely."
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up on Pearl's hands",
+        "action": "Pearl flips open her daily inventory ledger, staring at the financial loss.",
+        "line": "All of today's stock..."
+       }
+      ]
+     },
+     {
+      "location": 1,
+      "opening": "Close-up of the ledger pages filled with handwritten inventory tallies and totals.",
+      "light": "Warm side light from the window catching the paper edges and Pearl's glasses.",
+      "camera": "Slow push-in emphasizing mounting pressure and quiet dread.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium close-up on Pearl's face",
+        "action": "Pearl looks up from the ledger, her lips pressed together tightly in quiet distress.",
+        "line": "We can't sell any of this."
+       },
+       {
+        "t": "3-6s",
+        "shot": "Close-up on the main electrical panel",
+        "action": "Moon presses his thumb against the toggle switch, trying to reset the system.",
+        "line": "Let me try this."
+       },
+       {
+        "t": "6-8s",
+        "shot": "Extreme close-up of the circuit breaker",
+        "action": "The heavy-duty breaker trips downward with a sharp, echoing snap.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Wide shot of the pink ice cream truck sitting silently under the glaring sun.",
+      "light": "Fading afternoon light casting long, dramatic shadows across the asphalt.",
+      "camera": "Locked-off dramatic wide shot holding steady on the silent, quarantined vehicle.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium shot of Moon and Pearl",
+        "action": "Moon pushes his glasses up with one finger, staring grimly at the dead control panel.",
+        "line": "The whole circuit is dead."
+       },
+       {
+        "t": "3-6s",
+        "shot": "Close-up on Toby's football team",
+        "action": "The kids lower their coins slowly, watching the truck with quiet disappointment.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up on Pearl's shocked face",
+        "action": "Pearl stares blankly at the red quarantine notice taped to her window.",
+        "line": "Quarantined?"
+       }
+      ]
+     }
+    ],
+    "thumbnail": "image prompt: An elderly woman with a white bun looking shocked inside a pink ice cream truck while a young mechanic in navy overalls checks a dead panel under warm sunset light.",
+    "hook_text": "Her ice cream truck died... then this happened",
+    "caption": "Always free - Part 1/3. Part 2 comes tomorrow. Follow so you don't miss it!\n\nGrandma Pearl's truck lost power right when the kids needed her most. What would you do if your business stopped in an instant? \n\n#kindness #mechanic #wholesome #moonport",
+    "clips": [
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"The fridge stopped humming!\" \" Oh no, not now.\".\nLIGHTING: Harsh overhead midday sun casting deep shadows beneath the truck chassis.\nCAMERA: 9:16 vertical, cinematic, Handheld documentary style, shifting focus from melting cones to anxious faces.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot of the pink ice cream truck parked by the football field under harsh midday sun.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty asphalt parking lane beside a bright green football field, 3/4 angle, harsh midday sun casting sharp shadows, pale blue sky and distant palm trees, warm cinematic light on the pink truck.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): A burnt-out black plastic compressor relay switch with melted pins, and Grandma Pearl's leather-bound daily inventory ledger showing columns of red numbers.\nACTING:\n[0-3s] SHOT: Medium close-up on Toby's anxious face. Toby holds out a fistful of coins, staring in disbelief at the silent truck. Says: \"The fridge stopped humming!\"\n[3-6s] SHOT: Over-the-shoulder from Pearl looking out. Pearl opens the sliding service window slowly, her brow furrowing with worry. Says: \" Oh no, not now.\"\n[6-8s] SHOT: Close-up insert of melting ice cream cartons. Thick pink condensation drips down the cardboard carton edges.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"It's getting too warm.\" \"The relay fried completely.\" \"All of today's stock...\".\nLIGHTING: Warm internal LEDs mixed with harsh daylight spilling through the open window.\nCAMERA: 9:16 vertical, cinematic, Tension-building steady shots moving closer to the control panel.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Interior shot of the stainless steel service counter with droplets of condensation falling.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cramped stainless steel interior, 3/4 angle, warm LED under-cabinet strip light reflecting off glass sneeze guards and melting ice cream tubs, soft golden afternoon light from the side window.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): A burnt-out black plastic compressor relay switch with melted pins, and Grandma Pearl's leather-bound daily inventory ledger showing columns of red numbers.\nACTING:\n[0-3s] SHOT: Extreme close-up of the digital thermometer. The red numbers tick past the safety limit, flashing rapidly. Says: \"It's getting too warm.\"\n[3-6s] SHOT: Wide shot under the truck chassis. Moon slides out from beneath the bumper holding a small black component. Says: \"The relay fried completely.\"\n[6-8s] SHOT: Close-up on Pearl's hands. Pearl flips open her daily inventory ledger, staring at the financial loss. Says: \"All of today's stock...\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"We can't sell any of this.\" \"Let me try this.\".\nLIGHTING: Warm side light from the window catching the paper edges and Pearl's glasses.\nCAMERA: 9:16 vertical, cinematic, Slow push-in emphasizing mounting pressure and quiet dread.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up of the ledger pages filled with handwritten inventory tallies and totals.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cramped stainless steel interior, 3/4 angle, warm LED under-cabinet strip light reflecting off glass sneeze guards and melting ice cream tubs, soft golden afternoon light from the side window.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): A burnt-out black plastic compressor relay switch with melted pins, and Grandma Pearl's leather-bound daily inventory ledger showing columns of red numbers.\nACTING:\n[0-3s] SHOT: Medium close-up on Pearl's face. Pearl looks up from the ledger, her lips pressed together tightly in quiet distress. Says: \"We can't sell any of this.\"\n[3-6s] SHOT: Close-up on the main electrical panel. Moon presses his thumb against the toggle switch, trying to reset the system. Says: \"Let me try this.\"\n[6-8s] SHOT: Extreme close-up of the circuit breaker. The heavy-duty breaker trips downward with a sharp, echoing snap.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"The whole circuit is dead.\" \"Quarantined?\".\nLIGHTING: Fading afternoon light casting long, dramatic shadows across the asphalt.\nCAMERA: 9:16 vertical, cinematic, Locked-off dramatic wide shot holding steady on the silent, quarantined vehicle.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot of the pink ice cream truck sitting silently under the glaring sun.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty asphalt parking lane beside a bright green football field, 3/4 angle, harsh midday sun casting sharp shadows, pale blue sky and distant palm trees, warm cinematic light on the pink truck.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): A burnt-out black plastic compressor relay switch with melted pins, and Grandma Pearl's leather-bound daily inventory ledger showing columns of red numbers.\nACTING:\n[0-3s] SHOT: Medium shot of Moon and Pearl. Moon pushes his glasses up with one finger, staring grimly at the dead control panel. Says: \"The whole circuit is dead.\"\n[3-6s] SHOT: Close-up on Toby's football team. The kids lower their coins slowly, watching the truck with quiet disappointment.\n[6-8s] SHOT: Close-up on Pearl's shocked face. Pearl stares blankly at the red quarantine notice taped to her window. Says: \"Quarantined?\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+    ],
+    "kind": "series",
+    "series": {
+     "id": 2,
+     "title": "Always free",
+     "part": 1
+    },
+    "lib_id": null,
+    "source": null,
+    "source_title": null
+   },
+   "video": "BAACAgQAAxkDAAIEIWsqh8tuiXpYhoIm1ax4cQfTJGGxAAKYJQACGWxZUa021I_nNktiPQQ",
+   "posted": [],
+   "assets": {
+    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_l0tjf2LPnBkT4lmZcQGRl2HEUZQ0S81v/output_50f7a87553504ad595799857ab4a9eb1.png",
+    "locs": [
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_UBhzZIMe7RsHDOkoIdpHH8UOlUDQ9NfB/output_6672be23238a4780be9cb7454f62ef76.png",
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_6klDsBMSCa1aiZs0YF5Pm08PXEvVijIb/output_928a400898ec44c48c8e0e447062cc24.png"
+    ]
+   },
+   "advanced": true,
+   "made": 1797949388.5975754
   }
  ],
  "series_now": {
   "id": 2,
-  "part": 1,
-  "fixed": null,
+  "part": 2,
+  "fixed": {
+   "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.",
+   "key_props": "A burnt-out black plastic compressor relay switch with melted pins, and Grandma Pearl's leather-bound daily inventory ledger showing columns of red numbers.",
+   "locations": [
+    {
+     "name": "Football Field Side",
+     "look": "Empty asphalt parking lane beside a bright green football field, 3/4 angle, harsh midday sun casting sharp shadows, pale blue sky and distant palm trees, warm cinematic light on the pink truck."
+    },
+    {
+     "name": "Inside Ice Cream Truck",
+     "look": "Cramped stainless steel interior, 3/4 angle, warm LED under-cabinet strip light reflecting off glass sneeze guards and melting ice cream tubs, soft golden afternoon light from the side window."
+    }
+   ],
+   "recap": [
+    "Part 1: Grandma Pearl's pink truck loses power -> so Toby's football team rushes over with coins -> so Pearl opens the service window to check. The thermometer climbs past safety limits -> so condensation drips onto melted cartons -> so Moon slides under the chassis to investigate. Moon pulls out a burnt-out relay -> so Pearl checks her daily ledger with a heavy heart -> so the main breaker completely trips in the silence. The interior temperature readout goes completely blank -> so Pearl stares at the quarantined stock -> so all eyes freeze on the sudden total shutdown."
+   ],
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_l0tjf2LPnBkT4lmZcQGRl2HEUZQ0S81v/output_50f7a87553504ad595799857ab4a9eb1.png"
+  },
   "plan": {
    "id": 2,
    "title": "Always free",
