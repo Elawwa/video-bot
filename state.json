@@ -1,6 +1,6 @@
 {
  "offset": 853478306,
- "slot": "2026-12-21-21",
+ "slot": "2026-12-22-9",
  "job": {
   "idea": {
    "title": "He mocked the wrong mechanic... karma hit fast",
@@ -149,7 +149,7 @@
   "gen": [
    {
     "id": null,
-    "t": 1797922274.8852828
+    "t": 1797924097.9979582
    },
    {
     "id": "task_0r8SNmb6h4TdukFc0rBLl9vvYX7ctP3g",
@@ -162,8 +162,9 @@
     "file": "BAACAgQAAxkDAAIDpWsqHLtdEYLKKjh8NVXaCqmIsAP4AAIoKgACGWxRUWtQULymvZXlPQQ"
    },
    {
-    "id": null,
-    "t": 1797922275.0888653
+    "id": "task_cV5TbuH5rCpK4P80ogsWn10r8FcDSduV",
+    "t": 1797923330.8036797,
+    "file": "BAACAgQAAxkDAAIDsWsqJElpteHK-7xfyxy-L0FkkIwVAAJDKgACGWxRUXYGdChcBdYEPQQ"
    }
   ],
   "assets": {
@@ -208,166 +209,6 @@
  "queue": [],
  "owed": [],
  "ready": [
-  {
-   "idea": {
-    "title": "Arrogant manager trashed the old smoker... instant regret",
-    "why": "Remixes the underdog formula where an arrogant boss discards classic equipment, allowing our hero to fix the planted defect and serve the boss's own customers.",
-    "story": {
-     "shape": "3",
-     "hook": "An arrogant diner manager kicks a vintage smoker's stuck damper and orders Moon to dump it out back.",
-     "turn": "Moon frees the jammed airflow valve and fires up the smoker at Bob's garage, pulling all the diner's hungry patrons across the street.",
-     "callback": "Out back."
-    },
-    "beat_sheet": [
-     "Manager kicks the stuck damper on the diner's antique smoker and orders Moon to haul the trash away -> because Moon sees the jammed damper is the only issue, he takes it across to Bob's garage -> so the garage crew fires up amazing barbecue that lures away all diner patrons -> the defeated manager comes begging for help and gets sent to sweep out back."
-    ],
-    "characters": "MOON: slim young man, about 22. Messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50. Big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23. Bob's daughter and Moon's best friend. Wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Red zip jacket, white T-shirt, blue jeans. MANAGER: sharp-featured man in his 30s, slicked hair, stiff purple tie, arrogant sneer.",
-    "music": "fun",
-    "key_props": "A heavy vintage black cast-iron barrel smoker with a jammed chimney exhaust damper flap caked in soot.",
-    "locations": [
-     {
-      "name": "Harbor Diner Sidewalk",
-      "look": "Red brick diner exterior and service alley, 3/4 angle, harsh overhead midday sun casting sharp dark shadows across the concrete curb, warm red-and-white retro diner palette.",
-      "lighting": "Harsh overhead midday sun casting sharp shadows under hat brims and cheekbones."
-     },
-     {
-      "name": "Bob's Garage Forecourt",
-      "look": "Cobblestone driveway in front of the open brick garage, 3/4 angle, warm golden afternoon sunlight washing over garage doors and Big Betty, rustic brick and sea-blue palette.",
-      "lighting": "Warm golden afternoon sunlight bouncing softly off cobblestones onto faces."
-     }
-    ],
-    "shots": [
-     {
-      "location": 0,
-      "opening": "Harsh midday light hits a scuffed dress shoe kicking the cast-iron smoker's chimney.",
-      "light": "Harsh overhead midday sun hitting the manager's forehead and Moon's glasses.",
-      "camera": "Dynamic low-angle tracking with sharp cuts between aggressive posture and calm focus.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Low-angle close-up on the arrogant manager kicking the smoker's chimney damper shut.",
-        "action": "The manager scowls, pointing aggressively toward the alley street corner.",
-        "line": "Wheel this trash out back!"
-       },
-       {
-        "t": "3-6s",
-        "shot": "Medium over-the-shoulder shot behind the manager looking down at Moon and Bob.",
-        "action": "Moon calmly sets down his brass wrench while Bob gasps with hands on hips.",
-        "line": ""
-       },
-       {
-        "t": "6-8s",
-        "shot": "Extreme close-up insert of the smoker's exhaust flap.",
-        "action": "Moon's gloved finger tests the damper flap, finding it tightly wedged by hardened black soot.",
-        "line": ""
-       }
-      ]
-     },
-     {
-      "location": 1,
-      "opening": "Golden sunlight gleams on Moon's wrench prying the stuck damper free.",
-      "light": "Warm golden sunlight glowing against the brick garage and the trio's faces.",
-      "camera": "Crisp medium shots with brisk mechanical movement and family teamwork.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Close-up on Moon tapping the cast-iron damper with a steel wrench.",
-        "action": "The flap pops open with a crisp metallic click; Moon pushes up his glasses with one finger.",
-        "line": ""
-       },
-       {
-        "t": "3-6s",
-        "shot": "Medium shot of Lina and Bob by the smoker's firebox.",
-        "action": "Lina scoops aromatic hickory chips inside while Bob proudly lays huge seasoned ribs on the grate.",
-        "line": ""
-       },
-       {
-        "t": "6-8s",
-        "shot": "Wide shot of Bob's garage forecourt as sweet blue wood smoke curls into the sky.",
-        "action": "Lina wipes her hands with a bright grin as rich, savory smoke drifts across the street.",
-        "line": ""
-       }
-      ]
-     },
-     {
-      "location": 0,
-      "opening": "Black greasy smoke billows through the Harbor Diner's open front windows.",
-      "light": "Harsh midday light clashing with dark choking smoke at the diner entrance.",
-      "camera": "Whip pans showing chaotic diner interior contrasting with the magnetic draw outdoors.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Medium shot through the diner window showing the manager panicked over a smoking electric warmer.",
-        "action": "The manager coughs as charred grey patties burn on a cheap glowing electric coil.",
-        "line": ""
-       },
-       {
-        "t": "3-6s",
-        "shot": "Close-up on seated diner customers sniffing the air in surprise.",
-        "action": "Two hungry customers drop their menus, turn their heads, and follow the sweet hickory aroma outside.",
-        "line": ""
-       },
-       {
-        "t": "6-8s",
-        "shot": "Wide shot looking from diner across Harbor Road to Bob's Garage.",
-        "action": "A long queue of diner patrons lines up eagerly around Moon's bubbling, fragrant smoker.",
-        "line": ""
-       }
-      ]
-     },
-     {
-      "location": 1,
-      "opening": "The defeated manager approaches the bustling garage barbecue with an empty metal tray.",
-      "light": "Rich golden hour light illuminating the satisfied crowd and Moon's calm expression.",
-      "camera": "Eye-level medium shots resolving in an ironic, satisfying framing.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Over-the-shoulder shot behind Moon looking at the sweating, humble manager.",
-        "action": "The manager fidgets with his silver serving tray, offering a nervous, pleading grin.",
-        "line": "Got room for me?"
-       },
-       {
-        "t": "3-6s",
-        "shot": "Close-up on Moon with a calm half-smile, thrusting a worn straw broom forward.",
-        "action": "Moon points thumb over his shoulder toward the messy alley bins.",
-        "line": "Out back."
-       },
-       {
-        "t": "6-8s",
-        "shot": "Wide humorous final shot of the garage front.",
-        "action": "Lina serves juicy ribs to smiling customers while the manager sheepishly sweeps garbage in the rear alley.",
-        "line": ""
-       }
-      ]
-     }
-    ],
-    "thumbnail": "High-contrast 3D animation style vertical frame: Moon pushing up his black round glasses while holding a smoking barbecue rack, as an arrogant diner manager in a crooked tie stands humiliated holding a broom.",
-    "hook_text": "He trashed the wrong smoker",
-    "caption": "The new diner manager thought the old smoker was junk until his customers followed the smoke across the street.\nWould you have handed him the broom or a plate of ribs?\n#karma #satisfying #mechanic #underdog",
-    "clips": [
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Wheel this trash out back!\".\nLIGHTING: Harsh overhead midday sun hitting the manager's forehead and Moon's glasses.\nCAMERA: 9:16 vertical, cinematic, Dynamic low-angle tracking with sharp cuts between aggressive posture and calm focus.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Harsh midday light hits a scuffed dress shoe kicking the cast-iron smoker's chimney.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Red brick diner exterior and service alley, 3/4 angle, harsh overhead midday sun casting sharp dark shadows across the concrete curb, warm red-and-white retro diner palette.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22. Messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50. Big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23. Bob's daughter and Moon's best friend. Wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Red zip jacket, white T-shirt, blue jeans. MANAGER: sharp-featured man in his 30s, slicked hair, stiff purple tie, arrogant sneer.\nKEY PROPS (same look in every clip): A heavy vintage black cast-iron barrel smoker with a jammed chimney exhaust damper flap caked in soot.\nACTING:\n[0-3s] SHOT: Low-angle close-up on the arrogant manager kicking the smoker's chimney damper shut.. The manager scowls, pointing aggressively toward the alley street corner. Says: \"Wheel this trash out back!\"\n[3-6s] SHOT: Medium over-the-shoulder shot behind the manager looking down at Moon and Bob.. Moon calmly sets down his brass wrench while Bob gasps with hands on hips.\n[6-8s] SHOT: Extreme close-up insert of the smoker's exhaust flap.. Moon's gloved finger tests the damper flap, finding it tightly wedged by hardened black soot.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Warm golden sunlight glowing against the brick garage and the trio's faces.\nCAMERA: 9:16 vertical, cinematic, Crisp medium shots with brisk mechanical movement and family teamwork.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Golden sunlight gleams on Moon's wrench prying the stuck damper free.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cobblestone driveway in front of the open brick garage, 3/4 angle, warm golden afternoon sunlight washing over garage doors and Big Betty, rustic brick and sea-blue palette.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22. Messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50. Big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23. Bob's daughter and Moon's best friend. Wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Red zip jacket, white T-shirt, blue jeans. MANAGER: sharp-featured man in his 30s, slicked hair, stiff purple tie, arrogant sneer.\nKEY PROPS (same look in every clip): A heavy vintage black cast-iron barrel smoker with a jammed chimney exhaust damper flap caked in soot.\nACTING:\n[0-3s] SHOT: Close-up on Moon tapping the cast-iron damper with a steel wrench.. The flap pops open with a crisp metallic click; Moon pushes up his glasses with one finger.\n[3-6s] SHOT: Medium shot of Lina and Bob by the smoker's firebox.. Lina scoops aromatic hickory chips inside while Bob proudly lays huge seasoned ribs on the grate.\n[6-8s] SHOT: Wide shot of Bob's garage forecourt as sweet blue wood smoke curls into the sky.. Lina wipes her hands with a bright grin as rich, savory smoke drifts across the street.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Harsh midday light clashing with dark choking smoke at the diner entrance.\nCAMERA: 9:16 vertical, cinematic, Whip pans showing chaotic diner interior contrasting with the magnetic draw outdoors.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Black greasy smoke billows through the Harbor Diner's open front windows.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Red brick diner exterior and service alley, 3/4 angle, harsh overhead midday sun casting sharp dark shadows across the concrete curb, warm red-and-white retro diner palette.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22. Messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50. Big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23. Bob's daughter and Moon's best friend. Wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Red zip jacket, white T-shirt, blue jeans. MANAGER: sharp-featured man in his 30s, slicked hair, stiff purple tie, arrogant sneer.\nKEY PROPS (same look in every clip): A heavy vintage black cast-iron barrel smoker with a jammed chimney exhaust damper flap caked in soot.\nACTING:\n[0-3s] SHOT: Medium shot through the diner window showing the manager panicked over a smoking electric warmer.. The manager coughs as charred grey patties burn on a cheap glowing electric coil.\n[3-6s] SHOT: Close-up on seated diner customers sniffing the air in surprise.. Two hungry customers drop their menus, turn their heads, and follow the sweet hickory aroma outside.\n[6-8s] SHOT: Wide shot looking from diner across Harbor Road to Bob's Garage.. A long queue of diner patrons lines up eagerly around Moon's bubbling, fragrant smoker.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Got room for me?\" \"Out back.\".\nLIGHTING: Rich golden hour light illuminating the satisfied crowd and Moon's calm expression.\nCAMERA: 9:16 vertical, cinematic, Eye-level medium shots resolving in an ironic, satisfying framing.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: The defeated manager approaches the bustling garage barbecue with an empty metal tray.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cobblestone driveway in front of the open brick garage, 3/4 angle, warm golden afternoon sunlight washing over garage doors and Big Betty, rustic brick and sea-blue palette.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22. Messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50. Big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23. Bob's daughter and Moon's best friend. Wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Red zip jacket, white T-shirt, blue jeans. MANAGER: sharp-featured man in his 30s, slicked hair, stiff purple tie, arrogant sneer.\nKEY PROPS (same look in every clip): A heavy vintage black cast-iron barrel smoker with a jammed chimney exhaust damper flap caked in soot.\nACTING:\n[0-3s] SHOT: Over-the-shoulder shot behind Moon looking at the sweating, humble manager.. The manager fidgets with his silver serving tray, offering a nervous, pleading grin. Says: \"Got room for me?\"\n[3-6s] SHOT: Close-up on Moon with a calm half-smile, thrusting a worn straw broom forward.. Moon points thumb over his shoulder toward the messy alley bins. Says: \"Out back.\"\n[6-8s] SHOT: Wide humorous final shot of the garage front.. Lina serves juicy ribs to smiling customers while the manager sheepishly sweeps garbage in the rear alley.\nNatural lip sync, no subtitles, no on-screen text, no logos."
-    ],
-    "kind": "single",
-    "lib_id": 5,
-    "source": null,
-    "source_title": null
-   },
-   "video": "BAACAgQAAxkDAAICTWso79vcNzW6DnWeFDshb9Y9JqRAAAIRLwACGWxJUfM7F4vxmkl3PQQ",
-   "posted": [],
-   "assets": {
-    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_ooH5MSZYnbh4SFufsoPzzdAtBgqwrWZ5/output_341206967fd548cea7c94b3b211a4eaa.png",
-    "locs": [
-     "https://platform-outputs.agnes-ai.space/images/t2i/task_5pvhbXcgWJ6f8ZC1qC1LfOj6JWEFUqhO/output_859fc1e9de4e4d059933c8a3ea9226b1.png",
-     "https://platform-outputs.agnes-ai.space/images/t2i/task_9rIIk3YFdij4DrzbPIlyo2w7ZrgryBSH/output_c3417d91b9f746379f0322dc30b0f417.png"
-    ]
-   },
-   "advanced": true,
-   "made": 1797844956.2777874
-  },
   {
    "idea": {
     "title": "The diesel mistake | Part 2/3",
@@ -729,6 +570,13 @@
     "part": 1
    },
    "at": 1797880893.9899812
+  },
+  {
+   "title": "Arrogant manager trashed the old smoker... instant regret",
+   "video": "BAACAgQAAxkDAAICTWso79vcNzW6DnWeFDshb9Y9JqRAAAIRLwACGWxJUfM7F4vxmkl3PQQ",
+   "kind": "single",
+   "series": null,
+   "at": 1797922893.3303707
   }
  ],
  "used_series": [
