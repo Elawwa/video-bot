@@ -1,7 +1,179 @@
 {
  "offset": 853478306,
  "slot": "2026-12-22-21",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "A boy had only three coins... Moon knew what to do",
+   "why": "Remixes the kindness formula where a mechanic's quiet generosity and clever repair technique earn a high-stakes customer payoff.",
+   "story": {
+    "shape": "2",
+    "hook": "A frantic boy rushes into the garage with three coins, eight minutes before his team tryout and a hopelessly wedged bike chain.",
+    "turn": "Moon secures the chain using a custom brass cotter-pin lock and secretly slips the boy's coins back into his pocket.",
+    "callback": "Is this enough?"
+   },
+   "beat_sheet": [
+    "Toby bursts into the garage with a jammed bike chain and 4:00 PM tryout flyer -> Bob realizes tryouts start in eight minutes -> so Moon steps in with his tools.",
+    "Moon realigns the link and locks the derailleur guide with a brass cotter-pin -> the wheel spins freely -> so Moon sends Toby off while secretly returning his coins.",
+    "At sunset, the Moonport Waves team van stalls outside with a slipped throttle arm -> Coach Ray is stranded until Toby shows him Moon's clever pin technique -> so Coach Ray asks for Moon's help.",
+    "Moon locks the van's throttle linkage with the exact same cotter-pin fix -> the engine roars to life -> so Toby proudly sets his three coins on Bob's desk with the callback line."
+   ],
+   "characters": "MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip jacket over white T-shirt and jeans. TOBY: 9-year-old boy, spirited and determined. COACH RAY: burly youth coach, red baseball cap and silver whistle around his neck.",
+   "music": "warm",
+   "key_props": "A crumpled 'Waves Tryouts: 4:00 PM' flyer taped to bicycle handlebars, and a slender brass cotter pin used to secure mechanical linkages.",
+   "locations": [
+    {
+     "name": "Bob's Garage Bay",
+     "look": "Cluttered seaside repair bay, concrete floors, tool wall, roll-up bay door facing the harbor, single warm overhead work lamp, golden afternoon palette, dust motes floating in sunbeams."
+    }
+   ],
+   "shots": [
+    {
+     "location": 0,
+     "opening": "Close-up on Toby's panicking face holding out three silver coins while his other hand points down at his bike.",
+     "light": "Golden afternoon sunlight streaming through the bay door, illuminating dust and Toby's frantic expression.",
+     "camera": "Dynamic handheld tracking, moving tight from hands to faces.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Tight close-up on Toby holding three coins, pointing urgently at his jammed rear gear.",
+       "action": "Toby's eyes are wide with desperation as he thrusts his palm forward.",
+       "line": "Is this enough?"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Extreme close-up insert of the handlebars and rear derailleur.",
+       "action": "The flyer reads 'Waves Tryouts - 4:00 PM' while the garage clock shows 3:52 PM; the chain is wedged deep behind the cog.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Medium over-the-shoulder shot past Toby to Bob and Moon.",
+       "action": "Bob gasps in dramatic panic, while Moon calmly pushes up his glasses with one finger and grabs pliers.",
+       "line": "Eight minutes left!"
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Moon crouching beside the bike wheel under the overhead lamp.",
+     "light": "Focused yellow incandescent cone from an overhead inspection lamp directly on the greasy bicycle sprockets.",
+     "camera": "Low angle, stable and precise on hands and tools.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up on Moon's hands working the chain with needle-nose pliers.",
+       "action": "Moon levers the bent link free, snaps the chain onto the cog, and threads a brass cotter pin to lock the loose guide.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium close-up of Toby watching with held breath beside Lina.",
+       "action": "Moon spins the pedal; the rear wheel whirs perfectly. Lina gently winks at Toby.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Over-the-shoulder on Toby as Moon pats his shoulder.",
+       "action": "Moon discreetly slides the three coins back into Toby's shorts pocket without a word and points toward the stadium.",
+       "line": "Go make the team."
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Wide shot of the garage bay doors at golden hour as a large blue van rolls in coughing steam.",
+     "light": "Deep amber sunset casting long dramatic shadows across the garage threshold.",
+     "camera": "Wide establishing pan switching to an over-the-shoulder medium shot.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Wide shot looking out through the open bay door at sunset.",
+       "action": "The blue Moonport Waves team van stutters, lets out a loud cough, and dies right in front of the bay.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium shot of Coach Ray stepping out, throwing his hands in the air.",
+       "action": "Coach Ray groans at the steaming hood while Toby jumps out from the passenger side wearing an official Waves #7 jersey.",
+       "line": "Throttle cable popped again!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up insert of the engine bay as Toby points to the loose throttle linkage.",
+       "action": "Toby points to the slipping ball joint, turning to Coach Ray with absolute confidence.",
+       "line": "Moon has the pin!"
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Medium close-up of Moon sliding a matching brass cotter pin into the van's throttle linkage.",
+     "light": "Warm interior garage lights glowing softly against the twilight harbor outside.",
+     "camera": "Eye-level close shots alternating between proud faces and the final handshake.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up of Moon's hands bending the cotter pin ends around the throttle bracket.",
+       "action": "Moon pulls the throttle lever; it snaps back with crisp precision, and the van engine starts with a smooth purr.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium shot of Coach Ray pumping Bob's hand and handing him a folded repair bill.",
+       "action": "Toby steps forward beside the coach, smiling proudly, and places his three original coins on Bob's grease-stained workbench.",
+       "line": "Is this enough?"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Group shot of Bob, Lina, Moon, and Toby.",
+       "action": "Bob wipes an emotional tear from his eye while Lina laughs and Moon gives Toby a subtle thumbs-up.",
+       "line": "More than enough, kid."
+      }
+     ]
+    }
+   ],
+   "thumbnail": "A teary-eyed 9-year-old boy in a soccer jersey offering three shiny coins to a warm mechanic inside an amber-lit seaside garage.",
+   "hook_text": "He had only three coins",
+   "caption": "A kid with a broken bike and eight minutes left to chase his dream.\nWould you have fixed it for free?\n#kindness #wholesome #mechanic #karma",
+   "clips": [
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Is this enough?\" \"Eight minutes left!\".\nLIGHTING: Golden afternoon sunlight streaming through the bay door, illuminating dust and Toby's frantic expression.\nCAMERA: 9:16 vertical, cinematic, Dynamic handheld tracking, moving tight from hands to faces.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up on Toby's panicking face holding out three silver coins while his other hand points down at his bike.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cluttered seaside repair bay, concrete floors, tool wall, roll-up bay door facing the harbor, single warm overhead work lamp, golden afternoon palette, dust motes floating in sunbeams.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip jacket over white T-shirt and jeans. TOBY: 9-year-old boy, spirited and determined. COACH RAY: burly youth coach, red baseball cap and silver whistle around his neck.\nKEY PROPS (same look in every clip): A crumpled 'Waves Tryouts: 4:00 PM' flyer taped to bicycle handlebars, and a slender brass cotter pin used to secure mechanical linkages.\nACTING:\n[0-3s] SHOT: Tight close-up on Toby holding three coins, pointing urgently at his jammed rear gear.. Toby's eyes are wide with desperation as he thrusts his palm forward. Says: \"Is this enough?\"\n[3-6s] SHOT: Extreme close-up insert of the handlebars and rear derailleur.. The flyer reads 'Waves Tryouts - 4:00 PM' while the garage clock shows 3:52 PM; the chain is wedged deep behind the cog.\n[6-8s] SHOT: Medium over-the-shoulder shot past Toby to Bob and Moon.. Bob gasps in dramatic panic, while Moon calmly pushes up his glasses with one finger and grabs pliers. Says: \"Eight minutes left!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Go make the team.\".\nLIGHTING: Focused yellow incandescent cone from an overhead inspection lamp directly on the greasy bicycle sprockets.\nCAMERA: 9:16 vertical, cinematic, Low angle, stable and precise on hands and tools.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon crouching beside the bike wheel under the overhead lamp.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cluttered seaside repair bay, concrete floors, tool wall, roll-up bay door facing the harbor, single warm overhead work lamp, golden afternoon palette, dust motes floating in sunbeams.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip jacket over white T-shirt and jeans. TOBY: 9-year-old boy, spirited and determined. COACH RAY: burly youth coach, red baseball cap and silver whistle around his neck.\nKEY PROPS (same look in every clip): A crumpled 'Waves Tryouts: 4:00 PM' flyer taped to bicycle handlebars, and a slender brass cotter pin used to secure mechanical linkages.\nACTING:\n[0-3s] SHOT: Close-up on Moon's hands working the chain with needle-nose pliers.. Moon levers the bent link free, snaps the chain onto the cog, and threads a brass cotter pin to lock the loose guide.\n[3-6s] SHOT: Medium close-up of Toby watching with held breath beside Lina.. Moon spins the pedal; the rear wheel whirs perfectly. Lina gently winks at Toby.\n[6-8s] SHOT: Over-the-shoulder on Toby as Moon pats his shoulder.. Moon discreetly slides the three coins back into Toby's shorts pocket without a word and points toward the stadium. Says: \"Go make the team.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Throttle cable popped again!\" \"Moon has the pin!\".\nLIGHTING: Deep amber sunset casting long dramatic shadows across the garage threshold.\nCAMERA: 9:16 vertical, cinematic, Wide establishing pan switching to an over-the-shoulder medium shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot of the garage bay doors at golden hour as a large blue van rolls in coughing steam.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cluttered seaside repair bay, concrete floors, tool wall, roll-up bay door facing the harbor, single warm overhead work lamp, golden afternoon palette, dust motes floating in sunbeams.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip jacket over white T-shirt and jeans. TOBY: 9-year-old boy, spirited and determined. COACH RAY: burly youth coach, red baseball cap and silver whistle around his neck.\nKEY PROPS (same look in every clip): A crumpled 'Waves Tryouts: 4:00 PM' flyer taped to bicycle handlebars, and a slender brass cotter pin used to secure mechanical linkages.\nACTING:\n[0-3s] SHOT: Wide shot looking out through the open bay door at sunset.. The blue Moonport Waves team van stutters, lets out a loud cough, and dies right in front of the bay.\n[3-6s] SHOT: Medium shot of Coach Ray stepping out, throwing his hands in the air.. Coach Ray groans at the steaming hood while Toby jumps out from the passenger side wearing an official Waves #7 jersey. Says: \"Throttle cable popped again!\"\n[6-8s] SHOT: Close-up insert of the engine bay as Toby points to the loose throttle linkage.. Toby points to the slipping ball joint, turning to Coach Ray with absolute confidence. Says: \"Moon has the pin!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Is this enough?\" \"More than enough, kid.\".\nLIGHTING: Warm interior garage lights glowing softly against the twilight harbor outside.\nCAMERA: 9:16 vertical, cinematic, Eye-level close shots alternating between proud faces and the final handshake.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Medium close-up of Moon sliding a matching brass cotter pin into the van's throttle linkage.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cluttered seaside repair bay, concrete floors, tool wall, roll-up bay door facing the harbor, single warm overhead work lamp, golden afternoon palette, dust motes floating in sunbeams.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip jacket over white T-shirt and jeans. TOBY: 9-year-old boy, spirited and determined. COACH RAY: burly youth coach, red baseball cap and silver whistle around his neck.\nKEY PROPS (same look in every clip): A crumpled 'Waves Tryouts: 4:00 PM' flyer taped to bicycle handlebars, and a slender brass cotter pin used to secure mechanical linkages.\nACTING:\n[0-3s] SHOT: Close-up of Moon's hands bending the cotter pin ends around the throttle bracket.. Moon pulls the throttle lever; it snaps back with crisp precision, and the van engine starts with a smooth purr.\n[3-6s] SHOT: Medium shot of Coach Ray pumping Bob's hand and handing him a folded repair bill.. Toby steps forward beside the coach, smiling proudly, and places his three original coins on Bob's grease-stained workbench. Says: \"Is this enough?\"\n[6-8s] SHOT: Group shot of Bob, Lina, Moon, and Toby.. Bob wipes an emotional tear from his eye while Lina laughs and Moon gives Toby a subtle thumbs-up. Says: \"More than enough, kid.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+   ],
+   "kind": "single",
+   "lib_id": 7,
+   "source": null,
+   "source_title": null
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": null,
+    "t": 1797976170.5557842
+   },
+   {
+    "id": null,
+    "t": 1797976170.824414
+   },
+   {
+    "id": "task_az9QoxlhPoMmTnfOw9crr3vwtjCZabAo",
+    "t": 1797975894.4086623
+   },
+   {
+    "id": null,
+    "t": 1797976171.4589126
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_nqUfUMSgLI4TzfTAwNfX5O23NBkrkwjG/output_0781c9c6d0e740daa031cac76b2c4866.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_KGlUkWh4vtVoSBcP2f1fRhIizujQ66Ij/output_b49ba20a31b348a99c0fde3884978d65.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -22,7 +194,8 @@
   "The diesel mistake | Part 3/3",
   "He mocked the wrong mechanic... karma hit fast",
   "Always free | Part 1/3",
-  "Always free | Part 2/3"
+  "Always free | Part 2/3",
+  "A boy had only three coins... Moon knew what to do"
  ],
  "auto": true,
  "full_auto_v1": true,
@@ -34,7 +207,8 @@
   3,
   4,
   5,
-  6
+  6,
+  7
  ],
  "queue": [],
  "owed": [],
@@ -744,7 +918,7 @@
    ]
   }
  },
- "last_single_shape": "karma",
+ "last_single_shape": "kindness",
  "tiktok_backfill": {
   "done": true,
   "sent": [
