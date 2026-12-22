@@ -1,179 +1,7 @@
 {
  "offset": 853478306,
  "slot": "2026-12-22-9",
- "job": {
-  "idea": {
-   "title": "He mocked the wrong mechanic... karma hit fast",
-   "why": "Remixes the KARMA template with an underestimation beat and a realistic mechanical fix callback.",
-   "story": {
-    "shape": "1",
-    "hook": "Rex mistakes Moon for a lot boy and tosses him keys while under a strict ultimatum from a rich corporate fleet buyer.",
-    "turn": "Moon notices the luxury sedan won't start because Rex left the shift lever in Drive, and snaps it quietly into Park.",
-    "callback": "Park it, intern."
-   },
-   "beat_sheet": [
-    "Rex faces a ticking-clock ultimatum from a fleet buyer, mistakes navy-clad Moon for a lot boy, and tosses him keys to park a car -> because of his arrogance, Rex overlooks why his luxury car won't start -> Moon realizes the shift lever is stuck in Drive and quietly fixes it -> so Lina hands the keys back to an embarrassed Rex with his own words."
-   ],
-   "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm and clever. BOB: short, round man, 50, big curled black mustache, yellow shirt, brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, freckles, red zip jacket over white T-shirt. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit. CORPORATE BUYER: stern man, 45, sharp grey suit, silver watch.",
-   "music": "fun",
-   "key_props": "Luxury sedan key fob with leather tag; gear shifter lever clearly positioned in 'D' (Drive) and snapped into 'P' (Park).",
-   "locations": [
-    {
-     "name": "Rex Motors Showroom",
-     "look": "Polished white marble floor, glass walls facing harbor, shiny luxury sedans, warm overhead spot lights casting sharp shadows. Sleek futuristic dealership vibe."
-    }
-   ],
-   "shots": [
-    {
-     "location": 0,
-     "opening": "Corporate buyer tapping his watch angrily in the middle of the bright showroom.",
-     "light": "Bright warm overhead spotlights highlighting polished floor and car chrome.",
-     "camera": "Dynamic over-the-shoulder tracking to wide shot cut.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Over-the-shoulder shot on Corporate Buyer looking sternly at Rex while tapping his silver watch.",
-       "action": "Buyer glares at Rex impatiently.",
-       "line": "Ten seconds, Rex, or no contract."
-      },
-      {
-       "t": "3-6s",
-       "shot": "Wide shot of Moon, Bob, and Lina walking into the showroom carrying a boxed alternator.",
-       "action": "Rex snatches the box without looking at Moon, then tosses car keys into Moon's chest.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up reaction on Rex smirking arrogantly at Moon's navy overalls.",
-       "action": "Rex points toward the lot while Moon catches the keys calmly.",
-       "line": "Park it, intern."
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Rex sitting nervously in the luxury sedan driver seat trying to start the car.",
-     "light": "Warm indoor lighting reflecting across the glossy hood of the red sedan.",
-     "camera": "Interior close-up transitioning to extreme close-up insert, ending on wide exterior shot.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Close-up on Rex in the driver seat turning the ignition key frantically.",
-       "action": "The car dashboard flickers and only produces a single dull click.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Extreme close-up insert of the leather center console inside the car.",
-       "action": "Rex twists the key repeatedly while the shifter lever is clearly resting down in 'D' (Drive).",
-       "line": "Start, you garbage pile!"
-      },
-      {
-       "t": "6-8s",
-       "shot": "Wide exterior angle through the showroom glass window.",
-       "action": "The Corporate Buyer sighs, turns his back on Rex, and starts walking toward the exit door.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Moon watching from nearby, calmly stepping toward the open car window.",
-     "light": "Soft golden sunset light pouring through the side showroom window.",
-     "camera": "Medium shot to over-the-shoulder, ending on extreme close-up insert.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium close-up on Moon looking thoughtful.",
-       "action": "Moon raises one finger and pushes his round black glasses up his nose.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Over-the-shoulder shot looking into driver window past sweating Rex.",
-       "action": "Moon reaches his hand calmly through the window into the center console.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Extreme close-up insert of the gear shift lever.",
-       "action": "Moon's hand firmly snaps the lever from 'D' up into 'P' with a loud click; the V8 engine immediately roars.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Engine roaring loud in the showroom as the Corporate Buyer freezes in his tracks.",
-     "light": "High contrast dealership light emphasizing the sleek car and triumph.",
-     "camera": "Medium shot on Buyer, cut to close-up on Lina, ending on wide group shot.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium shot on Corporate Buyer turning around with an impressed smile.",
-       "action": "Buyer hands his company fleet folder directly to Bob and Moon.",
-       "line": "Your garage gets our fleet."
-      },
-      {
-       "t": "3-6s",
-       "shot": "Close-up on Rex frozen in utter shock, mouth wide open in disbelief.",
-       "action": "Lina steps up, pluck keys from Moon's hand, and tosses them directly into Rex's chest.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Wide shot as Bob, Moon, and Lina walk out together past an embarrassed Rex.",
-       "action": "Lina turns around with her warm confident smile as Rex catches the keys stupidly.",
-       "line": "Park it, intern."
-      }
-     ]
-    }
-   ],
-   "thumbnail": "3D render style vertical close-up of Moon pushing his round black glasses up with a calm half-smile inside a shiny car showroom, while behind him a man in a white suit looks panicked next to a sleek luxury car.",
-   "hook_text": "He mocked the wrong mechanic...",
-   "caption": "Rex thought he was just a lot boy, but Moon knew exactly why the car wouldn't start! 🚗💨\nWhat would you do if someone handed you their keys like that?\n#SeaMoon #Karma #MechanicLife #Satisfying",
-   "clips": [
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Ten seconds, Rex, or no contract.\" \"Park it, intern.\".\nLIGHTING: Bright warm overhead spotlights highlighting polished floor and car chrome.\nCAMERA: 9:16 vertical, cinematic, Dynamic over-the-shoulder tracking to wide shot cut.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Corporate buyer tapping his watch angrily in the middle of the bright showroom.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Polished white marble floor, glass walls facing harbor, shiny luxury sedans, warm overhead spot lights casting sharp shadows. Sleek futuristic dealership vibe.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm and clever. BOB: short, round man, 50, big curled black mustache, yellow shirt, brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, freckles, red zip jacket over white T-shirt. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit. CORPORATE BUYER: stern man, 45, sharp grey suit, silver watch.\nKEY PROPS (same look in every clip): Luxury sedan key fob with leather tag; gear shifter lever clearly positioned in 'D' (Drive) and snapped into 'P' (Park).\nACTING:\n[0-3s] SHOT: Over-the-shoulder shot on Corporate Buyer looking sternly at Rex while tapping his silver watch.. Buyer glares at Rex impatiently. Says: \"Ten seconds, Rex, or no contract.\"\n[3-6s] SHOT: Wide shot of Moon, Bob, and Lina walking into the showroom carrying a boxed alternator.. Rex snatches the box without looking at Moon, then tosses car keys into Moon's chest.\n[6-8s] SHOT: Close-up reaction on Rex smirking arrogantly at Moon's navy overalls.. Rex points toward the lot while Moon catches the keys calmly. Says: \"Park it, intern.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Start, you garbage pile!\".\nLIGHTING: Warm indoor lighting reflecting across the glossy hood of the red sedan.\nCAMERA: 9:16 vertical, cinematic, Interior close-up transitioning to extreme close-up insert, ending on wide exterior shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex sitting nervously in the luxury sedan driver seat trying to start the car.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Polished white marble floor, glass walls facing harbor, shiny luxury sedans, warm overhead spot lights casting sharp shadows. Sleek futuristic dealership vibe.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm and clever. BOB: short, round man, 50, big curled black mustache, yellow shirt, brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, freckles, red zip jacket over white T-shirt. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit. CORPORATE BUYER: stern man, 45, sharp grey suit, silver watch.\nKEY PROPS (same look in every clip): Luxury sedan key fob with leather tag; gear shifter lever clearly positioned in 'D' (Drive) and snapped into 'P' (Park).\nACTING:\n[0-3s] SHOT: Close-up on Rex in the driver seat turning the ignition key frantically.. The car dashboard flickers and only produces a single dull click.\n[3-6s] SHOT: Extreme close-up insert of the leather center console inside the car.. Rex twists the key repeatedly while the shifter lever is clearly resting down in 'D' (Drive). Says: \"Start, you garbage pile!\"\n[6-8s] SHOT: Wide exterior angle through the showroom glass window.. The Corporate Buyer sighs, turns his back on Rex, and starts walking toward the exit door.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Soft golden sunset light pouring through the side showroom window.\nCAMERA: 9:16 vertical, cinematic, Medium shot to over-the-shoulder, ending on extreme close-up insert.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon watching from nearby, calmly stepping toward the open car window.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Polished white marble floor, glass walls facing harbor, shiny luxury sedans, warm overhead spot lights casting sharp shadows. Sleek futuristic dealership vibe.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm and clever. BOB: short, round man, 50, big curled black mustache, yellow shirt, brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, freckles, red zip jacket over white T-shirt. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit. CORPORATE BUYER: stern man, 45, sharp grey suit, silver watch.\nKEY PROPS (same look in every clip): Luxury sedan key fob with leather tag; gear shifter lever clearly positioned in 'D' (Drive) and snapped into 'P' (Park).\nACTING:\n[0-3s] SHOT: Medium close-up on Moon looking thoughtful.. Moon raises one finger and pushes his round black glasses up his nose.\n[3-6s] SHOT: Over-the-shoulder shot looking into driver window past sweating Rex.. Moon reaches his hand calmly through the window into the center console.\n[6-8s] SHOT: Extreme close-up insert of the gear shift lever.. Moon's hand firmly snaps the lever from 'D' up into 'P' with a loud click; the V8 engine immediately roars.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Your garage gets our fleet.\" \"Park it, intern.\".\nLIGHTING: High contrast dealership light emphasizing the sleek car and triumph.\nCAMERA: 9:16 vertical, cinematic, Medium shot on Buyer, cut to close-up on Lina, ending on wide group shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Engine roaring loud in the showroom as the Corporate Buyer freezes in his tracks.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Polished white marble floor, glass walls facing harbor, shiny luxury sedans, warm overhead spot lights casting sharp shadows. Sleek futuristic dealership vibe.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm and clever. BOB: short, round man, 50, big curled black mustache, yellow shirt, brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, freckles, red zip jacket over white T-shirt. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit. CORPORATE BUYER: stern man, 45, sharp grey suit, silver watch.\nKEY PROPS (same look in every clip): Luxury sedan key fob with leather tag; gear shifter lever clearly positioned in 'D' (Drive) and snapped into 'P' (Park).\nACTING:\n[0-3s] SHOT: Medium shot on Corporate Buyer turning around with an impressed smile.. Buyer hands his company fleet folder directly to Bob and Moon. Says: \"Your garage gets our fleet.\"\n[3-6s] SHOT: Close-up on Rex frozen in utter shock, mouth wide open in disbelief.. Lina steps up, pluck keys from Moon's hand, and tosses them directly into Rex's chest.\n[6-8s] SHOT: Wide shot as Bob, Moon, and Lina walk out together past an embarrassed Rex.. Lina turns around with her warm confident smile as Rex catches the keys stupidly. Says: \"Park it, intern.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
-   ],
-   "kind": "single",
-   "lib_id": 6,
-   "source": null,
-   "source_title": null
-  },
-  "clips": [],
-  "status": "generating",
-  "posted": [],
-  "gen": [
-   {
-    "id": "task_sFEZxpOtr2serO1I8W9IYwyETdh6Dj3W",
-    "t": 1797932781.6370814
-   },
-   {
-    "id": "task_0r8SNmb6h4TdukFc0rBLl9vvYX7ctP3g",
-    "t": 1797914092.944357,
-    "file": "BAACAgQAAxkDAAIDjGsqAQezI5uAO0TRGxeieu1A8-0BAAIQKgACGWxRUdEEB2eRRMjEPQQ"
-   },
-   {
-    "id": "task_cdDRiV3bKgdZ2IWoaQOGSgw6Lkm3dgTh",
-    "t": 1797921265.3745112,
-    "file": "BAACAgQAAxkDAAIDpWsqHLtdEYLKKjh8NVXaCqmIsAP4AAIoKgACGWxRUWtQULymvZXlPQQ"
-   },
-   {
-    "id": "task_cV5TbuH5rCpK4P80ogsWn10r8FcDSduV",
-    "t": 1797923330.8036797,
-    "file": "BAACAgQAAxkDAAIDsWsqJElpteHK-7xfyxy-L0FkkIwVAAJDKgACGWxRUXYGdChcBdYEPQQ"
-   }
-  ],
-  "assets": {
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_AZRUBv2wFoUA1Ijw8GJYiPlAsPf84Yw6/output_ee5bf8e298eb4486873eec5ec68ae3be.png",
-   "locs": [
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_YonngsPBS3vOdd0saKTYnPPwwusq2Q7U/output_4666d02f66624e77a7939c10798b2889.png"
-   ]
-  }
- },
+ "job": null,
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -538,6 +366,159 @@
    },
    "advanced": true,
    "made": 1797904624.257716
+  },
+  {
+   "idea": {
+    "title": "He mocked the wrong mechanic... karma hit fast",
+    "why": "Remixes the KARMA template with an underestimation beat and a realistic mechanical fix callback.",
+    "story": {
+     "shape": "1",
+     "hook": "Rex mistakes Moon for a lot boy and tosses him keys while under a strict ultimatum from a rich corporate fleet buyer.",
+     "turn": "Moon notices the luxury sedan won't start because Rex left the shift lever in Drive, and snaps it quietly into Park.",
+     "callback": "Park it, intern."
+    },
+    "beat_sheet": [
+     "Rex faces a ticking-clock ultimatum from a fleet buyer, mistakes navy-clad Moon for a lot boy, and tosses him keys to park a car -> because of his arrogance, Rex overlooks why his luxury car won't start -> Moon realizes the shift lever is stuck in Drive and quietly fixes it -> so Lina hands the keys back to an embarrassed Rex with his own words."
+    ],
+    "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm and clever. BOB: short, round man, 50, big curled black mustache, yellow shirt, brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, freckles, red zip jacket over white T-shirt. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit. CORPORATE BUYER: stern man, 45, sharp grey suit, silver watch.",
+    "music": "fun",
+    "key_props": "Luxury sedan key fob with leather tag; gear shifter lever clearly positioned in 'D' (Drive) and snapped into 'P' (Park).",
+    "locations": [
+     {
+      "name": "Rex Motors Showroom",
+      "look": "Polished white marble floor, glass walls facing harbor, shiny luxury sedans, warm overhead spot lights casting sharp shadows. Sleek futuristic dealership vibe."
+     }
+    ],
+    "shots": [
+     {
+      "location": 0,
+      "opening": "Corporate buyer tapping his watch angrily in the middle of the bright showroom.",
+      "light": "Bright warm overhead spotlights highlighting polished floor and car chrome.",
+      "camera": "Dynamic over-the-shoulder tracking to wide shot cut.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Over-the-shoulder shot on Corporate Buyer looking sternly at Rex while tapping his silver watch.",
+        "action": "Buyer glares at Rex impatiently.",
+        "line": "Ten seconds, Rex, or no contract."
+       },
+       {
+        "t": "3-6s",
+        "shot": "Wide shot of Moon, Bob, and Lina walking into the showroom carrying a boxed alternator.",
+        "action": "Rex snatches the box without looking at Moon, then tosses car keys into Moon's chest.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up reaction on Rex smirking arrogantly at Moon's navy overalls.",
+        "action": "Rex points toward the lot while Moon catches the keys calmly.",
+        "line": "Park it, intern."
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Rex sitting nervously in the luxury sedan driver seat trying to start the car.",
+      "light": "Warm indoor lighting reflecting across the glossy hood of the red sedan.",
+      "camera": "Interior close-up transitioning to extreme close-up insert, ending on wide exterior shot.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Close-up on Rex in the driver seat turning the ignition key frantically.",
+        "action": "The car dashboard flickers and only produces a single dull click.",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Extreme close-up insert of the leather center console inside the car.",
+        "action": "Rex twists the key repeatedly while the shifter lever is clearly resting down in 'D' (Drive).",
+        "line": "Start, you garbage pile!"
+       },
+       {
+        "t": "6-8s",
+        "shot": "Wide exterior angle through the showroom glass window.",
+        "action": "The Corporate Buyer sighs, turns his back on Rex, and starts walking toward the exit door.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Moon watching from nearby, calmly stepping toward the open car window.",
+      "light": "Soft golden sunset light pouring through the side showroom window.",
+      "camera": "Medium shot to over-the-shoulder, ending on extreme close-up insert.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium close-up on Moon looking thoughtful.",
+        "action": "Moon raises one finger and pushes his round black glasses up his nose.",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Over-the-shoulder shot looking into driver window past sweating Rex.",
+        "action": "Moon reaches his hand calmly through the window into the center console.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Extreme close-up insert of the gear shift lever.",
+        "action": "Moon's hand firmly snaps the lever from 'D' up into 'P' with a loud click; the V8 engine immediately roars.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Engine roaring loud in the showroom as the Corporate Buyer freezes in his tracks.",
+      "light": "High contrast dealership light emphasizing the sleek car and triumph.",
+      "camera": "Medium shot on Buyer, cut to close-up on Lina, ending on wide group shot.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium shot on Corporate Buyer turning around with an impressed smile.",
+        "action": "Buyer hands his company fleet folder directly to Bob and Moon.",
+        "line": "Your garage gets our fleet."
+       },
+       {
+        "t": "3-6s",
+        "shot": "Close-up on Rex frozen in utter shock, mouth wide open in disbelief.",
+        "action": "Lina steps up, pluck keys from Moon's hand, and tosses them directly into Rex's chest.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Wide shot as Bob, Moon, and Lina walk out together past an embarrassed Rex.",
+        "action": "Lina turns around with her warm confident smile as Rex catches the keys stupidly.",
+        "line": "Park it, intern."
+       }
+      ]
+     }
+    ],
+    "thumbnail": "3D render style vertical close-up of Moon pushing his round black glasses up with a calm half-smile inside a shiny car showroom, while behind him a man in a white suit looks panicked next to a sleek luxury car.",
+    "hook_text": "He mocked the wrong mechanic...",
+    "caption": "Rex thought he was just a lot boy, but Moon knew exactly why the car wouldn't start! 🚗💨\nWhat would you do if someone handed you their keys like that?\n#SeaMoon #Karma #MechanicLife #Satisfying",
+    "clips": [
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Ten seconds, Rex, or no contract.\" \"Park it, intern.\".\nLIGHTING: Bright warm overhead spotlights highlighting polished floor and car chrome.\nCAMERA: 9:16 vertical, cinematic, Dynamic over-the-shoulder tracking to wide shot cut.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Corporate buyer tapping his watch angrily in the middle of the bright showroom.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Polished white marble floor, glass walls facing harbor, shiny luxury sedans, warm overhead spot lights casting sharp shadows. Sleek futuristic dealership vibe.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm and clever. BOB: short, round man, 50, big curled black mustache, yellow shirt, brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, freckles, red zip jacket over white T-shirt. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit. CORPORATE BUYER: stern man, 45, sharp grey suit, silver watch.\nKEY PROPS (same look in every clip): Luxury sedan key fob with leather tag; gear shifter lever clearly positioned in 'D' (Drive) and snapped into 'P' (Park).\nACTING:\n[0-3s] SHOT: Over-the-shoulder shot on Corporate Buyer looking sternly at Rex while tapping his silver watch.. Buyer glares at Rex impatiently. Says: \"Ten seconds, Rex, or no contract.\"\n[3-6s] SHOT: Wide shot of Moon, Bob, and Lina walking into the showroom carrying a boxed alternator.. Rex snatches the box without looking at Moon, then tosses car keys into Moon's chest.\n[6-8s] SHOT: Close-up reaction on Rex smirking arrogantly at Moon's navy overalls.. Rex points toward the lot while Moon catches the keys calmly. Says: \"Park it, intern.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Start, you garbage pile!\".\nLIGHTING: Warm indoor lighting reflecting across the glossy hood of the red sedan.\nCAMERA: 9:16 vertical, cinematic, Interior close-up transitioning to extreme close-up insert, ending on wide exterior shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex sitting nervously in the luxury sedan driver seat trying to start the car.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Polished white marble floor, glass walls facing harbor, shiny luxury sedans, warm overhead spot lights casting sharp shadows. Sleek futuristic dealership vibe.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm and clever. BOB: short, round man, 50, big curled black mustache, yellow shirt, brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, freckles, red zip jacket over white T-shirt. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit. CORPORATE BUYER: stern man, 45, sharp grey suit, silver watch.\nKEY PROPS (same look in every clip): Luxury sedan key fob with leather tag; gear shifter lever clearly positioned in 'D' (Drive) and snapped into 'P' (Park).\nACTING:\n[0-3s] SHOT: Close-up on Rex in the driver seat turning the ignition key frantically.. The car dashboard flickers and only produces a single dull click.\n[3-6s] SHOT: Extreme close-up insert of the leather center console inside the car.. Rex twists the key repeatedly while the shifter lever is clearly resting down in 'D' (Drive). Says: \"Start, you garbage pile!\"\n[6-8s] SHOT: Wide exterior angle through the showroom glass window.. The Corporate Buyer sighs, turns his back on Rex, and starts walking toward the exit door.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Soft golden sunset light pouring through the side showroom window.\nCAMERA: 9:16 vertical, cinematic, Medium shot to over-the-shoulder, ending on extreme close-up insert.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon watching from nearby, calmly stepping toward the open car window.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Polished white marble floor, glass walls facing harbor, shiny luxury sedans, warm overhead spot lights casting sharp shadows. Sleek futuristic dealership vibe.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm and clever. BOB: short, round man, 50, big curled black mustache, yellow shirt, brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, freckles, red zip jacket over white T-shirt. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit. CORPORATE BUYER: stern man, 45, sharp grey suit, silver watch.\nKEY PROPS (same look in every clip): Luxury sedan key fob with leather tag; gear shifter lever clearly positioned in 'D' (Drive) and snapped into 'P' (Park).\nACTING:\n[0-3s] SHOT: Medium close-up on Moon looking thoughtful.. Moon raises one finger and pushes his round black glasses up his nose.\n[3-6s] SHOT: Over-the-shoulder shot looking into driver window past sweating Rex.. Moon reaches his hand calmly through the window into the center console.\n[6-8s] SHOT: Extreme close-up insert of the gear shift lever.. Moon's hand firmly snaps the lever from 'D' up into 'P' with a loud click; the V8 engine immediately roars.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Your garage gets our fleet.\" \"Park it, intern.\".\nLIGHTING: High contrast dealership light emphasizing the sleek car and triumph.\nCAMERA: 9:16 vertical, cinematic, Medium shot on Buyer, cut to close-up on Lina, ending on wide group shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Engine roaring loud in the showroom as the Corporate Buyer freezes in his tracks.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Polished white marble floor, glass walls facing harbor, shiny luxury sedans, warm overhead spot lights casting sharp shadows. Sleek futuristic dealership vibe.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm and clever. BOB: short, round man, 50, big curled black mustache, yellow shirt, brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, freckles, red zip jacket over white T-shirt. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit. CORPORATE BUYER: stern man, 45, sharp grey suit, silver watch.\nKEY PROPS (same look in every clip): Luxury sedan key fob with leather tag; gear shifter lever clearly positioned in 'D' (Drive) and snapped into 'P' (Park).\nACTING:\n[0-3s] SHOT: Medium shot on Corporate Buyer turning around with an impressed smile.. Buyer hands his company fleet folder directly to Bob and Moon. Says: \"Your garage gets our fleet.\"\n[3-6s] SHOT: Close-up on Rex frozen in utter shock, mouth wide open in disbelief.. Lina steps up, pluck keys from Moon's hand, and tosses them directly into Rex's chest.\n[6-8s] SHOT: Wide shot as Bob, Moon, and Lina walk out together past an embarrassed Rex.. Lina turns around with her warm confident smile as Rex catches the keys stupidly. Says: \"Park it, intern.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+    ],
+    "kind": "single",
+    "lib_id": 6,
+    "source": null,
+    "source_title": null
+   },
+   "video": "BAACAgQAAxkDAAID1GsqSuZps-vMDo4LDWHXBwLSTSzFAAIYJQACGWxZUVYyI95CzUOqPQQ",
+   "posted": [],
+   "assets": {
+    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_AZRUBv2wFoUA1Ijw8GJYiPlAsPf84Yw6/output_ee5bf8e298eb4486873eec5ec68ae3be.png",
+    "locs": [
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_YonngsPBS3vOdd0saKTYnPPwwusq2Q7U/output_4666d02f66624e77a7939c10798b2889.png"
+    ]
+   },
+   "advanced": true,
+   "made": 1797933798.827084
   }
  ],
  "series_now": null,
