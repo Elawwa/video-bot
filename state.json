@@ -164,9 +164,19 @@
     "t": 1797935666.0241833,
     "file": "BAACAgQAAxkDAAID6WsqVA3icRv7xTZsKPgaJHkb88DkAAIpJQACGWxZUVGpFUoKa20SPQQ"
    },
-   {},
-   {},
-   {}
+   {
+    "id": "task_1O8oUynvGVwxjg0sEaQxNevRg5U2AEll",
+    "t": 1797945853.0060368,
+    "file": "BAACAgQAAxkDAAIEE2sqe9BhetuJ5qHsd4bNqyBDHBhwAAJ6JQACGWxZUQyVkRWFxcbWPQQ"
+   },
+   {
+    "id": null,
+    "t": 1797946870.8758872
+   },
+   {
+    "id": "task_bmIN1FiUffqut39idFdjCwnLOeXvoU3Z",
+    "t": 1797946353.2697074
+   }
   ],
   "assets": {
    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_l0tjf2LPnBkT4lmZcQGRl2HEUZQ0S81v/output_50f7a87553504ad595799857ab4a9eb1.png",
