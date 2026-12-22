@@ -521,7 +521,39 @@
    "made": 1797933798.827084
   }
  ],
- "series_now": null,
+ "series_now": {
+  "id": 2,
+  "part": 1,
+  "fixed": null,
+  "plan": {
+   "id": 2,
+   "title": "Always free",
+   "shape": "kindness",
+   "place": "Pearl's ice cream truck",
+   "music": "warm",
+   "callback": "Always free.",
+   "parts": [
+    [
+     "On the hottest afternoon by the football field, Grandma Pearl's pink ice cream truck loses power, and Toby's entire youth team runs over with coins in hand.",
+     "Pearl opens the service window; an insert shot shows the internal thermometer climbing past safety limits as condensation drips onto melted cartons.",
+     "Moon slides out from under the chassis with his flashlight, holding a burnt-out compressor relay switch with no replacement on hand.",
+     "Pearl looks at the spoiled inventory value on her daily ledger; the thermometer drops to zero as the main breaker completely trips. Cliffhanger: All stock is quarantined."
+    ],
+    [
+     "Moon spots the blown relay rating stamped on the side and realizes it matches the standard blower motor relay used in Bob's garage.",
+     "Bob drives up in Big Betty, tossing a spare relay to Moon while Lina hands out cups of fresh water to the waiting kids.",
+     "Moon plugs the new relay into the panel and resets the main breaker, but the compressor hums weakly and fails to cool.",
+     "Moon checks the input voltage meter on the dash. Cliffhanger: The truck's alternator is failing to charge the battery under load."
+    ],
+    [
+     "Bob connects heavy jumper cables from Big Betty's auxiliary battery directly to the ice cream truck's compressor circuit.",
+     "The compressor engages with a steady hum, and the interior temperature display quickly drops back into the safe zone.",
+     "One week later, Toby's team returns to the parked truck, and Bob tries to pay for a round of cones.",
+     "Pearl refuses the money, points to her newly painted window sign, and hands Bob a cone. Callback: \"Always free.\""
+    ]
+   ]
+  }
+ },
  "last_single_shape": "karma",
  "tiktok_backfill": {
   "done": true,
