@@ -1,192 +1,7 @@
 {
  "offset": 853478306,
  "slot": "2026-12-23-9",
- "job": {
-  "idea": {
-   "title": "Always free | Part 3/3",
-   "why": "Remixes kindness formula: quiet technical rescue rewarded with community generosity and a heartwarming callback.",
-   "story": {
-    "shape": "2",
-    "hook": "The dying battery threatens to spoil everything until heavy jumper cables deliver a jolt of life.",
-    "turn": "One week later, Bob reaches into his pocket to pay for the kids' treats, but Grandma Pearl stops his hand.",
-    "callback": "Always free."
-   },
-   "beat_sheet": [
-    "Moon spots the flatlining dashboard voltmeter -> so Bob connects Big Betty's heavy jumper cables directly to the compressor terminal -> powering the cooling loop instantly.",
-    "The auxiliary surge triggers the compressor with a healthy hum -> so the digital temperature gauge drops back into the safe freezing zone -> saving Grandma Pearl's inventory from quarantine.",
-    "One week later, Toby and his football team gather happily around the pink truck -> Bob pulls out cash to pay for everyone's cones -> Grandma Pearl gently pushes the bills back.",
-    "Grandma Pearl points to a fresh hand-painted sign beside the service window -> handing Bob and Moon twin ice cream cones with a grateful smile -> delivering the series callback."
-   ],
-   "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.",
-   "music": "warm",
-   "key_props": "Heavy-duty orange jumper cables attached to Big Betty's auxiliary battery, and a fresh wooden sign beside the service window reading 'MECHANICS & HEROES: ALWAYS FREE'.",
-   "locations": [
-    {
-     "name": "Football Field Side",
-     "look": "Empty asphalt lane beside bright green football pitch, 3/4 angle, warm afternoon cinematic sunlight casting long shadows across Big Betty and the pink truck, pale blue sky."
-    },
-    {
-     "name": "Inside Ice Cream Truck",
-     "look": "Compact stainless steel interior, 3/4 angle, warm LED strip lights overhead reflecting off frost-glazed sneeze guards and digital cooling displays, golden side-window glow."
-    }
-   ],
-   "shots": [
-    {
-     "location": 0,
-     "opening": "Close-up on dashboard voltmeter needle sagging below ten volts under electrical load.",
-     "light": "Blazing afternoon sunlight filtering through the open hood of the pink truck.",
-     "camera": "Dynamic push-in moving to ground-level medium shot.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Close-up on the vibrating dashboard voltmeter needle struggling near the red line.",
-       "action": "Moon taps the cracked glass gauge with a soot-stained thumb, shaking his head calmly.",
-       "line": "Alternator's gone flat."
-      },
-      {
-       "t": "3-6s",
-       "shot": "Medium over-the-shoulder shot from Moon looking out at Bob beside Big Betty.",
-       "action": "Bob heaves heavy industrial orange jumper cables off his tow bed with a confident grin.",
-       "line": "Betty's got juice!"
-      },
-      {
-       "t": "6-8s",
-       "shot": "Extreme close-up insert of heavy copper clamps snapping onto the truck's auxiliary terminal.",
-       "action": "A brief crisp spark leaps as Bob locks the clamp tight onto the compressor lug.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 1,
-     "opening": "Inside the truck, Moon pushes his round glasses up with one finger as he reaches for the breaker.",
-     "light": "Clean interior LED strip light mixing with warm amber sunlight from the serving window.",
-     "camera": "Static eye-level tracking focus from switchboard to thermometer display.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium close-up on Moon flicking the black rocker breaker switch upward.",
-       "action": "Moon pushes his glasses up with one finger; the compressor responds with a deep, steady rumble.",
-       "line": "Hold on tight."
-      },
-      {
-       "t": "3-6s",
-       "shot": "Extreme close-up insert of the glowing green digital thermometer readout.",
-       "action": "The digital numbers tick rapidly downward from twenty-four degrees down into the safe minus zones.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Medium shot of Grandma Pearl clasping both hands to her cheeks in sheer relief.",
-       "action": "Grandma Pearl beams through her pink glasses as cold vapor drifts off the ice cream tubs.",
-       "line": "It's freezing again!"
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "One week later on a sunny afternoon, Toby and his team crowd Pearl's freshly cleaned pink window.",
-     "light": "Soft golden afternoon sunlight wrapping the side of the truck and happy faces.",
-     "camera": "Warm cinematic tracking shot moving across Toby to Bob at the counter.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Wide shot showing Toby and teammates holding fresh cones by the gleaming pink truck.",
-       "action": "Toby raises a double-scoop cone in salute as his teammates laugh and lick their treats.",
-       "line": "Best practice ever!"
-      },
-      {
-       "t": "3-6s",
-       "shot": "Medium shot of Bob approaching the counter, pulling crisp dollar bills from his front pocket.",
-       "action": "Bob beams proudly, extending cash across the stainless counter for the whole team.",
-       "line": "Put it on me."
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up on Grandma Pearl gently pressing her wrinkled hand over Bob's cash.",
-       "action": "Grandma Pearl winks warmly behind her pink frames and shakes her white bun.",
-       "line": "Put that away, Bob."
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Over-the-shoulder shot behind Bob looking at Grandma Pearl pointing to the window frame.",
-     "light": "Rich golden hour harbor sunlight illuminating the painted wooden sign and smiling faces.",
-     "camera": "Gentle push-in from the sign to a warm group tableau.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Close-up insert of a freshly painted wooden sign hung right beside the serving ledge.",
-       "action": "Hand-lettered script reads: 'GARAGE CREW & CHAMPIONS: ALWAYS FREE'.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Medium shot of Pearl handing two giant fudge-dipped cones directly to Bob and Moon.",
-       "action": "Lina leans against Big Betty with a proud smile as Moon takes his cone with a nod.",
-       "line": "Always free."
-      },
-      {
-       "t": "6-8s",
-       "shot": "Wide heroic group shot under the pale blue sky with Big Betty and the pink truck side-by-side.",
-       "action": "Bob takes a huge bite with teary happy eyes while Toby and Moon share a warm laugh.",
-       "line": ""
-      }
-     ]
-    }
-   ],
-   "thumbnail": "A teary-eyed mustachioed mechanic in suspenders holding a huge ice cream cone as a sweet elderly woman points to a hand-painted free sign beside her pink truck, warm 3D animated style.",
-   "hook_text": "She refused his money",
-   "caption": "Always free - Part 3/3. The end. Watch Part 1 and 2 on our page!\n\nGrandma Pearl remembered exactly who saved her truck when everything went dark.\nWould you have charged him after what they did?\n#Moonport #AlwaysFree #WholesomeCartoons #KindnessReturned",
-   "clips": [
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Alternator's gone flat.\" \"Betty's got juice!\".\nLIGHTING: Blazing afternoon sunlight filtering through the open hood of the pink truck.\nCAMERA: 9:16 vertical, cinematic, Dynamic push-in moving to ground-level medium shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up on dashboard voltmeter needle sagging below ten volts under electrical load.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty asphalt lane beside bright green football pitch, 3/4 angle, warm afternoon cinematic sunlight casting long shadows across Big Betty and the pink truck, pale blue sky.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): Heavy-duty orange jumper cables attached to Big Betty's auxiliary battery, and a fresh wooden sign beside the service window reading 'MECHANICS & HEROES: ALWAYS FREE'.\nACTING:\n[0-3s] SHOT: Close-up on the vibrating dashboard voltmeter needle struggling near the red line.. Moon taps the cracked glass gauge with a soot-stained thumb, shaking his head calmly. Says: \"Alternator's gone flat.\"\n[3-6s] SHOT: Medium over-the-shoulder shot from Moon looking out at Bob beside Big Betty.. Bob heaves heavy industrial orange jumper cables off his tow bed with a confident grin. Says: \"Betty's got juice!\"\n[6-8s] SHOT: Extreme close-up insert of heavy copper clamps snapping onto the truck's auxiliary terminal.. A brief crisp spark leaps as Bob locks the clamp tight onto the compressor lug.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Hold on tight.\" \"It's freezing again!\".\nLIGHTING: Clean interior LED strip light mixing with warm amber sunlight from the serving window.\nCAMERA: 9:16 vertical, cinematic, Static eye-level tracking focus from switchboard to thermometer display.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Inside the truck, Moon pushes his round glasses up with one finger as he reaches for the breaker.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Compact stainless steel interior, 3/4 angle, warm LED strip lights overhead reflecting off frost-glazed sneeze guards and digital cooling displays, golden side-window glow.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): Heavy-duty orange jumper cables attached to Big Betty's auxiliary battery, and a fresh wooden sign beside the service window reading 'MECHANICS & HEROES: ALWAYS FREE'.\nACTING:\n[0-3s] SHOT: Medium close-up on Moon flicking the black rocker breaker switch upward.. Moon pushes his glasses up with one finger; the compressor responds with a deep, steady rumble. Says: \"Hold on tight.\"\n[3-6s] SHOT: Extreme close-up insert of the glowing green digital thermometer readout.. The digital numbers tick rapidly downward from twenty-four degrees down into the safe minus zones.\n[6-8s] SHOT: Medium shot of Grandma Pearl clasping both hands to her cheeks in sheer relief.. Grandma Pearl beams through her pink glasses as cold vapor drifts off the ice cream tubs. Says: \"It's freezing again!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Best practice ever!\" \"Put it on me.\" \"Put that away, Bob.\".\nLIGHTING: Soft golden afternoon sunlight wrapping the side of the truck and happy faces.\nCAMERA: 9:16 vertical, cinematic, Warm cinematic tracking shot moving across Toby to Bob at the counter.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: One week later on a sunny afternoon, Toby and his team crowd Pearl's freshly cleaned pink window.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty asphalt lane beside bright green football pitch, 3/4 angle, warm afternoon cinematic sunlight casting long shadows across Big Betty and the pink truck, pale blue sky.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): Heavy-duty orange jumper cables attached to Big Betty's auxiliary battery, and a fresh wooden sign beside the service window reading 'MECHANICS & HEROES: ALWAYS FREE'.\nACTING:\n[0-3s] SHOT: Wide shot showing Toby and teammates holding fresh cones by the gleaming pink truck.. Toby raises a double-scoop cone in salute as his teammates laugh and lick their treats. Says: \"Best practice ever!\"\n[3-6s] SHOT: Medium shot of Bob approaching the counter, pulling crisp dollar bills from his front pocket.. Bob beams proudly, extending cash across the stainless counter for the whole team. Says: \"Put it on me.\"\n[6-8s] SHOT: Close-up on Grandma Pearl gently pressing her wrinkled hand over Bob's cash.. Grandma Pearl winks warmly behind her pink frames and shakes her white bun. Says: \"Put that away, Bob.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Always free.\".\nLIGHTING: Rich golden hour harbor sunlight illuminating the painted wooden sign and smiling faces.\nCAMERA: 9:16 vertical, cinematic, Gentle push-in from the sign to a warm group tableau.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Over-the-shoulder shot behind Bob looking at Grandma Pearl pointing to the window frame.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty asphalt lane beside bright green football pitch, 3/4 angle, warm afternoon cinematic sunlight casting long shadows across Big Betty and the pink truck, pale blue sky.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): Heavy-duty orange jumper cables attached to Big Betty's auxiliary battery, and a fresh wooden sign beside the service window reading 'MECHANICS & HEROES: ALWAYS FREE'.\nACTING:\n[0-3s] SHOT: Close-up insert of a freshly painted wooden sign hung right beside the serving ledge.. Hand-lettered script reads: 'GARAGE CREW & CHAMPIONS: ALWAYS FREE'.\n[3-6s] SHOT: Medium shot of Pearl handing two giant fudge-dipped cones directly to Bob and Moon.. Lina leans against Big Betty with a proud smile as Moon takes his cone with a nod. Says: \"Always free.\"\n[6-8s] SHOT: Wide heroic group shot under the pale blue sky with Big Betty and the pink truck side-by-side.. Bob takes a huge bite with teary happy eyes while Toby and Moon share a warm laugh.\nNatural lip sync, no subtitles, no on-screen text, no logos."
-   ],
-   "kind": "series",
-   "series": {
-    "id": 2,
-    "title": "Always free",
-    "part": 3
-   },
-   "lib_id": null,
-   "source": null,
-   "source_title": null
-  },
-  "clips": [],
-  "status": "generating",
-  "posted": [],
-  "gen": [
-   {
-    "id": "task_3ktp7EuYqfNRS7Gi6Cb6Wlg34ykfSAvI",
-    "t": 1798026294.9399445,
-    "file": "BAACAgQAAxkDAAIFamsrtiBRrk6iJzjv-wwlg8MWjii2AAIpJAACMEhhUXNqxcsX3qJqPQQ"
-   },
-   {
-    "id": "task_zi3I1U1exgWDQP9fQfA7CQX7mBFRTypI",
-    "t": 1798018010.0378208,
-    "file": "BAACAgQAAxkDAAIFT2srlyvE0UV-BI299b6pLfG3KRcuAALaIQACMEhZUUa29oQKStxpPQQ"
-   },
-   {
-    "id": "task_zsKwE2z46mYMGbvZcNj1GYgZ4lbs0jt4",
-    "t": 1798016218.8535888,
-    "file": "BAACAgQAAxkDAAIFSGsrkDCVaS_IH0wG3LWpxrjLAvc3AALSIQACMEhZUbE1ECf3VJXRPQQ"
-   },
-   {
-    "id": null,
-    "t": 1798030870.8597958
-   }
-  ],
-  "assets": {
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_l0tjf2LPnBkT4lmZcQGRl2HEUZQ0S81v/output_50f7a87553504ad595799857ab4a9eb1.png",
-   "locs": [
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_WQqxhuSmzTQ0NscXdrzkajrGLTCTFHRb/output_0b956d8181594170ad2dce2825529057.png",
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_absrDgvMXAjpsOaS1leWi2MWzhTCjYQQ/output_03c90cdea9c34fb4afb7db56fbd5bb8f.png"
-   ]
-  }
- },
+ "job": null,
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -882,59 +697,175 @@
    },
    "advanced": true,
    "made": 1798011175.469882
+  },
+  {
+   "idea": {
+    "title": "Always free | Part 3/3",
+    "why": "Remixes kindness formula: quiet technical rescue rewarded with community generosity and a heartwarming callback.",
+    "story": {
+     "shape": "2",
+     "hook": "The dying battery threatens to spoil everything until heavy jumper cables deliver a jolt of life.",
+     "turn": "One week later, Bob reaches into his pocket to pay for the kids' treats, but Grandma Pearl stops his hand.",
+     "callback": "Always free."
+    },
+    "beat_sheet": [
+     "Moon spots the flatlining dashboard voltmeter -> so Bob connects Big Betty's heavy jumper cables directly to the compressor terminal -> powering the cooling loop instantly.",
+     "The auxiliary surge triggers the compressor with a healthy hum -> so the digital temperature gauge drops back into the safe freezing zone -> saving Grandma Pearl's inventory from quarantine.",
+     "One week later, Toby and his football team gather happily around the pink truck -> Bob pulls out cash to pay for everyone's cones -> Grandma Pearl gently pushes the bills back.",
+     "Grandma Pearl points to a fresh hand-painted sign beside the service window -> handing Bob and Moon twin ice cream cones with a grateful smile -> delivering the series callback."
+    ],
+    "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.",
+    "music": "warm",
+    "key_props": "Heavy-duty orange jumper cables attached to Big Betty's auxiliary battery, and a fresh wooden sign beside the service window reading 'MECHANICS & HEROES: ALWAYS FREE'.",
+    "locations": [
+     {
+      "name": "Football Field Side",
+      "look": "Empty asphalt lane beside bright green football pitch, 3/4 angle, warm afternoon cinematic sunlight casting long shadows across Big Betty and the pink truck, pale blue sky."
+     },
+     {
+      "name": "Inside Ice Cream Truck",
+      "look": "Compact stainless steel interior, 3/4 angle, warm LED strip lights overhead reflecting off frost-glazed sneeze guards and digital cooling displays, golden side-window glow."
+     }
+    ],
+    "shots": [
+     {
+      "location": 0,
+      "opening": "Close-up on dashboard voltmeter needle sagging below ten volts under electrical load.",
+      "light": "Blazing afternoon sunlight filtering through the open hood of the pink truck.",
+      "camera": "Dynamic push-in moving to ground-level medium shot.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Close-up on the vibrating dashboard voltmeter needle struggling near the red line.",
+        "action": "Moon taps the cracked glass gauge with a soot-stained thumb, shaking his head calmly.",
+        "line": "Alternator's gone flat."
+       },
+       {
+        "t": "3-6s",
+        "shot": "Medium over-the-shoulder shot from Moon looking out at Bob beside Big Betty.",
+        "action": "Bob heaves heavy industrial orange jumper cables off his tow bed with a confident grin.",
+        "line": "Betty's got juice!"
+       },
+       {
+        "t": "6-8s",
+        "shot": "Extreme close-up insert of heavy copper clamps snapping onto the truck's auxiliary terminal.",
+        "action": "A brief crisp spark leaps as Bob locks the clamp tight onto the compressor lug.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 1,
+      "opening": "Inside the truck, Moon pushes his round glasses up with one finger as he reaches for the breaker.",
+      "light": "Clean interior LED strip light mixing with warm amber sunlight from the serving window.",
+      "camera": "Static eye-level tracking focus from switchboard to thermometer display.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium close-up on Moon flicking the black rocker breaker switch upward.",
+        "action": "Moon pushes his glasses up with one finger; the compressor responds with a deep, steady rumble.",
+        "line": "Hold on tight."
+       },
+       {
+        "t": "3-6s",
+        "shot": "Extreme close-up insert of the glowing green digital thermometer readout.",
+        "action": "The digital numbers tick rapidly downward from twenty-four degrees down into the safe minus zones.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Medium shot of Grandma Pearl clasping both hands to her cheeks in sheer relief.",
+        "action": "Grandma Pearl beams through her pink glasses as cold vapor drifts off the ice cream tubs.",
+        "line": "It's freezing again!"
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "One week later on a sunny afternoon, Toby and his team crowd Pearl's freshly cleaned pink window.",
+      "light": "Soft golden afternoon sunlight wrapping the side of the truck and happy faces.",
+      "camera": "Warm cinematic tracking shot moving across Toby to Bob at the counter.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Wide shot showing Toby and teammates holding fresh cones by the gleaming pink truck.",
+        "action": "Toby raises a double-scoop cone in salute as his teammates laugh and lick their treats.",
+        "line": "Best practice ever!"
+       },
+       {
+        "t": "3-6s",
+        "shot": "Medium shot of Bob approaching the counter, pulling crisp dollar bills from his front pocket.",
+        "action": "Bob beams proudly, extending cash across the stainless counter for the whole team.",
+        "line": "Put it on me."
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up on Grandma Pearl gently pressing her wrinkled hand over Bob's cash.",
+        "action": "Grandma Pearl winks warmly behind her pink frames and shakes her white bun.",
+        "line": "Put that away, Bob."
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Over-the-shoulder shot behind Bob looking at Grandma Pearl pointing to the window frame.",
+      "light": "Rich golden hour harbor sunlight illuminating the painted wooden sign and smiling faces.",
+      "camera": "Gentle push-in from the sign to a warm group tableau.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Close-up insert of a freshly painted wooden sign hung right beside the serving ledge.",
+        "action": "Hand-lettered script reads: 'GARAGE CREW & CHAMPIONS: ALWAYS FREE'.",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Medium shot of Pearl handing two giant fudge-dipped cones directly to Bob and Moon.",
+        "action": "Lina leans against Big Betty with a proud smile as Moon takes his cone with a nod.",
+        "line": "Always free."
+       },
+       {
+        "t": "6-8s",
+        "shot": "Wide heroic group shot under the pale blue sky with Big Betty and the pink truck side-by-side.",
+        "action": "Bob takes a huge bite with teary happy eyes while Toby and Moon share a warm laugh.",
+        "line": ""
+       }
+      ]
+     }
+    ],
+    "thumbnail": "A teary-eyed mustachioed mechanic in suspenders holding a huge ice cream cone as a sweet elderly woman points to a hand-painted free sign beside her pink truck, warm 3D animated style.",
+    "hook_text": "She refused his money",
+    "caption": "Always free - Part 3/3. The end. Watch Part 1 and 2 on our page!\n\nGrandma Pearl remembered exactly who saved her truck when everything went dark.\nWould you have charged him after what they did?\n#Moonport #AlwaysFree #WholesomeCartoons #KindnessReturned",
+    "clips": [
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Alternator's gone flat.\" \"Betty's got juice!\".\nLIGHTING: Blazing afternoon sunlight filtering through the open hood of the pink truck.\nCAMERA: 9:16 vertical, cinematic, Dynamic push-in moving to ground-level medium shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up on dashboard voltmeter needle sagging below ten volts under electrical load.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty asphalt lane beside bright green football pitch, 3/4 angle, warm afternoon cinematic sunlight casting long shadows across Big Betty and the pink truck, pale blue sky.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): Heavy-duty orange jumper cables attached to Big Betty's auxiliary battery, and a fresh wooden sign beside the service window reading 'MECHANICS & HEROES: ALWAYS FREE'.\nACTING:\n[0-3s] SHOT: Close-up on the vibrating dashboard voltmeter needle struggling near the red line.. Moon taps the cracked glass gauge with a soot-stained thumb, shaking his head calmly. Says: \"Alternator's gone flat.\"\n[3-6s] SHOT: Medium over-the-shoulder shot from Moon looking out at Bob beside Big Betty.. Bob heaves heavy industrial orange jumper cables off his tow bed with a confident grin. Says: \"Betty's got juice!\"\n[6-8s] SHOT: Extreme close-up insert of heavy copper clamps snapping onto the truck's auxiliary terminal.. A brief crisp spark leaps as Bob locks the clamp tight onto the compressor lug.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Hold on tight.\" \"It's freezing again!\".\nLIGHTING: Clean interior LED strip light mixing with warm amber sunlight from the serving window.\nCAMERA: 9:16 vertical, cinematic, Static eye-level tracking focus from switchboard to thermometer display.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Inside the truck, Moon pushes his round glasses up with one finger as he reaches for the breaker.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Compact stainless steel interior, 3/4 angle, warm LED strip lights overhead reflecting off frost-glazed sneeze guards and digital cooling displays, golden side-window glow.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): Heavy-duty orange jumper cables attached to Big Betty's auxiliary battery, and a fresh wooden sign beside the service window reading 'MECHANICS & HEROES: ALWAYS FREE'.\nACTING:\n[0-3s] SHOT: Medium close-up on Moon flicking the black rocker breaker switch upward.. Moon pushes his glasses up with one finger; the compressor responds with a deep, steady rumble. Says: \"Hold on tight.\"\n[3-6s] SHOT: Extreme close-up insert of the glowing green digital thermometer readout.. The digital numbers tick rapidly downward from twenty-four degrees down into the safe minus zones.\n[6-8s] SHOT: Medium shot of Grandma Pearl clasping both hands to her cheeks in sheer relief.. Grandma Pearl beams through her pink glasses as cold vapor drifts off the ice cream tubs. Says: \"It's freezing again!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Best practice ever!\" \"Put it on me.\" \"Put that away, Bob.\".\nLIGHTING: Soft golden afternoon sunlight wrapping the side of the truck and happy faces.\nCAMERA: 9:16 vertical, cinematic, Warm cinematic tracking shot moving across Toby to Bob at the counter.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: One week later on a sunny afternoon, Toby and his team crowd Pearl's freshly cleaned pink window.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty asphalt lane beside bright green football pitch, 3/4 angle, warm afternoon cinematic sunlight casting long shadows across Big Betty and the pink truck, pale blue sky.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): Heavy-duty orange jumper cables attached to Big Betty's auxiliary battery, and a fresh wooden sign beside the service window reading 'MECHANICS & HEROES: ALWAYS FREE'.\nACTING:\n[0-3s] SHOT: Wide shot showing Toby and teammates holding fresh cones by the gleaming pink truck.. Toby raises a double-scoop cone in salute as his teammates laugh and lick their treats. Says: \"Best practice ever!\"\n[3-6s] SHOT: Medium shot of Bob approaching the counter, pulling crisp dollar bills from his front pocket.. Bob beams proudly, extending cash across the stainless counter for the whole team. Says: \"Put it on me.\"\n[6-8s] SHOT: Close-up on Grandma Pearl gently pressing her wrinkled hand over Bob's cash.. Grandma Pearl winks warmly behind her pink frames and shakes her white bun. Says: \"Put that away, Bob.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Always free.\".\nLIGHTING: Rich golden hour harbor sunlight illuminating the painted wooden sign and smiling faces.\nCAMERA: 9:16 vertical, cinematic, Gentle push-in from the sign to a warm group tableau.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Over-the-shoulder shot behind Bob looking at Grandma Pearl pointing to the window frame.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty asphalt lane beside bright green football pitch, 3/4 angle, warm afternoon cinematic sunlight casting long shadows across Big Betty and the pink truck, pale blue sky.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): Heavy-duty orange jumper cables attached to Big Betty's auxiliary battery, and a fresh wooden sign beside the service window reading 'MECHANICS & HEROES: ALWAYS FREE'.\nACTING:\n[0-3s] SHOT: Close-up insert of a freshly painted wooden sign hung right beside the serving ledge.. Hand-lettered script reads: 'GARAGE CREW & CHAMPIONS: ALWAYS FREE'.\n[3-6s] SHOT: Medium shot of Pearl handing two giant fudge-dipped cones directly to Bob and Moon.. Lina leans against Big Betty with a proud smile as Moon takes his cone with a nod. Says: \"Always free.\"\n[6-8s] SHOT: Wide heroic group shot under the pale blue sky with Big Betty and the pink truck side-by-side.. Bob takes a huge bite with teary happy eyes while Toby and Moon share a warm laugh.\nNatural lip sync, no subtitles, no on-screen text, no logos."
+    ],
+    "kind": "series",
+    "series": {
+     "id": 2,
+     "title": "Always free",
+     "part": 3
+    },
+    "lib_id": null,
+    "source": null,
+    "source_title": null
+   },
+   "video": "BAACAgQAAxkDAAIFgWsrzXjHnIEJrwWvj0km_YyaLBBYAAJLJAACMEhhUaiKqNBvLWnvPQQ",
+   "posted": [],
+   "assets": {
+    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_l0tjf2LPnBkT4lmZcQGRl2HEUZQ0S81v/output_50f7a87553504ad595799857ab4a9eb1.png",
+    "locs": [
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_WQqxhuSmzTQ0NscXdrzkajrGLTCTFHRb/output_0b956d8181594170ad2dce2825529057.png",
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_absrDgvMXAjpsOaS1leWi2MWzhTCjYQQ/output_03c90cdea9c34fb4afb7db56fbd5bb8f.png"
+    ]
+   },
+   "advanced": true,
+   "made": 1798032762.0497427
   }
  ],
- "series_now": {
-  "id": 2,
-  "part": 3,
-  "fixed": {
-   "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.",
-   "key_props": "A burnt-out black plastic compressor relay switch with melted pins, and Grandma Pearl's leather-bound daily inventory ledger showing columns of red numbers.",
-   "locations": [
-    {
-     "name": "Football Field Side",
-     "look": "Empty asphalt parking lane beside a bright green football field, 3/4 angle, harsh midday sun casting sharp shadows, pale blue sky and distant palm trees, warm cinematic light on the pink truck."
-    },
-    {
-     "name": "Inside Ice Cream Truck",
-     "look": "Cramped stainless steel interior, 3/4 angle, warm LED under-cabinet strip light reflecting off glass sneeze guards and melting ice cream tubs, soft golden afternoon light from the side window."
-    }
-   ],
-   "recap": [
-    "Part 1: Grandma Pearl's pink truck loses power -> so Toby's football team rushes over with coins -> so Pearl opens the service window to check. The thermometer climbs past safety limits -> so condensation drips onto melted cartons -> so Moon slides under the chassis to investigate. Moon pulls out a burnt-out relay -> so Pearl checks her daily ledger with a heavy heart -> so the main breaker completely trips in the silence. The interior temperature readout goes completely blank -> so Pearl stares at the quarantined stock -> so all eyes freeze on the sudden total shutdown.",
-    "Part 2: Moon examines the burnt relay's stamp and recognizes Bob's stock part -> so he calls in backup to save Grandma Pearl's melting inventory -> so Big Betty arrives on the scene. Bob tosses Moon the matching relay while Lina keeps the thirsty kids hydrated with water -> so Moon rushes inside the truck to replace the switch -> so they prepare to power the freezer back up. Moon seats the new relay and flips the breaker switch -> but the compressor groans under low electrical draw and fails to cool -> so Moon investigates the root electrical supply. Moon monitors the dashboard voltmeter under load ->"
-   ],
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_l0tjf2LPnBkT4lmZcQGRl2HEUZQ0S81v/output_50f7a87553504ad595799857ab4a9eb1.png"
-  },
-  "plan": {
-   "id": 2,
-   "title": "Always free",
-   "shape": "kindness",
-   "place": "Pearl's ice cream truck",
-   "music": "warm",
-   "callback": "Always free.",
-   "parts": [
-    [
-     "On the hottest afternoon by the football field, Grandma Pearl's pink ice cream truck loses power, and Toby's entire youth team runs over with coins in hand.",
-     "Pearl opens the service window; an insert shot shows the internal thermometer climbing past safety limits as condensation drips onto melted cartons.",
-     "Moon slides out from under the chassis with his flashlight, holding a burnt-out compressor relay switch with no replacement on hand.",
-     "Pearl looks at the spoiled inventory value on her daily ledger; the thermometer drops to zero as the main breaker completely trips. Cliffhanger: All stock is quarantined."
-    ],
-    [
-     "Moon spots the blown relay rating stamped on the side and realizes it matches the standard blower motor relay used in Bob's garage.",
-     "Bob drives up in Big Betty, tossing a spare relay to Moon while Lina hands out cups of fresh water to the waiting kids.",
-     "Moon plugs the new relay into the panel and resets the main breaker, but the compressor hums weakly and fails to cool.",
-     "Moon checks the input voltage meter on the dash. Cliffhanger: The truck's alternator is failing to charge the battery under load."
-    ],
-    [
-     "Bob connects heavy jumper cables from Big Betty's auxiliary battery directly to the ice cream truck's compressor circuit.",
-     "The compressor engages with a steady hum, and the interior temperature display quickly drops back into the safe zone.",
-     "One week later, Toby's team returns to the parked truck, and Bob tries to pay for a round of cones.",
-     "Pearl refuses the money, points to her newly painted window sign, and hands Bob a cone. Callback: \"Always free.\""
-    ]
-   ]
-  }
- },
+ "series_now": null,
  "last_single_shape": "kindness",
  "tiktok_backfill": {
   "done": true,
@@ -992,6 +923,7 @@
   }
  ],
  "used_series": [
-  1
+  1,
+  2
  ]
 }
