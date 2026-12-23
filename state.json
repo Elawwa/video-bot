@@ -1,184 +1,7 @@
 {
  "offset": 853478306,
  "slot": "2026-12-23-9",
- "job": {
-  "idea": {
-   "title": "The old champion | Part 1/3",
-   "why": "Remixes the Underdog shape with high coastal stakes and planted weather telemetry.",
-   "story": {
-    "shape": "3",
-    "hook": "Rex mocks Bob's vintage helmet at Moonport Stadium, but the youth match permit is at risk.",
-    "turn": "Moon's telemetry predicts heavy sea fog, prompting Lina to reveal Bob's vintage track kart.",
-    "callback": "Try to keep up, grandpa."
-   },
-   "beat_sheet": [
-    "Rex mocks Bob carrying an old helmet at Moonport Stadium -> Coach Ray announces the match permit is revoked without a safety lead driver -> Moon's weather telemetry predicts sea fog so Lina preps Bob's vintage kart -> Bob straps in while Rex revs mockingly on the fog-drenched grid."
-   ],
-   "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.",
-   "music": "warm",
-   "key_props": "Digital telemetry gauge showing sea fog warning; scratched vintage helmet with faded number 7; Bob's orange vintage track kart on Big Betty's flatbed.",
-   "locations": [
-    {
-     "name": "Moonport Stadium Paddock",
-     "look": "Open-air paddock beside ocean floodlights, stadium bleachers background, 3/4 angle, dusk light mixing with harsh tungsten stadium lamps fading into sea mist, cool blue and amber palette."
-    }
-   ],
-   "shots": [
-    {
-     "location": 0,
-     "opening": "Close-up on Bob holding a scratched vintage helmet while coastal wind blows stadium flags.",
-     "light": "Harsh overhead stadium floodlight casting dramatic highlights on Bob's face.",
-     "camera": "Dynamic handheld tracking into tight close-up.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Close-up on Bob holding a faded vintage helmet.",
-       "action": "Bob clutches the old helmet anxiously as wind blows.",
-       "line": "We need this permit!"
-      },
-      {
-       "t": "3-6s",
-       "shot": "Over-the-shoulder shot of Rex leaning on his red sports car.",
-       "action": "Rex smirks, adjusting his gold sunglasses superciliously.",
-       "line": "Museum day, Bob?"
-      },
-      {
-       "t": "6-8s",
-       "shot": "Insert close-up of Moon's telemetry scanner screen.",
-       "action": "Moon pushes his glasses up with one finger as screen flashes sea fog warning.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Coach Ray running up with a clipboard in hand, looking stressed.",
-     "light": "Stadium spot lamps highlighting water droplets in the humid breeze.",
-     "camera": "Low angle medium shot panning across the track.",
-     "beats": [
-      {
-       "t": "8-11s",
-       "shot": "Medium shot of Coach Ray waving a clipboard frantically.",
-       "action": "Coach Ray points urgently to the damp stadium track.",
-       "line": "No safety lead, match revoked!"
-      },
-      {
-       "t": "11-14s",
-       "shot": "Over-the-shoulder shot of Bob looking at youth players watching.",
-       "action": "Bob gasps in dismay while looking at the kid spectators.",
-       "line": ""
-      },
-      {
-       "t": "14-16s",
-       "shot": "Close-up of Rex tapping his race car door lazily.",
-       "action": "Rex chuckles arrogantly, shaking his head.",
-       "line": "I run this track."
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Lina walking past Rex's shiny car toward Big Betty parked nearby.",
-     "light": "Warm orange sunset light mixing with damp sea fog rolling in from harbor.",
-     "camera": "Wide tracking shot pulling back to reveal tow truck.",
-     "beats": [
-      {
-       "t": "16-19s",
-       "shot": "Medium shot of Lina pulling the tarp off Big Betty's flatbed.",
-       "action": "Lina proudly reveals Bob's vintage track kart prepped for wet weather.",
-       "line": "Dad's taking the wheel."
-      },
-      {
-       "t": "19-22s",
-       "shot": "Wide shot of stadium track as thick coastal sea fog rolls over floodlights.",
-       "action": "Heavy ocean fog suddenly engulfs the main straight line.",
-       "line": ""
-      },
-      {
-       "t": "22-24s",
-       "shot": "Close-up of Moon handing Bob the number 7 helmet.",
-       "action": "Moon smiles calmly, giving Bob a nod of trust.",
-       "line": "Tires are ready."
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Bob lowering into the low-slung vintage track kart on the grid line.",
-     "light": "Dense glowing fog illuminated by starting grid light tree.",
-     "camera": "Tight zoom-in tight shot framing both race vehicles.",
-     "beats": [
-      {
-       "t": "24-27s",
-       "shot": "Medium shot of Bob buckling his helmet strap tight.",
-       "action": "Bob takes a deep breath, eyes sharpening with focus.",
-       "line": ""
-      },
-      {
-       "t": "27-30s",
-       "shot": "Over-the-shoulder shot of Rex's modern sports car revving hard next to him.",
-       "action": "Rex's engine roars violently, blowing exhaust mist.",
-       "line": ""
-      },
-      {
-       "t": "30-32s",
-       "shot": "Close-up of Rex sneering through his open visor as lights drop to amber.",
-       "action": "Rex turns, laughing mockingly right as yellow starter lights flash.",
-       "line": "Try to keep up, grandpa."
-      }
-     ]
-    }
-   ],
-   "thumbnail": "High-contrast visual of Bob in his faded vintage helmet sitting in a small track kart beside Rex's flashy red race car under thick stadium fog.",
-   "hook_text": "He mocked the wrong driver",
-   "caption": "The old champion - Part 1/3. Part 2 comes tomorrow. Follow so you don't miss it!\n\nRex thought he owned the track until the coastal fog rolled in! 🏎️ mist\nWill Bob's vintage kart handle the slick stadium turns?\n#Moonport #OldChampion #Karma #RacingStory",
-   "clips": [
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"We need this permit!\" \"Museum day, Bob?\".\nLIGHTING: Harsh overhead stadium floodlight casting dramatic highlights on Bob's face.\nCAMERA: 9:16 vertical, cinematic, Dynamic handheld tracking into tight close-up.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up on Bob holding a scratched vintage helmet while coastal wind blows stadium flags.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Open-air paddock beside ocean floodlights, stadium bleachers background, 3/4 angle, dusk light mixing with harsh tungsten stadium lamps fading into sea mist, cool blue and amber palette.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Digital telemetry gauge showing sea fog warning; scratched vintage helmet with faded number 7; Bob's orange vintage track kart on Big Betty's flatbed.\nACTING:\n[0-3s] SHOT: Close-up on Bob holding a faded vintage helmet.. Bob clutches the old helmet anxiously as wind blows. Says: \"We need this permit!\"\n[3-6s] SHOT: Over-the-shoulder shot of Rex leaning on his red sports car.. Rex smirks, adjusting his gold sunglasses superciliously. Says: \"Museum day, Bob?\"\n[6-8s] SHOT: Insert close-up of Moon's telemetry scanner screen.. Moon pushes his glasses up with one finger as screen flashes sea fog warning.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"No safety lead, match revoked!\" \"I run this track.\".\nLIGHTING: Stadium spot lamps highlighting water droplets in the humid breeze.\nCAMERA: 9:16 vertical, cinematic, Low angle medium shot panning across the track.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Coach Ray running up with a clipboard in hand, looking stressed.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Open-air paddock beside ocean floodlights, stadium bleachers background, 3/4 angle, dusk light mixing with harsh tungsten stadium lamps fading into sea mist, cool blue and amber palette.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Digital telemetry gauge showing sea fog warning; scratched vintage helmet with faded number 7; Bob's orange vintage track kart on Big Betty's flatbed.\nACTING:\n[8-11s] SHOT: Medium shot of Coach Ray waving a clipboard frantically.. Coach Ray points urgently to the damp stadium track. Says: \"No safety lead, match revoked!\"\n[11-14s] SHOT: Over-the-shoulder shot of Bob looking at youth players watching.. Bob gasps in dismay while looking at the kid spectators.\n[14-16s] SHOT: Close-up of Rex tapping his race car door lazily.. Rex chuckles arrogantly, shaking his head. Says: \"I run this track.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Dad's taking the wheel.\" \"Tires are ready.\".\nLIGHTING: Warm orange sunset light mixing with damp sea fog rolling in from harbor.\nCAMERA: 9:16 vertical, cinematic, Wide tracking shot pulling back to reveal tow truck.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Lina walking past Rex's shiny car toward Big Betty parked nearby.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Open-air paddock beside ocean floodlights, stadium bleachers background, 3/4 angle, dusk light mixing with harsh tungsten stadium lamps fading into sea mist, cool blue and amber palette.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Digital telemetry gauge showing sea fog warning; scratched vintage helmet with faded number 7; Bob's orange vintage track kart on Big Betty's flatbed.\nACTING:\n[16-19s] SHOT: Medium shot of Lina pulling the tarp off Big Betty's flatbed.. Lina proudly reveals Bob's vintage track kart prepped for wet weather. Says: \"Dad's taking the wheel.\"\n[19-22s] SHOT: Wide shot of stadium track as thick coastal sea fog rolls over floodlights.. Heavy ocean fog suddenly engulfs the main straight line.\n[22-24s] SHOT: Close-up of Moon handing Bob the number 7 helmet.. Moon smiles calmly, giving Bob a nod of trust. Says: \"Tires are ready.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Try to keep up, grandpa.\".\nLIGHTING: Dense glowing fog illuminated by starting grid light tree.\nCAMERA: 9:16 vertical, cinematic, Tight zoom-in tight shot framing both race vehicles.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob lowering into the low-slung vintage track kart on the grid line.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Open-air paddock beside ocean floodlights, stadium bleachers background, 3/4 angle, dusk light mixing with harsh tungsten stadium lamps fading into sea mist, cool blue and amber palette.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Digital telemetry gauge showing sea fog warning; scratched vintage helmet with faded number 7; Bob's orange vintage track kart on Big Betty's flatbed.\nACTING:\n[24-27s] SHOT: Medium shot of Bob buckling his helmet strap tight.. Bob takes a deep breath, eyes sharpening with focus.\n[27-30s] SHOT: Over-the-shoulder shot of Rex's modern sports car revving hard next to him.. Rex's engine roars violently, blowing exhaust mist.\n[30-32s] SHOT: Close-up of Rex sneering through his open visor as lights drop to amber.. Rex turns, laughing mockingly right as yellow starter lights flash. Says: \"Try to keep up, grandpa.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
-   ],
-   "kind": "series",
-   "series": {
-    "id": 3,
-    "title": "The old champion",
-    "part": 1
-   },
-   "lib_id": null,
-   "source": null,
-   "source_title": null
-  },
-  "clips": [],
-  "status": "generating",
-  "posted": [],
-  "gen": [
-   {
-    "id": "task_TFpuEL0s1MKwQDiJ7DCvRZAD04KPXDZn",
-    "t": 1798039694.9888096,
-    "file": "BAACAgQAAxkDAAIFr2sr65JUTbUMV7IzwtDZTdChgIgUAAJrJAACMEhhUS8SJZ5DDOuFPQQ"
-   },
-   {
-    "id": "task_0YD2QQrwnfWf8w15gvOaoAHvFkDRw9PQ",
-    "t": 1798037688.3694522,
-    "file": "BAACAgQAAxkDAAIFqGsr5IYVNoKrK0fdJ2A_fAGKwLk6AAJbJAACMEhhUdxnaUjcoTrNPQQ"
-   },
-   {
-    "id": "task_LdFWHylvbListXuM12xERk4mqdBQX2FZ",
-    "t": 1798046634.1803565
-   },
-   {
-    "id": "task_kqwWAaQYmknwk9BeeBsiHoQo0HiUYt3r",
-    "t": 1798036043.2187278,
-    "file": "BAACAgQAAxkDAAIFoWsr3X7Ij8UBmTHoV2zMctt20ylOAAJWJAACMEhhUcxsTeh6aQUIPQQ"
-   }
-  ],
-  "assets": {
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_PrL7XNaTZ7HPdUsoLF4rDq16I34BUVeu/output_f4fecf758b844e2da487d4481fd504d6.png",
-   "locs": [
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_C1zqJcFJPFCAwRjhp5SYaSqms0nfprDI/output_9d2cb890477249159ad225309d8fb592.png"
-   ]
-  }
- },
+ "job": null,
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -1041,12 +864,183 @@
    },
    "advanced": true,
    "made": 1798032762.0497427
+  },
+  {
+   "idea": {
+    "title": "The old champion | Part 1/3",
+    "why": "Remixes the Underdog shape with high coastal stakes and planted weather telemetry.",
+    "story": {
+     "shape": "3",
+     "hook": "Rex mocks Bob's vintage helmet at Moonport Stadium, but the youth match permit is at risk.",
+     "turn": "Moon's telemetry predicts heavy sea fog, prompting Lina to reveal Bob's vintage track kart.",
+     "callback": "Try to keep up, grandpa."
+    },
+    "beat_sheet": [
+     "Rex mocks Bob carrying an old helmet at Moonport Stadium -> Coach Ray announces the match permit is revoked without a safety lead driver -> Moon's weather telemetry predicts sea fog so Lina preps Bob's vintage kart -> Bob straps in while Rex revs mockingly on the fog-drenched grid."
+    ],
+    "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.",
+    "music": "warm",
+    "key_props": "Digital telemetry gauge showing sea fog warning; scratched vintage helmet with faded number 7; Bob's orange vintage track kart on Big Betty's flatbed.",
+    "locations": [
+     {
+      "name": "Moonport Stadium Paddock",
+      "look": "Open-air paddock beside ocean floodlights, stadium bleachers background, 3/4 angle, dusk light mixing with harsh tungsten stadium lamps fading into sea mist, cool blue and amber palette."
+     }
+    ],
+    "shots": [
+     {
+      "location": 0,
+      "opening": "Close-up on Bob holding a scratched vintage helmet while coastal wind blows stadium flags.",
+      "light": "Harsh overhead stadium floodlight casting dramatic highlights on Bob's face.",
+      "camera": "Dynamic handheld tracking into tight close-up.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Close-up on Bob holding a faded vintage helmet.",
+        "action": "Bob clutches the old helmet anxiously as wind blows.",
+        "line": "We need this permit!"
+       },
+       {
+        "t": "3-6s",
+        "shot": "Over-the-shoulder shot of Rex leaning on his red sports car.",
+        "action": "Rex smirks, adjusting his gold sunglasses superciliously.",
+        "line": "Museum day, Bob?"
+       },
+       {
+        "t": "6-8s",
+        "shot": "Insert close-up of Moon's telemetry scanner screen.",
+        "action": "Moon pushes his glasses up with one finger as screen flashes sea fog warning.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Coach Ray running up with a clipboard in hand, looking stressed.",
+      "light": "Stadium spot lamps highlighting water droplets in the humid breeze.",
+      "camera": "Low angle medium shot panning across the track.",
+      "beats": [
+       {
+        "t": "8-11s",
+        "shot": "Medium shot of Coach Ray waving a clipboard frantically.",
+        "action": "Coach Ray points urgently to the damp stadium track.",
+        "line": "No safety lead, match revoked!"
+       },
+       {
+        "t": "11-14s",
+        "shot": "Over-the-shoulder shot of Bob looking at youth players watching.",
+        "action": "Bob gasps in dismay while looking at the kid spectators.",
+        "line": ""
+       },
+       {
+        "t": "14-16s",
+        "shot": "Close-up of Rex tapping his race car door lazily.",
+        "action": "Rex chuckles arrogantly, shaking his head.",
+        "line": "I run this track."
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Lina walking past Rex's shiny car toward Big Betty parked nearby.",
+      "light": "Warm orange sunset light mixing with damp sea fog rolling in from harbor.",
+      "camera": "Wide tracking shot pulling back to reveal tow truck.",
+      "beats": [
+       {
+        "t": "16-19s",
+        "shot": "Medium shot of Lina pulling the tarp off Big Betty's flatbed.",
+        "action": "Lina proudly reveals Bob's vintage track kart prepped for wet weather.",
+        "line": "Dad's taking the wheel."
+       },
+       {
+        "t": "19-22s",
+        "shot": "Wide shot of stadium track as thick coastal sea fog rolls over floodlights.",
+        "action": "Heavy ocean fog suddenly engulfs the main straight line.",
+        "line": ""
+       },
+       {
+        "t": "22-24s",
+        "shot": "Close-up of Moon handing Bob the number 7 helmet.",
+        "action": "Moon smiles calmly, giving Bob a nod of trust.",
+        "line": "Tires are ready."
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Bob lowering into the low-slung vintage track kart on the grid line.",
+      "light": "Dense glowing fog illuminated by starting grid light tree.",
+      "camera": "Tight zoom-in tight shot framing both race vehicles.",
+      "beats": [
+       {
+        "t": "24-27s",
+        "shot": "Medium shot of Bob buckling his helmet strap tight.",
+        "action": "Bob takes a deep breath, eyes sharpening with focus.",
+        "line": ""
+       },
+       {
+        "t": "27-30s",
+        "shot": "Over-the-shoulder shot of Rex's modern sports car revving hard next to him.",
+        "action": "Rex's engine roars violently, blowing exhaust mist.",
+        "line": ""
+       },
+       {
+        "t": "30-32s",
+        "shot": "Close-up of Rex sneering through his open visor as lights drop to amber.",
+        "action": "Rex turns, laughing mockingly right as yellow starter lights flash.",
+        "line": "Try to keep up, grandpa."
+       }
+      ]
+     }
+    ],
+    "thumbnail": "High-contrast visual of Bob in his faded vintage helmet sitting in a small track kart beside Rex's flashy red race car under thick stadium fog.",
+    "hook_text": "He mocked the wrong driver",
+    "caption": "The old champion - Part 1/3. Part 2 comes tomorrow. Follow so you don't miss it!\n\nRex thought he owned the track until the coastal fog rolled in! 🏎️ mist\nWill Bob's vintage kart handle the slick stadium turns?\n#Moonport #OldChampion #Karma #RacingStory",
+    "clips": [
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"We need this permit!\" \"Museum day, Bob?\".\nLIGHTING: Harsh overhead stadium floodlight casting dramatic highlights on Bob's face.\nCAMERA: 9:16 vertical, cinematic, Dynamic handheld tracking into tight close-up.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up on Bob holding a scratched vintage helmet while coastal wind blows stadium flags.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Open-air paddock beside ocean floodlights, stadium bleachers background, 3/4 angle, dusk light mixing with harsh tungsten stadium lamps fading into sea mist, cool blue and amber palette.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Digital telemetry gauge showing sea fog warning; scratched vintage helmet with faded number 7; Bob's orange vintage track kart on Big Betty's flatbed.\nACTING:\n[0-3s] SHOT: Close-up on Bob holding a faded vintage helmet.. Bob clutches the old helmet anxiously as wind blows. Says: \"We need this permit!\"\n[3-6s] SHOT: Over-the-shoulder shot of Rex leaning on his red sports car.. Rex smirks, adjusting his gold sunglasses superciliously. Says: \"Museum day, Bob?\"\n[6-8s] SHOT: Insert close-up of Moon's telemetry scanner screen.. Moon pushes his glasses up with one finger as screen flashes sea fog warning.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"No safety lead, match revoked!\" \"I run this track.\".\nLIGHTING: Stadium spot lamps highlighting water droplets in the humid breeze.\nCAMERA: 9:16 vertical, cinematic, Low angle medium shot panning across the track.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Coach Ray running up with a clipboard in hand, looking stressed.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Open-air paddock beside ocean floodlights, stadium bleachers background, 3/4 angle, dusk light mixing with harsh tungsten stadium lamps fading into sea mist, cool blue and amber palette.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Digital telemetry gauge showing sea fog warning; scratched vintage helmet with faded number 7; Bob's orange vintage track kart on Big Betty's flatbed.\nACTING:\n[8-11s] SHOT: Medium shot of Coach Ray waving a clipboard frantically.. Coach Ray points urgently to the damp stadium track. Says: \"No safety lead, match revoked!\"\n[11-14s] SHOT: Over-the-shoulder shot of Bob looking at youth players watching.. Bob gasps in dismay while looking at the kid spectators.\n[14-16s] SHOT: Close-up of Rex tapping his race car door lazily.. Rex chuckles arrogantly, shaking his head. Says: \"I run this track.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Dad's taking the wheel.\" \"Tires are ready.\".\nLIGHTING: Warm orange sunset light mixing with damp sea fog rolling in from harbor.\nCAMERA: 9:16 vertical, cinematic, Wide tracking shot pulling back to reveal tow truck.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Lina walking past Rex's shiny car toward Big Betty parked nearby.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Open-air paddock beside ocean floodlights, stadium bleachers background, 3/4 angle, dusk light mixing with harsh tungsten stadium lamps fading into sea mist, cool blue and amber palette.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Digital telemetry gauge showing sea fog warning; scratched vintage helmet with faded number 7; Bob's orange vintage track kart on Big Betty's flatbed.\nACTING:\n[16-19s] SHOT: Medium shot of Lina pulling the tarp off Big Betty's flatbed.. Lina proudly reveals Bob's vintage track kart prepped for wet weather. Says: \"Dad's taking the wheel.\"\n[19-22s] SHOT: Wide shot of stadium track as thick coastal sea fog rolls over floodlights.. Heavy ocean fog suddenly engulfs the main straight line.\n[22-24s] SHOT: Close-up of Moon handing Bob the number 7 helmet.. Moon smiles calmly, giving Bob a nod of trust. Says: \"Tires are ready.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Try to keep up, grandpa.\".\nLIGHTING: Dense glowing fog illuminated by starting grid light tree.\nCAMERA: 9:16 vertical, cinematic, Tight zoom-in tight shot framing both race vehicles.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob lowering into the low-slung vintage track kart on the grid line.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Open-air paddock beside ocean floodlights, stadium bleachers background, 3/4 angle, dusk light mixing with harsh tungsten stadium lamps fading into sea mist, cool blue and amber palette.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Digital telemetry gauge showing sea fog warning; scratched vintage helmet with faded number 7; Bob's orange vintage track kart on Big Betty's flatbed.\nACTING:\n[24-27s] SHOT: Medium shot of Bob buckling his helmet strap tight.. Bob takes a deep breath, eyes sharpening with focus.\n[27-30s] SHOT: Over-the-shoulder shot of Rex's modern sports car revving hard next to him.. Rex's engine roars violently, blowing exhaust mist.\n[30-32s] SHOT: Close-up of Rex sneering through his open visor as lights drop to amber.. Rex turns, laughing mockingly right as yellow starter lights flash. Says: \"Try to keep up, grandpa.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+    ],
+    "kind": "series",
+    "series": {
+     "id": 3,
+     "title": "The old champion",
+     "part": 1
+    },
+    "lib_id": null,
+    "source": null,
+    "source_title": null
+   },
+   "video": "BAACAgQAAxkDAAIFymssCG6PyN8M1OR-9qsJ4jwyDY6AAAKRJAACMEhhUW3UrX1OcDkvPQQ",
+   "posted": [],
+   "assets": {
+    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_PrL7XNaTZ7HPdUsoLF4rDq16I34BUVeu/output_f4fecf758b844e2da487d4481fd504d6.png",
+    "locs": [
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_C1zqJcFJPFCAwRjhp5SYaSqms0nfprDI/output_9d2cb890477249159ad225309d8fb592.png"
+    ]
+   },
+   "advanced": true,
+   "made": 1798047855.6955214
   }
  ],
  "series_now": {
   "id": 3,
-  "part": 1,
-  "fixed": null,
+  "part": 2,
+  "fixed": {
+   "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.",
+   "key_props": "Digital telemetry gauge showing sea fog warning; scratched vintage helmet with faded number 7; Bob's orange vintage track kart on Big Betty's flatbed.",
+   "locations": [
+    {
+     "name": "Moonport Stadium Paddock",
+     "look": "Open-air paddock beside ocean floodlights, stadium bleachers background, 3/4 angle, dusk light mixing with harsh tungsten stadium lamps fading into sea mist, cool blue and amber palette."
+    }
+   ],
+   "recap": [
+    "Part 1: Rex mocks Bob carrying an old helmet at Moonport Stadium -> Coach Ray announces the match permit is revoked without a safety lead driver -> Moon's weather telemetry predicts sea fog so Lina preps Bob's vintage kart -> Bob straps in while Rex revs mockingly on the fog-drenched grid."
+   ],
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_PrL7XNaTZ7HPdUsoLF4rDq16I34BUVeu/output_f4fecf758b844e2da487d4481fd504d6.png"
+  },
   "plan": {
    "id": 3,
    "title": "The old champion",
