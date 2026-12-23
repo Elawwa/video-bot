@@ -865,7 +865,39 @@
    "made": 1798032762.0497427
   }
  ],
- "series_now": null,
+ "series_now": {
+  "id": 3,
+  "part": 1,
+  "fixed": null,
+  "plan": {
+   "id": 3,
+   "title": "The old champion",
+   "shape": "reveal",
+   "place": "Moonport Stadium",
+   "music": "warm",
+   "callback": "Still got it.",
+   "parts": [
+    [
+     "In Moonport Stadium paddock, Rex leans on his sleek race car and mocks Bob carrying a scratched vintage helmet: \"Museum day, Bob?\"",
+     "Coach Ray jogs over holding a clipboard, warning that the youth exhibition race needs a certified safety lead driver or the match permit is revoked.",
+     "Lina points to Big Betty's flatbed where Bob's vintage track kart rests, while Moon spots thick sea fog rolling over stadium floodlights.",
+     "Bob buckles the faded number 7 helmet as Rex revs on the starting line: \"Try to keep up, grandpa.\""
+    ],
+    [
+     "On the stadium grid, Rex revs his engine and laughs at Bob: \"Try to keep up, grandpa.\"",
+     "Rex demands his pit crew inflate his tires to maximum pressure for straight-line speed, ignoring the damp sea air.",
+     "Moon pushes his glasses up with one finger and bleeds Bob's tire valves down to eighteen PSI to maximize wet tarmac grip.",
+     "The green flag drops as rain slickens turn one, leaving Bob trailing on the opening straight."
+    ],
+    [
+     "Entering turn one, Rex's rock-hard tires lose grip on the wet asphalt and slide wide toward the rumble strips.",
+     "Bob takes the wet inside line, his softened low-pressure tires flexing to grip the slick track surface perfectly.",
+     "Bob cuts cleanly inside Rex on the apex and takes the checkered flag, securing the youth match permit.",
+     "Rex stares at the vintage kart in disbelief, and Bob taps his faded number 7 helmet with a wink: \"Still got it.\""
+    ]
+   ]
+  }
+ },
  "last_single_shape": "kindness",
  "tiktok_backfill": {
   "done": true,
