@@ -1,6 +1,6 @@
 {
  "offset": 853478306,
- "slot": "2026-12-23-9",
+ "slot": "2026-12-23-21",
  "job": {
   "idea": {
    "title": "The old champion | Part 2/3",
@@ -157,11 +157,11 @@
   "gen": [
    {
     "id": null,
-    "t": 1798053061.1924813
+    "t": 1798054900.2229161
    },
    {
     "id": null,
-    "t": 1798053061.4946284
+    "t": 1798054900.4354675
    },
    {
     "id": "task_4QH3LDowm3k4Ff2LB62QaGJjMSDVjQS8",
@@ -223,174 +223,6 @@
  "queue": [],
  "owed": [],
  "ready": [
-  {
-   "idea": {
-    "title": "The diesel mistake | Part 3/3",
-    "why": "Karma formula where an arrogant driver mocks a humble mechanic, only to rely on their expertise and get his own insult handed right back.",
-    "story": {
-     "shape": "1",
-     "hook": "Rex's dead sports car arrives at Bob's Garage on the hook of Big Betty after his catastrophic fuel blunder.",
-     "turn": "Moon drains the contaminated diesel from the tank and saves the engine before the injectors shatter.",
-     "callback": "Does that thing even run?"
-    },
-    "beat_sheet": [
-     "Moon warns Rex to stop cranking -> Big Betty tows the dead sports car into Bob's Garage -> so Moon inspects the fuel cap and uncovers the diesel receipt.",
-     "Rex demands a cheap battery jump -> but Moon pushes his glasses up and reveals diesel destroys petrol fuel injectors -> so Rex panics at the massive repair cost.",
-     "Moon hoists the sports car on the lift -> Moon disconnects the fuel line and drains the diesel clean -> so the engine is saved from total ruin.",
-     "The sports car starts up purring smoothly -> Rex smirks thinking he dodged the consequences -> but Lina blocks his path with the garage bill and delivers the callback."
-    ],
-    "characters": "Moon: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident warm smile, wearing red zip jacket over white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses perched on forehead, loud arrogant smirk, wearing an immaculate white tailored blazer suit.",
-    "music": "fun",
-    "key_props": "Crumpled gas station paper receipt clearly printed with DIESEL $85.00; Bob's Garage printed repair invoice with a hefty total in bold red ink.",
-    "locations": [
-     {
-      "name": "Harbor Hill Road",
-      "look": "Steep two-lane coastal asphalt road bordered by stone sea walls and palm trees, illuminated by warm low amber sunset light from the sea horizon casting long dramatic shadows.",
-      "palette": "amber sunset, deep ocean blue, grey asphalt"
-     },
-     {
-      "name": "Bob's Garage",
-      "look": "Old brick garage with massive roll-up door facing Moonport harbor, cluttered tool racks, hydraulic car lift, warm incandescent shop lamps cutting through evening dusk.",
-      "palette": "industrial brick red, warm tungsten yellow, deep shadow navy"
-     }
-    ],
-    "shots": [
-     {
-      "location": 0,
-      "opening": "Close-up on Moon leaning into the sports car engine bay on Harbor Hill Road, repeating the final moment of Part 2.",
-      "light": "Low amber sunset light striking Moon's glasses and Rex's frantic face.",
-      "camera": "Hard cut from street confrontation to bustling garage arrival.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Close-up on Moon's calm face leaning over the smoking engine bay",
-        "action": "Moon raises an authoritative hand, stopping Rex's wrist at the ignition.",
-        "line": "Stop cranking that key."
-       },
-       {
-        "t": "3-6s",
-        "shot": "Wide shot inside Bob's Garage as Big Betty backs in",
-        "action": "Bob's orange tow truck hauls the sleek red sports car into the bay while Rex trails behind sullenly.",
-        "line": ""
-       },
-       {
-        "t": "6-8s",
-        "shot": "Close-up insert of Moon's grease-stained hand opening the fuel flap",
-        "action": "Moon pulls a crumpled paper receipt out from behind the cap showing DIESEL.",
-        "line": ""
-       }
-      ]
-     },
-     {
-      "location": 1,
-      "opening": "Over-the-shoulder shot looking from Rex toward Moon standing by the fuel port.",
-      "light": "Overhead tungsten garage work-lamps casting warm directional pools on metallic tools.",
-      "camera": "Intimate eye-level dialogue framing highlighting contrasting expressions.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Medium over-the-shoulder shot on Rex gesturing impatiently",
-        "action": "Rex waves his hands dismissively, anxious to get on the road.",
-        "line": "Just jump the battery!"
-       },
-       {
-        "t": "3-6s",
-        "shot": "Close-up on Moon adjusting his round glasses with one finger",
-        "action": "Moon offers his trademark quiet smile as he holds up the diesel receipt.",
-        "line": "Diesel destroys petrol injectors."
-       },
-       {
-        "t": "6-8s",
-        "shot": "Big close-up on Rex's face dropping in realization",
-        "action": "Rex's arrogant smirk completely vanishes as cold sweat beads on his forehead.",
-        "line": ""
-       }
-      ]
-     },
-     {
-      "location": 1,
-      "opening": "Low-angle shot from under the car lift as Moon grabs a pneumatic tool.",
-      "light": "Under-chassis inspection LED light providing crisp white under-lighting.",
-      "camera": "Dynamic mechanical action framing with precise tool focus.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Wide low-angle shot beneath the hydraulic lift",
-        "action": "Moon pulls the release valve, smoothly elevating the red sports car overhead.",
-        "line": ""
-       },
-       {
-        "t": "3-6s",
-        "shot": "Extreme close-up insert of the main fuel line connection",
-        "action": "Moon uncouples the fitting, draining a thick stream of dark fuel into a steel oil drum.",
-        "line": ""
-       },
-       {
-        "t": "6-8s",
-        "shot": "Medium shot of Bob and Moon by the tool bench",
-        "action": "Bob beams proudly with hands on his suspenders while Moon fastens a fresh fuel hose.",
-        "line": "All flushed clean."
-       }
-      ]
-     },
-     {
-      "location": 1,
-      "opening": "Medium shot of the red sports car lowered to the ground as Rex sits inside.",
-      "light": "Golden twilight spilling through the open garage door behind Big Betty.",
-      "camera": "Steadicam glide circling the sports car to frame Lina's triumphant blocking.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Close-up on the ignition button as Rex presses it",
-        "action": "The sports car engine roars instantly into a silky, flawless purr.",
-        "line": ""
-       },
-       {
-        "t": "3-6s",
-        "shot": "Medium shot of Rex stepping out in his white blazer",
-        "action": "Rex puffs out his chest, arrogantly reaching out his palm for the car keys.",
-        "line": "Told you it's fine."
-       },
-       {
-        "t": "6-8s",
-        "shot": "Big close-up on Lina slapping the hefty garage bill into his hand",
-        "action": "Lina flashes a radiant, razor-sharp smile, perfectly returning his own insult.",
-        "line": "Does that thing even run?"
-       }
-      ]
-     }
-    ],
-    "thumbnail": "A 3D animated scene inside a warm brick garage where a young woman with a red ponytail flashes a sharp smirk, thrusting a steep repair bill into the chest of a stunned man in a white suit beside his red sports car.",
-    "hook_text": "He pumped the wrong fuel",
-    "caption": "The diesel mistake - Part 3/3. The end. Watch Part 1 and 2 on our page!\n\nRex thought his expensive sports car was invincible until Moon checked the receipt.\nWould you have saved his engine or let him pay for new injectors?\n#mechanic #instantkarma #animatedstories #satisfyingending",
-    "clips": [
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Stop cranking that key.\".\nLIGHTING: Low amber sunset light striking Moon's glasses and Rex's frantic face.\nCAMERA: 9:16 vertical, cinematic, Hard cut from street confrontation to bustling garage arrival.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up on Moon leaning into the sports car engine bay on Harbor Hill Road, repeating the final moment of Part 2.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Steep two-lane coastal asphalt road bordered by stone sea walls and palm trees, illuminated by warm low amber sunset light from the sea horizon casting long dramatic shadows.\nCHARACTERS (same outfits all video): Moon: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident warm smile, wearing red zip jacket over white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses perched on forehead, loud arrogant smirk, wearing an immaculate white tailored blazer suit.\nKEY PROPS (same look in every clip): Crumpled gas station paper receipt clearly printed with DIESEL $85.00; Bob's Garage printed repair invoice with a hefty total in bold red ink.\nACTING:\n[0-3s] SHOT: Close-up on Moon's calm face leaning over the smoking engine bay. Moon raises an authoritative hand, stopping Rex's wrist at the ignition. Says: \"Stop cranking that key.\"\n[3-6s] SHOT: Wide shot inside Bob's Garage as Big Betty backs in. Bob's orange tow truck hauls the sleek red sports car into the bay while Rex trails behind sullenly.\n[6-8s] SHOT: Close-up insert of Moon's grease-stained hand opening the fuel flap. Moon pulls a crumpled paper receipt out from behind the cap showing DIESEL.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Just jump the battery!\" \"Diesel destroys petrol injectors.\".\nLIGHTING: Overhead tungsten garage work-lamps casting warm directional pools on metallic tools.\nCAMERA: 9:16 vertical, cinematic, Intimate eye-level dialogue framing highlighting contrasting expressions.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Over-the-shoulder shot looking from Rex toward Moon standing by the fuel port.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage with massive roll-up door facing Moonport harbor, cluttered tool racks, hydraulic car lift, warm incandescent shop lamps cutting through evening dusk.\nCHARACTERS (same outfits all video): Moon: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident warm smile, wearing red zip jacket over white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses perched on forehead, loud arrogant smirk, wearing an immaculate white tailored blazer suit.\nKEY PROPS (same look in every clip): Crumpled gas station paper receipt clearly printed with DIESEL $85.00; Bob's Garage printed repair invoice with a hefty total in bold red ink.\nACTING:\n[0-3s] SHOT: Medium over-the-shoulder shot on Rex gesturing impatiently. Rex waves his hands dismissively, anxious to get on the road. Says: \"Just jump the battery!\"\n[3-6s] SHOT: Close-up on Moon adjusting his round glasses with one finger. Moon offers his trademark quiet smile as he holds up the diesel receipt. Says: \"Diesel destroys petrol injectors.\"\n[6-8s] SHOT: Big close-up on Rex's face dropping in realization. Rex's arrogant smirk completely vanishes as cold sweat beads on his forehead.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"All flushed clean.\".\nLIGHTING: Under-chassis inspection LED light providing crisp white under-lighting.\nCAMERA: 9:16 vertical, cinematic, Dynamic mechanical action framing with precise tool focus.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Low-angle shot from under the car lift as Moon grabs a pneumatic tool.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage with massive roll-up door facing Moonport harbor, cluttered tool racks, hydraulic car lift, warm incandescent shop lamps cutting through evening dusk.\nCHARACTERS (same outfits all video): Moon: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident warm smile, wearing red zip jacket over white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses perched on forehead, loud arrogant smirk, wearing an immaculate white tailored blazer suit.\nKEY PROPS (same look in every clip): Crumpled gas station paper receipt clearly printed with DIESEL $85.00; Bob's Garage printed repair invoice with a hefty total in bold red ink.\nACTING:\n[0-3s] SHOT: Wide low-angle shot beneath the hydraulic lift. Moon pulls the release valve, smoothly elevating the red sports car overhead.\n[3-6s] SHOT: Extreme close-up insert of the main fuel line connection. Moon uncouples the fitting, draining a thick stream of dark fuel into a steel oil drum.\n[6-8s] SHOT: Medium shot of Bob and Moon by the tool bench. Bob beams proudly with hands on his suspenders while Moon fastens a fresh fuel hose. Says: \"All flushed clean.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Told you it's fine.\" \"Does that thing even run?\".\nLIGHTING: Golden twilight spilling through the open garage door behind Big Betty.\nCAMERA: 9:16 vertical, cinematic, Steadicam glide circling the sports car to frame Lina's triumphant blocking.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Medium shot of the red sports car lowered to the ground as Rex sits inside.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage with massive roll-up door facing Moonport harbor, cluttered tool racks, hydraulic car lift, warm incandescent shop lamps cutting through evening dusk.\nCHARACTERS (same outfits all video): Moon: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. Bob: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident warm smile, wearing red zip jacket over white T-shirt and blue jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses perched on forehead, loud arrogant smirk, wearing an immaculate white tailored blazer suit.\nKEY PROPS (same look in every clip): Crumpled gas station paper receipt clearly printed with DIESEL $85.00; Bob's Garage printed repair invoice with a hefty total in bold red ink.\nACTING:\n[0-3s] SHOT: Close-up on the ignition button as Rex presses it. The sports car engine roars instantly into a silky, flawless purr.\n[3-6s] SHOT: Medium shot of Rex stepping out in his white blazer. Rex puffs out his chest, arrogantly reaching out his palm for the car keys. Says: \"Told you it's fine.\"\n[6-8s] SHOT: Big close-up on Lina slapping the hefty garage bill into his hand. Lina flashes a radiant, razor-sharp smile, perfectly returning his own insult. Says: \"Does that thing even run?\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
-    ],
-    "kind": "series",
-    "series": {
-     "id": 1,
-     "title": "The diesel mistake",
-     "part": 3
-    },
-    "lib_id": null,
-    "source": null,
-    "source_title": null
-   },
-   "video": "BAACAgQAAxkDAAIDV2sp2O9bHSvdcgn7Whr3cNrvWWn_AAILKgACGWxRUav-V5NvmgezPQQ",
-   "posted": [],
-   "assets": {
-    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_jZhOx723ZgCaPCJQsen8ACHklnamxSJI/output_fb6e8a511ec94552bce0d17ee6dc97ac.png",
-    "locs": [
-     "https://platform-outputs.agnes-ai.space/images/t2i/task_LsiP8KeTaCn948lM9aHM2ZRa7slIQJxO/output_81102cd7fe1b4ae2a8679c09fc580df6.png",
-     "https://platform-outputs.agnes-ai.space/images/t2i/task_h7hxiBnDlUYeMJUMYx1p7xht1mi2omEC/output_a9b30d3705334375958a328e59c0a998.png"
-    ]
-   },
-   "advanced": true,
-   "made": 1797904624.257716
-  },
   {
    "idea": {
     "title": "Always free | Part 1/3",
@@ -1304,6 +1136,17 @@
    "kind": "single",
    "series": null,
    "at": 1798009299.8676755
+  },
+  {
+   "title": "The diesel mistake | Part 3/3",
+   "video": "BAACAgQAAxkDAAIDV2sp2O9bHSvdcgn7Whr3cNrvWWn_AAILKgACGWxRUav-V5NvmgezPQQ",
+   "kind": "series",
+   "series": {
+    "id": 1,
+    "title": "The diesel mistake",
+    "part": 3
+   },
+   "at": 1798053690.21261
   }
  ],
  "used_series": [
