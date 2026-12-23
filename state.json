@@ -1,187 +1,7 @@
 {
  "offset": 853478306,
  "slot": "2026-12-23-21",
- "job": {
-  "idea": {
-   "title": "The old champion | Part 2/3",
-   "why": "Remixes the underdog/karma formula with technical tire physics on a fog-drenched track.",
-   "story": {
-    "shape": "3",
-    "hook": "Rex wagers for speed while Bob bets his garage on grip.",
-    "turn": "Moon bleeds Bob's tire pressure down to 18 PSI while Rex inflates to max.",
-    "callback": "Try to keep up, grandpa."
-   },
-   "beat_sheet": [
-    "Rex revs on the grid and mocks Bob's old kart -> so Bob wagers his garage keys on the damp track to secure the permit -> leading to contrasting pit strategies.",
-    "Rex demands maximum tire pressure for straight-line speed -> ignoring the gathering ocean mist -> setting up his catastrophic traction failure.",
-    "Moon lowers Bob's tires to eighteen PSI for maximum wet grip -> giving Bob an unseen physical advantage -> so Bob prepares for turn one.",
-    "The green flag drops and rain slickens the track -> Rex rockets ahead on the straight -> but loses control violently entering turn one as the clip freezes on his terror."
-   ],
-   "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.",
-   "music": "warm",
-   "key_props": "Moonport garage brass keys with leather fob; digital telemetry gauge showing sea fog warning; tire pressure brass gauge showing 18 PSI.",
-   "locations": [
-    {
-     "name": "Moonport Stadium Grid",
-     "look": "Asphalt starting grid under massive stadium floodlights, sea fog rolling in, wet asphalt reflecting amber and blue neon, bleachers in soft blur background."
-    }
-   ],
-   "shots": [
-    {
-     "location": 0,
-     "opening": "Close-up of Bob's brass garage keys resting on the vintage kart dashboard, Bob's gloved hand settling beside them.",
-     "light": "Harsh tungsten floodlight key light from above, damp blue fill reflecting off the wet asphalt.",
-     "camera": "Low angle static close-up transitioning to over-the-shoulder grid shot.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Close-up insert of Moonport garage keys on metal kart dash.",
-       "action": "Bob's hand touches the keys firmly, his eyes determined inside his helmet.",
-       "line": "For Moonport Stadium... hold tight."
-      },
-      {
-       "t": "3-6s",
-       "shot": "Wide shot of the grid bathed in fog and stadium lights.",
-       "action": "Rex's sleek modern race car revs aggressively next to Bob's orange kart.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Over-the-shoulder shot from Rex to Bob.",
-       "action": "Rex lowers his gold sunglasses and smirks down at Bob.",
-       "line": "Try to keep up, grandpa."
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Rex snapping his fingers at his pit crew mechanic on the starting grid line.",
-     "light": "Bright halogen spotlight beam cutting through rolling white sea mist.",
-     "camera": "Dynamic side tracking shot moving from pit crew to tire.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium shot of Rex barking orders from his cockpit.",
-       "action": "Rex points aggressively to his car's rear slick tires.",
-       "line": "Max pressure! Maximum straight speed!"
-      },
-      {
-       "t": "3-6s",
-       "shot": "Extreme close-up insert of tire pressure dial gauge.",
-       "action": "The needle shoots up past green into forty PSI high-pressure zone.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up of over-inflated tire surface on cold wet asphalt.",
-       "action": "Condensation droplets bead rapidly on the rock-hard rubber surface.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Moon kneeling beside Bob's rear kart tire in the cool stadium grid light.",
-     "light": "Cool blue ambient overhead light mixed with yellow warm light from Big Betty's lamps.",
-     "camera": "Tight focus medium shot shifting to close-up insert.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium shot of Moon by the vintage kart.",
-       "action": "Moon pushes his black glasses up with one finger calmly.",
-       "line": "Air down for the wet."
-      },
-      {
-       "t": "3-6s",
-       "shot": "Extreme close-up insert of tire valve bleeder tool.",
-       "action": "Air hissed out as digital readout drops down to exactly 18 PSI.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up of Lina giving a confident nod.",
-       "action": "Lina flashes a warm smile and gives Bob a solid thumbs-up.",
-       "line": "Show him, Dad."
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Coach Ray raising the green flag above the fog-covered starting line.",
-     "light": "Strobe mist lighting as heavy rain suddenly hits stadium floodlights.",
-     "camera": "High-angle tracking shot launching forward into low-angle freeze frame.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Wide low angle on the starting light gantry.",
-       "action": "Green flag drops; Rex's car launches forward, leaving Bob's kart trailing.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Medium tracking shot of turn one entry.",
-       "action": "Rain suddenly pours down, turning asphalt into a glossy black mirror.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up on Rex's eyes in his rear-view mirror.",
-       "action": "Rex's eyes widen in sheer panic as his rear end breaks traction wildly into turn one! [FREEZE FRAME]",
-       "line": ""
-      }
-     ]
-    }
-   ],
-   "thumbnail": "A dramatic close-up of Rex's shocked eyes in his side mirror as rain pours over his sliding race car under fog-drenched stadium lights.",
-   "hook_text": "He inflated tires to max... big mistake",
-   "caption": "The old champion - Part 2/3. Part 3 comes tomorrow. Follow so you don't miss it!\n\nRex went for full tire pressure on a wet track... will he recover in Turn 1?\nWhat tire PSI would you run in sea fog?\n#Moonport #Racing #Karma #Mechanic",
-   "clips": [
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"For Moonport Stadium... hold tight.\" \"Try to keep up, grandpa.\".\nLIGHTING: Harsh tungsten floodlight key light from above, damp blue fill reflecting off the wet asphalt.\nCAMERA: 9:16 vertical, cinematic, Low angle static close-up transitioning to over-the-shoulder grid shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up of Bob's brass garage keys resting on the vintage kart dashboard, Bob's gloved hand settling beside them.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Asphalt starting grid under massive stadium floodlights, sea fog rolling in, wet asphalt reflecting amber and blue neon, bleachers in soft blur background.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Moonport garage brass keys with leather fob; digital telemetry gauge showing sea fog warning; tire pressure brass gauge showing 18 PSI.\nACTING:\n[0-3s] SHOT: Close-up insert of Moonport garage keys on metal kart dash.. Bob's hand touches the keys firmly, his eyes determined inside his helmet. Says: \"For Moonport Stadium... hold tight.\"\n[3-6s] SHOT: Wide shot of the grid bathed in fog and stadium lights.. Rex's sleek modern race car revs aggressively next to Bob's orange kart.\n[6-8s] SHOT: Over-the-shoulder shot from Rex to Bob.. Rex lowers his gold sunglasses and smirks down at Bob. Says: \"Try to keep up, grandpa.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Max pressure! Maximum straight speed!\".\nLIGHTING: Bright halogen spotlight beam cutting through rolling white sea mist.\nCAMERA: 9:16 vertical, cinematic, Dynamic side tracking shot moving from pit crew to tire.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex snapping his fingers at his pit crew mechanic on the starting grid line.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Asphalt starting grid under massive stadium floodlights, sea fog rolling in, wet asphalt reflecting amber and blue neon, bleachers in soft blur background.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Moonport garage brass keys with leather fob; digital telemetry gauge showing sea fog warning; tire pressure brass gauge showing 18 PSI.\nACTING:\n[0-3s] SHOT: Medium shot of Rex barking orders from his cockpit.. Rex points aggressively to his car's rear slick tires. Says: \"Max pressure! Maximum straight speed!\"\n[3-6s] SHOT: Extreme close-up insert of tire pressure dial gauge.. The needle shoots up past green into forty PSI high-pressure zone.\n[6-8s] SHOT: Close-up of over-inflated tire surface on cold wet asphalt.. Condensation droplets bead rapidly on the rock-hard rubber surface.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Air down for the wet.\" \"Show him, Dad.\".\nLIGHTING: Cool blue ambient overhead light mixed with yellow warm light from Big Betty's lamps.\nCAMERA: 9:16 vertical, cinematic, Tight focus medium shot shifting to close-up insert.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon kneeling beside Bob's rear kart tire in the cool stadium grid light.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Asphalt starting grid under massive stadium floodlights, sea fog rolling in, wet asphalt reflecting amber and blue neon, bleachers in soft blur background.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Moonport garage brass keys with leather fob; digital telemetry gauge showing sea fog warning; tire pressure brass gauge showing 18 PSI.\nACTING:\n[0-3s] SHOT: Medium shot of Moon by the vintage kart.. Moon pushes his black glasses up with one finger calmly. Says: \"Air down for the wet.\"\n[3-6s] SHOT: Extreme close-up insert of tire valve bleeder tool.. Air hissed out as digital readout drops down to exactly 18 PSI.\n[6-8s] SHOT: Close-up of Lina giving a confident nod.. Lina flashes a warm smile and gives Bob a solid thumbs-up. Says: \"Show him, Dad.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Strobe mist lighting as heavy rain suddenly hits stadium floodlights.\nCAMERA: 9:16 vertical, cinematic, High-angle tracking shot launching forward into low-angle freeze frame.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Coach Ray raising the green flag above the fog-covered starting line.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Asphalt starting grid under massive stadium floodlights, sea fog rolling in, wet asphalt reflecting amber and blue neon, bleachers in soft blur background.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Moonport garage brass keys with leather fob; digital telemetry gauge showing sea fog warning; tire pressure brass gauge showing 18 PSI.\nACTING:\n[0-3s] SHOT: Wide low angle on the starting light gantry.. Green flag drops; Rex's car launches forward, leaving Bob's kart trailing.\n[3-6s] SHOT: Medium tracking shot of turn one entry.. Rain suddenly pours down, turning asphalt into a glossy black mirror.\n[6-8s] SHOT: Close-up on Rex's eyes in his rear-view mirror.. Rex's eyes widen in sheer panic as his rear end breaks traction wildly into turn one! [FREEZE FRAME]\nNatural lip sync, no subtitles, no on-screen text, no logos."
-   ],
-   "kind": "series",
-   "series": {
-    "id": 3,
-    "title": "The old champion",
-    "part": 2
-   },
-   "lib_id": null,
-   "source": null,
-   "source_title": null
-  },
-  "clips": [],
-  "status": "generating",
-  "posted": [],
-  "gen": [
-   {
-    "id": null,
-    "t": 1798063272.1076882
-   },
-   {
-    "id": "task_6IQfEMvQ01pk31imzcK1k6DIK2RVxZ5c",
-    "t": 1798059094.5536942,
-    "file": "BAACAgQAAxkDAAIGCGssNhy2cDsQs73HcjutPr-1O7q9AAIGJQACMEhhUUtyl_znTJDsPQQ"
-   },
-   {
-    "id": "task_4QH3LDowm3k4Ff2LB62QaGJjMSDVjQS8",
-    "t": 1798049613.9190662,
-    "file": "BAACAgQAAxkDAAIF3mssEV406dJPy6kAAR6t1jbm9Fp56wACwiQAAjBIYVFs1NHREDwPoj0E"
-   },
-   {
-    "id": "task_GAHJ6OLlAwlRvRUGJm2JOLgvuUZKsYLm",
-    "t": 1798049175.0493693,
-    "file": "BAACAgQAAxkDAAIF22ssD1Gga_u7MDwWKHy99XZ0vW-TAAK2JAACMEhhUTNiLE8BbEp_PQQ"
-   }
-  ],
-  "assets": {
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_PrL7XNaTZ7HPdUsoLF4rDq16I34BUVeu/output_f4fecf758b844e2da487d4481fd504d6.png",
-   "locs": [
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_fWE0b7Q89IeOWtVHJbIZHIrrBeHenJsR/output_bee1b6282480419496e1eadf905768d9.png"
-   ]
-  }
- },
+ "job": null,
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -1035,11 +855,172 @@
    },
    "advanced": true,
    "made": 1798047855.6955214
+  },
+  {
+   "idea": {
+    "title": "The old champion | Part 2/3",
+    "why": "Remixes the underdog/karma formula with technical tire physics on a fog-drenched track.",
+    "story": {
+     "shape": "3",
+     "hook": "Rex wagers for speed while Bob bets his garage on grip.",
+     "turn": "Moon bleeds Bob's tire pressure down to 18 PSI while Rex inflates to max.",
+     "callback": "Try to keep up, grandpa."
+    },
+    "beat_sheet": [
+     "Rex revs on the grid and mocks Bob's old kart -> so Bob wagers his garage keys on the damp track to secure the permit -> leading to contrasting pit strategies.",
+     "Rex demands maximum tire pressure for straight-line speed -> ignoring the gathering ocean mist -> setting up his catastrophic traction failure.",
+     "Moon lowers Bob's tires to eighteen PSI for maximum wet grip -> giving Bob an unseen physical advantage -> so Bob prepares for turn one.",
+     "The green flag drops and rain slickens the track -> Rex rockets ahead on the straight -> but loses control violently entering turn one as the clip freezes on his terror."
+    ],
+    "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.",
+    "music": "warm",
+    "key_props": "Moonport garage brass keys with leather fob; digital telemetry gauge showing sea fog warning; tire pressure brass gauge showing 18 PSI.",
+    "locations": [
+     {
+      "name": "Moonport Stadium Grid",
+      "look": "Asphalt starting grid under massive stadium floodlights, sea fog rolling in, wet asphalt reflecting amber and blue neon, bleachers in soft blur background."
+     }
+    ],
+    "shots": [
+     {
+      "location": 0,
+      "opening": "Close-up of Bob's brass garage keys resting on the vintage kart dashboard, Bob's gloved hand settling beside them.",
+      "light": "Harsh tungsten floodlight key light from above, damp blue fill reflecting off the wet asphalt.",
+      "camera": "Low angle static close-up transitioning to over-the-shoulder grid shot.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Close-up insert of Moonport garage keys on metal kart dash.",
+        "action": "Bob's hand touches the keys firmly, his eyes determined inside his helmet.",
+        "line": "For Moonport Stadium... hold tight."
+       },
+       {
+        "t": "3-6s",
+        "shot": "Wide shot of the grid bathed in fog and stadium lights.",
+        "action": "Rex's sleek modern race car revs aggressively next to Bob's orange kart.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Over-the-shoulder shot from Rex to Bob.",
+        "action": "Rex lowers his gold sunglasses and smirks down at Bob.",
+        "line": "Try to keep up, grandpa."
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Rex snapping his fingers at his pit crew mechanic on the starting grid line.",
+      "light": "Bright halogen spotlight beam cutting through rolling white sea mist.",
+      "camera": "Dynamic side tracking shot moving from pit crew to tire.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium shot of Rex barking orders from his cockpit.",
+        "action": "Rex points aggressively to his car's rear slick tires.",
+        "line": "Max pressure! Maximum straight speed!"
+       },
+       {
+        "t": "3-6s",
+        "shot": "Extreme close-up insert of tire pressure dial gauge.",
+        "action": "The needle shoots up past green into forty PSI high-pressure zone.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up of over-inflated tire surface on cold wet asphalt.",
+        "action": "Condensation droplets bead rapidly on the rock-hard rubber surface.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Moon kneeling beside Bob's rear kart tire in the cool stadium grid light.",
+      "light": "Cool blue ambient overhead light mixed with yellow warm light from Big Betty's lamps.",
+      "camera": "Tight focus medium shot shifting to close-up insert.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium shot of Moon by the vintage kart.",
+        "action": "Moon pushes his black glasses up with one finger calmly.",
+        "line": "Air down for the wet."
+       },
+       {
+        "t": "3-6s",
+        "shot": "Extreme close-up insert of tire valve bleeder tool.",
+        "action": "Air hissed out as digital readout drops down to exactly 18 PSI.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up of Lina giving a confident nod.",
+        "action": "Lina flashes a warm smile and gives Bob a solid thumbs-up.",
+        "line": "Show him, Dad."
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Coach Ray raising the green flag above the fog-covered starting line.",
+      "light": "Strobe mist lighting as heavy rain suddenly hits stadium floodlights.",
+      "camera": "High-angle tracking shot launching forward into low-angle freeze frame.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Wide low angle on the starting light gantry.",
+        "action": "Green flag drops; Rex's car launches forward, leaving Bob's kart trailing.",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Medium tracking shot of turn one entry.",
+        "action": "Rain suddenly pours down, turning asphalt into a glossy black mirror.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up on Rex's eyes in his rear-view mirror.",
+        "action": "Rex's eyes widen in sheer panic as his rear end breaks traction wildly into turn one! [FREEZE FRAME]",
+        "line": ""
+       }
+      ]
+     }
+    ],
+    "thumbnail": "A dramatic close-up of Rex's shocked eyes in his side mirror as rain pours over his sliding race car under fog-drenched stadium lights.",
+    "hook_text": "He inflated tires to max... big mistake",
+    "caption": "The old champion - Part 2/3. Part 3 comes tomorrow. Follow so you don't miss it!\n\nRex went for full tire pressure on a wet track... will he recover in Turn 1?\nWhat tire PSI would you run in sea fog?\n#Moonport #Racing #Karma #Mechanic",
+    "clips": [
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"For Moonport Stadium... hold tight.\" \"Try to keep up, grandpa.\".\nLIGHTING: Harsh tungsten floodlight key light from above, damp blue fill reflecting off the wet asphalt.\nCAMERA: 9:16 vertical, cinematic, Low angle static close-up transitioning to over-the-shoulder grid shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up of Bob's brass garage keys resting on the vintage kart dashboard, Bob's gloved hand settling beside them.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Asphalt starting grid under massive stadium floodlights, sea fog rolling in, wet asphalt reflecting amber and blue neon, bleachers in soft blur background.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Moonport garage brass keys with leather fob; digital telemetry gauge showing sea fog warning; tire pressure brass gauge showing 18 PSI.\nACTING:\n[0-3s] SHOT: Close-up insert of Moonport garage keys on metal kart dash.. Bob's hand touches the keys firmly, his eyes determined inside his helmet. Says: \"For Moonport Stadium... hold tight.\"\n[3-6s] SHOT: Wide shot of the grid bathed in fog and stadium lights.. Rex's sleek modern race car revs aggressively next to Bob's orange kart.\n[6-8s] SHOT: Over-the-shoulder shot from Rex to Bob.. Rex lowers his gold sunglasses and smirks down at Bob. Says: \"Try to keep up, grandpa.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Max pressure! Maximum straight speed!\".\nLIGHTING: Bright halogen spotlight beam cutting through rolling white sea mist.\nCAMERA: 9:16 vertical, cinematic, Dynamic side tracking shot moving from pit crew to tire.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex snapping his fingers at his pit crew mechanic on the starting grid line.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Asphalt starting grid under massive stadium floodlights, sea fog rolling in, wet asphalt reflecting amber and blue neon, bleachers in soft blur background.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Moonport garage brass keys with leather fob; digital telemetry gauge showing sea fog warning; tire pressure brass gauge showing 18 PSI.\nACTING:\n[0-3s] SHOT: Medium shot of Rex barking orders from his cockpit.. Rex points aggressively to his car's rear slick tires. Says: \"Max pressure! Maximum straight speed!\"\n[3-6s] SHOT: Extreme close-up insert of tire pressure dial gauge.. The needle shoots up past green into forty PSI high-pressure zone.\n[6-8s] SHOT: Close-up of over-inflated tire surface on cold wet asphalt.. Condensation droplets bead rapidly on the rock-hard rubber surface.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Air down for the wet.\" \"Show him, Dad.\".\nLIGHTING: Cool blue ambient overhead light mixed with yellow warm light from Big Betty's lamps.\nCAMERA: 9:16 vertical, cinematic, Tight focus medium shot shifting to close-up insert.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon kneeling beside Bob's rear kart tire in the cool stadium grid light.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Asphalt starting grid under massive stadium floodlights, sea fog rolling in, wet asphalt reflecting amber and blue neon, bleachers in soft blur background.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Moonport garage brass keys with leather fob; digital telemetry gauge showing sea fog warning; tire pressure brass gauge showing 18 PSI.\nACTING:\n[0-3s] SHOT: Medium shot of Moon by the vintage kart.. Moon pushes his black glasses up with one finger calmly. Says: \"Air down for the wet.\"\n[3-6s] SHOT: Extreme close-up insert of tire valve bleeder tool.. Air hissed out as digital readout drops down to exactly 18 PSI.\n[6-8s] SHOT: Close-up of Lina giving a confident nod.. Lina flashes a warm smile and gives Bob a solid thumbs-up. Says: \"Show him, Dad.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Strobe mist lighting as heavy rain suddenly hits stadium floodlights.\nCAMERA: 9:16 vertical, cinematic, High-angle tracking shot launching forward into low-angle freeze frame.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Coach Ray raising the green flag above the fog-covered starting line.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Asphalt starting grid under massive stadium floodlights, sea fog rolling in, wet asphalt reflecting amber and blue neon, bleachers in soft blur background.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Moonport garage brass keys with leather fob; digital telemetry gauge showing sea fog warning; tire pressure brass gauge showing 18 PSI.\nACTING:\n[0-3s] SHOT: Wide low angle on the starting light gantry.. Green flag drops; Rex's car launches forward, leaving Bob's kart trailing.\n[3-6s] SHOT: Medium tracking shot of turn one entry.. Rain suddenly pours down, turning asphalt into a glossy black mirror.\n[6-8s] SHOT: Close-up on Rex's eyes in his rear-view mirror.. Rex's eyes widen in sheer panic as his rear end breaks traction wildly into turn one! [FREEZE FRAME]\nNatural lip sync, no subtitles, no on-screen text, no logos."
+    ],
+    "kind": "series",
+    "series": {
+     "id": 3,
+     "title": "The old champion",
+     "part": 2
+    },
+    "lib_id": null,
+    "source": null,
+    "source_title": null
+   },
+   "video": "BAACAgQAAxkDAAIGHWssTCjfARUUrObPm2AtQ-aBLWI3AAIpJQACMEhhUesXU6YmhqUDPQQ",
+   "posted": [],
+   "assets": {
+    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_PrL7XNaTZ7HPdUsoLF4rDq16I34BUVeu/output_f4fecf758b844e2da487d4481fd504d6.png",
+    "locs": [
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_fWE0b7Q89IeOWtVHJbIZHIrrBeHenJsR/output_bee1b6282480419496e1eadf905768d9.png"
+    ]
+   },
+   "advanced": true,
+   "made": 1798065192.8868403
   }
  ],
  "series_now": {
   "id": 3,
-  "part": 2,
+  "part": 3,
   "fixed": {
    "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.",
    "key_props": "Digital telemetry gauge showing sea fog warning; scratched vintage helmet with faded number 7; Bob's orange vintage track kart on Big Betty's flatbed.",
@@ -1050,7 +1031,8 @@
     }
    ],
    "recap": [
-    "Part 1: Rex mocks Bob carrying an old helmet at Moonport Stadium -> Coach Ray announces the match permit is revoked without a safety lead driver -> Moon's weather telemetry predicts sea fog so Lina preps Bob's vintage kart -> Bob straps in while Rex revs mockingly on the fog-drenched grid."
+    "Part 1: Rex mocks Bob carrying an old helmet at Moonport Stadium -> Coach Ray announces the match permit is revoked without a safety lead driver -> Moon's weather telemetry predicts sea fog so Lina preps Bob's vintage kart -> Bob straps in while Rex revs mockingly on the fog-drenched grid.",
+    "Part 2: Rex revs on the grid and mocks Bob's old kart -> so Bob wagers his garage keys on the damp track to secure the permit -> leading to contrasting pit strategies. Rex demands maximum tire pressure for straight-line speed -> ignoring the gathering ocean mist -> setting up his catastrophic traction failure. Moon lowers Bob's tires to eighteen PSI for maximum wet grip -> giving Bob an unseen physical advantage -> so Bob prepares for turn one. The green flag drops and rain slickens the track -> Rex rockets ahead on the straight -> but loses control violently entering turn one as the clip freezes on h"
    ],
    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_PrL7XNaTZ7HPdUsoLF4rDq16I34BUVeu/output_f4fecf758b844e2da487d4481fd504d6.png"
   },
