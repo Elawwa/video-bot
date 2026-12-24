@@ -151,36 +151,27 @@
    "source": null,
    "source_title": null
   },
-  "clips": [],
+  "clips": [
+   "BAACAgQAAxkDAAIHd2stVHtc-Jk4mG3HAjGckOJ6EEwyAAJqIAACuAZxUYPYKH13fCFIPQQ",
+   "BAACAgQAAxkDAAIHUWstLxIorizmZZ_GLRt4kTs2FdwwAALwHwACuAZxUfLktBm5YZDsPQQ",
+   "BAACAgQAAxkDAAIHRmstI3JcwMcbGilLouXGr74Z_dxNAAK4HwACuAZxUcbfHep3LqJhPQQ",
+   "BAACAgQAAxkDAAIHgmstYDESDwcOkpsWcpDDqwzEGwHqAAKFIAACuAZxUbvekd6dwcSsPQQ"
+  ],
   "status": "generating",
   "posted": [],
   "gen": [
-   {
-    "id": "task_XfqnUUgH0kdfVQnp2oVgZBlvUQZYgvCj",
-    "t": 1798132349.8557143,
-    "file": "BAACAgQAAxkDAAIHd2stVHtc-Jk4mG3HAjGckOJ6EEwyAAJqIAACuAZxUYPYKH13fCFIPQQ"
-   },
-   {
-    "id": "task_jcbODcHFH64SYqnMogIBJqn136nejUFG",
-    "t": 1798122252.702961,
-    "file": "BAACAgQAAxkDAAIHUWstLxIorizmZZ_GLRt4kTs2FdwwAALwHwACuAZxUfLktBm5YZDsPQQ"
-   },
-   {
-    "id": "task_fBRqQ1YOv81WaF3gydYN3B6syP0qJqiW",
-    "t": 1798119834.6325366,
-    "file": "BAACAgQAAxkDAAIHRmstI3JcwMcbGilLouXGr74Z_dxNAAK4HwACuAZxUcbfHep3LqJhPQQ"
-   },
-   {
-    "id": "task_7Kv6ux4DH2sQxaQD8uSQunwqYffdRiMJ",
-    "t": 1798134876.1148424
-   }
+   {},
+   {},
+   {},
+   {}
   ],
   "assets": {
    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_ReCFkRQX8GXNG6r5bWUZqmexYUn0E7Sx/output_72e27c1f99404ddbae5e79a35368107f.png",
    "locs": [
     "https://platform-outputs.agnes-ai.space/images/t2i/task_sq94oIYg1NF2D78BHaeFDGys4uqEh8AF/output_c68ebf1390754c7d9796b6119d9cea04.png"
    ]
-  }
+  },
+  "auto_retries": 1
  },
  "history": [
   "When you accidentally activate car vengeance mode",
