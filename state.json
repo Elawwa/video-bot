@@ -1,179 +1,7 @@
 {
  "offset": 853478306,
  "slot": "2026-12-23-21",
- "job": {
-  "idea": {
-   "title": "He mocked the rusty tow truck... then heard the engine",
-   "why": "Remixes the Karma and Reveal formula where an arrogant customer underestimates an old machine and gets humbled by a hidden masterpiece engine.",
-   "story": {
-    "shape": "1",
-    "hook": "Rex slaps cash onto Bob's rusty tow truck hood and mocks it as useless metal.",
-    "turn": "Moon opens the hood to reveal a pristine, chrome-tuned Moonport Championship V8 engine.",
-    "callback": "Just old metal?"
-   },
-   "beat_sheet": [
-    "Rex slaps a $500 cash stack onto Big Betty's rusty hood to demand a tow while insulting the truck -> so Bob refuses the disrespectful money -> which prompts Rex to mock Big Betty as too weak to tow a lawnmower -> until Moon reveals the hidden championship V8 engine and Lina returns Rex's money with his own words."
-   ],
-   "characters": "Moon: slim young man, 22, messy dark-brown hair, round black glasses, navy mechanic overalls over grey shirt. Quiet, observant. Bob: short round man, 50, big black mustache, yellow short-sleeve shirt with brown suspenders. Dramatic, proud. Lina: young woman, 23, copper-red ponytail, freckles, red zip jacket and jeans. Sharp, confident. Rex: flashy rich man, slick blond hair, white suit, gold sunglasses. Arrogant.",
-   "music": "warm",
-   "key_props": "Big Betty rusty orange tow truck hood, $500 cash stack of hundred-dollar bills, pristine polished chrome engine plate reading MOONPORT CHAMPIONSHIP V8.",
-   "locations": [
-    {
-     "name": "Bob's Garage",
-     "look": "Old brick garage open to Harbor Road, golden sunset light streaming through big roll-up doors, illuminating tools and rusty orange tow truck Big Betty."
-    }
-   ],
-   "shots": [
-    {
-     "location": 0,
-     "opening": "Rex's hand forcefully slaps a thick cash stack onto Big Betty's orange rusty hood inside the warm sunset-lit garage.",
-     "light": "Golden sunset sunlight reflecting off the rusty hood and white suit sleeve.",
-     "camera": "Dynamic close-up tracking into medium over-the-shoulder shot.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Close-up insert on cash stack hitting the hood",
-       "action": "Rex slaps five hundred dollars in cash onto Big Betty's rusty hood.",
-       "line": "It's just old metal."
-      },
-      {
-       "t": "3-6s",
-       "shot": "Medium over-the-shoulder shot from behind hood",
-       "action": "Rex in his white suit and gold sunglasses sneers arrogantly, gesturing outside.",
-       "line": "Tow my sports car now."
-      },
-      {
-       "t": "6-8s",
-       "shot": "Medium close-up of Bob",
-       "action": "Bob frowns deeply, his black mustache twitching with protective pride for his truck.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Bob steps up to the hood and firmly slides the cash stack back toward Rex.",
-     "light": "Warm orange sunset light highlighting Bob's defensive posture.",
-     "camera": "Low angle medium shot cutting to close-up reaction.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Close-up on Bob's hand pushing cash back",
-       "action": "Bob pushes the money right back against Rex's chest with steady eyes.",
-       "line": "Betty tows anything, kid."
-      },
-      {
-       "t": "3-6s",
-       "shot": "Medium shot of Rex laughing",
-       "action": "Rex throws his head back in a loud, patronizing laugh, pointing at the orange hood.",
-       "line": "She can't tow a lawnmower!"
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up of Moon in background",
-       "action": "Moon stands quietly near the front bumper, watching Rex with a calm half-smile.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Moon steps forward to the front of Big Betty, reaching for his glasses.",
-     "light": "Direct warm golden light catching Moon's round glasses frame.",
-     "camera": "Close-up of Moon moving to extreme close-up insert of the engine.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Close-up on Moon's face",
-       "action": "Moon calmly pushes his round black glasses up his nose with one finger.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Medium shot as hood opens",
-       "action": "Moon unlatching Big Betty's rusty hood and lifting it open high into frame.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Extreme close-up insert of engine plate",
-       "action": "Moon wipes grease off a sparkling chrome plate reading MOONPORT CHAMPIONSHIP V8.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Bob reaches through Big Betty's open cab window to turn the ignition key.",
-     "light": "Golden sunset rim light vibrating through the garage frame.",
-     "camera": "Medium shot to close-up reaction, finishing on medium grouped shot.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium shot of truck interior as key turns",
-       "action": "Bob turns the key, igniting a thunderous, deep racing roar that shakes the garage.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Close-up of Rex's face",
-       "action": "Rex stumbles back in shock as the deep engine vibration shakes his gold sunglasses off his nose.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Medium shot of Lina and Rex",
-       "action": "Lina smoothly slips the $500 cash stack into Rex's suit pocket with a sharp smile.",
-       "line": "Just old metal?"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "3D render of Moon opening a rusty tow truck hood to reveal a glowing chrome racing engine while an arrogant man in a white suit looks shocked in sunset lighting.",
-   "hook_text": "Never laugh at an old truck",
-   "caption": "He thought the old tow truck was useless junk... until Moon opened the hood! 🏎️💥\nWould you have towed his car after that comment?\n#SeaMoon #Moonport #Karma #Satisfying",
-   "clips": [
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"It's just old metal.\" \"Tow my sports car now.\".\nLIGHTING: Golden sunset sunlight reflecting off the rusty hood and white suit sleeve.\nCAMERA: 9:16 vertical, cinematic, Dynamic close-up tracking into medium over-the-shoulder shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex's hand forcefully slaps a thick cash stack onto Big Betty's orange rusty hood inside the warm sunset-lit garage.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage open to Harbor Road, golden sunset light streaming through big roll-up doors, illuminating tools and rusty orange tow truck Big Betty.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, navy mechanic overalls over grey shirt. Quiet, observant. Bob: short round man, 50, big black mustache, yellow short-sleeve shirt with brown suspenders. Dramatic, proud. Lina: young woman, 23, copper-red ponytail, freckles, red zip jacket and jeans. Sharp, confident. Rex: flashy rich man, slick blond hair, white suit, gold sunglasses. Arrogant.\nKEY PROPS (same look in every clip): Big Betty rusty orange tow truck hood, $500 cash stack of hundred-dollar bills, pristine polished chrome engine plate reading MOONPORT CHAMPIONSHIP V8.\nACTING:\n[0-3s] SHOT: Close-up insert on cash stack hitting the hood. Rex slaps five hundred dollars in cash onto Big Betty's rusty hood. Says: \"It's just old metal.\"\n[3-6s] SHOT: Medium over-the-shoulder shot from behind hood. Rex in his white suit and gold sunglasses sneers arrogantly, gesturing outside. Says: \"Tow my sports car now.\"\n[6-8s] SHOT: Medium close-up of Bob. Bob frowns deeply, his black mustache twitching with protective pride for his truck.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Betty tows anything, kid.\" \"She can't tow a lawnmower!\".\nLIGHTING: Warm orange sunset light highlighting Bob's defensive posture.\nCAMERA: 9:16 vertical, cinematic, Low angle medium shot cutting to close-up reaction.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob steps up to the hood and firmly slides the cash stack back toward Rex.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage open to Harbor Road, golden sunset light streaming through big roll-up doors, illuminating tools and rusty orange tow truck Big Betty.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, navy mechanic overalls over grey shirt. Quiet, observant. Bob: short round man, 50, big black mustache, yellow short-sleeve shirt with brown suspenders. Dramatic, proud. Lina: young woman, 23, copper-red ponytail, freckles, red zip jacket and jeans. Sharp, confident. Rex: flashy rich man, slick blond hair, white suit, gold sunglasses. Arrogant.\nKEY PROPS (same look in every clip): Big Betty rusty orange tow truck hood, $500 cash stack of hundred-dollar bills, pristine polished chrome engine plate reading MOONPORT CHAMPIONSHIP V8.\nACTING:\n[0-3s] SHOT: Close-up on Bob's hand pushing cash back. Bob pushes the money right back against Rex's chest with steady eyes. Says: \"Betty tows anything, kid.\"\n[3-6s] SHOT: Medium shot of Rex laughing. Rex throws his head back in a loud, patronizing laugh, pointing at the orange hood. Says: \"She can't tow a lawnmower!\"\n[6-8s] SHOT: Close-up of Moon in background. Moon stands quietly near the front bumper, watching Rex with a calm half-smile.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Direct warm golden light catching Moon's round glasses frame.\nCAMERA: 9:16 vertical, cinematic, Close-up of Moon moving to extreme close-up insert of the engine.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon steps forward to the front of Big Betty, reaching for his glasses.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage open to Harbor Road, golden sunset light streaming through big roll-up doors, illuminating tools and rusty orange tow truck Big Betty.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, navy mechanic overalls over grey shirt. Quiet, observant. Bob: short round man, 50, big black mustache, yellow short-sleeve shirt with brown suspenders. Dramatic, proud. Lina: young woman, 23, copper-red ponytail, freckles, red zip jacket and jeans. Sharp, confident. Rex: flashy rich man, slick blond hair, white suit, gold sunglasses. Arrogant.\nKEY PROPS (same look in every clip): Big Betty rusty orange tow truck hood, $500 cash stack of hundred-dollar bills, pristine polished chrome engine plate reading MOONPORT CHAMPIONSHIP V8.\nACTING:\n[0-3s] SHOT: Close-up on Moon's face. Moon calmly pushes his round black glasses up his nose with one finger.\n[3-6s] SHOT: Medium shot as hood opens. Moon unlatching Big Betty's rusty hood and lifting it open high into frame.\n[6-8s] SHOT: Extreme close-up insert of engine plate. Moon wipes grease off a sparkling chrome plate reading MOONPORT CHAMPIONSHIP V8.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Just old metal?\".\nLIGHTING: Golden sunset rim light vibrating through the garage frame.\nCAMERA: 9:16 vertical, cinematic, Medium shot to close-up reaction, finishing on medium grouped shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob reaches through Big Betty's open cab window to turn the ignition key.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage open to Harbor Road, golden sunset light streaming through big roll-up doors, illuminating tools and rusty orange tow truck Big Betty.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, navy mechanic overalls over grey shirt. Quiet, observant. Bob: short round man, 50, big black mustache, yellow short-sleeve shirt with brown suspenders. Dramatic, proud. Lina: young woman, 23, copper-red ponytail, freckles, red zip jacket and jeans. Sharp, confident. Rex: flashy rich man, slick blond hair, white suit, gold sunglasses. Arrogant.\nKEY PROPS (same look in every clip): Big Betty rusty orange tow truck hood, $500 cash stack of hundred-dollar bills, pristine polished chrome engine plate reading MOONPORT CHAMPIONSHIP V8.\nACTING:\n[0-3s] SHOT: Medium shot of truck interior as key turns. Bob turns the key, igniting a thunderous, deep racing roar that shakes the garage.\n[3-6s] SHOT: Close-up of Rex's face. Rex stumbles back in shock as the deep engine vibration shakes his gold sunglasses off his nose.\n[6-8s] SHOT: Medium shot of Lina and Rex. Lina smoothly slips the $500 cash stack into Rex's suit pocket with a sharp smile. Says: \"Just old metal?\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
-   ],
-   "kind": "single",
-   "lib_id": 8,
-   "source": null,
-   "source_title": null
-  },
-  "clips": [],
-  "status": "generating",
-  "posted": [],
-  "gen": [
-   {
-    "id": "task_ksaM7WFqOj7ZADVB1H6iTt2wKUQRRAoG",
-    "t": 1798066542.6105351,
-    "file": "BAACAgQAAxkDAAIGLmssUuGxgSKnLTmnB8_FUtsi_e7yAAI5JQACMEhhUSn7JzkfBrwDPQQ"
-   },
-   {
-    "id": "task_rlROWY2uU9kNiogMqzJpxT4qGiBat7um",
-    "t": 1798080074.5813026,
-    "file": "BAACAgQAAxkDAAIGXmssiGhPsf8_8uO3ZRSptTIdbKmnAAJUJQACMEhhUR1dgXFvCjc6PQQ"
-   },
-   {
-    "id": "task_XWXsIsMqCYdD61uYBibkN6peMX87m7Mh",
-    "t": 1798081983.8860605,
-    "file": "BAACAgQAAxkDAAIGZWsskDOExGkYUnNnXWmhUxRuFmuFAAJVJQACMEhhUc2UDdHmiUx2PQQ"
-   },
-   {
-    "id": "task_r542SU5KLRx2OCZNLMNIa0hh2hTWQz5o",
-    "t": 1798082903.7374003
-   }
-  ],
-  "assets": {
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_v7MRGttNwXycU1d3QQhYBBCKCLaXsrjU/output_8e8b1ca7ca0a4846bd90842629f72a8d.png",
-   "locs": [
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_Q1N1gfCmFLwX92l0OrY6fngzNqvS0U8C/output_02664b08f13143a8afb1a8321714891d.png"
-   ]
-  }
- },
+ "job": null,
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -1190,6 +1018,159 @@
    },
    "advanced": true,
    "made": 1798065192.8868403
+  },
+  {
+   "idea": {
+    "title": "He mocked the rusty tow truck... then heard the engine",
+    "why": "Remixes the Karma and Reveal formula where an arrogant customer underestimates an old machine and gets humbled by a hidden masterpiece engine.",
+    "story": {
+     "shape": "1",
+     "hook": "Rex slaps cash onto Bob's rusty tow truck hood and mocks it as useless metal.",
+     "turn": "Moon opens the hood to reveal a pristine, chrome-tuned Moonport Championship V8 engine.",
+     "callback": "Just old metal?"
+    },
+    "beat_sheet": [
+     "Rex slaps a $500 cash stack onto Big Betty's rusty hood to demand a tow while insulting the truck -> so Bob refuses the disrespectful money -> which prompts Rex to mock Big Betty as too weak to tow a lawnmower -> until Moon reveals the hidden championship V8 engine and Lina returns Rex's money with his own words."
+    ],
+    "characters": "Moon: slim young man, 22, messy dark-brown hair, round black glasses, navy mechanic overalls over grey shirt. Quiet, observant. Bob: short round man, 50, big black mustache, yellow short-sleeve shirt with brown suspenders. Dramatic, proud. Lina: young woman, 23, copper-red ponytail, freckles, red zip jacket and jeans. Sharp, confident. Rex: flashy rich man, slick blond hair, white suit, gold sunglasses. Arrogant.",
+    "music": "warm",
+    "key_props": "Big Betty rusty orange tow truck hood, $500 cash stack of hundred-dollar bills, pristine polished chrome engine plate reading MOONPORT CHAMPIONSHIP V8.",
+    "locations": [
+     {
+      "name": "Bob's Garage",
+      "look": "Old brick garage open to Harbor Road, golden sunset light streaming through big roll-up doors, illuminating tools and rusty orange tow truck Big Betty."
+     }
+    ],
+    "shots": [
+     {
+      "location": 0,
+      "opening": "Rex's hand forcefully slaps a thick cash stack onto Big Betty's orange rusty hood inside the warm sunset-lit garage.",
+      "light": "Golden sunset sunlight reflecting off the rusty hood and white suit sleeve.",
+      "camera": "Dynamic close-up tracking into medium over-the-shoulder shot.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Close-up insert on cash stack hitting the hood",
+        "action": "Rex slaps five hundred dollars in cash onto Big Betty's rusty hood.",
+        "line": "It's just old metal."
+       },
+       {
+        "t": "3-6s",
+        "shot": "Medium over-the-shoulder shot from behind hood",
+        "action": "Rex in his white suit and gold sunglasses sneers arrogantly, gesturing outside.",
+        "line": "Tow my sports car now."
+       },
+       {
+        "t": "6-8s",
+        "shot": "Medium close-up of Bob",
+        "action": "Bob frowns deeply, his black mustache twitching with protective pride for his truck.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Bob steps up to the hood and firmly slides the cash stack back toward Rex.",
+      "light": "Warm orange sunset light highlighting Bob's defensive posture.",
+      "camera": "Low angle medium shot cutting to close-up reaction.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Close-up on Bob's hand pushing cash back",
+        "action": "Bob pushes the money right back against Rex's chest with steady eyes.",
+        "line": "Betty tows anything, kid."
+       },
+       {
+        "t": "3-6s",
+        "shot": "Medium shot of Rex laughing",
+        "action": "Rex throws his head back in a loud, patronizing laugh, pointing at the orange hood.",
+        "line": "She can't tow a lawnmower!"
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up of Moon in background",
+        "action": "Moon stands quietly near the front bumper, watching Rex with a calm half-smile.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Moon steps forward to the front of Big Betty, reaching for his glasses.",
+      "light": "Direct warm golden light catching Moon's round glasses frame.",
+      "camera": "Close-up of Moon moving to extreme close-up insert of the engine.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Close-up on Moon's face",
+        "action": "Moon calmly pushes his round black glasses up his nose with one finger.",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Medium shot as hood opens",
+        "action": "Moon unlatching Big Betty's rusty hood and lifting it open high into frame.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Extreme close-up insert of engine plate",
+        "action": "Moon wipes grease off a sparkling chrome plate reading MOONPORT CHAMPIONSHIP V8.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Bob reaches through Big Betty's open cab window to turn the ignition key.",
+      "light": "Golden sunset rim light vibrating through the garage frame.",
+      "camera": "Medium shot to close-up reaction, finishing on medium grouped shot.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium shot of truck interior as key turns",
+        "action": "Bob turns the key, igniting a thunderous, deep racing roar that shakes the garage.",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Close-up of Rex's face",
+        "action": "Rex stumbles back in shock as the deep engine vibration shakes his gold sunglasses off his nose.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Medium shot of Lina and Rex",
+        "action": "Lina smoothly slips the $500 cash stack into Rex's suit pocket with a sharp smile.",
+        "line": "Just old metal?"
+       }
+      ]
+     }
+    ],
+    "thumbnail": "3D render of Moon opening a rusty tow truck hood to reveal a glowing chrome racing engine while an arrogant man in a white suit looks shocked in sunset lighting.",
+    "hook_text": "Never laugh at an old truck",
+    "caption": "He thought the old tow truck was useless junk... until Moon opened the hood! 🏎️💥\nWould you have towed his car after that comment?\n#SeaMoon #Moonport #Karma #Satisfying",
+    "clips": [
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"It's just old metal.\" \"Tow my sports car now.\".\nLIGHTING: Golden sunset sunlight reflecting off the rusty hood and white suit sleeve.\nCAMERA: 9:16 vertical, cinematic, Dynamic close-up tracking into medium over-the-shoulder shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex's hand forcefully slaps a thick cash stack onto Big Betty's orange rusty hood inside the warm sunset-lit garage.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage open to Harbor Road, golden sunset light streaming through big roll-up doors, illuminating tools and rusty orange tow truck Big Betty.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, navy mechanic overalls over grey shirt. Quiet, observant. Bob: short round man, 50, big black mustache, yellow short-sleeve shirt with brown suspenders. Dramatic, proud. Lina: young woman, 23, copper-red ponytail, freckles, red zip jacket and jeans. Sharp, confident. Rex: flashy rich man, slick blond hair, white suit, gold sunglasses. Arrogant.\nKEY PROPS (same look in every clip): Big Betty rusty orange tow truck hood, $500 cash stack of hundred-dollar bills, pristine polished chrome engine plate reading MOONPORT CHAMPIONSHIP V8.\nACTING:\n[0-3s] SHOT: Close-up insert on cash stack hitting the hood. Rex slaps five hundred dollars in cash onto Big Betty's rusty hood. Says: \"It's just old metal.\"\n[3-6s] SHOT: Medium over-the-shoulder shot from behind hood. Rex in his white suit and gold sunglasses sneers arrogantly, gesturing outside. Says: \"Tow my sports car now.\"\n[6-8s] SHOT: Medium close-up of Bob. Bob frowns deeply, his black mustache twitching with protective pride for his truck.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Betty tows anything, kid.\" \"She can't tow a lawnmower!\".\nLIGHTING: Warm orange sunset light highlighting Bob's defensive posture.\nCAMERA: 9:16 vertical, cinematic, Low angle medium shot cutting to close-up reaction.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob steps up to the hood and firmly slides the cash stack back toward Rex.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage open to Harbor Road, golden sunset light streaming through big roll-up doors, illuminating tools and rusty orange tow truck Big Betty.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, navy mechanic overalls over grey shirt. Quiet, observant. Bob: short round man, 50, big black mustache, yellow short-sleeve shirt with brown suspenders. Dramatic, proud. Lina: young woman, 23, copper-red ponytail, freckles, red zip jacket and jeans. Sharp, confident. Rex: flashy rich man, slick blond hair, white suit, gold sunglasses. Arrogant.\nKEY PROPS (same look in every clip): Big Betty rusty orange tow truck hood, $500 cash stack of hundred-dollar bills, pristine polished chrome engine plate reading MOONPORT CHAMPIONSHIP V8.\nACTING:\n[0-3s] SHOT: Close-up on Bob's hand pushing cash back. Bob pushes the money right back against Rex's chest with steady eyes. Says: \"Betty tows anything, kid.\"\n[3-6s] SHOT: Medium shot of Rex laughing. Rex throws his head back in a loud, patronizing laugh, pointing at the orange hood. Says: \"She can't tow a lawnmower!\"\n[6-8s] SHOT: Close-up of Moon in background. Moon stands quietly near the front bumper, watching Rex with a calm half-smile.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Direct warm golden light catching Moon's round glasses frame.\nCAMERA: 9:16 vertical, cinematic, Close-up of Moon moving to extreme close-up insert of the engine.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon steps forward to the front of Big Betty, reaching for his glasses.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage open to Harbor Road, golden sunset light streaming through big roll-up doors, illuminating tools and rusty orange tow truck Big Betty.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, navy mechanic overalls over grey shirt. Quiet, observant. Bob: short round man, 50, big black mustache, yellow short-sleeve shirt with brown suspenders. Dramatic, proud. Lina: young woman, 23, copper-red ponytail, freckles, red zip jacket and jeans. Sharp, confident. Rex: flashy rich man, slick blond hair, white suit, gold sunglasses. Arrogant.\nKEY PROPS (same look in every clip): Big Betty rusty orange tow truck hood, $500 cash stack of hundred-dollar bills, pristine polished chrome engine plate reading MOONPORT CHAMPIONSHIP V8.\nACTING:\n[0-3s] SHOT: Close-up on Moon's face. Moon calmly pushes his round black glasses up his nose with one finger.\n[3-6s] SHOT: Medium shot as hood opens. Moon unlatching Big Betty's rusty hood and lifting it open high into frame.\n[6-8s] SHOT: Extreme close-up insert of engine plate. Moon wipes grease off a sparkling chrome plate reading MOONPORT CHAMPIONSHIP V8.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Just old metal?\".\nLIGHTING: Golden sunset rim light vibrating through the garage frame.\nCAMERA: 9:16 vertical, cinematic, Medium shot to close-up reaction, finishing on medium grouped shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob reaches through Big Betty's open cab window to turn the ignition key.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage open to Harbor Road, golden sunset light streaming through big roll-up doors, illuminating tools and rusty orange tow truck Big Betty.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, navy mechanic overalls over grey shirt. Quiet, observant. Bob: short round man, 50, big black mustache, yellow short-sleeve shirt with brown suspenders. Dramatic, proud. Lina: young woman, 23, copper-red ponytail, freckles, red zip jacket and jeans. Sharp, confident. Rex: flashy rich man, slick blond hair, white suit, gold sunglasses. Arrogant.\nKEY PROPS (same look in every clip): Big Betty rusty orange tow truck hood, $500 cash stack of hundred-dollar bills, pristine polished chrome engine plate reading MOONPORT CHAMPIONSHIP V8.\nACTING:\n[0-3s] SHOT: Medium shot of truck interior as key turns. Bob turns the key, igniting a thunderous, deep racing roar that shakes the garage.\n[3-6s] SHOT: Close-up of Rex's face. Rex stumbles back in shock as the deep engine vibration shakes his gold sunglasses off his nose.\n[6-8s] SHOT: Medium shot of Lina and Rex. Lina smoothly slips the $500 cash stack into Rex's suit pocket with a sharp smile. Says: \"Just old metal?\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+    ],
+    "kind": "single",
+    "lib_id": 8,
+    "source": null,
+    "source_title": null
+   },
+   "video": "BAACAgQAAxkDAAIGbGsslV667CvqImfgkV80zQgp7iz_AAJXJQACMEhhUXCLH1biB4cnPQQ",
+   "posted": [],
+   "assets": {
+    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_v7MRGttNwXycU1d3QQhYBBCKCLaXsrjU/output_8e8b1ca7ca0a4846bd90842629f72a8d.png",
+    "locs": [
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_Q1N1gfCmFLwX92l0OrY6fngzNqvS0U8C/output_02664b08f13143a8afb1a8321714891d.png"
+    ]
+   },
+   "advanced": true,
+   "made": 1798083935.3053727
   }
  ],
  "series_now": {
