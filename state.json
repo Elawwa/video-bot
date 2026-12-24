@@ -1,187 +1,7 @@
 {
  "offset": 853478306,
  "slot": "2026-12-24-9",
- "job": {
-  "idea": {
-   "title": "The old champion | Part 3/3",
-   "why": "Remixes the Underdog and Karma reveal formula where low tire pressure beats high speed in the wet",
-   "story": {
-    "shape": "3",
-    "hook": "Rex slides wide on turn one while Bob's low-pressure tires stick to the wet asphalt",
-    "turn": "Bob cuts inside Rex on the apex and takes the checkered flag to save the permit",
-    "callback": "Still got it."
-   },
-   "beat_sheet": [
-    "Rex's high-pressure tires lose traction on wet turn one -> leaving the inside lane open for Bob's kart.",
-    "Bob's softened tires flex and grip the slick track perfectly -> allowing him to sweep cleanly past Rex.",
-    "Bob takes the checkered flag and secures the youth permit -> while Rex stares in complete disbelief.",
-    "Rex confronts Bob in total shock -> so Bob taps his faded number 7 helmet with a wink, delivering the callback line."
-   ],
-   "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.",
-   "music": "warm",
-   "key_props": "Scratched vintage helmet with faded number 7; Bob's orange vintage track kart with low-pressure wide tires.",
-   "locations": [
-    {
-     "name": "Moonport Stadium Track",
-     "look": "Damp asphalt race track encircled by stadium floodlights, blue bleachers in background, dusk fog mixing with bright stadium lights, cool blue and wet asphalt palette."
-    }
-   ],
-   "shots": [
-    {
-     "location": 0,
-     "opening": "Rex's slick red car violently loses traction at turn one under stadium lights",
-     "light": "Harsh stadium floodlights reflecting off slick wet tarmac into Rex's helmet visor",
-     "camera": "Dynamic low-angle tracking shot following the sliding race car",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Close-up on Rex's panicked face inside his cockpit",
-       "action": "Rex grips the steering wheel frantically as his car skids sideways on the wet turn",
-       "line": "Wait, no grip!"
-      },
-      {
-       "t": "3-6s",
-       "shot": "Wide tracking shot of turn one",
-       "action": "Rex's modern white car slides wide toward the outer rumble strips on slick asphalt",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Medium over-the-shoulder shot behind Bob's steering wheel",
-       "action": "Bob steers smoothly into the wet inside lane without slipping",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Bob's orange vintage kart hugging the damp inside curb smoothly",
-     "light": "Soft blue ambient dusk light accented by yellow stadium floodlights",
-     "camera": "Low ground-level insert cutting to pit wall reaction",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Extreme close-up insert of Bob's rear tire flexing",
-       "action": "The low-pressure rubber flexes and bites into the wet asphalt, maintaining perfect grip",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Over-the-shoulder shot from Rex sliding wide",
-       "action": "Rex watches in utter shock as Bob's orange kart glides past on the inside apex",
-       "line": "He's sticking?!"
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up on Moon in the paddock pit wall",
-       "action": "Moon pushes his round glasses up with one finger and smiles calmly",
-       "line": "Eighteen PSI works."
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Bob's orange kart accelerating out of turn one toward the finish line",
-     "light": "Bright white overhead finish-line floodlights through ocean mist",
-     "camera": "Wide stadium angle moving to medium line shot",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Wide shot of the main straight",
-       "action": "Bob's vintage kart pulls comfortably ahead of Rex's recovery slide",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Medium shot at the finish line gantry",
-       "action": "Coach Ray waves the checkered flag vigorously, checking his clipboard with a grin",
-       "line": "Permit approved!"
-      },
-      {
-       "t": "6-8s",
-       "shot": "Medium shot of Lina leaning over the pit wall",
-       "action": "Lina claps and cheers warmly in her red jacket",
-       "line": "Way to go, Dad!"
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Bob bringing his vintage track kart to a stop near the pit lane wall",
-     "light": "Golden stadium lights mixing with dusk sea fog",
-     "camera": "Over-the-shoulder shot transitioning to extreme close-up key line",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium over-the-shoulder shot past Rex pulling off his gold sunglasses",
-       "action": "Rex stares at the scratched vintage helmet and orange kart in complete disbelief",
-       "line": "How did that beat me?!"
-      },
-      {
-       "t": "3-6s",
-       "shot": "Close-up on Bob sitting in his kart seat",
-       "action": "Bob unbuckles his harness with a wide, proud mustache-flaring smile",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Extreme close-up on Bob's face and helmet",
-       "action": "Bob taps the faded number 7 on his vintage helmet with a confident wink",
-       "line": "Still got it."
-      }
-     ]
-    }
-   ],
-   "thumbnail": "3D render of Bob in a vintage helmet winking in his orange track kart, with Rex's flashy car sliding wide in the foggy background under stadium lights",
-   "hook_text": "Low pressure beats high speed",
-   "caption": "The old champion - Part 3/3. The end. Watch Part 1 and 2 on our page!\n\nRex thought high pressure meant high speed... Bob proved experience wins every time! What is your favorite underdog moment? #raceway #underdog #karma #moonport",
-   "clips": [
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Wait, no grip!\".\nLIGHTING: Harsh stadium floodlights reflecting off slick wet tarmac into Rex's helmet visor\nCAMERA: 9:16 vertical, cinematic, Dynamic low-angle tracking shot following the sliding race car. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex's slick red car violently loses traction at turn one under stadium lights\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Damp asphalt race track encircled by stadium floodlights, blue bleachers in background, dusk fog mixing with bright stadium lights, cool blue and wet asphalt palette.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Scratched vintage helmet with faded number 7; Bob's orange vintage track kart with low-pressure wide tires.\nACTING:\n[0-3s] SHOT: Close-up on Rex's panicked face inside his cockpit. Rex grips the steering wheel frantically as his car skids sideways on the wet turn Says: \"Wait, no grip!\"\n[3-6s] SHOT: Wide tracking shot of turn one. Rex's modern white car slides wide toward the outer rumble strips on slick asphalt\n[6-8s] SHOT: Medium over-the-shoulder shot behind Bob's steering wheel. Bob steers smoothly into the wet inside lane without slipping\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"He's sticking?!\" \"Eighteen PSI works.\".\nLIGHTING: Soft blue ambient dusk light accented by yellow stadium floodlights\nCAMERA: 9:16 vertical, cinematic, Low ground-level insert cutting to pit wall reaction. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob's orange vintage kart hugging the damp inside curb smoothly\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Damp asphalt race track encircled by stadium floodlights, blue bleachers in background, dusk fog mixing with bright stadium lights, cool blue and wet asphalt palette.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Scratched vintage helmet with faded number 7; Bob's orange vintage track kart with low-pressure wide tires.\nACTING:\n[0-3s] SHOT: Extreme close-up insert of Bob's rear tire flexing. The low-pressure rubber flexes and bites into the wet asphalt, maintaining perfect grip\n[3-6s] SHOT: Over-the-shoulder shot from Rex sliding wide. Rex watches in utter shock as Bob's orange kart glides past on the inside apex Says: \"He's sticking?!\"\n[6-8s] SHOT: Close-up on Moon in the paddock pit wall. Moon pushes his round glasses up with one finger and smiles calmly Says: \"Eighteen PSI works.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Permit approved!\" \"Way to go, Dad!\".\nLIGHTING: Bright white overhead finish-line floodlights through ocean mist\nCAMERA: 9:16 vertical, cinematic, Wide stadium angle moving to medium line shot. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob's orange kart accelerating out of turn one toward the finish line\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Damp asphalt race track encircled by stadium floodlights, blue bleachers in background, dusk fog mixing with bright stadium lights, cool blue and wet asphalt palette.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Scratched vintage helmet with faded number 7; Bob's orange vintage track kart with low-pressure wide tires.\nACTING:\n[0-3s] SHOT: Wide shot of the main straight. Bob's vintage kart pulls comfortably ahead of Rex's recovery slide\n[3-6s] SHOT: Medium shot at the finish line gantry. Coach Ray waves the checkered flag vigorously, checking his clipboard with a grin Says: \"Permit approved!\"\n[6-8s] SHOT: Medium shot of Lina leaning over the pit wall. Lina claps and cheers warmly in her red jacket Says: \"Way to go, Dad!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"How did that beat me?!\" \"Still got it.\".\nLIGHTING: Golden stadium lights mixing with dusk sea fog\nCAMERA: 9:16 vertical, cinematic, Over-the-shoulder shot transitioning to extreme close-up key line. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob bringing his vintage track kart to a stop near the pit lane wall\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Damp asphalt race track encircled by stadium floodlights, blue bleachers in background, dusk fog mixing with bright stadium lights, cool blue and wet asphalt palette.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Scratched vintage helmet with faded number 7; Bob's orange vintage track kart with low-pressure wide tires.\nACTING:\n[0-3s] SHOT: Medium over-the-shoulder shot past Rex pulling off his gold sunglasses. Rex stares at the scratched vintage helmet and orange kart in complete disbelief Says: \"How did that beat me?!\"\n[3-6s] SHOT: Close-up on Bob sitting in his kart seat. Bob unbuckles his harness with a wide, proud mustache-flaring smile\n[6-8s] SHOT: Extreme close-up on Bob's face and helmet. Bob taps the faded number 7 on his vintage helmet with a confident wink Says: \"Still got it.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
-   ],
-   "kind": "series",
-   "series": {
-    "id": 3,
-    "title": "The old champion",
-    "part": 3
-   },
-   "lib_id": null,
-   "source": null,
-   "source_title": null
-  },
-  "clips": [],
-  "status": "generating",
-  "posted": [],
-  "gen": [
-   {
-    "id": "task_E1pMd9w4EDYGoCW0XOmn9Rh1gul2eAvE",
-    "t": 1798098388.0138936,
-    "file": "BAACAgQAAxkDAAIG4mss1fN-pAPGS-SuNQ30w586F19qAALzHwACMEhpUTsHU4WXeBthPQQ"
-   },
-   {
-    "id": "task_G4zW9qn99T3FAf4LFx6l6ERAVCqfHAQi",
-    "t": 1798100877.3397017,
-    "file": "BAACAgQAAxkDAAIG5mss2ZljjMmoZ7MKKiCaruvE23JKAAKaHQACuAZpUW7Nb8Rn1dSaPQQ"
-   },
-   {
-    "id": "task_gIEg9boMAwjlVm7LNePGIgFSvPPpU2iS",
-    "t": 1798104490.7719848,
-    "file": "BAACAgQAAxkDAAIG9Gss6BQwchSVfe0dYZpHL-cX4bSgAALSHQACuAZpUa1oC7c7oFf2PQQ"
-   },
-   {
-    "id": null,
-    "t": 1798105263.9188075
-   }
-  ],
-  "assets": {
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_PrL7XNaTZ7HPdUsoLF4rDq16I34BUVeu/output_f4fecf758b844e2da487d4481fd504d6.png",
-   "locs": [
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_0d3eiERJAOY0317oBN8z65juv60ZscGo/output_b42504f40044407f91995d1cd6943fbd.png"
-   ]
-  }
- },
+ "job": null,
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -1509,55 +1329,170 @@
    },
    "advanced": true,
    "made": 1798097233.171345
+  },
+  {
+   "idea": {
+    "title": "The old champion | Part 3/3",
+    "why": "Remixes the Underdog and Karma reveal formula where low tire pressure beats high speed in the wet",
+    "story": {
+     "shape": "3",
+     "hook": "Rex slides wide on turn one while Bob's low-pressure tires stick to the wet asphalt",
+     "turn": "Bob cuts inside Rex on the apex and takes the checkered flag to save the permit",
+     "callback": "Still got it."
+    },
+    "beat_sheet": [
+     "Rex's high-pressure tires lose traction on wet turn one -> leaving the inside lane open for Bob's kart.",
+     "Bob's softened tires flex and grip the slick track perfectly -> allowing him to sweep cleanly past Rex.",
+     "Bob takes the checkered flag and secures the youth permit -> while Rex stares in complete disbelief.",
+     "Rex confronts Bob in total shock -> so Bob taps his faded number 7 helmet with a wink, delivering the callback line."
+    ],
+    "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.",
+    "music": "warm",
+    "key_props": "Scratched vintage helmet with faded number 7; Bob's orange vintage track kart with low-pressure wide tires.",
+    "locations": [
+     {
+      "name": "Moonport Stadium Track",
+      "look": "Damp asphalt race track encircled by stadium floodlights, blue bleachers in background, dusk fog mixing with bright stadium lights, cool blue and wet asphalt palette."
+     }
+    ],
+    "shots": [
+     {
+      "location": 0,
+      "opening": "Rex's slick red car violently loses traction at turn one under stadium lights",
+      "light": "Harsh stadium floodlights reflecting off slick wet tarmac into Rex's helmet visor",
+      "camera": "Dynamic low-angle tracking shot following the sliding race car",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Close-up on Rex's panicked face inside his cockpit",
+        "action": "Rex grips the steering wheel frantically as his car skids sideways on the wet turn",
+        "line": "Wait, no grip!"
+       },
+       {
+        "t": "3-6s",
+        "shot": "Wide tracking shot of turn one",
+        "action": "Rex's modern white car slides wide toward the outer rumble strips on slick asphalt",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Medium over-the-shoulder shot behind Bob's steering wheel",
+        "action": "Bob steers smoothly into the wet inside lane without slipping",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Bob's orange vintage kart hugging the damp inside curb smoothly",
+      "light": "Soft blue ambient dusk light accented by yellow stadium floodlights",
+      "camera": "Low ground-level insert cutting to pit wall reaction",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Extreme close-up insert of Bob's rear tire flexing",
+        "action": "The low-pressure rubber flexes and bites into the wet asphalt, maintaining perfect grip",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Over-the-shoulder shot from Rex sliding wide",
+        "action": "Rex watches in utter shock as Bob's orange kart glides past on the inside apex",
+        "line": "He's sticking?!"
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up on Moon in the paddock pit wall",
+        "action": "Moon pushes his round glasses up with one finger and smiles calmly",
+        "line": "Eighteen PSI works."
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Bob's orange kart accelerating out of turn one toward the finish line",
+      "light": "Bright white overhead finish-line floodlights through ocean mist",
+      "camera": "Wide stadium angle moving to medium line shot",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Wide shot of the main straight",
+        "action": "Bob's vintage kart pulls comfortably ahead of Rex's recovery slide",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Medium shot at the finish line gantry",
+        "action": "Coach Ray waves the checkered flag vigorously, checking his clipboard with a grin",
+        "line": "Permit approved!"
+       },
+       {
+        "t": "6-8s",
+        "shot": "Medium shot of Lina leaning over the pit wall",
+        "action": "Lina claps and cheers warmly in her red jacket",
+        "line": "Way to go, Dad!"
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Bob bringing his vintage track kart to a stop near the pit lane wall",
+      "light": "Golden stadium lights mixing with dusk sea fog",
+      "camera": "Over-the-shoulder shot transitioning to extreme close-up key line",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium over-the-shoulder shot past Rex pulling off his gold sunglasses",
+        "action": "Rex stares at the scratched vintage helmet and orange kart in complete disbelief",
+        "line": "How did that beat me?!"
+       },
+       {
+        "t": "3-6s",
+        "shot": "Close-up on Bob sitting in his kart seat",
+        "action": "Bob unbuckles his harness with a wide, proud mustache-flaring smile",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Extreme close-up on Bob's face and helmet",
+        "action": "Bob taps the faded number 7 on his vintage helmet with a confident wink",
+        "line": "Still got it."
+       }
+      ]
+     }
+    ],
+    "thumbnail": "3D render of Bob in a vintage helmet winking in his orange track kart, with Rex's flashy car sliding wide in the foggy background under stadium lights",
+    "hook_text": "Low pressure beats high speed",
+    "caption": "The old champion - Part 3/3. The end. Watch Part 1 and 2 on our page!\n\nRex thought high pressure meant high speed... Bob proved experience wins every time! What is your favorite underdog moment? #raceway #underdog #karma #moonport",
+    "clips": [
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Wait, no grip!\".\nLIGHTING: Harsh stadium floodlights reflecting off slick wet tarmac into Rex's helmet visor\nCAMERA: 9:16 vertical, cinematic, Dynamic low-angle tracking shot following the sliding race car. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex's slick red car violently loses traction at turn one under stadium lights\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Damp asphalt race track encircled by stadium floodlights, blue bleachers in background, dusk fog mixing with bright stadium lights, cool blue and wet asphalt palette.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Scratched vintage helmet with faded number 7; Bob's orange vintage track kart with low-pressure wide tires.\nACTING:\n[0-3s] SHOT: Close-up on Rex's panicked face inside his cockpit. Rex grips the steering wheel frantically as his car skids sideways on the wet turn Says: \"Wait, no grip!\"\n[3-6s] SHOT: Wide tracking shot of turn one. Rex's modern white car slides wide toward the outer rumble strips on slick asphalt\n[6-8s] SHOT: Medium over-the-shoulder shot behind Bob's steering wheel. Bob steers smoothly into the wet inside lane without slipping\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"He's sticking?!\" \"Eighteen PSI works.\".\nLIGHTING: Soft blue ambient dusk light accented by yellow stadium floodlights\nCAMERA: 9:16 vertical, cinematic, Low ground-level insert cutting to pit wall reaction. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob's orange vintage kart hugging the damp inside curb smoothly\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Damp asphalt race track encircled by stadium floodlights, blue bleachers in background, dusk fog mixing with bright stadium lights, cool blue and wet asphalt palette.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Scratched vintage helmet with faded number 7; Bob's orange vintage track kart with low-pressure wide tires.\nACTING:\n[0-3s] SHOT: Extreme close-up insert of Bob's rear tire flexing. The low-pressure rubber flexes and bites into the wet asphalt, maintaining perfect grip\n[3-6s] SHOT: Over-the-shoulder shot from Rex sliding wide. Rex watches in utter shock as Bob's orange kart glides past on the inside apex Says: \"He's sticking?!\"\n[6-8s] SHOT: Close-up on Moon in the paddock pit wall. Moon pushes his round glasses up with one finger and smiles calmly Says: \"Eighteen PSI works.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Permit approved!\" \"Way to go, Dad!\".\nLIGHTING: Bright white overhead finish-line floodlights through ocean mist\nCAMERA: 9:16 vertical, cinematic, Wide stadium angle moving to medium line shot. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob's orange kart accelerating out of turn one toward the finish line\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Damp asphalt race track encircled by stadium floodlights, blue bleachers in background, dusk fog mixing with bright stadium lights, cool blue and wet asphalt palette.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Scratched vintage helmet with faded number 7; Bob's orange vintage track kart with low-pressure wide tires.\nACTING:\n[0-3s] SHOT: Wide shot of the main straight. Bob's vintage kart pulls comfortably ahead of Rex's recovery slide\n[3-6s] SHOT: Medium shot at the finish line gantry. Coach Ray waves the checkered flag vigorously, checking his clipboard with a grin Says: \"Permit approved!\"\n[6-8s] SHOT: Medium shot of Lina leaning over the pit wall. Lina claps and cheers warmly in her red jacket Says: \"Way to go, Dad!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"How did that beat me?!\" \"Still got it.\".\nLIGHTING: Golden stadium lights mixing with dusk sea fog\nCAMERA: 9:16 vertical, cinematic, Over-the-shoulder shot transitioning to extreme close-up key line. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob bringing his vintage track kart to a stop near the pit lane wall\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Damp asphalt race track encircled by stadium floodlights, blue bleachers in background, dusk fog mixing with bright stadium lights, cool blue and wet asphalt palette.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.\nKEY PROPS (same look in every clip): Scratched vintage helmet with faded number 7; Bob's orange vintage track kart with low-pressure wide tires.\nACTING:\n[0-3s] SHOT: Medium over-the-shoulder shot past Rex pulling off his gold sunglasses. Rex stares at the scratched vintage helmet and orange kart in complete disbelief Says: \"How did that beat me?!\"\n[3-6s] SHOT: Close-up on Bob sitting in his kart seat. Bob unbuckles his harness with a wide, proud mustache-flaring smile\n[6-8s] SHOT: Extreme close-up on Bob's face and helmet. Bob taps the faded number 7 on his vintage helmet with a confident wink Says: \"Still got it.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+    ],
+    "kind": "series",
+    "series": {
+     "id": 3,
+     "title": "The old champion",
+     "part": 3
+    },
+    "lib_id": null,
+    "source": null,
+    "source_title": null
+   },
+   "video": "BAACAgQAAxkDAAIG_Wss8LLxGqqgAyuSXaSsXbugPLouAALsHQACuAZpUasCgtlXGAr7PQQ",
+   "posted": [],
+   "assets": {
+    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_PrL7XNaTZ7HPdUsoLF4rDq16I34BUVeu/output_f4fecf758b844e2da487d4481fd504d6.png",
+    "locs": [
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_0d3eiERJAOY0317oBN8z65juv60ZscGo/output_b42504f40044407f91995d1cd6943fbd.png"
+    ]
+   },
+   "advanced": true,
+   "made": 1798107315.6671317
   }
  ],
- "series_now": {
-  "id": 3,
-  "part": 3,
-  "fixed": {
-   "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. REX: flash young man, slicked-back blond hair, gold sunglasses, white racing jumpsuit. COACH RAY: middle-aged man, red cap, sports whistle around neck, track tracksuit.",
-   "key_props": "Digital telemetry gauge showing sea fog warning; scratched vintage helmet with faded number 7; Bob's orange vintage track kart on Big Betty's flatbed.",
-   "locations": [
-    {
-     "name": "Moonport Stadium Paddock",
-     "look": "Open-air paddock beside ocean floodlights, stadium bleachers background, 3/4 angle, dusk light mixing with harsh tungsten stadium lamps fading into sea mist, cool blue and amber palette."
-    }
-   ],
-   "recap": [
-    "Part 1: Rex mocks Bob carrying an old helmet at Moonport Stadium -> Coach Ray announces the match permit is revoked without a safety lead driver -> Moon's weather telemetry predicts sea fog so Lina preps Bob's vintage kart -> Bob straps in while Rex revs mockingly on the fog-drenched grid.",
-    "Part 2: Rex revs on the grid and mocks Bob's old kart -> so Bob wagers his garage keys on the damp track to secure the permit -> leading to contrasting pit strategies. Rex demands maximum tire pressure for straight-line speed -> ignoring the gathering ocean mist -> setting up his catastrophic traction failure. Moon lowers Bob's tires to eighteen PSI for maximum wet grip -> giving Bob an unseen physical advantage -> so Bob prepares for turn one. The green flag drops and rain slickens the track -> Rex rockets ahead on the straight -> but loses control violently entering turn one as the clip freezes on h"
-   ],
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_PrL7XNaTZ7HPdUsoLF4rDq16I34BUVeu/output_f4fecf758b844e2da487d4481fd504d6.png"
-  },
-  "plan": {
-   "id": 3,
-   "title": "The old champion",
-   "shape": "reveal",
-   "place": "Moonport Stadium",
-   "music": "warm",
-   "callback": "Still got it.",
-   "parts": [
-    [
-     "In Moonport Stadium paddock, Rex leans on his sleek race car and mocks Bob carrying a scratched vintage helmet: \"Museum day, Bob?\"",
-     "Coach Ray jogs over holding a clipboard, warning that the youth exhibition race needs a certified safety lead driver or the match permit is revoked.",
-     "Lina points to Big Betty's flatbed where Bob's vintage track kart rests, while Moon spots thick sea fog rolling over stadium floodlights.",
-     "Bob buckles the faded number 7 helmet as Rex revs on the starting line: \"Try to keep up, grandpa.\""
-    ],
-    [
-     "On the stadium grid, Rex revs his engine and laughs at Bob: \"Try to keep up, grandpa.\"",
-     "Rex demands his pit crew inflate his tires to maximum pressure for straight-line speed, ignoring the damp sea air.",
-     "Moon pushes his glasses up with one finger and bleeds Bob's tire valves down to eighteen PSI to maximize wet tarmac grip.",
-     "The green flag drops as rain slickens turn one, leaving Bob trailing on the opening straight."
-    ],
-    [
-     "Entering turn one, Rex's rock-hard tires lose grip on the wet asphalt and slide wide toward the rumble strips.",
-     "Bob takes the wet inside line, his softened low-pressure tires flexing to grip the slick track surface perfectly.",
-     "Bob cuts cleanly inside Rex on the apex and takes the checkered flag, securing the youth match permit.",
-     "Rex stares at the vintage kart in disbelief, and Bob taps his faded number 7 helmet with a wink: \"Still got it.\""
-    ]
-   ]
-  }
- },
+ "series_now": null,
  "last_single_shape": "kindness",
  "tiktok_backfill": {
   "done": true,
@@ -1634,6 +1569,7 @@
  ],
  "used_series": [
   1,
-  2
+  2,
+  3
  ]
 }
