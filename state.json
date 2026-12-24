@@ -160,10 +160,23 @@
   "status": "generating",
   "posted": [],
   "gen": [
-   {},
-   {},
-   {},
-   {}
+   {
+    "id": null,
+    "t": 1798137668.7840788
+   },
+   {
+    "id": null,
+    "t": 1798137669.043024
+   },
+   {
+    "id": "task_PiZ6TzIWwka1dGa6RRDQVfQMWTKDJuu9",
+    "t": 1798136685.8270361,
+    "file": "BAACAgQAAxkDAAIHimstZVgdK4suIymJO-xm_Adw757UAAKcIAACuAZxUTinE4TzaJ5NPQQ"
+   },
+   {
+    "id": null,
+    "t": 1798137669.3014774
+   }
   ],
   "assets": {
    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_ReCFkRQX8GXNG6r5bWUZqmexYUn0E7Sx/output_72e27c1f99404ddbae5e79a35368107f.png",
