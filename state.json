@@ -1,189 +1,7 @@
 {
  "offset": 853478306,
  "slot": "2026-12-24-21",
- "job": {
-  "idea": {
-   "title": "He mocked the young mechanic until this happened",
-   "why": "Remixes the karma formula where an arrogant customer mocks a prodigy, gets scammed by a flashy rival, and gets humbled by a five-dollar fix.",
-   "story": {
-    "shape": "1",
-    "hook": "Rex panics over a dead sports car and mocks Moon, refusing his help right before a VIP race.",
-    "turn": "Victor charges $800 for an unneeded alternator that fails, while Moon fixes the real issue in two seconds with a wrench.",
-    "callback": "\"Not a kid.\""
-   },
-   "beat_sheet": [
-    "Rex's sports car dies outside Bob's Garage with a flashing 15-minute race timer, but Rex rejects Moon's help -> so Rex pushes his car across the street to Victor's Speed Shop ->",
-    "Victor scams Rex with an $800 alternator that still leaves the car dead -> therefore Rex has no choice but to get towed back to Bob's ->",
-    "Big Betty pulls Rex in, and Moon spots the loose battery terminal and tightens it with two quick turns -> so the engine roars to life ->",
-    "Bob hands Rex a five-dollar receipt with Moon's callback line, while Lina sends Rex off with a sharp parting smile."
-   ],
-   "characters": "MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, curled black mustache, thick eyebrows, combed-back hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red hair in high ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. REX: flashy blond young man in a white suit with gold sunglasses. VICTOR: rival mechanic, slick grey hair, shiny black grease-free mechanic jacket.",
-   "music": "fun",
-   "key_props": "A flashing dashboard countdown timer reading 'QUALIFYING: 15:00' with a gold VIP track pass, and a loose negative battery terminal clamp tightened with a 10mm wrench.",
-   "locations": [
-    {
-     "name": "Bob's Garage Forecourt",
-     "look": "Old brick garage open to Harbor Road, tools neatly racked, Big Betty parked at curb, warm golden sunset light casting long shadows across asphalt.",
-     "palette": "warm amber, brick red, navy, dusty yellow"
-    },
-    {
-     "name": "Victor's Speed Shop Bay",
-     "look": "Glossy modern garage interior with polished concrete floors, steel tool chests, lit by harsh cool white fluorescent tube fixtures.",
-     "palette": "cool blue, stark white, industrial grey, chrome"
-    }
-   ],
-   "shots": [
-    {
-     "location": 0,
-     "opening": "Rex slamming his palm against the sports car steering wheel outside Bob's Garage.",
-     "light": "Golden sunset sunlight raking across the hood and dashboard.",
-     "camera": "Dynamic handheld close-up pushing into Rex's furious face.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Close-up on dashboard and Rex's furious face",
-       "action": "Rex frantically points at a flashing dashboard timer reading 'QUALIFYING: 15 MIN' while clutching a VIP track pass.",
-       "line": "Ten minutes to qualify!"
-      },
-      {
-       "t": "3-6s",
-       "shot": "Over-the-shoulder onto Moon holding a wrench",
-       "action": "Moon points calmly toward the open hood gap at a loose battery terminal, but Rex sneers and shoves Moon's hand away.",
-       "line": "I need a real mechanic, not a kid."
-      },
-      {
-       "t": "6-8s",
-       "shot": "Medium shot on Lina stepping beside Bob",
-       "action": "Lina crosses her arms with a sharp smirk, nodding dismissively toward Victor's shop across the street.",
-       "line": "Suit yourself, speedster!"
-      }
-     ]
-    },
-    {
-     "location": 1,
-     "opening": "Rex's red sports car parked under the harsh fluorescent lights of Victor's Speed Shop.",
-     "light": "Stark overhead white tube lighting glaring off polished chrome.",
-     "camera": "Snappy cut from smug mechanic to stressed customer.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium shot of Victor bolting a shiny alternator",
-       "action": "Victor slams the hood shut and triumphantly thrusts a tablet invoice showing '$800.00' toward Rex.",
-       "line": "Brand new alternator. Eight hundred."
-      },
-      {
-       "t": "3-6s",
-       "shot": "Close-up on Rex turning ignition key",
-       "action": "Rex twists the key desperately, but the engine makes a hollow *click-click* and stays dead.",
-       "line": "Nothing happened!"
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up insert of dashboard timer",
-       "action": "The digital timer flashes '04:59' as Victor simply shrugs with palms up, leaving Rex panicking in sweat.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Big Betty backing into Bob's garage forecourt towing the dead red sports car.",
-     "light": "Deep golden hour light illuminating Bob's brick garage apron.",
-     "camera": "Smooth tracking shot following Moon approaching the engine bay.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Wide shot of Big Betty unhooking sports car",
-       "action": "Bob disconnects the tow cable while Rex hops out frantically begging Moon with open hands.",
-       "line": "Please, three minutes left!"
-      },
-      {
-       "t": "3-6s",
-       "shot": "Close-up on Moon pushing glasses up",
-       "action": "Moon pushes his round glasses up his nose with one finger and lifts the sports car hood.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Extreme close-up insert of battery terminal",
-       "action": "Moon's wrench grips the loose black negative terminal clamp and firmly tightens it with two quick turns.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Rex sitting frozen behind the steering wheel with Moon and Bob watching outside the window.",
-     "light": "Warm orange sunset glowing across the windshield.",
-     "camera": "Eye-level medium shot panning from Rex to Bob and Lina.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium shot inside car looking at Rex",
-       "action": "Rex turns the key; the sports car engine instantly roars to life with twin exhaust bursts as Rex gasps in relief.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Over-the-shoulder from Rex to Bob",
-       "action": "Bob puffs his chest proudly and slaps a tiny printed receipt for '$5.00' onto Rex's steering wheel.",
-       "line": "Not a kid."
-      },
-      {
-       "t": "6-8s",
-       "shot": "Wide shot of garage forecourt as sports car speeds off",
-       "action": "Rex speeds away toward the track while Lina leans against Big Betty with a satisfied grin, waving goodbye.",
-       "line": "Have a nice race!"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "Rex looking humiliated inside his red sports car holding a five dollar receipt while Bob and Moon stand proudly outside Bob's garage in golden sunset lighting.",
-   "hook_text": "He mocked the wrong mechanic",
-   "caption": "Rex had ten minutes to reach his VIP race, so he made the biggest mistake of his life.\nWould you have charged him more than five dollars?\n#karma #mechanic #satisfying #moonport",
-   "clips": [
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Ten minutes to qualify!\" \"I need a real mechanic, not a kid.\" \"Suit yourself, speedster!\".\nLIGHTING: Golden sunset sunlight raking across the hood and dashboard.\nCAMERA: 9:16 vertical, cinematic, Dynamic handheld close-up pushing into Rex's furious face.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex slamming his palm against the sports car steering wheel outside Bob's Garage.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage open to Harbor Road, tools neatly racked, Big Betty parked at curb, warm golden sunset light casting long shadows across asphalt.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, curled black mustache, thick eyebrows, combed-back hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red hair in high ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. REX: flashy blond young man in a white suit with gold sunglasses. VICTOR: rival mechanic, slick grey hair, shiny black grease-free mechanic jacket.\nKEY PROPS (same look in every clip): A flashing dashboard countdown timer reading 'QUALIFYING: 15:00' with a gold VIP track pass, and a loose negative battery terminal clamp tightened with a 10mm wrench.\nACTING:\n[0-3s] SHOT: Close-up on dashboard and Rex's furious face. Rex frantically points at a flashing dashboard timer reading 'QUALIFYING: 15 MIN' while clutching a VIP track pass. Says: \"Ten minutes to qualify!\"\n[3-6s] SHOT: Over-the-shoulder onto Moon holding a wrench. Moon points calmly toward the open hood gap at a loose battery terminal, but Rex sneers and shoves Moon's hand away. Says: \"I need a real mechanic, not a kid.\"\n[6-8s] SHOT: Medium shot on Lina stepping beside Bob. Lina crosses her arms with a sharp smirk, nodding dismissively toward Victor's shop across the street. Says: \"Suit yourself, speedster!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Brand new alternator. Eight hundred.\" \"Nothing happened!\".\nLIGHTING: Stark overhead white tube lighting glaring off polished chrome.\nCAMERA: 9:16 vertical, cinematic, Snappy cut from smug mechanic to stressed customer.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex's red sports car parked under the harsh fluorescent lights of Victor's Speed Shop.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Glossy modern garage interior with polished concrete floors, steel tool chests, lit by harsh cool white fluorescent tube fixtures.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, curled black mustache, thick eyebrows, combed-back hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red hair in high ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. REX: flashy blond young man in a white suit with gold sunglasses. VICTOR: rival mechanic, slick grey hair, shiny black grease-free mechanic jacket.\nKEY PROPS (same look in every clip): A flashing dashboard countdown timer reading 'QUALIFYING: 15:00' with a gold VIP track pass, and a loose negative battery terminal clamp tightened with a 10mm wrench.\nACTING:\n[0-3s] SHOT: Medium shot of Victor bolting a shiny alternator. Victor slams the hood shut and triumphantly thrusts a tablet invoice showing '$800.00' toward Rex. Says: \"Brand new alternator. Eight hundred.\"\n[3-6s] SHOT: Close-up on Rex turning ignition key. Rex twists the key desperately, but the engine makes a hollow *click-click* and stays dead. Says: \"Nothing happened!\"\n[6-8s] SHOT: Close-up insert of dashboard timer. The digital timer flashes '04:59' as Victor simply shrugs with palms up, leaving Rex panicking in sweat.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Please, three minutes left!\".\nLIGHTING: Deep golden hour light illuminating Bob's brick garage apron.\nCAMERA: 9:16 vertical, cinematic, Smooth tracking shot following Moon approaching the engine bay.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Big Betty backing into Bob's garage forecourt towing the dead red sports car.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage open to Harbor Road, tools neatly racked, Big Betty parked at curb, warm golden sunset light casting long shadows across asphalt.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, curled black mustache, thick eyebrows, combed-back hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red hair in high ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. REX: flashy blond young man in a white suit with gold sunglasses. VICTOR: rival mechanic, slick grey hair, shiny black grease-free mechanic jacket.\nKEY PROPS (same look in every clip): A flashing dashboard countdown timer reading 'QUALIFYING: 15:00' with a gold VIP track pass, and a loose negative battery terminal clamp tightened with a 10mm wrench.\nACTING:\n[0-3s] SHOT: Wide shot of Big Betty unhooking sports car. Bob disconnects the tow cable while Rex hops out frantically begging Moon with open hands. Says: \"Please, three minutes left!\"\n[3-6s] SHOT: Close-up on Moon pushing glasses up. Moon pushes his round glasses up his nose with one finger and lifts the sports car hood.\n[6-8s] SHOT: Extreme close-up insert of battery terminal. Moon's wrench grips the loose black negative terminal clamp and firmly tightens it with two quick turns.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Not a kid.\" \"Have a nice race!\".\nLIGHTING: Warm orange sunset glowing across the windshield.\nCAMERA: 9:16 vertical, cinematic, Eye-level medium shot panning from Rex to Bob and Lina.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex sitting frozen behind the steering wheel with Moon and Bob watching outside the window.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage open to Harbor Road, tools neatly racked, Big Betty parked at curb, warm golden sunset light casting long shadows across asphalt.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, curled black mustache, thick eyebrows, combed-back hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red hair in high ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. REX: flashy blond young man in a white suit with gold sunglasses. VICTOR: rival mechanic, slick grey hair, shiny black grease-free mechanic jacket.\nKEY PROPS (same look in every clip): A flashing dashboard countdown timer reading 'QUALIFYING: 15:00' with a gold VIP track pass, and a loose negative battery terminal clamp tightened with a 10mm wrench.\nACTING:\n[0-3s] SHOT: Medium shot inside car looking at Rex. Rex turns the key; the sports car engine instantly roars to life with twin exhaust bursts as Rex gasps in relief.\n[3-6s] SHOT: Over-the-shoulder from Rex to Bob. Bob puffs his chest proudly and slaps a tiny printed receipt for '$5.00' onto Rex's steering wheel. Says: \"Not a kid.\"\n[6-8s] SHOT: Wide shot of garage forecourt as sports car speeds off. Rex speeds away toward the track while Lina leans against Big Betty with a satisfied grin, waving goodbye. Says: \"Have a nice race!\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
-   ],
-   "kind": "single",
-   "lib_id": 11,
-   "source": null,
-   "source_title": null
-  },
-  "clips": [],
-  "status": "generating",
-  "posted": [],
-  "gen": [
-   {
-    "id": "task_oMER8Nh82HJemOZSxobNDHwk47QgY48U",
-    "t": 1798144434.4696782,
-    "file": "BAACAgQAAxkDAAIHt2stgxYKAAH2pLWIZs9O9_h4Tl62bQACUCEAArgGcVEHtJnfFml3zD0E"
-   },
-   {
-    "id": "task_93gDSlN0B78MmLkGcJv3fBjxQPSi6DNm",
-    "t": 1798146281.5548694,
-    "file": "BAACAgQAAxkDAAIHv2stietMlTotZYwfexukldXGl2iXAAJoIQACuAZxUVTDpQ2kg6hXPQQ"
-   },
-   {
-    "id": "task_zIjvRdgDl8XjFxMgZasPnzOTSPgk2pAC",
-    "t": 1798148130.9555962,
-    "file": "BAACAgQAAxkDAAIHxmstkNK1d3_lOEh7HrA_pI3Ng5KKAAKdIQACuAZxUcby5wfh6xSkPQQ"
-   },
-   {
-    "id": null,
-    "t": 1798148475.137186
-   }
-  ],
-  "assets": {
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_AsiIjzCEwLpGQH5s5uCf9LSB8fjhZ5ij/output_f8cc586250da471dbc7bf9ea39f285b1.png",
-   "locs": [
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_vEYFkBp6KYqtoRD3dsWtpgV2nCKqKrTk/output_199e9b598ec14bfb81c58c2fc3234b90.png",
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_MOMC3W8YSxx7jb18R3E1XP3WPkE98tRr/output_708a2c3d22bb44cb96f9719b4ef6a50f.png"
-   ]
-  }
- },
+ "job": null,
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -1832,6 +1650,169 @@
    },
    "advanced": true,
    "made": 1798143190.9088142
+  },
+  {
+   "idea": {
+    "title": "He mocked the young mechanic until this happened",
+    "why": "Remixes the karma formula where an arrogant customer mocks a prodigy, gets scammed by a flashy rival, and gets humbled by a five-dollar fix.",
+    "story": {
+     "shape": "1",
+     "hook": "Rex panics over a dead sports car and mocks Moon, refusing his help right before a VIP race.",
+     "turn": "Victor charges $800 for an unneeded alternator that fails, while Moon fixes the real issue in two seconds with a wrench.",
+     "callback": "\"Not a kid.\""
+    },
+    "beat_sheet": [
+     "Rex's sports car dies outside Bob's Garage with a flashing 15-minute race timer, but Rex rejects Moon's help -> so Rex pushes his car across the street to Victor's Speed Shop ->",
+     "Victor scams Rex with an $800 alternator that still leaves the car dead -> therefore Rex has no choice but to get towed back to Bob's ->",
+     "Big Betty pulls Rex in, and Moon spots the loose battery terminal and tightens it with two quick turns -> so the engine roars to life ->",
+     "Bob hands Rex a five-dollar receipt with Moon's callback line, while Lina sends Rex off with a sharp parting smile."
+    ],
+    "characters": "MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, curled black mustache, thick eyebrows, combed-back hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red hair in high ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. REX: flashy blond young man in a white suit with gold sunglasses. VICTOR: rival mechanic, slick grey hair, shiny black grease-free mechanic jacket.",
+    "music": "fun",
+    "key_props": "A flashing dashboard countdown timer reading 'QUALIFYING: 15:00' with a gold VIP track pass, and a loose negative battery terminal clamp tightened with a 10mm wrench.",
+    "locations": [
+     {
+      "name": "Bob's Garage Forecourt",
+      "look": "Old brick garage open to Harbor Road, tools neatly racked, Big Betty parked at curb, warm golden sunset light casting long shadows across asphalt.",
+      "palette": "warm amber, brick red, navy, dusty yellow"
+     },
+     {
+      "name": "Victor's Speed Shop Bay",
+      "look": "Glossy modern garage interior with polished concrete floors, steel tool chests, lit by harsh cool white fluorescent tube fixtures.",
+      "palette": "cool blue, stark white, industrial grey, chrome"
+     }
+    ],
+    "shots": [
+     {
+      "location": 0,
+      "opening": "Rex slamming his palm against the sports car steering wheel outside Bob's Garage.",
+      "light": "Golden sunset sunlight raking across the hood and dashboard.",
+      "camera": "Dynamic handheld close-up pushing into Rex's furious face.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Close-up on dashboard and Rex's furious face",
+        "action": "Rex frantically points at a flashing dashboard timer reading 'QUALIFYING: 15 MIN' while clutching a VIP track pass.",
+        "line": "Ten minutes to qualify!"
+       },
+       {
+        "t": "3-6s",
+        "shot": "Over-the-shoulder onto Moon holding a wrench",
+        "action": "Moon points calmly toward the open hood gap at a loose battery terminal, but Rex sneers and shoves Moon's hand away.",
+        "line": "I need a real mechanic, not a kid."
+       },
+       {
+        "t": "6-8s",
+        "shot": "Medium shot on Lina stepping beside Bob",
+        "action": "Lina crosses her arms with a sharp smirk, nodding dismissively toward Victor's shop across the street.",
+        "line": "Suit yourself, speedster!"
+       }
+      ]
+     },
+     {
+      "location": 1,
+      "opening": "Rex's red sports car parked under the harsh fluorescent lights of Victor's Speed Shop.",
+      "light": "Stark overhead white tube lighting glaring off polished chrome.",
+      "camera": "Snappy cut from smug mechanic to stressed customer.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium shot of Victor bolting a shiny alternator",
+        "action": "Victor slams the hood shut and triumphantly thrusts a tablet invoice showing '$800.00' toward Rex.",
+        "line": "Brand new alternator. Eight hundred."
+       },
+       {
+        "t": "3-6s",
+        "shot": "Close-up on Rex turning ignition key",
+        "action": "Rex twists the key desperately, but the engine makes a hollow *click-click* and stays dead.",
+        "line": "Nothing happened!"
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up insert of dashboard timer",
+        "action": "The digital timer flashes '04:59' as Victor simply shrugs with palms up, leaving Rex panicking in sweat.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Big Betty backing into Bob's garage forecourt towing the dead red sports car.",
+      "light": "Deep golden hour light illuminating Bob's brick garage apron.",
+      "camera": "Smooth tracking shot following Moon approaching the engine bay.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Wide shot of Big Betty unhooking sports car",
+        "action": "Bob disconnects the tow cable while Rex hops out frantically begging Moon with open hands.",
+        "line": "Please, three minutes left!"
+       },
+       {
+        "t": "3-6s",
+        "shot": "Close-up on Moon pushing glasses up",
+        "action": "Moon pushes his round glasses up his nose with one finger and lifts the sports car hood.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Extreme close-up insert of battery terminal",
+        "action": "Moon's wrench grips the loose black negative terminal clamp and firmly tightens it with two quick turns.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Rex sitting frozen behind the steering wheel with Moon and Bob watching outside the window.",
+      "light": "Warm orange sunset glowing across the windshield.",
+      "camera": "Eye-level medium shot panning from Rex to Bob and Lina.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium shot inside car looking at Rex",
+        "action": "Rex turns the key; the sports car engine instantly roars to life with twin exhaust bursts as Rex gasps in relief.",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Over-the-shoulder from Rex to Bob",
+        "action": "Bob puffs his chest proudly and slaps a tiny printed receipt for '$5.00' onto Rex's steering wheel.",
+        "line": "Not a kid."
+       },
+       {
+        "t": "6-8s",
+        "shot": "Wide shot of garage forecourt as sports car speeds off",
+        "action": "Rex speeds away toward the track while Lina leans against Big Betty with a satisfied grin, waving goodbye.",
+        "line": "Have a nice race!"
+       }
+      ]
+     }
+    ],
+    "thumbnail": "Rex looking humiliated inside his red sports car holding a five dollar receipt while Bob and Moon stand proudly outside Bob's garage in golden sunset lighting.",
+    "hook_text": "He mocked the wrong mechanic",
+    "caption": "Rex had ten minutes to reach his VIP race, so he made the biggest mistake of his life.\nWould you have charged him more than five dollars?\n#karma #mechanic #satisfying #moonport",
+    "clips": [
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Ten minutes to qualify!\" \"I need a real mechanic, not a kid.\" \"Suit yourself, speedster!\".\nLIGHTING: Golden sunset sunlight raking across the hood and dashboard.\nCAMERA: 9:16 vertical, cinematic, Dynamic handheld close-up pushing into Rex's furious face.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex slamming his palm against the sports car steering wheel outside Bob's Garage.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage open to Harbor Road, tools neatly racked, Big Betty parked at curb, warm golden sunset light casting long shadows across asphalt.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, curled black mustache, thick eyebrows, combed-back hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red hair in high ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. REX: flashy blond young man in a white suit with gold sunglasses. VICTOR: rival mechanic, slick grey hair, shiny black grease-free mechanic jacket.\nKEY PROPS (same look in every clip): A flashing dashboard countdown timer reading 'QUALIFYING: 15:00' with a gold VIP track pass, and a loose negative battery terminal clamp tightened with a 10mm wrench.\nACTING:\n[0-3s] SHOT: Close-up on dashboard and Rex's furious face. Rex frantically points at a flashing dashboard timer reading 'QUALIFYING: 15 MIN' while clutching a VIP track pass. Says: \"Ten minutes to qualify!\"\n[3-6s] SHOT: Over-the-shoulder onto Moon holding a wrench. Moon points calmly toward the open hood gap at a loose battery terminal, but Rex sneers and shoves Moon's hand away. Says: \"I need a real mechanic, not a kid.\"\n[6-8s] SHOT: Medium shot on Lina stepping beside Bob. Lina crosses her arms with a sharp smirk, nodding dismissively toward Victor's shop across the street. Says: \"Suit yourself, speedster!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Brand new alternator. Eight hundred.\" \"Nothing happened!\".\nLIGHTING: Stark overhead white tube lighting glaring off polished chrome.\nCAMERA: 9:16 vertical, cinematic, Snappy cut from smug mechanic to stressed customer.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex's red sports car parked under the harsh fluorescent lights of Victor's Speed Shop.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Glossy modern garage interior with polished concrete floors, steel tool chests, lit by harsh cool white fluorescent tube fixtures.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, curled black mustache, thick eyebrows, combed-back hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red hair in high ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. REX: flashy blond young man in a white suit with gold sunglasses. VICTOR: rival mechanic, slick grey hair, shiny black grease-free mechanic jacket.\nKEY PROPS (same look in every clip): A flashing dashboard countdown timer reading 'QUALIFYING: 15:00' with a gold VIP track pass, and a loose negative battery terminal clamp tightened with a 10mm wrench.\nACTING:\n[0-3s] SHOT: Medium shot of Victor bolting a shiny alternator. Victor slams the hood shut and triumphantly thrusts a tablet invoice showing '$800.00' toward Rex. Says: \"Brand new alternator. Eight hundred.\"\n[3-6s] SHOT: Close-up on Rex turning ignition key. Rex twists the key desperately, but the engine makes a hollow *click-click* and stays dead. Says: \"Nothing happened!\"\n[6-8s] SHOT: Close-up insert of dashboard timer. The digital timer flashes '04:59' as Victor simply shrugs with palms up, leaving Rex panicking in sweat.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Please, three minutes left!\".\nLIGHTING: Deep golden hour light illuminating Bob's brick garage apron.\nCAMERA: 9:16 vertical, cinematic, Smooth tracking shot following Moon approaching the engine bay.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Big Betty backing into Bob's garage forecourt towing the dead red sports car.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage open to Harbor Road, tools neatly racked, Big Betty parked at curb, warm golden sunset light casting long shadows across asphalt.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, curled black mustache, thick eyebrows, combed-back hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red hair in high ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. REX: flashy blond young man in a white suit with gold sunglasses. VICTOR: rival mechanic, slick grey hair, shiny black grease-free mechanic jacket.\nKEY PROPS (same look in every clip): A flashing dashboard countdown timer reading 'QUALIFYING: 15:00' with a gold VIP track pass, and a loose negative battery terminal clamp tightened with a 10mm wrench.\nACTING:\n[0-3s] SHOT: Wide shot of Big Betty unhooking sports car. Bob disconnects the tow cable while Rex hops out frantically begging Moon with open hands. Says: \"Please, three minutes left!\"\n[3-6s] SHOT: Close-up on Moon pushing glasses up. Moon pushes his round glasses up his nose with one finger and lifts the sports car hood.\n[6-8s] SHOT: Extreme close-up insert of battery terminal. Moon's wrench grips the loose black negative terminal clamp and firmly tightens it with two quick turns.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Not a kid.\" \"Have a nice race!\".\nLIGHTING: Warm orange sunset glowing across the windshield.\nCAMERA: 9:16 vertical, cinematic, Eye-level medium shot panning from Rex to Bob and Lina.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex sitting frozen behind the steering wheel with Moon and Bob watching outside the window.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage open to Harbor Road, tools neatly racked, Big Betty parked at curb, warm golden sunset light casting long shadows across asphalt.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, curled black mustache, thick eyebrows, combed-back hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red hair in high ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. REX: flashy blond young man in a white suit with gold sunglasses. VICTOR: rival mechanic, slick grey hair, shiny black grease-free mechanic jacket.\nKEY PROPS (same look in every clip): A flashing dashboard countdown timer reading 'QUALIFYING: 15:00' with a gold VIP track pass, and a loose negative battery terminal clamp tightened with a 10mm wrench.\nACTING:\n[0-3s] SHOT: Medium shot inside car looking at Rex. Rex turns the key; the sports car engine instantly roars to life with twin exhaust bursts as Rex gasps in relief.\n[3-6s] SHOT: Over-the-shoulder from Rex to Bob. Bob puffs his chest proudly and slaps a tiny printed receipt for '$5.00' onto Rex's steering wheel. Says: \"Not a kid.\"\n[6-8s] SHOT: Wide shot of garage forecourt as sports car speeds off. Rex speeds away toward the track while Lina leans against Big Betty with a satisfied grin, waving goodbye. Says: \"Have a nice race!\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+    ],
+    "kind": "single",
+    "lib_id": 11,
+    "source": null,
+    "source_title": null
+   },
+   "video": "BAACAgQAAxkDAAIH0mstmccdhYV1Pg4rU3S1vV3xPfFcAALTIQACuAZxUXys7SsSCoyePQQ",
+   "posted": [],
+   "assets": {
+    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_AsiIjzCEwLpGQH5s5uCf9LSB8fjhZ5ij/output_f8cc586250da471dbc7bf9ea39f285b1.png",
+    "locs": [
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_vEYFkBp6KYqtoRD3dsWtpgV2nCKqKrTk/output_199e9b598ec14bfb81c58c2fc3234b90.png",
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_MOMC3W8YSxx7jb18R3E1XP3WPkE98tRr/output_708a2c3d22bb44cb96f9719b4ef6a50f.png"
+    ]
+   },
+   "advanced": true,
+   "made": 1798150600.4297676
   }
  ],
  "series_now": {
