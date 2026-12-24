@@ -1,182 +1,7 @@
 {
  "offset": 853478306,
- "slot": "2026-12-23-21",
- "job": {
-  "idea": {
-   "title": "He gave his last haircut... then saw the car",
-   "why": "Remixing the kindness formula where a quiet gesture of extra work returns as a life-changing surprise.",
-   "story": {
-    "shape": "KINDNESS",
-    "hook": "An exhausted barber agrees to one last late haircut for a quiet young mechanic.",
-    "turn": "Moon leaves an envelope containing the paid-in-full repair papers for the barber's broken car.",
-    "callback": "\"One more?\""
-   },
-   "beat_sheet": [
-    "Moon arrives at Sharp Tide barbershop just as the old barber closes, so Moon asks for one more cut, and the tired barber says yes because he is kind.",
-    "Bob and Lina swap the cracked starter right at the curb through the barbershop window, so the barber stays focused inside, and tension builds.",
-    "Moon hands an envelope to the barber at the counter, so the barber opens it to find the papers for his broken old car fully fixed, therefore he is shocked.",
-    "Outside, the barber's car is shining and fixed, so he hugs Moon while Bob cries in the background, and Moon drops the callback line."
-   ],
-   "characters": "MOON: a slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: a short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: a young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. ARTHUR (The Barber): elderly man with silver hair, gentle tired eyes, wearing a classic white barber coat.",
-   "music": "warm",
-   "key_props": "A classic leather barber envelope holding crisp white car registration and fully paid repair receipt papers stamped in red.",
-   "locations": [
-    {
-     "name": "Sharp Tide Barbershop",
-     "look": "Empty vintage barbershop with red leather chairs, checked floor tiles, a glowing striped barber pole outside. Warm amber light from wall lamps casting soft shadows on faces, navy and chrome palette, 40 words"
-    }
-   ],
-   "shots": [
-    {
-     "location": 0,
-     "opening": "Wide interior shot of the empty barbershop as Arthur pulls down the blind.",
-     "light": "Warm amber lamp light falling across Arthur's tired face and Moon's glasses.",
-     "camera": "Steady tripod framing with slow push-in.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Wide interior shot of the barbershop",
-       "action": "Arthur pauses locking the door as Moon steps inside, holding up two fingers with a calm half-smile.",
-       "line": "One more?"
-      },
-      {
-       "t": "3-6s",
-       "shot": "Over-the-shoulder from Arthur looking at Moon",
-       "action": "Arthur sighs softly, looks at his worn pocket watch, then nods with a weary smile, gesturing to the chair.",
-       "line": "Have a seat."
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up on Moon's calm face settling into the leather chair",
-       "action": "Moon pushes his glasses up with one finger while watching Arthur pick up his scissors.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Medium shot of Arthur working on Moon's hair with slow, careful precision.",
-     "light": "Warm side light highlighting the focus in Arthur's eyes.",
-     "camera": "Smooth tracking pan following the scissors.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium shot of Arthur cutting hair",
-       "action": "Arthur gives Moon a slow, perfect cut, his tired hands steady and precise.",
-       "line": "Almost done."
-      },
-      {
-       "t": "3-6s",
-       "shot": "Close-up through the shop window of the curb outside",
-       "action": "Bob and Lina swap the cracked starter right at the curb through the barbershop window, working fast with wrenches.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up of Moon looking in the mirror",
-       "action": "Moon checks his reflection, runs a hand over the neat cut, and gives a small approving nod.",
-       "line": "That's clean."
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Medium shot of Arthur stepping behind the counter as Moon stands up.",
-     "light": "Soft overhead lamp light catching the white envelope.",
-     "camera": "Close framing focusing on the exchange.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium shot at the wooden checkout counter",
-       "action": "Moon slides a thick white envelope across the counter toward Arthur's hands.",
-       "line": "For you."
-      },
-      {
-       "t": "3-6s",
-       "shot": "Extreme close-up insert of the envelope opening",
-       "action": "Arthur pulls out the crisp papers, revealing the official repair and parts receipt stamped PAID IN FULL.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up of Arthur's shocked face",
-       "action": "Arthur's eyes widen behind his reading glasses, his lips parting in sudden, overwhelming disbelief.",
-       "line": "My car?"
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Wide exterior shot in front of the barbershop under the warm evening glow.",
-     "light": "Golden sunset light reflecting off the freshly polished hood of Arthur's old car.",
-     "camera": "Handheld emotional tracking shot.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Wide shot outside the shop",
-       "action": "Arthur's old car sits gleaming under the street lamp, its engine purring quietly.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Medium shot of Arthur and Moon",
-       "action": "Arthur pulls Moon into a tight, emotional hug while Bob cries loudly into a big yellow handkerchief in the background.",
-       "line": "Thank you, son."
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up of Moon smiling warmly",
-       "action": "Moon adjusts his round glasses, sharing a quiet knowing look with Lina standing beside them.",
-       "line": "One more?"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "Vertical emotional thumbnail of an elderly barber staring in shock at paid car repair papers held by a young mechanic with round glasses, warm sunset lighting.",
-   "hook_text": "He gave his last haircut... then saw the car",
-   "caption": "line 1: A tired barber said yes to one last late customer, and received the surprise of a lifetime.\nline 2: Would you do a stranger a favor when you are completely exhausted?\nline 3: #kindness #barbershop #wholesome #sea",
-   "clips": [
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"One more?\" \"Have a seat.\".\nLIGHTING: Warm amber lamp light falling across Arthur's tired face and Moon's glasses.\nCAMERA: 9:16 vertical, cinematic, Steady tripod framing with slow push-in.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide interior shot of the empty barbershop as Arthur pulls down the blind.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty vintage barbershop with red leather chairs, checked floor tiles, a glowing striped barber pole outside. Warm amber light from wall lamps casting soft shadows on faces, navy and chrome palette, 40 words\nCHARACTERS (same outfits all video): MOON: a slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: a short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: a young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. ARTHUR (The Barber): elderly man with silver hair, gentle tired eyes, wearing a classic white barber coat.\nKEY PROPS (same look in every clip): A classic leather barber envelope holding crisp white car registration and fully paid repair receipt papers stamped in red.\nACTING:\n[0-3s] SHOT: Wide interior shot of the barbershop. Arthur pauses locking the door as Moon steps inside, holding up two fingers with a calm half-smile. Says: \"One more?\"\n[3-6s] SHOT: Over-the-shoulder from Arthur looking at Moon. Arthur sighs softly, looks at his worn pocket watch, then nods with a weary smile, gesturing to the chair. Says: \"Have a seat.\"\n[6-8s] SHOT: Close-up on Moon's calm face settling into the leather chair. Moon pushes his glasses up with one finger while watching Arthur pick up his scissors.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Almost done.\" \"That's clean.\".\nLIGHTING: Warm side light highlighting the focus in Arthur's eyes.\nCAMERA: 9:16 vertical, cinematic, Smooth tracking pan following the scissors.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Medium shot of Arthur working on Moon's hair with slow, careful precision.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty vintage barbershop with red leather chairs, checked floor tiles, a glowing striped barber pole outside. Warm amber light from wall lamps casting soft shadows on faces, navy and chrome palette, 40 words\nCHARACTERS (same outfits all video): MOON: a slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: a short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: a young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. ARTHUR (The Barber): elderly man with silver hair, gentle tired eyes, wearing a classic white barber coat.\nKEY PROPS (same look in every clip): A classic leather barber envelope holding crisp white car registration and fully paid repair receipt papers stamped in red.\nACTING:\n[0-3s] SHOT: Medium shot of Arthur cutting hair. Arthur gives Moon a slow, perfect cut, his tired hands steady and precise. Says: \"Almost done.\"\n[3-6s] SHOT: Close-up through the shop window of the curb outside. Bob and Lina swap the cracked starter right at the curb through the barbershop window, working fast with wrenches.\n[6-8s] SHOT: Close-up of Moon looking in the mirror. Moon checks his reflection, runs a hand over the neat cut, and gives a small approving nod. Says: \"That's clean.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"For you.\" \"My car?\".\nLIGHTING: Soft overhead lamp light catching the white envelope.\nCAMERA: 9:16 vertical, cinematic, Close framing focusing on the exchange.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Medium shot of Arthur stepping behind the counter as Moon stands up.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty vintage barbershop with red leather chairs, checked floor tiles, a glowing striped barber pole outside. Warm amber light from wall lamps casting soft shadows on faces, navy and chrome palette, 40 words\nCHARACTERS (same outfits all video): MOON: a slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: a short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: a young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. ARTHUR (The Barber): elderly man with silver hair, gentle tired eyes, wearing a classic white barber coat.\nKEY PROPS (same look in every clip): A classic leather barber envelope holding crisp white car registration and fully paid repair receipt papers stamped in red.\nACTING:\n[0-3s] SHOT: Medium shot at the wooden checkout counter. Moon slides a thick white envelope across the counter toward Arthur's hands. Says: \"For you.\"\n[3-6s] SHOT: Extreme close-up insert of the envelope opening. Arthur pulls out the crisp papers, revealing the official repair and parts receipt stamped PAID IN FULL.\n[6-8s] SHOT: Close-up of Arthur's shocked face. Arthur's eyes widen behind his reading glasses, his lips parting in sudden, overwhelming disbelief. Says: \"My car?\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Thank you, son.\" \"One more?\".\nLIGHTING: Golden sunset light reflecting off the freshly polished hood of Arthur's old car.\nCAMERA: 9:16 vertical, cinematic, Handheld emotional tracking shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide exterior shot in front of the barbershop under the warm evening glow.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty vintage barbershop with red leather chairs, checked floor tiles, a glowing striped barber pole outside. Warm amber light from wall lamps casting soft shadows on faces, navy and chrome palette, 40 words\nCHARACTERS (same outfits all video): MOON: a slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: a short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: a young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. ARTHUR (The Barber): elderly man with silver hair, gentle tired eyes, wearing a classic white barber coat.\nKEY PROPS (same look in every clip): A classic leather barber envelope holding crisp white car registration and fully paid repair receipt papers stamped in red.\nACTING:\n[0-3s] SHOT: Wide shot outside the shop. Arthur's old car sits gleaming under the street lamp, its engine purring quietly.\n[3-6s] SHOT: Medium shot of Arthur and Moon. Arthur pulls Moon into a tight, emotional hug while Bob cries loudly into a big yellow handkerchief in the background. Says: \"Thank you, son.\"\n[6-8s] SHOT: Close-up of Moon smiling warmly. Moon adjusts his round glasses, sharing a quiet knowing look with Lina standing beside them. Says: \"One more?\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
-   ],
-   "kind": "single",
-   "lib_id": 10,
-   "source": null,
-   "source_title": null
-  },
-  "clips": [],
-  "status": "generating",
-  "posted": [],
-  "gen": [
-   {
-    "id": "task_s5p0X6ZdX8P4RiR6L94NcsoITAatN2hH",
-    "t": 1798090911.155034,
-    "file": "BAACAgQAAxkDAAIGomssshf0XgrBzi_VLMRAYGF1jTguAAK-HwACMEhpUSYAAd8J3XkdUj0E"
-   },
-   {
-    "id": "task_FEWK1qoBaxW82EvTcLQCDXiyEYCYs5Jq",
-    "t": 1798092720.4125404,
-    "file": "BAACAgQAAxkDAAIGqWssuQLNMKMzjruZSC8rQ4wxgdinAALLHwACMEhpURaBBZsr6dmOPQQ"
-   },
-   {
-    "id": null,
-    "t": 1798095665.0930457
-   },
-   {
-    "id": "task_sZ8g8bRczizB999pVfeKW5Nqm1Mtqnqx",
-    "t": 1798094520.3961632,
-    "file": "BAACAgQAAxkDAAIGsGsswHBa1G1_cfGN6qKUUke-byUbAALUHwACMEhpUXlX-hvtXjbOPQQ"
-   }
-  ],
-  "assets": {
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_hSoQNYs0K8YB3MwmDaumnncGobJSQ66D/output_34feb125dd64441d9d48c307e876da48.png",
-   "locs": [
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_MEjpZ8Ipbq0KmiwBkRWlONBtRGPa4vyR/output_793fabecc08b44b9b0e823eace63ade9.png"
-   ]
-  }
- },
+ "slot": "2026-12-24-9",
+ "job": null,
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -556,162 +381,6 @@
    },
    "advanced": true,
    "made": 1797973075.5032613
-  },
-  {
-   "idea": {
-    "title": "A boy had only three coins... Moon knew what to do",
-    "why": "Remixes the kindness formula where a mechanic's quiet generosity and clever repair technique earn a high-stakes customer payoff.",
-    "story": {
-     "shape": "2",
-     "hook": "A frantic boy rushes into the garage with three coins, eight minutes before his team tryout and a hopelessly wedged bike chain.",
-     "turn": "Moon secures the chain using a custom brass cotter-pin lock and secretly slips the boy's coins back into his pocket.",
-     "callback": "Is this enough?"
-    },
-    "beat_sheet": [
-     "Toby bursts into the garage with a jammed bike chain and 4:00 PM tryout flyer -> Bob realizes tryouts start in eight minutes -> so Moon steps in with his tools.",
-     "Moon realigns the link and locks the derailleur guide with a brass cotter-pin -> the wheel spins freely -> so Moon sends Toby off while secretly returning his coins.",
-     "At sunset, the Moonport Waves team van stalls outside with a slipped throttle arm -> Coach Ray is stranded until Toby shows him Moon's clever pin technique -> so Coach Ray asks for Moon's help.",
-     "Moon locks the van's throttle linkage with the exact same cotter-pin fix -> the engine roars to life -> so Toby proudly sets his three coins on Bob's desk with the callback line."
-    ],
-    "characters": "MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip jacket over white T-shirt and jeans. TOBY: 9-year-old boy, spirited and determined. COACH RAY: burly youth coach, red baseball cap and silver whistle around his neck.",
-    "music": "warm",
-    "key_props": "A crumpled 'Waves Tryouts: 4:00 PM' flyer taped to bicycle handlebars, and a slender brass cotter pin used to secure mechanical linkages.",
-    "locations": [
-     {
-      "name": "Bob's Garage Bay",
-      "look": "Cluttered seaside repair bay, concrete floors, tool wall, roll-up bay door facing the harbor, single warm overhead work lamp, golden afternoon palette, dust motes floating in sunbeams."
-     }
-    ],
-    "shots": [
-     {
-      "location": 0,
-      "opening": "Close-up on Toby's panicking face holding out three silver coins while his other hand points down at his bike.",
-      "light": "Golden afternoon sunlight streaming through the bay door, illuminating dust and Toby's frantic expression.",
-      "camera": "Dynamic handheld tracking, moving tight from hands to faces.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Tight close-up on Toby holding three coins, pointing urgently at his jammed rear gear.",
-        "action": "Toby's eyes are wide with desperation as he thrusts his palm forward.",
-        "line": "Is this enough?"
-       },
-       {
-        "t": "3-6s",
-        "shot": "Extreme close-up insert of the handlebars and rear derailleur.",
-        "action": "The flyer reads 'Waves Tryouts - 4:00 PM' while the garage clock shows 3:52 PM; the chain is wedged deep behind the cog.",
-        "line": ""
-       },
-       {
-        "t": "6-8s",
-        "shot": "Medium over-the-shoulder shot past Toby to Bob and Moon.",
-        "action": "Bob gasps in dramatic panic, while Moon calmly pushes up his glasses with one finger and grabs pliers.",
-        "line": "Eight minutes left!"
-       }
-      ]
-     },
-     {
-      "location": 0,
-      "opening": "Moon crouching beside the bike wheel under the overhead lamp.",
-      "light": "Focused yellow incandescent cone from an overhead inspection lamp directly on the greasy bicycle sprockets.",
-      "camera": "Low angle, stable and precise on hands and tools.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Close-up on Moon's hands working the chain with needle-nose pliers.",
-        "action": "Moon levers the bent link free, snaps the chain onto the cog, and threads a brass cotter pin to lock the loose guide.",
-        "line": ""
-       },
-       {
-        "t": "3-6s",
-        "shot": "Medium close-up of Toby watching with held breath beside Lina.",
-        "action": "Moon spins the pedal; the rear wheel whirs perfectly. Lina gently winks at Toby.",
-        "line": ""
-       },
-       {
-        "t": "6-8s",
-        "shot": "Over-the-shoulder on Toby as Moon pats his shoulder.",
-        "action": "Moon discreetly slides the three coins back into Toby's shorts pocket without a word and points toward the stadium.",
-        "line": "Go make the team."
-       }
-      ]
-     },
-     {
-      "location": 0,
-      "opening": "Wide shot of the garage bay doors at golden hour as a large blue van rolls in coughing steam.",
-      "light": "Deep amber sunset casting long dramatic shadows across the garage threshold.",
-      "camera": "Wide establishing pan switching to an over-the-shoulder medium shot.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Wide shot looking out through the open bay door at sunset.",
-        "action": "The blue Moonport Waves team van stutters, lets out a loud cough, and dies right in front of the bay.",
-        "line": ""
-       },
-       {
-        "t": "3-6s",
-        "shot": "Medium shot of Coach Ray stepping out, throwing his hands in the air.",
-        "action": "Coach Ray groans at the steaming hood while Toby jumps out from the passenger side wearing an official Waves #7 jersey.",
-        "line": "Throttle cable popped again!"
-       },
-       {
-        "t": "6-8s",
-        "shot": "Close-up insert of the engine bay as Toby points to the loose throttle linkage.",
-        "action": "Toby points to the slipping ball joint, turning to Coach Ray with absolute confidence.",
-        "line": "Moon has the pin!"
-       }
-      ]
-     },
-     {
-      "location": 0,
-      "opening": "Medium close-up of Moon sliding a matching brass cotter pin into the van's throttle linkage.",
-      "light": "Warm interior garage lights glowing softly against the twilight harbor outside.",
-      "camera": "Eye-level close shots alternating between proud faces and the final handshake.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Close-up of Moon's hands bending the cotter pin ends around the throttle bracket.",
-        "action": "Moon pulls the throttle lever; it snaps back with crisp precision, and the van engine starts with a smooth purr.",
-        "line": ""
-       },
-       {
-        "t": "3-6s",
-        "shot": "Medium shot of Coach Ray pumping Bob's hand and handing him a folded repair bill.",
-        "action": "Toby steps forward beside the coach, smiling proudly, and places his three original coins on Bob's grease-stained workbench.",
-        "line": "Is this enough?"
-       },
-       {
-        "t": "6-8s",
-        "shot": "Group shot of Bob, Lina, Moon, and Toby.",
-        "action": "Bob wipes an emotional tear from his eye while Lina laughs and Moon gives Toby a subtle thumbs-up.",
-        "line": "More than enough, kid."
-       }
-      ]
-     }
-    ],
-    "thumbnail": "A teary-eyed 9-year-old boy in a soccer jersey offering three shiny coins to a warm mechanic inside an amber-lit seaside garage.",
-    "hook_text": "He had only three coins",
-    "caption": "A kid with a broken bike and eight minutes left to chase his dream.\nWould you have fixed it for free?\n#kindness #wholesome #mechanic #karma",
-    "clips": [
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Is this enough?\" \"Eight minutes left!\".\nLIGHTING: Golden afternoon sunlight streaming through the bay door, illuminating dust and Toby's frantic expression.\nCAMERA: 9:16 vertical, cinematic, Dynamic handheld tracking, moving tight from hands to faces.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up on Toby's panicking face holding out three silver coins while his other hand points down at his bike.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cluttered seaside repair bay, concrete floors, tool wall, roll-up bay door facing the harbor, single warm overhead work lamp, golden afternoon palette, dust motes floating in sunbeams.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip jacket over white T-shirt and jeans. TOBY: 9-year-old boy, spirited and determined. COACH RAY: burly youth coach, red baseball cap and silver whistle around his neck.\nKEY PROPS (same look in every clip): A crumpled 'Waves Tryouts: 4:00 PM' flyer taped to bicycle handlebars, and a slender brass cotter pin used to secure mechanical linkages.\nACTING:\n[0-3s] SHOT: Tight close-up on Toby holding three coins, pointing urgently at his jammed rear gear.. Toby's eyes are wide with desperation as he thrusts his palm forward. Says: \"Is this enough?\"\n[3-6s] SHOT: Extreme close-up insert of the handlebars and rear derailleur.. The flyer reads 'Waves Tryouts - 4:00 PM' while the garage clock shows 3:52 PM; the chain is wedged deep behind the cog.\n[6-8s] SHOT: Medium over-the-shoulder shot past Toby to Bob and Moon.. Bob gasps in dramatic panic, while Moon calmly pushes up his glasses with one finger and grabs pliers. Says: \"Eight minutes left!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Go make the team.\".\nLIGHTING: Focused yellow incandescent cone from an overhead inspection lamp directly on the greasy bicycle sprockets.\nCAMERA: 9:16 vertical, cinematic, Low angle, stable and precise on hands and tools.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon crouching beside the bike wheel under the overhead lamp.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cluttered seaside repair bay, concrete floors, tool wall, roll-up bay door facing the harbor, single warm overhead work lamp, golden afternoon palette, dust motes floating in sunbeams.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip jacket over white T-shirt and jeans. TOBY: 9-year-old boy, spirited and determined. COACH RAY: burly youth coach, red baseball cap and silver whistle around his neck.\nKEY PROPS (same look in every clip): A crumpled 'Waves Tryouts: 4:00 PM' flyer taped to bicycle handlebars, and a slender brass cotter pin used to secure mechanical linkages.\nACTING:\n[0-3s] SHOT: Close-up on Moon's hands working the chain with needle-nose pliers.. Moon levers the bent link free, snaps the chain onto the cog, and threads a brass cotter pin to lock the loose guide.\n[3-6s] SHOT: Medium close-up of Toby watching with held breath beside Lina.. Moon spins the pedal; the rear wheel whirs perfectly. Lina gently winks at Toby.\n[6-8s] SHOT: Over-the-shoulder on Toby as Moon pats his shoulder.. Moon discreetly slides the three coins back into Toby's shorts pocket without a word and points toward the stadium. Says: \"Go make the team.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Throttle cable popped again!\" \"Moon has the pin!\".\nLIGHTING: Deep amber sunset casting long dramatic shadows across the garage threshold.\nCAMERA: 9:16 vertical, cinematic, Wide establishing pan switching to an over-the-shoulder medium shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot of the garage bay doors at golden hour as a large blue van rolls in coughing steam.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cluttered seaside repair bay, concrete floors, tool wall, roll-up bay door facing the harbor, single warm overhead work lamp, golden afternoon palette, dust motes floating in sunbeams.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip jacket over white T-shirt and jeans. TOBY: 9-year-old boy, spirited and determined. COACH RAY: burly youth coach, red baseball cap and silver whistle around his neck.\nKEY PROPS (same look in every clip): A crumpled 'Waves Tryouts: 4:00 PM' flyer taped to bicycle handlebars, and a slender brass cotter pin used to secure mechanical linkages.\nACTING:\n[0-3s] SHOT: Wide shot looking out through the open bay door at sunset.. The blue Moonport Waves team van stutters, lets out a loud cough, and dies right in front of the bay.\n[3-6s] SHOT: Medium shot of Coach Ray stepping out, throwing his hands in the air.. Coach Ray groans at the steaming hood while Toby jumps out from the passenger side wearing an official Waves #7 jersey. Says: \"Throttle cable popped again!\"\n[6-8s] SHOT: Close-up insert of the engine bay as Toby points to the loose throttle linkage.. Toby points to the slipping ball joint, turning to Coach Ray with absolute confidence. Says: \"Moon has the pin!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Is this enough?\" \"More than enough, kid.\".\nLIGHTING: Warm interior garage lights glowing softly against the twilight harbor outside.\nCAMERA: 9:16 vertical, cinematic, Eye-level close shots alternating between proud faces and the final handshake.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Medium close-up of Moon sliding a matching brass cotter pin into the van's throttle linkage.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cluttered seaside repair bay, concrete floors, tool wall, roll-up bay door facing the harbor, single warm overhead work lamp, golden afternoon palette, dust motes floating in sunbeams.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, wearing a red zip jacket over white T-shirt and jeans. TOBY: 9-year-old boy, spirited and determined. COACH RAY: burly youth coach, red baseball cap and silver whistle around his neck.\nKEY PROPS (same look in every clip): A crumpled 'Waves Tryouts: 4:00 PM' flyer taped to bicycle handlebars, and a slender brass cotter pin used to secure mechanical linkages.\nACTING:\n[0-3s] SHOT: Close-up of Moon's hands bending the cotter pin ends around the throttle bracket.. Moon pulls the throttle lever; it snaps back with crisp precision, and the van engine starts with a smooth purr.\n[3-6s] SHOT: Medium shot of Coach Ray pumping Bob's hand and handing him a folded repair bill.. Toby steps forward beside the coach, smiling proudly, and places his three original coins on Bob's grease-stained workbench. Says: \"Is this enough?\"\n[6-8s] SHOT: Group shot of Bob, Lina, Moon, and Toby.. Bob wipes an emotional tear from his eye while Lina laughs and Moon gives Toby a subtle thumbs-up. Says: \"More than enough, kid.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
-    ],
-    "kind": "single",
-    "lib_id": 7,
-    "source": null,
-    "source_title": null
-   },
-   "video": "BAACAgQAAxkDAAIFKmsreSaCSSXyLxYbgtR8jQVUofN-AAK3IQACMEhZUZsMcYC0w-rrPQQ",
-   "posted": [],
-   "assets": {
-    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_nqUfUMSgLI4TzfTAwNfX5O23NBkrkwjG/output_0781c9c6d0e740daa031cac76b2c4866.png",
-    "locs": [
-     "https://platform-outputs.agnes-ai.space/images/t2i/task_KGlUkWh4vtVoSBcP2f1fRhIizujQ66Ij/output_b49ba20a31b348a99c0fde3884978d65.png"
-    ]
-   },
-   "advanced": true,
-   "made": 1798011175.469882
   },
   {
    "idea": {
@@ -1503,6 +1172,162 @@
    },
    "advanced": true,
    "made": 1798088777.9498918
+  },
+  {
+   "idea": {
+    "title": "He gave his last haircut... then saw the car",
+    "why": "Remixing the kindness formula where a quiet gesture of extra work returns as a life-changing surprise.",
+    "story": {
+     "shape": "KINDNESS",
+     "hook": "An exhausted barber agrees to one last late haircut for a quiet young mechanic.",
+     "turn": "Moon leaves an envelope containing the paid-in-full repair papers for the barber's broken car.",
+     "callback": "\"One more?\""
+    },
+    "beat_sheet": [
+     "Moon arrives at Sharp Tide barbershop just as the old barber closes, so Moon asks for one more cut, and the tired barber says yes because he is kind.",
+     "Bob and Lina swap the cracked starter right at the curb through the barbershop window, so the barber stays focused inside, and tension builds.",
+     "Moon hands an envelope to the barber at the counter, so the barber opens it to find the papers for his broken old car fully fixed, therefore he is shocked.",
+     "Outside, the barber's car is shining and fixed, so he hugs Moon while Bob cries in the background, and Moon drops the callback line."
+    ],
+    "characters": "MOON: a slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: a short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: a young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. ARTHUR (The Barber): elderly man with silver hair, gentle tired eyes, wearing a classic white barber coat.",
+    "music": "warm",
+    "key_props": "A classic leather barber envelope holding crisp white car registration and fully paid repair receipt papers stamped in red.",
+    "locations": [
+     {
+      "name": "Sharp Tide Barbershop",
+      "look": "Empty vintage barbershop with red leather chairs, checked floor tiles, a glowing striped barber pole outside. Warm amber light from wall lamps casting soft shadows on faces, navy and chrome palette, 40 words"
+     }
+    ],
+    "shots": [
+     {
+      "location": 0,
+      "opening": "Wide interior shot of the empty barbershop as Arthur pulls down the blind.",
+      "light": "Warm amber lamp light falling across Arthur's tired face and Moon's glasses.",
+      "camera": "Steady tripod framing with slow push-in.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Wide interior shot of the barbershop",
+        "action": "Arthur pauses locking the door as Moon steps inside, holding up two fingers with a calm half-smile.",
+        "line": "One more?"
+       },
+       {
+        "t": "3-6s",
+        "shot": "Over-the-shoulder from Arthur looking at Moon",
+        "action": "Arthur sighs softly, looks at his worn pocket watch, then nods with a weary smile, gesturing to the chair.",
+        "line": "Have a seat."
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up on Moon's calm face settling into the leather chair",
+        "action": "Moon pushes his glasses up with one finger while watching Arthur pick up his scissors.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Medium shot of Arthur working on Moon's hair with slow, careful precision.",
+      "light": "Warm side light highlighting the focus in Arthur's eyes.",
+      "camera": "Smooth tracking pan following the scissors.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium shot of Arthur cutting hair",
+        "action": "Arthur gives Moon a slow, perfect cut, his tired hands steady and precise.",
+        "line": "Almost done."
+       },
+       {
+        "t": "3-6s",
+        "shot": "Close-up through the shop window of the curb outside",
+        "action": "Bob and Lina swap the cracked starter right at the curb through the barbershop window, working fast with wrenches.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up of Moon looking in the mirror",
+        "action": "Moon checks his reflection, runs a hand over the neat cut, and gives a small approving nod.",
+        "line": "That's clean."
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Medium shot of Arthur stepping behind the counter as Moon stands up.",
+      "light": "Soft overhead lamp light catching the white envelope.",
+      "camera": "Close framing focusing on the exchange.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium shot at the wooden checkout counter",
+        "action": "Moon slides a thick white envelope across the counter toward Arthur's hands.",
+        "line": "For you."
+       },
+       {
+        "t": "3-6s",
+        "shot": "Extreme close-up insert of the envelope opening",
+        "action": "Arthur pulls out the crisp papers, revealing the official repair and parts receipt stamped PAID IN FULL.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up of Arthur's shocked face",
+        "action": "Arthur's eyes widen behind his reading glasses, his lips parting in sudden, overwhelming disbelief.",
+        "line": "My car?"
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Wide exterior shot in front of the barbershop under the warm evening glow.",
+      "light": "Golden sunset light reflecting off the freshly polished hood of Arthur's old car.",
+      "camera": "Handheld emotional tracking shot.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Wide shot outside the shop",
+        "action": "Arthur's old car sits gleaming under the street lamp, its engine purring quietly.",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Medium shot of Arthur and Moon",
+        "action": "Arthur pulls Moon into a tight, emotional hug while Bob cries loudly into a big yellow handkerchief in the background.",
+        "line": "Thank you, son."
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up of Moon smiling warmly",
+        "action": "Moon adjusts his round glasses, sharing a quiet knowing look with Lina standing beside them.",
+        "line": "One more?"
+       }
+      ]
+     }
+    ],
+    "thumbnail": "Vertical emotional thumbnail of an elderly barber staring in shock at paid car repair papers held by a young mechanic with round glasses, warm sunset lighting.",
+    "hook_text": "He gave his last haircut... then saw the car",
+    "caption": "line 1: A tired barber said yes to one last late customer, and received the surprise of a lifetime.\nline 2: Would you do a stranger a favor when you are completely exhausted?\nline 3: #kindness #barbershop #wholesome #sea",
+    "clips": [
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"One more?\" \"Have a seat.\".\nLIGHTING: Warm amber lamp light falling across Arthur's tired face and Moon's glasses.\nCAMERA: 9:16 vertical, cinematic, Steady tripod framing with slow push-in.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide interior shot of the empty barbershop as Arthur pulls down the blind.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty vintage barbershop with red leather chairs, checked floor tiles, a glowing striped barber pole outside. Warm amber light from wall lamps casting soft shadows on faces, navy and chrome palette, 40 words\nCHARACTERS (same outfits all video): MOON: a slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: a short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: a young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. ARTHUR (The Barber): elderly man with silver hair, gentle tired eyes, wearing a classic white barber coat.\nKEY PROPS (same look in every clip): A classic leather barber envelope holding crisp white car registration and fully paid repair receipt papers stamped in red.\nACTING:\n[0-3s] SHOT: Wide interior shot of the barbershop. Arthur pauses locking the door as Moon steps inside, holding up two fingers with a calm half-smile. Says: \"One more?\"\n[3-6s] SHOT: Over-the-shoulder from Arthur looking at Moon. Arthur sighs softly, looks at his worn pocket watch, then nods with a weary smile, gesturing to the chair. Says: \"Have a seat.\"\n[6-8s] SHOT: Close-up on Moon's calm face settling into the leather chair. Moon pushes his glasses up with one finger while watching Arthur pick up his scissors.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Almost done.\" \"That's clean.\".\nLIGHTING: Warm side light highlighting the focus in Arthur's eyes.\nCAMERA: 9:16 vertical, cinematic, Smooth tracking pan following the scissors.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Medium shot of Arthur working on Moon's hair with slow, careful precision.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty vintage barbershop with red leather chairs, checked floor tiles, a glowing striped barber pole outside. Warm amber light from wall lamps casting soft shadows on faces, navy and chrome palette, 40 words\nCHARACTERS (same outfits all video): MOON: a slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: a short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: a young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. ARTHUR (The Barber): elderly man with silver hair, gentle tired eyes, wearing a classic white barber coat.\nKEY PROPS (same look in every clip): A classic leather barber envelope holding crisp white car registration and fully paid repair receipt papers stamped in red.\nACTING:\n[0-3s] SHOT: Medium shot of Arthur cutting hair. Arthur gives Moon a slow, perfect cut, his tired hands steady and precise. Says: \"Almost done.\"\n[3-6s] SHOT: Close-up through the shop window of the curb outside. Bob and Lina swap the cracked starter right at the curb through the barbershop window, working fast with wrenches.\n[6-8s] SHOT: Close-up of Moon looking in the mirror. Moon checks his reflection, runs a hand over the neat cut, and gives a small approving nod. Says: \"That's clean.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"For you.\" \"My car?\".\nLIGHTING: Soft overhead lamp light catching the white envelope.\nCAMERA: 9:16 vertical, cinematic, Close framing focusing on the exchange.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Medium shot of Arthur stepping behind the counter as Moon stands up.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty vintage barbershop with red leather chairs, checked floor tiles, a glowing striped barber pole outside. Warm amber light from wall lamps casting soft shadows on faces, navy and chrome palette, 40 words\nCHARACTERS (same outfits all video): MOON: a slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: a short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: a young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. ARTHUR (The Barber): elderly man with silver hair, gentle tired eyes, wearing a classic white barber coat.\nKEY PROPS (same look in every clip): A classic leather barber envelope holding crisp white car registration and fully paid repair receipt papers stamped in red.\nACTING:\n[0-3s] SHOT: Medium shot at the wooden checkout counter. Moon slides a thick white envelope across the counter toward Arthur's hands. Says: \"For you.\"\n[3-6s] SHOT: Extreme close-up insert of the envelope opening. Arthur pulls out the crisp papers, revealing the official repair and parts receipt stamped PAID IN FULL.\n[6-8s] SHOT: Close-up of Arthur's shocked face. Arthur's eyes widen behind his reading glasses, his lips parting in sudden, overwhelming disbelief. Says: \"My car?\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Thank you, son.\" \"One more?\".\nLIGHTING: Golden sunset light reflecting off the freshly polished hood of Arthur's old car.\nCAMERA: 9:16 vertical, cinematic, Handheld emotional tracking shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide exterior shot in front of the barbershop under the warm evening glow.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty vintage barbershop with red leather chairs, checked floor tiles, a glowing striped barber pole outside. Warm amber light from wall lamps casting soft shadows on faces, navy and chrome palette, 40 words\nCHARACTERS (same outfits all video): MOON: a slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: a short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: a young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. ARTHUR (The Barber): elderly man with silver hair, gentle tired eyes, wearing a classic white barber coat.\nKEY PROPS (same look in every clip): A classic leather barber envelope holding crisp white car registration and fully paid repair receipt papers stamped in red.\nACTING:\n[0-3s] SHOT: Wide shot outside the shop. Arthur's old car sits gleaming under the street lamp, its engine purring quietly.\n[3-6s] SHOT: Medium shot of Arthur and Moon. Arthur pulls Moon into a tight, emotional hug while Bob cries loudly into a big yellow handkerchief in the background. Says: \"Thank you, son.\"\n[6-8s] SHOT: Close-up of Moon smiling warmly. Moon adjusts his round glasses, sharing a quiet knowing look with Lina standing beside them. Says: \"One more?\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+    ],
+    "kind": "single",
+    "lib_id": 10,
+    "source": null,
+    "source_title": null
+   },
+   "video": "BAACAgQAAxkDAAIGv2ssyVBg47GvuGQi6R5-X57HGC79AALfHwACMEhpUeu_tULOc_myPQQ",
+   "posted": [],
+   "assets": {
+    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_hSoQNYs0K8YB3MwmDaumnncGobJSQ66D/output_34feb125dd64441d9d48c307e876da48.png",
+    "locs": [
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_MEjpZ8Ipbq0KmiwBkRWlONBtRGPa4vyR/output_793fabecc08b44b9b0e823eace63ade9.png"
+    ]
+   },
+   "advanced": true,
+   "made": 1798097233.171345
   }
  ],
  "series_now": {
@@ -1617,6 +1442,13 @@
     "part": 3
    },
    "at": 1798053690.21261
+  },
+  {
+   "title": "A boy had only three coins... Moon knew what to do",
+   "video": "BAACAgQAAxkDAAIFKmsreSaCSSXyLxYbgtR8jQVUofN-AAK3IQACMEhZUZsMcYC0w-rrPQQ",
+   "kind": "single",
+   "series": null,
+   "at": 1798096285.5946398
   }
  ],
  "used_series": [
