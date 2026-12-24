@@ -1,7 +1,181 @@
 {
  "offset": 853478306,
  "slot": "2026-12-24-21",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "He left a 50-cent tip... then saved the shop",
+   "why": "Remixes the kindness and reveal formula where quiet loyalty outvalues flashy arrogance",
+   "story": {
+    "shape": "4",
+    "hook": "Lina rushes to save the morning rush as her grinder screeches, while Rex mocks an old regular's tiny tip.",
+    "turn": "The quiet regular returns with a custom hand-lathed bronze gear that Moon verifies is precision perfection.",
+    "callback": "\"Same small coffee.\""
+   },
+   "beat_sheet": [
+    "Lina rushes espresso orders while the grinder violently rattles -> Rex sneers at an old regular's fifty-cent tip, while the regular quietly measures the gear's whine -> Arthur pockets a brass caliper as Rex taunts that fifty cents won't buy parts.",
+    "The grinder gear strips with a sickening crunch during peak rush -> the crowd threatens to walk out and Rex mocks the cheap machine -> Lina stares worriedly at Arthur's empty morning stool.",
+    "Arthur walks in carrying an oily shop rag containing a newly turned bronze gear -> Moon inspects the hand-lathed teeth with his loupe -> Moon confirms it is zero-tolerance perfection.",
+    "Moon installs the gear and the grinder hums whisper-quiet -> Lina tries to return Arthur's coin as thanks -> Arthur pushes the coin back with a warm smile."
+   ],
+   "characters": "Moon: slim, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve. Bob: short, round, 50, big curled black mustache, thick eyebrows, combed-back hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, wearing red zip jacket over white T-shirt and jeans. Rex: 24, slicked blond hair, gold sunglasses, white suit jacket over black tee, arrogant smirk. Arthur: 72, weathered kindly face, silver mustache, flat wool cap, worn brown tweed coat over denim work shirt.",
+   "music": "warm",
+   "key_props": "A vibrating vintage chrome coffee grinder with stripped steel teeth; a freshly machined, gleaming solid bronze drive gear resting on an oily blue rag.",
+   "locations": [
+    {
+     "name": "The Tide Cup counter",
+     "look": "cozy seaside coffee bar, warm wood counter, vintage espresso machine, harbor window showing bright morning sun casting long golden beams across the counter",
+     "palette": "warm amber, polished walnut, brushed steel, seaside blue"
+    }
+   ],
+   "shots": [
+    {
+     "location": 0,
+     "opening": "Extreme close-up of Lina frantically slamming a portafilter into a violently rattling chrome grinder as steam hisses.",
+     "light": "Golden morning sunlight streaming through the harbor window across Lina's focused face",
+     "camera": "Dynamic handheld close tracking to over-the-shoulder cuts",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up on Lina's sweating forehead and intense green eyes as she grips the vibrating grinder handle.",
+       "action": "Lina taps the vibrating hopper while glance-checking the long queue of tapping feet.",
+       "line": "Hold on, three coming!"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium over-the-shoulder past Rex leaning on the counter in his white suit, smirking at a shiny 50-cent coin.",
+       "action": "Rex flicks Arthur's coin across the wood, tapping the rattling machine mockingly.",
+       "line": "That won't buy parts."
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up of quiet regular Arthur sipping his espresso, his ear tilted toward the pitch of the whine as his hand adjusts a brass caliper in his tweed coat pocket.",
+       "action": "Arthur reads the caliper marks with a sharp craftsman's squint, picks up his coat, and quietly exits.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Lina flipping the grinder switch as the machine lets out a shrill metallic shriek.",
+     "light": "Harsh morning daylight reflecting off vibrating chrome into nervous faces",
+     "camera": "Tense eye-level cuts emphasizing growing panic and mockery",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Extreme close-up inside the glass hopper as the drive gear snaps with a loud metallic crack and stops dead.",
+       "action": "Smoke wisps from the motor housing; Lina recoils in shock as grinder blades freeze.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium shot of Bob holding empty cups throwing his hands up in panic behind the counter.",
+       "action": "Bob's mustache twitches in horror as waiting harbor workers groan and start stepping out of line.",
+       "line": "The whole rush walks!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Over-the-shoulder from Lina looking past Rex's laughing face toward the empty corner stool Arthur usually occupies.",
+       "action": "Rex crosses his arms smugly while Lina's face falls with worry.",
+       "line": "Cheap machine, cheaper regular."
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "The shop bell chiming as Arthur re-enters, setting a heavy blue shop rag onto the wooden counter.",
+     "light": "Warm morning light framing Arthur and reflecting off polished bronze",
+     "camera": "Deliberate cinematic pans focusing on the mechanical reveal",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium close-up of Arthur unwrapping the dark oil-stained rag with grease-stained thumbs.",
+       "action": "The folds open to reveal a hand-lathed solid bronze gear alongside a penciled tag: 'Retired machinist'.",
+       "line": "Try this one, Lina."
+      },
+      {
+       "t": "3-6s",
+       "shot": "Close-up of Moon pushing his round black glasses up with one finger, stepping up in his navy overalls.",
+       "action": "Moon picks up the heavy bronze gear, rotating its perfectly cut spiral teeth against the sunlight.",
+       "line": "Zero tolerance. Perfect fit."
+      },
+      {
+       "t": "6-8s",
+       "shot": "Tight reaction close-up of Rex's smirk dissolving into slack-jawed embarrassment behind his lowered sunglasses.",
+       "action": "Rex stares frozen at the precision component as Bob lets out a joyous gasp.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Moon's grease-smudged wrench tightening the final housing bolt onto the vintage grinder.",
+     "light": "Glowing warm amber sun filling the bustling shop with golden comfort",
+     "camera": "Smooth gliding focus from mechanical action to warm character close-ups",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium shot of Lina pressing the grinder switch; it purrs with an ultra-quiet, silky hum.",
+       "action": "Fluffy espresso grounds pour smoothly; Bob tears up wiping his eye with a yellow bar towel.",
+       "line": "Whisper quiet!"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Over-the-shoulder of Lina sliding a steaming, perfect cup of espresso and Arthur's fifty-cent coin back to him.",
+       "action": "Lina smiles warmly with shining eyes, shaking her head to refuse his money.",
+       "line": "On the house, sir."
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up of Arthur's weathered hand gently sliding the fifty-cent coin right back onto Lina's counter with a wink.",
+       "action": "Arthur lifts his demitasse cup with a contented smile while Rex slinks out the door behind him.",
+       "line": "Same small coffee."
+      }
+     ]
+    }
+   ],
+   "thumbnail": "High-contrast 3D animated scene inside a warm coffee shop; Moon in navy overalls and round glasses inspects a gleaming bronze gear under sunlight while an old man smiles kindly and an arrogant young man in a white suit looks stunned.",
+   "hook_text": "He mocked the tiny tip",
+   "caption": "Never underestimate the quiet regular sitting in the corner.\nWould you have noticed his secret skill?\n#moonport #karma #satisfying #mechanic",
+   "clips": [
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Hold on, three coming!\" \"That won't buy parts.\".\nLIGHTING: Golden morning sunlight streaming through the harbor window across Lina's focused face\nCAMERA: 9:16 vertical, cinematic, Dynamic handheld close tracking to over-the-shoulder cuts. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Extreme close-up of Lina frantically slamming a portafilter into a violently rattling chrome grinder as steam hisses.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: cozy seaside coffee bar, warm wood counter, vintage espresso machine, harbor window showing bright morning sun casting long golden beams across the counter\nCHARACTERS (same outfits all video): Moon: slim, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve. Bob: short, round, 50, big curled black mustache, thick eyebrows, combed-back hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, wearing red zip jacket over white T-shirt and jeans. Rex: 24, slicked blond hair, gold sunglasses, white suit jacket over black tee, arrogant smirk. Arthur: 72, weathered kindly face, silver mustache, flat wool cap, worn brown tweed coat over denim work shirt.\nKEY PROPS (same look in every clip): A vibrating vintage chrome coffee grinder with stripped steel teeth; a freshly machined, gleaming solid bronze drive gear resting on an oily blue rag.\nACTING:\n[0-3s] SHOT: Close-up on Lina's sweating forehead and intense green eyes as she grips the vibrating grinder handle.. Lina taps the vibrating hopper while glance-checking the long queue of tapping feet. Says: \"Hold on, three coming!\"\n[3-6s] SHOT: Medium over-the-shoulder past Rex leaning on the counter in his white suit, smirking at a shiny 50-cent coin.. Rex flicks Arthur's coin across the wood, tapping the rattling machine mockingly. Says: \"That won't buy parts.\"\n[6-8s] SHOT: Close-up of quiet regular Arthur sipping his espresso, his ear tilted toward the pitch of the whine as his hand adjusts a brass caliper in his tweed coat pocket.. Arthur reads the caliper marks with a sharp craftsman's squint, picks up his coat, and quietly exits.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"The whole rush walks!\" \"Cheap machine, cheaper regular.\".\nLIGHTING: Harsh morning daylight reflecting off vibrating chrome into nervous faces\nCAMERA: 9:16 vertical, cinematic, Tense eye-level cuts emphasizing growing panic and mockery. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Lina flipping the grinder switch as the machine lets out a shrill metallic shriek.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: cozy seaside coffee bar, warm wood counter, vintage espresso machine, harbor window showing bright morning sun casting long golden beams across the counter\nCHARACTERS (same outfits all video): Moon: slim, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve. Bob: short, round, 50, big curled black mustache, thick eyebrows, combed-back hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, wearing red zip jacket over white T-shirt and jeans. Rex: 24, slicked blond hair, gold sunglasses, white suit jacket over black tee, arrogant smirk. Arthur: 72, weathered kindly face, silver mustache, flat wool cap, worn brown tweed coat over denim work shirt.\nKEY PROPS (same look in every clip): A vibrating vintage chrome coffee grinder with stripped steel teeth; a freshly machined, gleaming solid bronze drive gear resting on an oily blue rag.\nACTING:\n[0-3s] SHOT: Extreme close-up inside the glass hopper as the drive gear snaps with a loud metallic crack and stops dead.. Smoke wisps from the motor housing; Lina recoils in shock as grinder blades freeze.\n[3-6s] SHOT: Medium shot of Bob holding empty cups throwing his hands up in panic behind the counter.. Bob's mustache twitches in horror as waiting harbor workers groan and start stepping out of line. Says: \"The whole rush walks!\"\n[6-8s] SHOT: Over-the-shoulder from Lina looking past Rex's laughing face toward the empty corner stool Arthur usually occupies.. Rex crosses his arms smugly while Lina's face falls with worry. Says: \"Cheap machine, cheaper regular.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Try this one, Lina.\" \"Zero tolerance. Perfect fit.\".\nLIGHTING: Warm morning light framing Arthur and reflecting off polished bronze\nCAMERA: 9:16 vertical, cinematic, Deliberate cinematic pans focusing on the mechanical reveal. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: The shop bell chiming as Arthur re-enters, setting a heavy blue shop rag onto the wooden counter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: cozy seaside coffee bar, warm wood counter, vintage espresso machine, harbor window showing bright morning sun casting long golden beams across the counter\nCHARACTERS (same outfits all video): Moon: slim, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve. Bob: short, round, 50, big curled black mustache, thick eyebrows, combed-back hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, wearing red zip jacket over white T-shirt and jeans. Rex: 24, slicked blond hair, gold sunglasses, white suit jacket over black tee, arrogant smirk. Arthur: 72, weathered kindly face, silver mustache, flat wool cap, worn brown tweed coat over denim work shirt.\nKEY PROPS (same look in every clip): A vibrating vintage chrome coffee grinder with stripped steel teeth; a freshly machined, gleaming solid bronze drive gear resting on an oily blue rag.\nACTING:\n[0-3s] SHOT: Medium close-up of Arthur unwrapping the dark oil-stained rag with grease-stained thumbs.. The folds open to reveal a hand-lathed solid bronze gear alongside a penciled tag: 'Retired machinist'. Says: \"Try this one, Lina.\"\n[3-6s] SHOT: Close-up of Moon pushing his round black glasses up with one finger, stepping up in his navy overalls.. Moon picks up the heavy bronze gear, rotating its perfectly cut spiral teeth against the sunlight. Says: \"Zero tolerance. Perfect fit.\"\n[6-8s] SHOT: Tight reaction close-up of Rex's smirk dissolving into slack-jawed embarrassment behind his lowered sunglasses.. Rex stares frozen at the precision component as Bob lets out a joyous gasp.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Whisper quiet!\" \"On the house, sir.\" \"Same small coffee.\".\nLIGHTING: Glowing warm amber sun filling the bustling shop with golden comfort\nCAMERA: 9:16 vertical, cinematic, Smooth gliding focus from mechanical action to warm character close-ups. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon's grease-smudged wrench tightening the final housing bolt onto the vintage grinder.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: cozy seaside coffee bar, warm wood counter, vintage espresso machine, harbor window showing bright morning sun casting long golden beams across the counter\nCHARACTERS (same outfits all video): Moon: slim, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve. Bob: short, round, 50, big curled black mustache, thick eyebrows, combed-back hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. Lina: 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, wearing red zip jacket over white T-shirt and jeans. Rex: 24, slicked blond hair, gold sunglasses, white suit jacket over black tee, arrogant smirk. Arthur: 72, weathered kindly face, silver mustache, flat wool cap, worn brown tweed coat over denim work shirt.\nKEY PROPS (same look in every clip): A vibrating vintage chrome coffee grinder with stripped steel teeth; a freshly machined, gleaming solid bronze drive gear resting on an oily blue rag.\nACTING:\n[0-3s] SHOT: Medium shot of Lina pressing the grinder switch; it purrs with an ultra-quiet, silky hum.. Fluffy espresso grounds pour smoothly; Bob tears up wiping his eye with a yellow bar towel. Says: \"Whisper quiet!\"\n[3-6s] SHOT: Over-the-shoulder of Lina sliding a steaming, perfect cup of espresso and Arthur's fifty-cent coin back to him.. Lina smiles warmly with shining eyes, shaking her head to refuse his money. Says: \"On the house, sir.\"\n[6-8s] SHOT: Close-up of Arthur's weathered hand gently sliding the fifty-cent coin right back onto Lina's counter with a wink.. Arthur lifts his demitasse cup with a contented smile while Rex slinks out the door behind him. Says: \"Same small coffee.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+   ],
+   "kind": "single",
+   "lib_id": 12,
+   "source": null,
+   "source_title": null
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": "task_TAfQwinZOMzDadGiy2VPfLBrMqyFkdFT",
+    "t": 1798152124.2454672,
+    "file": "BAACAgQAAxkDAAIH5GstoKPsKh1nFkacXdj_P4fUuK88AAIRIgACuAZxUTGtPzvOTHA1PQQ"
+   },
+   {
+    "id": null,
+    "t": 1798152547.0798995
+   },
+   {
+    "id": null,
+    "t": 1798152547.357571
+   },
+   {
+    "id": null,
+    "t": 1798152547.6371992
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_UWkafoejRTpHLdrXcPKodciGmBUG2GGN/output_5172f2fe58c0490088300cda748c7764.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_oqSgqXjoZ7AaWvKBoyFDe0OWxNU0H4u7/output_e12f7b87850a430dae9598bb8274b5c0.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -33,7 +207,8 @@
   "The old champion | Part 3/3",
   "The kid mechanic | Part 1/3",
   "The kid mechanic | Part 2/3",
-  "He mocked the young mechanic until this happened"
+  "He mocked the young mechanic until this happened",
+  "He left a 50-cent tip... then saved the shop"
  ],
  "auto": true,
  "full_auto_v1": true,
@@ -50,7 +225,8 @@
   8,
   9,
   10,
-  11
+  11,
+  12
  ],
  "queue": [],
  "owed": [],
@@ -1862,7 +2038,7 @@
    ]
   }
  },
- "last_single_shape": "karma",
+ "last_single_shape": "reveal",
  "tiktok_backfill": {
   "done": true,
   "sent": [
