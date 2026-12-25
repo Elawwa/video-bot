@@ -1,7 +1,185 @@
 {
  "offset": 853478306,
  "slot": "2026-12-24-21",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "He stopped for a stranger in the storm... karma returned fast",
+   "why": "Remixes the KINDNESS formula: a stranded stranger is helped in a rainstorm, and a planted clue allows Bob to earn the wholesome reward.",
+   "story": {
+    "shape": "2",
+    "hook": "In heavy rain, an old man is left stranded at the bus stop until Bob pulls up in Big Betty.",
+    "turn": "Bob notices a brass harbor master badge on the man's coat and uses it next morning to return his lost logbook.",
+    "callback": "For Big Betty."
+   },
+   "beat_sheet": [
+    "In a violent storm, the last bus splashes past an old man -> Bob stops Big Betty to give him a ride and notices a brass harbor badge on his coat -> the man climbs inside safely.",
+    "Bob drives the shivering man home -> as the man exits, his leather logbook slips unnoticed onto Big Betty's passenger seat -> Bob drives back into the dark.",
+    "Next morning, Moon finds the lost harbor logbook on the seat -> Bob recognizes the brass anchor emblem and personally returns it to the frantic Harbor Master -> the harbor master is deeply grateful.",
+    "A crate of fresh harbor fish is delivered to Bob's garage with a card -> Lina reads the card aloud: 'For Big Betty.' -> Bob wipes a happy tear next to Moon and Lina."
+   ],
+   "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, wearing a red zip jacket, white T-shirt and jeans. HARBOR MASTER: small elderly man, 65, white hair, dark navy waterproof oilskin jacket with a shiny brass anchor badge on the collar.",
+   "music": "warm",
+   "key_props": "A brass anchor Harbor Master badge pinned to a wet oilskin coat; a brown leather waterproof logbook stamped with a brass anchor logo; a wooden ice crate filled with fresh silver fish and a note reading 'For Big Betty.'",
+   "locations": [
+    {
+     "name": "Coast Road bus stop",
+     "look": "Lonely glass bus shelter on a dark coastal road, ocean cliff edge, streetlamp casting yellow light through heavy driving rain, dark blue sea in background."
+    },
+    {
+     "name": "Bob's Garage",
+     "look": "Old brick garage open to Harbor Road, golden morning sunlight streaming through open bay doors, tools on pegboards, orange tow truck Big Betty parked out front."
+    }
+   ],
+   "shots": [
+    {
+     "location": 0,
+     "opening": "Heavy rain pouring over a dim glass bus shelter on the dark coast road as a blue city bus splashes past without stopping.",
+     "light": "Harsh yellow streetlamp light cutting through dark blue rain, highlighting water droplets.",
+     "camera": "Dynamic handheld tracking, moving from the speeding bus splashing water to a close-up of the stranded man.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up on the wet face of the Harbor Master under the shelter, shivering as water splashes his coat.",
+       "action": "The old man reaches out uselessly toward the disappearing tail lights.",
+       "line": "Wait! That's the last bus!"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Wide shot of orange tow truck Big Betty cutting through rain, pulling up sharply to the curb with headlights glowing.",
+       "action": "Bob leans across the passenger seat and pushes open the door with a warm grin.",
+       "line": "Hop in, friend!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Extreme close-up insert of Bob's eyes looking at the man's wet coat collar.",
+       "action": "Bob's eyes land on a shiny brass anchor badge pinned to the coat.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Inside the cozy orange cab of Big Betty, warm orange dashboard lights illuminating rain-streaked windshield.",
+     "light": "Warm amber glow from dashboard fixtures contrasting with cool rain outside.",
+     "camera": "Over-the-shoulder shot inside the vehicle, turning to a low angle exterior shot outside the house.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Over-the-shoulder shot inside cab as Bob passes a dry yellow towel to the old man.",
+       "action": "The old man catches his breath, smiling softly with relief.",
+       "line": "You saved me tonight."
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium exterior shot outside a seaside cottage as the old man steps down from Big Betty into the rain.",
+       "action": "A thick brown leather logbook slips silently out of his deep pocket onto the vinyl seat.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Wide shot of Big Betty rolling away down the coastal street, rain pouring down.",
+       "action": "Big Betty's rear lights fade warmly into the dark night.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 1,
+     "opening": "Crisp morning sunlight shining into Bob's Garage, reflections of blue ocean sky on polished garage floor.",
+     "light": "Bright golden morning sunlight coming from the open bay door onto the workbench.",
+     "camera": "Static medium shot inside garage, cutting to close-up insert, then low angle reaction.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium shot of Moon leaning into Big Betty's cab and pulling out the brown leather logbook.",
+       "action": "Moon pushes his glasses up with one finger and holds up the book to Bob.",
+       "line": "He dropped his logbook."
+      },
+      {
+       "t": "3-6s",
+       "shot": "Extreme close-up insert of the logbook cover stamped with a brass anchor logo.",
+       "action": "Bob's hand enters frame, pointing at the shiny emblem.",
+       "line": "That's the Harbor Master!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Medium shot of Bob holding the logbook, turning swiftly toward his garage door with determination.",
+       "action": "Bob nods to Moon and marches out to return it.",
+       "line": "I'll take it back."
+      }
+     ]
+    },
+    {
+     "location": 1,
+     "opening": "Golden morning sun filling the garage center as Lina stands beside Bob and Moon near the workbench.",
+     "light": "Warm morning glow illuminating faces and highlighting the silver scales in the fish crate.",
+     "camera": "Medium shot of delivery, zoom to close-up insert of note, final emotional close-up of Bob.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Wide shot as a dock worker sets a heavy wooden crate of fresh iced fish on Bob's workbench.",
+       "action": "Lina steps closer, picking up a handwritten card taped to the wood.",
+       "line": "From the Harbor Master!"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Extreme close-up insert of the note in Lina's hands, clearly reading: 'For Big Betty.'",
+       "action": "Lina smiles warmly, reading the bold ink aloud.",
+       "line": "For Big Betty."
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up on Bob's face as tears of joy well up in his expressive eyes, mustache twitching into a wide proud smile.",
+       "action": "Bob proudly pats the side fender of Big Betty while Moon grins in background.",
+       "line": "She earned it."
+      }
+     ]
+    }
+   ],
+   "thumbnail": "3D render, vertical format. Close-up of Bob warmly smiling inside his orange tow truck while holding a handwritten note that reads 'For Big Betty', golden morning sun lighting his proud face, cinematic 3D style.",
+   "hook_text": "He stopped in the storm...",
+   "caption": "A simple ride home turned into something unforgettable.\nWould you stop to help a stranger in the rain?\n#Moonport #Wholesome #Kindness #3DAnimation",
+   "clips": [
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Wait! That's the last bus!\" \"Hop in, friend!\".\nLIGHTING: Harsh yellow streetlamp light cutting through dark blue rain, highlighting water droplets.\nCAMERA: 9:16 vertical, cinematic, Dynamic handheld tracking, moving from the speeding bus splashing water to a close-up of the stranded man.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Heavy rain pouring over a dim glass bus shelter on the dark coast road as a blue city bus splashes past without stopping.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Lonely glass bus shelter on a dark coastal road, ocean cliff edge, streetlamp casting yellow light through heavy driving rain, dark blue sea in background.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, wearing a red zip jacket, white T-shirt and jeans. HARBOR MASTER: small elderly man, 65, white hair, dark navy waterproof oilskin jacket with a shiny brass anchor badge on the collar.\nKEY PROPS (same look in every clip): A brass anchor Harbor Master badge pinned to a wet oilskin coat; a brown leather waterproof logbook stamped with a brass anchor logo; a wooden ice crate filled with fresh silver fish and a note reading 'For Big Betty.'\nACTING:\n[0-3s] SHOT: Close-up on the wet face of the Harbor Master under the shelter, shivering as water splashes his coat.. The old man reaches out uselessly toward the disappearing tail lights. Says: \"Wait! That's the last bus!\"\n[3-6s] SHOT: Wide shot of orange tow truck Big Betty cutting through rain, pulling up sharply to the curb with headlights glowing.. Bob leans across the passenger seat and pushes open the door with a warm grin. Says: \"Hop in, friend!\"\n[6-8s] SHOT: Extreme close-up insert of Bob's eyes looking at the man's wet coat collar.. Bob's eyes land on a shiny brass anchor badge pinned to the coat.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"You saved me tonight.\".\nLIGHTING: Warm amber glow from dashboard fixtures contrasting with cool rain outside.\nCAMERA: 9:16 vertical, cinematic, Over-the-shoulder shot inside the vehicle, turning to a low angle exterior shot outside the house.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Inside the cozy orange cab of Big Betty, warm orange dashboard lights illuminating rain-streaked windshield.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Lonely glass bus shelter on a dark coastal road, ocean cliff edge, streetlamp casting yellow light through heavy driving rain, dark blue sea in background.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, wearing a red zip jacket, white T-shirt and jeans. HARBOR MASTER: small elderly man, 65, white hair, dark navy waterproof oilskin jacket with a shiny brass anchor badge on the collar.\nKEY PROPS (same look in every clip): A brass anchor Harbor Master badge pinned to a wet oilskin coat; a brown leather waterproof logbook stamped with a brass anchor logo; a wooden ice crate filled with fresh silver fish and a note reading 'For Big Betty.'\nACTING:\n[0-3s] SHOT: Over-the-shoulder shot inside cab as Bob passes a dry yellow towel to the old man.. The old man catches his breath, smiling softly with relief. Says: \"You saved me tonight.\"\n[3-6s] SHOT: Medium exterior shot outside a seaside cottage as the old man steps down from Big Betty into the rain.. A thick brown leather logbook slips silently out of his deep pocket onto the vinyl seat.\n[6-8s] SHOT: Wide shot of Big Betty rolling away down the coastal street, rain pouring down.. Big Betty's rear lights fade warmly into the dark night.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"He dropped his logbook.\" \"That's the Harbor Master!\" \"I'll take it back.\".\nLIGHTING: Bright golden morning sunlight coming from the open bay door onto the workbench.\nCAMERA: 9:16 vertical, cinematic, Static medium shot inside garage, cutting to close-up insert, then low angle reaction.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Crisp morning sunlight shining into Bob's Garage, reflections of blue ocean sky on polished garage floor.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage open to Harbor Road, golden morning sunlight streaming through open bay doors, tools on pegboards, orange tow truck Big Betty parked out front.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, wearing a red zip jacket, white T-shirt and jeans. HARBOR MASTER: small elderly man, 65, white hair, dark navy waterproof oilskin jacket with a shiny brass anchor badge on the collar.\nKEY PROPS (same look in every clip): A brass anchor Harbor Master badge pinned to a wet oilskin coat; a brown leather waterproof logbook stamped with a brass anchor logo; a wooden ice crate filled with fresh silver fish and a note reading 'For Big Betty.'\nACTING:\n[0-3s] SHOT: Medium shot of Moon leaning into Big Betty's cab and pulling out the brown leather logbook.. Moon pushes his glasses up with one finger and holds up the book to Bob. Says: \"He dropped his logbook.\"\n[3-6s] SHOT: Extreme close-up insert of the logbook cover stamped with a brass anchor logo.. Bob's hand enters frame, pointing at the shiny emblem. Says: \"That's the Harbor Master!\"\n[6-8s] SHOT: Medium shot of Bob holding the logbook, turning swiftly toward his garage door with determination.. Bob nods to Moon and marches out to return it. Says: \"I'll take it back.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"From the Harbor Master!\" \"For Big Betty.\" \"She earned it.\".\nLIGHTING: Warm morning glow illuminating faces and highlighting the silver scales in the fish crate.\nCAMERA: 9:16 vertical, cinematic, Medium shot of delivery, zoom to close-up insert of note, final emotional close-up of Bob.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Golden morning sun filling the garage center as Lina stands beside Bob and Moon near the workbench.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage open to Harbor Road, golden morning sunlight streaming through open bay doors, tools on pegboards, orange tow truck Big Betty parked out front.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, wearing a red zip jacket, white T-shirt and jeans. HARBOR MASTER: small elderly man, 65, white hair, dark navy waterproof oilskin jacket with a shiny brass anchor badge on the collar.\nKEY PROPS (same look in every clip): A brass anchor Harbor Master badge pinned to a wet oilskin coat; a brown leather waterproof logbook stamped with a brass anchor logo; a wooden ice crate filled with fresh silver fish and a note reading 'For Big Betty.'\nACTING:\n[0-3s] SHOT: Wide shot as a dock worker sets a heavy wooden crate of fresh iced fish on Bob's workbench.. Lina steps closer, picking up a handwritten card taped to the wood. Says: \"From the Harbor Master!\"\n[3-6s] SHOT: Extreme close-up insert of the note in Lina's hands, clearly reading: 'For Big Betty.'. Lina smiles warmly, reading the bold ink aloud. Says: \"For Big Betty.\"\n[6-8s] SHOT: Close-up on Bob's face as tears of joy well up in his expressive eyes, mustache twitching into a wide proud smile.. Bob proudly pats the side fender of Big Betty while Moon grins in background. Says: \"She earned it.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+   ],
+   "kind": "single",
+   "lib_id": 15,
+   "source": null,
+   "source_title": null
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": "task_bDujavO2GVnQ8DZxQbqeLR29rfiu9qmy",
+    "t": 1798169847.0523784,
+    "file": "BAACAgQAAxkDAAIIVGst5bw2aFgUCsPOfaOeNTjSDornAAITIwACuAZxUXAcVB1QFfETPQQ"
+   },
+   {
+    "id": null,
+    "t": 1798171060.723001
+   },
+   {
+    "id": null,
+    "t": 1798171060.9784505
+   },
+   {
+    "id": null,
+    "t": 1798171061.249694
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_Yoqz2oDHdDl9hdBBIeRsJLfDcYpTAI1b/output_b1e257cd96144e2fb94a213748976c6e.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_PnC0LNOB5xCVJDK9eiC0YrnqirQFUcCj/output_b5f55eb9c99340b4bc7f0ec868a29ef5.png",
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_BnGmCD3BmdFjqDH6uHd6RD4PosyoayKA/output_e1fac651db864906998eb1966b4242fd.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -36,7 +214,8 @@
   "He mocked the young mechanic until this happened",
   "He left a 50-cent tip... then saved the shop",
   "He mocked their rusty tow truck... then this happened",
-  "He tried to fake a free meal... karma caught him"
+  "He tried to fake a free meal... karma caught him",
+  "He stopped for a stranger in the storm... karma returned fast"
  ],
  "auto": true,
  "full_auto_v1": true,
@@ -56,7 +235,8 @@
   11,
   12,
   13,
-  14
+  14,
+  15
  ],
  "queue": [],
  "owed": [],
@@ -2337,7 +2517,7 @@
    ]
   }
  },
- "last_single_shape": "karma",
+ "last_single_shape": "kindness",
  "tiktok_backfill": {
   "done": true,
   "sent": [
