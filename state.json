@@ -1,187 +1,7 @@
 {
  "offset": 853478306,
  "slot": "2026-12-25-9",
- "job": {
-  "idea": {
-   "title": "Victor's fake repair | Part 3/3",
-   "why": "Remixes the Karma formula where an arrogant rival garage owner gets exposed by a simple scanner code check.",
-   "story": {
-    "shape": "KARMA",
-    "hook": "Victor sneers that a tightened gas cap won't clear an engine code, insisting on a $2,000 engine replacement.",
-    "turn": "Moon plugs in a pocket code scanner to reveal error P0455 Evap Leak and clears it with one button press.",
-    "callback": "Just a loose cap."
-   },
-   "beat_sheet": [
-    "Victor claims a cap won't clear the code -> so Moon pulls out a pocket OBD scanner and reads code P0455.",
-    "Moon presses reset and the orange engine light shuts off -> exposing Victor's scam in front of waiting customers.",
-    "Two waiting tourists grab their keys back from Victor's counter -> and walk across the street to Bob's Garage.",
-    "Moon hands Mr. Hale his car keys with a quiet smile -> repeating his question's truth with the callback 'Just a loose cap.'"
-   ],
-   "characters": "MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.",
-   "music": "fun",
-   "key_props": "Digital handheld OBD-II pocket scanner reading 'P0455: EVAP LEAK', glowing orange check-engine light on dashboard, leather key fob.",
-   "locations": [
-    {
-     "name": "Victor's Speed Shop Exterior",
-     "look": "Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows."
-    }
-   ],
-   "shots": [
-    {
-     "location": 0,
-     "opening": "Victor sneering over the open car door, holding his estimate while Moon kneels near the dashboard.",
-     "light": "Warm bright daylight casting hard shadows across the driveway concrete.",
-     "camera": "Dynamic over-the-shoulder medium shot cutting to a tight close-up insert.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium over-the-shoulder shot of Victor sneering down at Moon by the open driver door.",
-       "action": "Victor shakes his paper estimate aggressively with an arrogant smirk.",
-       "line": "A cap doesn't clear a code!"
-      },
-      {
-       "t": "3-6s",
-       "shot": "Medium close-up of Moon pulling a handheld digital scanner from his navy overalls.",
-       "action": "Moon calmly reaches under the steering wheel dash and plugs the black cable in.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Extreme close-up insert of the scanner screen lighting up with red text.",
-       "action": "The digital screen displays: 'P0455: EVAP LEAK'. Moon shifts his glance up.",
-       "line": "P0455: Evap leak."
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Close-up of Moon's thumb resting over the scanner's reset button near the car dashboard.",
-     "light": "Bright sunlight glinting off the dark dashboard display.",
-     "camera": "Tightly framed inserts pushing out to a wide reaction medium shot.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Close-up insert of Moon's thumb pressing the red 'ERASE' button on the scanner.",
-       "action": "The scanner gives a soft sharp beep sound.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Extreme close-up of the car dashboard behind the steering wheel.",
-       "action": "The glowing orange check-engine light flickers once and turns completely off.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Medium shot of Mr. Hale, Bob, Lina, and Victor staring into the dark dash.",
-       "action": "Mr. Hale gasps with joy while Victor's mouth drops open in sheer shock.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Wide shot of Victor's reception bench outside his garage office.",
-     "light": "Direct warm afternoon sun washing over the reception counter desk.",
-     "camera": "Medium tracking shot following customer movement across the driveway.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium shot of two waiting tourists standing up from Victor's lobby bench in disgust.",
-       "action": "The tourists glare at Victor, shaking their heads after seeing the scam exposed.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Close-up insert of a tourist grabbing their set of keys off Victor's counter.",
-       "action": "The tourist snatches the key ring off the desk counter aggressively.",
-       "line": "We're going to Bob's."
-      },
-      {
-       "t": "6-8s",
-       "shot": "Wide shot of the two tourists walking away across Harbor Road toward Bob's Garage.",
-       "action": "Lina smiles brightly from across the street, offering a warm wave.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Medium close-up of Victor standing humiliated beside the open driver door.",
-     "light": "Warm golden daylight highlighting Moon's calm half-smile.",
-     "camera": "Eye-level close-up reaction shots ending on a crisp final heroic hero shot.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium shot of Victor stuttering red-faced while Bob crosses his arms with a laugh.",
-       "action": "Victor clutches his useless estimate paper as Bob chuckles heartily.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Close-up insert of Moon placing the leather key fob gently into Mr. Hale's hands.",
-       "action": "Mr. Hale clasps his small pension money in relief and touches Moon's arm.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up of Moon pushing his round black glasses up with one finger with a gentle smile.",
-       "action": "Moon nods kindly to Mr. Hale as the sunlight glints on his glasses.",
-       "line": "Just a loose cap."
-      }
-     ]
-    }
-   ],
-   "thumbnail": "3D render of Moon in navy overalls pressing reset on a digital scanner inside a car, orange engine light turning off while an arrogant mechanic panics in the background",
-   "hook_text": "The $2000 lie exposed",
-   "caption": "Victor's fake repair - Part 3/3. The end. Watch Part 1 and 2 on our page!\n\nVictor tried to charge an elderly customer $2,000 for a fake engine replacement... but Moon had a $20 tool that proved the truth! Would you have caught this scam? #mechanic #karma #satisfying #wholesome",
-   "clips": [
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"A cap doesn't clear a code!\" \"P0455: Evap leak.\".\nLIGHTING: Warm bright daylight casting hard shadows across the driveway concrete.\nCAMERA: 9:16 vertical, cinematic, Dynamic over-the-shoulder medium shot cutting to a tight close-up insert.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Victor sneering over the open car door, holding his estimate while Moon kneels near the dashboard.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.\nKEY PROPS (same look in every clip): Digital handheld OBD-II pocket scanner reading 'P0455: EVAP LEAK', glowing orange check-engine light on dashboard, leather key fob.\nACTING:\n[0-3s] SHOT: Medium over-the-shoulder shot of Victor sneering down at Moon by the open driver door.. Victor shakes his paper estimate aggressively with an arrogant smirk. Says: \"A cap doesn't clear a code!\"\n[3-6s] SHOT: Medium close-up of Moon pulling a handheld digital scanner from his navy overalls.. Moon calmly reaches under the steering wheel dash and plugs the black cable in.\n[6-8s] SHOT: Extreme close-up insert of the scanner screen lighting up with red text.. The digital screen displays: 'P0455: EVAP LEAK'. Moon shifts his glance up. Says: \"P0455: Evap leak.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Bright sunlight glinting off the dark dashboard display.\nCAMERA: 9:16 vertical, cinematic, Tightly framed inserts pushing out to a wide reaction medium shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up of Moon's thumb resting over the scanner's reset button near the car dashboard.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.\nKEY PROPS (same look in every clip): Digital handheld OBD-II pocket scanner reading 'P0455: EVAP LEAK', glowing orange check-engine light on dashboard, leather key fob.\nACTING:\n[0-3s] SHOT: Close-up insert of Moon's thumb pressing the red 'ERASE' button on the scanner.. The scanner gives a soft sharp beep sound.\n[3-6s] SHOT: Extreme close-up of the car dashboard behind the steering wheel.. The glowing orange check-engine light flickers once and turns completely off.\n[6-8s] SHOT: Medium shot of Mr. Hale, Bob, Lina, and Victor staring into the dark dash.. Mr. Hale gasps with joy while Victor's mouth drops open in sheer shock.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"We're going to Bob's.\".\nLIGHTING: Direct warm afternoon sun washing over the reception counter desk.\nCAMERA: 9:16 vertical, cinematic, Medium tracking shot following customer movement across the driveway.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot of Victor's reception bench outside his garage office.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.\nKEY PROPS (same look in every clip): Digital handheld OBD-II pocket scanner reading 'P0455: EVAP LEAK', glowing orange check-engine light on dashboard, leather key fob.\nACTING:\n[0-3s] SHOT: Medium shot of two waiting tourists standing up from Victor's lobby bench in disgust.. The tourists glare at Victor, shaking their heads after seeing the scam exposed.\n[3-6s] SHOT: Close-up insert of a tourist grabbing their set of keys off Victor's counter.. The tourist snatches the key ring off the desk counter aggressively. Says: \"We're going to Bob's.\"\n[6-8s] SHOT: Wide shot of the two tourists walking away across Harbor Road toward Bob's Garage.. Lina smiles brightly from across the street, offering a warm wave.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Just a loose cap.\".\nLIGHTING: Warm golden daylight highlighting Moon's calm half-smile.\nCAMERA: 9:16 vertical, cinematic, Eye-level close-up reaction shots ending on a crisp final heroic hero shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Medium close-up of Victor standing humiliated beside the open driver door.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.\nKEY PROPS (same look in every clip): Digital handheld OBD-II pocket scanner reading 'P0455: EVAP LEAK', glowing orange check-engine light on dashboard, leather key fob.\nACTING:\n[0-3s] SHOT: Medium shot of Victor stuttering red-faced while Bob crosses his arms with a laugh.. Victor clutches his useless estimate paper as Bob chuckles heartily.\n[3-6s] SHOT: Close-up insert of Moon placing the leather key fob gently into Mr. Hale's hands.. Mr. Hale clasps his small pension money in relief and touches Moon's arm.\n[6-8s] SHOT: Close-up of Moon pushing his round black glasses up with one finger with a gentle smile.. Moon nods kindly to Mr. Hale as the sunlight glints on his glasses. Says: \"Just a loose cap.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
-   ],
-   "kind": "series",
-   "series": {
-    "id": 5,
-    "title": "Victor's fake repair",
-    "part": 3
-   },
-   "lib_id": null,
-   "source": null,
-   "source_title": null
-  },
-  "clips": [],
-  "status": "generating",
-  "posted": [],
-  "gen": [
-   {
-    "id": "task_98yP5hfRiiL1ywfM0Z8taVDKTsqc3NXI",
-    "t": 1798209140.0198786,
-    "file": "BAACAgQAAxkDAAIJLmsuf4wTUO56V94GOWhGcQPXeoH4AAJsJQACuAZ5UWWX7g2Lo1F0PQQ"
-   },
-   {
-    "id": "task_HbJajg3hwrdY3zkJrY5EugIcM62L7JQV",
-    "t": 1798210987.6854906,
-    "file": "BAACAgQAAxkDAAIJNWsuhk7GIXdi2XTIw2BIoajlBjw2AAKOJQACuAZ5UdGObFqgYcoYPQQ"
-   },
-   {
-    "id": "task_xtikUAbCnt2PReKtx4TV0xcpm1b6OZYS",
-    "t": 1798212814.3333554,
-    "file": "BAACAgQAAxkDAAIJPGsujbwal1mXY3SXrj-gta_laxG9AAK2JQACuAZ5USP5xIj5Fzx6PQQ"
-   },
-   {
-    "id": null,
-    "t": 1798213895.5201077
-   }
-  ],
-  "assets": {
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_JE63zDHunIAzYCyOhUfxaOef5zRAwcq3/output_9ba6c76710ad4dd4a184b56c9789a16c.png",
-   "locs": [
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_Yb5RTH1ZQgW7xWSEW7MbKvIiGofp55Tv/output_d086ab1b047b41389dadb5b98357804e.png"
-   ]
-  }
- },
+ "job": null,
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -2970,59 +2790,170 @@
    },
    "advanced": true,
    "made": 1798207263.3781042
+  },
+  {
+   "idea": {
+    "title": "Victor's fake repair | Part 3/3",
+    "why": "Remixes the Karma formula where an arrogant rival garage owner gets exposed by a simple scanner code check.",
+    "story": {
+     "shape": "KARMA",
+     "hook": "Victor sneers that a tightened gas cap won't clear an engine code, insisting on a $2,000 engine replacement.",
+     "turn": "Moon plugs in a pocket code scanner to reveal error P0455 Evap Leak and clears it with one button press.",
+     "callback": "Just a loose cap."
+    },
+    "beat_sheet": [
+     "Victor claims a cap won't clear the code -> so Moon pulls out a pocket OBD scanner and reads code P0455.",
+     "Moon presses reset and the orange engine light shuts off -> exposing Victor's scam in front of waiting customers.",
+     "Two waiting tourists grab their keys back from Victor's counter -> and walk across the street to Bob's Garage.",
+     "Moon hands Mr. Hale his car keys with a quiet smile -> repeating his question's truth with the callback 'Just a loose cap.'"
+    ],
+    "characters": "MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.",
+    "music": "fun",
+    "key_props": "Digital handheld OBD-II pocket scanner reading 'P0455: EVAP LEAK', glowing orange check-engine light on dashboard, leather key fob.",
+    "locations": [
+     {
+      "name": "Victor's Speed Shop Exterior",
+      "look": "Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows."
+     }
+    ],
+    "shots": [
+     {
+      "location": 0,
+      "opening": "Victor sneering over the open car door, holding his estimate while Moon kneels near the dashboard.",
+      "light": "Warm bright daylight casting hard shadows across the driveway concrete.",
+      "camera": "Dynamic over-the-shoulder medium shot cutting to a tight close-up insert.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium over-the-shoulder shot of Victor sneering down at Moon by the open driver door.",
+        "action": "Victor shakes his paper estimate aggressively with an arrogant smirk.",
+        "line": "A cap doesn't clear a code!"
+       },
+       {
+        "t": "3-6s",
+        "shot": "Medium close-up of Moon pulling a handheld digital scanner from his navy overalls.",
+        "action": "Moon calmly reaches under the steering wheel dash and plugs the black cable in.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Extreme close-up insert of the scanner screen lighting up with red text.",
+        "action": "The digital screen displays: 'P0455: EVAP LEAK'. Moon shifts his glance up.",
+        "line": "P0455: Evap leak."
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Close-up of Moon's thumb resting over the scanner's reset button near the car dashboard.",
+      "light": "Bright sunlight glinting off the dark dashboard display.",
+      "camera": "Tightly framed inserts pushing out to a wide reaction medium shot.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Close-up insert of Moon's thumb pressing the red 'ERASE' button on the scanner.",
+        "action": "The scanner gives a soft sharp beep sound.",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Extreme close-up of the car dashboard behind the steering wheel.",
+        "action": "The glowing orange check-engine light flickers once and turns completely off.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Medium shot of Mr. Hale, Bob, Lina, and Victor staring into the dark dash.",
+        "action": "Mr. Hale gasps with joy while Victor's mouth drops open in sheer shock.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Wide shot of Victor's reception bench outside his garage office.",
+      "light": "Direct warm afternoon sun washing over the reception counter desk.",
+      "camera": "Medium tracking shot following customer movement across the driveway.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium shot of two waiting tourists standing up from Victor's lobby bench in disgust.",
+        "action": "The tourists glare at Victor, shaking their heads after seeing the scam exposed.",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Close-up insert of a tourist grabbing their set of keys off Victor's counter.",
+        "action": "The tourist snatches the key ring off the desk counter aggressively.",
+        "line": "We're going to Bob's."
+       },
+       {
+        "t": "6-8s",
+        "shot": "Wide shot of the two tourists walking away across Harbor Road toward Bob's Garage.",
+        "action": "Lina smiles brightly from across the street, offering a warm wave.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Medium close-up of Victor standing humiliated beside the open driver door.",
+      "light": "Warm golden daylight highlighting Moon's calm half-smile.",
+      "camera": "Eye-level close-up reaction shots ending on a crisp final heroic hero shot.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium shot of Victor stuttering red-faced while Bob crosses his arms with a laugh.",
+        "action": "Victor clutches his useless estimate paper as Bob chuckles heartily.",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Close-up insert of Moon placing the leather key fob gently into Mr. Hale's hands.",
+        "action": "Mr. Hale clasps his small pension money in relief and touches Moon's arm.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up of Moon pushing his round black glasses up with one finger with a gentle smile.",
+        "action": "Moon nods kindly to Mr. Hale as the sunlight glints on his glasses.",
+        "line": "Just a loose cap."
+       }
+      ]
+     }
+    ],
+    "thumbnail": "3D render of Moon in navy overalls pressing reset on a digital scanner inside a car, orange engine light turning off while an arrogant mechanic panics in the background",
+    "hook_text": "The $2000 lie exposed",
+    "caption": "Victor's fake repair - Part 3/3. The end. Watch Part 1 and 2 on our page!\n\nVictor tried to charge an elderly customer $2,000 for a fake engine replacement... but Moon had a $20 tool that proved the truth! Would you have caught this scam? #mechanic #karma #satisfying #wholesome",
+    "clips": [
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"A cap doesn't clear a code!\" \"P0455: Evap leak.\".\nLIGHTING: Warm bright daylight casting hard shadows across the driveway concrete.\nCAMERA: 9:16 vertical, cinematic, Dynamic over-the-shoulder medium shot cutting to a tight close-up insert.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Victor sneering over the open car door, holding his estimate while Moon kneels near the dashboard.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.\nKEY PROPS (same look in every clip): Digital handheld OBD-II pocket scanner reading 'P0455: EVAP LEAK', glowing orange check-engine light on dashboard, leather key fob.\nACTING:\n[0-3s] SHOT: Medium over-the-shoulder shot of Victor sneering down at Moon by the open driver door.. Victor shakes his paper estimate aggressively with an arrogant smirk. Says: \"A cap doesn't clear a code!\"\n[3-6s] SHOT: Medium close-up of Moon pulling a handheld digital scanner from his navy overalls.. Moon calmly reaches under the steering wheel dash and plugs the black cable in.\n[6-8s] SHOT: Extreme close-up insert of the scanner screen lighting up with red text.. The digital screen displays: 'P0455: EVAP LEAK'. Moon shifts his glance up. Says: \"P0455: Evap leak.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Bright sunlight glinting off the dark dashboard display.\nCAMERA: 9:16 vertical, cinematic, Tightly framed inserts pushing out to a wide reaction medium shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up of Moon's thumb resting over the scanner's reset button near the car dashboard.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.\nKEY PROPS (same look in every clip): Digital handheld OBD-II pocket scanner reading 'P0455: EVAP LEAK', glowing orange check-engine light on dashboard, leather key fob.\nACTING:\n[0-3s] SHOT: Close-up insert of Moon's thumb pressing the red 'ERASE' button on the scanner.. The scanner gives a soft sharp beep sound.\n[3-6s] SHOT: Extreme close-up of the car dashboard behind the steering wheel.. The glowing orange check-engine light flickers once and turns completely off.\n[6-8s] SHOT: Medium shot of Mr. Hale, Bob, Lina, and Victor staring into the dark dash.. Mr. Hale gasps with joy while Victor's mouth drops open in sheer shock.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"We're going to Bob's.\".\nLIGHTING: Direct warm afternoon sun washing over the reception counter desk.\nCAMERA: 9:16 vertical, cinematic, Medium tracking shot following customer movement across the driveway.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot of Victor's reception bench outside his garage office.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.\nKEY PROPS (same look in every clip): Digital handheld OBD-II pocket scanner reading 'P0455: EVAP LEAK', glowing orange check-engine light on dashboard, leather key fob.\nACTING:\n[0-3s] SHOT: Medium shot of two waiting tourists standing up from Victor's lobby bench in disgust.. The tourists glare at Victor, shaking their heads after seeing the scam exposed.\n[3-6s] SHOT: Close-up insert of a tourist grabbing their set of keys off Victor's counter.. The tourist snatches the key ring off the desk counter aggressively. Says: \"We're going to Bob's.\"\n[6-8s] SHOT: Wide shot of the two tourists walking away across Harbor Road toward Bob's Garage.. Lina smiles brightly from across the street, offering a warm wave.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Just a loose cap.\".\nLIGHTING: Warm golden daylight highlighting Moon's calm half-smile.\nCAMERA: 9:16 vertical, cinematic, Eye-level close-up reaction shots ending on a crisp final heroic hero shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Medium close-up of Victor standing humiliated beside the open driver door.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.\nKEY PROPS (same look in every clip): Digital handheld OBD-II pocket scanner reading 'P0455: EVAP LEAK', glowing orange check-engine light on dashboard, leather key fob.\nACTING:\n[0-3s] SHOT: Medium shot of Victor stuttering red-faced while Bob crosses his arms with a laugh.. Victor clutches his useless estimate paper as Bob chuckles heartily.\n[3-6s] SHOT: Close-up insert of Moon placing the leather key fob gently into Mr. Hale's hands.. Mr. Hale clasps his small pension money in relief and touches Moon's arm.\n[6-8s] SHOT: Close-up of Moon pushing his round black glasses up with one finger with a gentle smile.. Moon nods kindly to Mr. Hale as the sunlight glints on his glasses. Says: \"Just a loose cap.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+    ],
+    "kind": "series",
+    "series": {
+     "id": 5,
+     "title": "Victor's fake repair",
+     "part": 3
+    },
+    "lib_id": null,
+    "source": null,
+    "source_title": null
+   },
+   "video": "BAACAgQAAxkDAAIJRmsuleW35P4IK3tQztILwbGiY6bgAALiJQACuAZ5UaBQah7QGo15PQQ",
+   "posted": [],
+   "assets": {
+    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_JE63zDHunIAzYCyOhUfxaOef5zRAwcq3/output_9ba6c76710ad4dd4a184b56c9789a16c.png",
+    "locs": [
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_Yb5RTH1ZQgW7xWSEW7MbKvIiGofp55Tv/output_d086ab1b047b41389dadb5b98357804e.png"
+    ]
+   },
+   "advanced": true,
+   "made": 1798215142.7124937
   }
  ],
- "series_now": {
-  "id": 5,
-  "part": 3,
-  "fixed": {
-   "characters": "MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.",
-   "key_props": "Paper repair estimate reading '$2000 - NEW ENGINE', glowing orange check-engine light on car dash, leather key fob snatched by Victor.",
-   "locations": [
-    {
-     "name": "Victor's Speed Shop Exterior",
-     "look": "Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows."
-    },
-    {
-     "name": "The Tide Cup Outdoor Counter",
-     "look": "Cozy coffee shop wooden counter across Harbor Road, warm ambient light, view of Victor's shop across the street."
-    }
-   ],
-   "recap": [
-    "Part 1: Clip 1: Victor shows Mr. Hale a massive $2,000 repair estimate outside his shop -> Clip 2: Bob and Lina watch from across the street as Mr. Hale counts his meager pension savings -> Clip 3: Moon steps across the street, pushes his glasses up, and asks when the light turned on -> Clip 4: Mr. Hale nods yes, but Victor aggressively snatches the keys and blocks the driver door.",
-    "Part 2: Victor aggressively pockets Mr. Hale's keys to force a fake engine teardown -> because of this, Bob and Lina march in to intervene. Bob blocks Victor while Lina points to Victor's official shop sign guaranteeing second opinions -> so Victor is legally forced to let Moon look. Moon ignores Victor's bluster and pops open the fuel door -> revealing the fuel cap dangling unthreaded on its plastic tether. Moon tightens the cap with three clicks, but Victor sneers that the code remains -> leaving Mr. Hale terrified as the amber warning light still glares."
-   ],
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_JE63zDHunIAzYCyOhUfxaOef5zRAwcq3/output_9ba6c76710ad4dd4a184b56c9789a16c.png"
-  },
-  "plan": {
-   "id": 5,
-   "title": "Victor's fake repair",
-   "shape": "karma",
-   "place": "Victor's Speed Shop",
-   "music": "fun",
-   "callback": "Just a loose cap.",
-   "parts": [
-    [
-     "Outside Victor's Speed Shop, Victor shows elderly Mr. Hale an orange check-engine light and an estimate: \"New engine. Two thousand.\"",
-     "Across the street at The Tide Cup counter, Bob gasps in shock while Lina spots Mr. Hale counting his small pension savings.",
-     "Moon walks over, pushes his glasses up with one finger, and asks quietly: \"Did the light come on right after the pumps?\"",
-     "Mr. Hale nods yes, but Victor blocks the driver door and snatches the keys: \"This car stays here!\""
-    ],
-    [
-     "Victor blocks the driver door and snatches the keys: \"This car stays here!\"",
-     "Bob steps up chest-first in his yellow shirt, while Lina points to Victor's posted shop policy: \"Free second opinion before teardown.\"",
-     "Moon calmly walks to the rear fender, popping open the fuel door to show the gas cap hanging loose and unclicked.",
-     "Moon twists the cap until it clicks three times, but Victor sneers: \"A cap doesn't clear an engine code!\""
-    ],
-    [
-     "Moon pulls a pocket code scanner from his navy overalls, plugs it under the dash, and shows the live code: \"P0455: Evap leak.\"",
-     "Moon presses reset, the scanner beeps, and the orange engine light on Mr. Hale's dashboard turns completely off.",
-     "Two waiting tourists on Victor's bench grab their keys back from the counter and head across to Bob's Garage.",
-     "Moon hands Mr. Hale his keys with a quiet smile: \"Just a loose cap.\""
-    ]
-   ]
-  }
- },
+ "series_now": null,
  "last_single_shape": "kindness",
  "tiktok_backfill": {
   "done": true,
@@ -3119,6 +3050,7 @@
   1,
   2,
   3,
-  4
+  4,
+  5
  ]
 }
