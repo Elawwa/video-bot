@@ -1,6 +1,6 @@
 {
  "offset": 853478306,
- "slot": "2026-12-25-9",
+ "slot": "2026-12-25-21",
  "job": {
   "idea": {
    "title": "The rainy bus stop | Part 2/3",
@@ -165,16 +165,17 @@
     "file": "BAACAgQAAxkDAAIJiGsuvkmUOlFhcJSxIkyk6DHN482PAAKkJgACuAZ5Ub6i8yJ-Pt9SPQQ"
    },
    {
-    "id": null,
-    "t": 1798226263.7632577
+    "id": "task_kAngiVMAKxod7IrlLIxHN123Sp2z4HVS",
+    "t": 1798226887.6889513,
+    "file": "BAACAgQAAxkDAAIJlmsuxVcmexHmRT78yRZMPq3QXAPDAALaJgACuAZ5UUTgyCbICmoVPQQ"
    },
    {
     "id": null,
-    "t": 1798226264.0299587
+    "t": 1798227722.1950655
    },
    {
     "id": null,
-    "t": 1798226264.3074038
+    "t": 1798227722.4251456
    }
   ],
   "assets": {
@@ -252,172 +253,6 @@
  "queue": [],
  "owed": [],
  "ready": [
-  {
-   "idea": {
-    "title": "Always free | Part 2/3",
-    "why": "Remixes the kindness formula with escalating technical stakes and a ticking-clock cliffhanger.",
-    "story": {
-     "shape": "2",
-     "hook": "Moon finds a matching relay part, but the compressor refuses to spin back up.",
-     "turn": "The new relay clicks in perfectly, yet the freezer motor only whines weakly.",
-     "callback": "Always free."
-    },
-    "beat_sheet": [
-     "Moon examines the burnt relay's stamp and recognizes Bob's stock part -> so he calls in backup to save Grandma Pearl's melting inventory -> so Big Betty arrives on the scene.",
-     "Bob tosses Moon the matching relay while Lina keeps the thirsty kids hydrated with water -> so Moon rushes inside the truck to replace the switch -> so they prepare to power the freezer back up.",
-     "Moon seats the new relay and flips the breaker switch -> but the compressor groans under low electrical draw and fails to cool -> so Moon investigates the root electrical supply.",
-     "Moon monitors the dashboard voltmeter under load -> the needle collapses deep into the red warning zone -> so Moon freezes as he discovers the alternator is totally dead."
-    ],
-    "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.",
-    "music": "warm",
-    "key_props": "A burnt-out black plastic compressor relay switch with melted pins, and Grandma Pearl's leather-bound daily inventory ledger showing columns of red numbers.",
-    "locations": [
-     {
-      "name": "Football Field Side",
-      "look": "Empty asphalt parking lane beside a bright green football field, 3/4 angle, harsh midday sun casting sharp shadows, pale blue sky and distant palm trees, warm cinematic light on the pink truck."
-     },
-     {
-      "name": "Inside Ice Cream Truck",
-      "look": "Cramped stainless steel interior, 3/4 angle, warm LED under-cabinet strip light reflecting off glass sneeze guards and melting ice cream tubs, soft golden afternoon light from the side window."
-     }
-    ],
-    "shots": [
-     {
-      "location": 1,
-      "opening": "Continuing directly from Part 1: Grandma Pearl stands frozen before the quarantined melting freezer tubs while Moon inspects the charred relay switch.",
-      "light": "Golden afternoon sun through the side window cutting across the stainless steel counters.",
-      "camera": "Handheld eye-level cinematic framing with rapid insert cuts.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Close-up on Grandma Pearl's distressed face",
-        "action": "Pearl presses her hands to her floral apron, looking down at her open ledger.",
-        "line": "Everything is ruined..."
-       },
-       {
-        "t": "3-6s",
-        "shot": "Extreme close-up insert of the burnt relay",
-        "action": "Moon wipes soot off the side stamp reading 12V 40A SPST and pushes his glasses up.",
-        "line": "Standard blower relay."
-       },
-       {
-        "t": "6-8s",
-        "shot": "Medium shot of Moon looking out the window",
-        "action": "Moon hears a familiar honk down the asphalt lane and gives a calm, confident nod.",
-        "line": "Bob has that."
-       }
-      ]
-     },
-     {
-      "location": 0,
-      "opening": "Bob's bright orange tow truck, Big Betty, brakes to a halt beside the pink ice cream truck with a hiss of air brakes.",
-      "light": "Direct harsh midday sunlight reflecting brightly off the orange hood and pink truck panels.",
-      "camera": "Dynamic low-angle panning shot tracking the vehicle arrival.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Medium shot of Big Betty's cab window",
-        "action": "Bob leans out the driver window, his mustache twitching with a determined grin.",
-        "line": "Special delivery, kid!"
-       },
-       {
-        "t": "3-6s",
-        "shot": "Over-the-shoulder shot from Bob to Moon",
-        "action": "Bob tosses a brand-new black relay switch across the gap; Moon catches it cleanly.",
-        "line": "Fresh off the shelf!"
-       },
-       {
-        "t": "6-8s",
-        "shot": "Wide shot beside the truck",
-        "action": "Lina steps down holding a tray of ice water cups, handing one to Toby as the kids cheer.",
-        "line": "Cold water first, team!"
-       }
-      ]
-     },
-     {
-      "location": 1,
-      "opening": "Moon slides the electrical service panel door open under the freezer compartment inside the truck.",
-      "light": "Under-cabinet LED strip casting clean white highlights on stainless steel and copper wires.",
-      "camera": "Snappy tight interior tracking on Moon's focused hands.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Close-up insert of the electrical fuse panel",
-        "action": "Moon lines up the four brass prongs and clicks the new black relay into place with a snap.",
-        "line": "Relay is seated."
-       },
-       {
-        "t": "3-6s",
-        "shot": "Medium shot of Moon and Pearl",
-        "action": "Moon flips the red master circuit breaker switch up; panel LEDs flicker on.",
-        "line": "Power restored."
-       },
-       {
-        "t": "6-8s",
-        "shot": "Close-up on Pearl listening intently",
-        "action": "The compressor underneath emits an agonizing low hum, shuddering violently without spinning up.",
-        "line": "Why is it humming?"
-       }
-      ]
-     },
-     {
-      "location": 0,
-      "opening": "Moon pushes through the cab door of the pink ice cream truck, leaning across the steering column.",
-      "light": "Harsh sun glinting off the dusty dashboard dials through the front windshield.",
-      "camera": "High-tension push-in ending on an unresolved cliffhanger freeze.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Over-the-shoulder shot looking past Moon at the dashboard",
-        "action": "Moon taps the glass face of the analog battery voltmeter with a greasy finger.",
-        "line": "Motor lacks voltage."
-       },
-       {
-        "t": "3-6s",
-        "shot": "Extreme close-up insert of the voltmeter needle",
-        "action": "The needle vibrates and drops steeply from twelve volts down to nine volts in the red zone.",
-        "line": "Nine volts under load."
-       },
-       {
-        "t": "6-8s",
-        "shot": "Close-up on Moon's wide, shocked eyes behind his glasses",
-        "action": "Moon freezes in disbelief as Bob and Pearl look in through the driver window with pure dread.",
-        "line": "The alternator is dead."
-       }
-      ]
-     }
-    ],
-    "thumbnail": "Close-up of a young mechanic in round glasses staring in shock at a dashboard voltage gauge dipping into the red zone inside an ice cream truck.",
-    "hook_text": "The new part didn't work",
-    "caption": "Always free - Part 2/3. Part 3 comes tomorrow. Follow so you don't miss it!\n\nThe new relay clicked in, but the freezer barely hummed...\nWould you know how to find the real electrical problem?\n#mechanic #kindness #icecream #cartoon",
-    "clips": [
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Everything is ruined...\" \"Standard blower relay.\" \"Bob has that.\".\nLIGHTING: Golden afternoon sun through the side window cutting across the stainless steel counters.\nCAMERA: 9:16 vertical, cinematic, Handheld eye-level cinematic framing with rapid insert cuts.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Continuing directly from Part 1: Grandma Pearl stands frozen before the quarantined melting freezer tubs while Moon inspects the charred relay switch.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cramped stainless steel interior, 3/4 angle, warm LED under-cabinet strip light reflecting off glass sneeze guards and melting ice cream tubs, soft golden afternoon light from the side window.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): A burnt-out black plastic compressor relay switch with melted pins, and Grandma Pearl's leather-bound daily inventory ledger showing columns of red numbers.\nACTING:\n[0-3s] SHOT: Close-up on Grandma Pearl's distressed face. Pearl presses her hands to her floral apron, looking down at her open ledger. Says: \"Everything is ruined...\"\n[3-6s] SHOT: Extreme close-up insert of the burnt relay. Moon wipes soot off the side stamp reading 12V 40A SPST and pushes his glasses up. Says: \"Standard blower relay.\"\n[6-8s] SHOT: Medium shot of Moon looking out the window. Moon hears a familiar honk down the asphalt lane and gives a calm, confident nod. Says: \"Bob has that.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Special delivery, kid!\" \"Fresh off the shelf!\" \"Cold water first, team!\".\nLIGHTING: Direct harsh midday sunlight reflecting brightly off the orange hood and pink truck panels.\nCAMERA: 9:16 vertical, cinematic, Dynamic low-angle panning shot tracking the vehicle arrival.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob's bright orange tow truck, Big Betty, brakes to a halt beside the pink ice cream truck with a hiss of air brakes.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty asphalt parking lane beside a bright green football field, 3/4 angle, harsh midday sun casting sharp shadows, pale blue sky and distant palm trees, warm cinematic light on the pink truck.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): A burnt-out black plastic compressor relay switch with melted pins, and Grandma Pearl's leather-bound daily inventory ledger showing columns of red numbers.\nACTING:\n[0-3s] SHOT: Medium shot of Big Betty's cab window. Bob leans out the driver window, his mustache twitching with a determined grin. Says: \"Special delivery, kid!\"\n[3-6s] SHOT: Over-the-shoulder shot from Bob to Moon. Bob tosses a brand-new black relay switch across the gap; Moon catches it cleanly. Says: \"Fresh off the shelf!\"\n[6-8s] SHOT: Wide shot beside the truck. Lina steps down holding a tray of ice water cups, handing one to Toby as the kids cheer. Says: \"Cold water first, team!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Relay is seated.\" \"Power restored.\" \"Why is it humming?\".\nLIGHTING: Under-cabinet LED strip casting clean white highlights on stainless steel and copper wires.\nCAMERA: 9:16 vertical, cinematic, Snappy tight interior tracking on Moon's focused hands.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon slides the electrical service panel door open under the freezer compartment inside the truck.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cramped stainless steel interior, 3/4 angle, warm LED under-cabinet strip light reflecting off glass sneeze guards and melting ice cream tubs, soft golden afternoon light from the side window.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): A burnt-out black plastic compressor relay switch with melted pins, and Grandma Pearl's leather-bound daily inventory ledger showing columns of red numbers.\nACTING:\n[0-3s] SHOT: Close-up insert of the electrical fuse panel. Moon lines up the four brass prongs and clicks the new black relay into place with a snap. Says: \"Relay is seated.\"\n[3-6s] SHOT: Medium shot of Moon and Pearl. Moon flips the red master circuit breaker switch up; panel LEDs flicker on. Says: \"Power restored.\"\n[6-8s] SHOT: Close-up on Pearl listening intently. The compressor underneath emits an agonizing low hum, shuddering violently without spinning up. Says: \"Why is it humming?\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Motor lacks voltage.\" \"Nine volts under load.\" \"The alternator is dead.\".\nLIGHTING: Harsh sun glinting off the dusty dashboard dials through the front windshield.\nCAMERA: 9:16 vertical, cinematic, High-tension push-in ending on an unresolved cliffhanger freeze.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon pushes through the cab door of the pink ice cream truck, leaning across the steering column.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty asphalt parking lane beside a bright green football field, 3/4 angle, harsh midday sun casting sharp shadows, pale blue sky and distant palm trees, warm cinematic light on the pink truck.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. GRANDGMA PEARL: tiny old lady with a white bun and round pink glasses, wearing a light floral apron. TOBY: 9-year-old boy, oversized blue football jersey number 7.\nKEY PROPS (same look in every clip): A burnt-out black plastic compressor relay switch with melted pins, and Grandma Pearl's leather-bound daily inventory ledger showing columns of red numbers.\nACTING:\n[0-3s] SHOT: Over-the-shoulder shot looking past Moon at the dashboard. Moon taps the glass face of the analog battery voltmeter with a greasy finger. Says: \"Motor lacks voltage.\"\n[3-6s] SHOT: Extreme close-up insert of the voltmeter needle. The needle vibrates and drops steeply from twelve volts down to nine volts in the red zone. Says: \"Nine volts under load.\"\n[6-8s] SHOT: Close-up on Moon's wide, shocked eyes behind his glasses. Moon freezes in disbelief as Bob and Pearl look in through the driver window with pure dread. Says: \"The alternator is dead.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
-    ],
-    "kind": "series",
-    "series": {
-     "id": 2,
-     "title": "Always free",
-     "part": 2
-    },
-    "lib_id": null,
-    "source": null,
-    "source_title": null
-   },
-   "video": "BAACAgQAAxkDAAIEi2sq5FKhkpyR5FXfA-zgqtx6CqDWAAIkIQACMEhZUf2EhEvzmhWGPQQ",
-   "posted": [],
-   "assets": {
-    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_l0tjf2LPnBkT4lmZcQGRl2HEUZQ0S81v/output_50f7a87553504ad595799857ab4a9eb1.png",
-    "locs": [
-     "https://platform-outputs.agnes-ai.space/images/t2i/task_exWNYDuNLn83Vqw8O6soUbCQqSzTQWRI/output_d1349041f74444c0bb859e7f7f456e48.png",
-     "https://platform-outputs.agnes-ai.space/images/t2i/task_ipUBUuE9hRXaEoLAevp0OM7DyGhj7Rel/output_d6452a67355a442382e311fd3a509710.png"
-    ]
-   },
-   "advanced": true,
-   "made": 1797973075.5032613
-  },
   {
    "idea": {
     "title": "Always free | Part 3/3",
@@ -3441,6 +3276,17 @@
    "kind": "single",
    "series": null,
    "at": 1798183282.7096415
+  },
+  {
+   "title": "Always free | Part 2/3",
+   "video": "BAACAgQAAxkDAAIEi2sq5FKhkpyR5FXfA-zgqtx6CqDWAAIkIQACMEhZUf2EhEvzmhWGPQQ",
+   "kind": "series",
+   "series": {
+    "id": 2,
+    "title": "Always free",
+    "part": 2
+   },
+   "at": 1798226509.7623627
   }
  ],
  "used_series": [
