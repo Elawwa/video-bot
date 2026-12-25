@@ -1,7 +1,180 @@
 {
  "offset": 853478306,
  "slot": "2026-12-24-21",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "He mocked their rusty tow truck... then this happened",
+   "why": "Remixes the underdog garage contest formula with a clever practical trick and a satisfying callback line.",
+   "story": {
+    "shape": "3",
+    "hook": "Rival mechanic Victor mocks Bob's vintage tow truck during Moonport's official maintenance contest.",
+    "turn": "The test engine is an old mechanical pump with no digital ports, which Moon solves using an analog bleed wrench.",
+    "callback": "\"With this truck?\""
+   },
+   "beat_sheet": [
+    "Victor mocks Bob's rusty tow truck at Moonport Town Hall Square -> Lina defends Big Betty while the Town Official announces the emergency pump start test -> so Victor tries using his modern digital scanner on an analog engine.",
+    "Victor's digital scanner fails because the vintage motor has no OBD computer port -> Victor panics while the town official counts down -> so Moon spots the simple mechanical air lock in the fuel line.",
+    "Moon pushes his glasses up and grabs a manual bleed wrench from Big Betty -> he vents the trapped air in the analog line -> so the classic engine roars to life instantly.",
+    "Bob receives the official town maintenance badge -> Victor's high-tech van breaks down and he sheepishly asks for a tow -> Bob winks and uses Victor's own mocking phrase as the callback."
+   ],
+   "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Quiet and clever. BOB: short, round man, 50, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. Dramatic and proud. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. Sharp, quick and protective. VICTOR: tall rival garage owner, slick grey hair, shiny black jacket, arrogant smirk. TOWN MAYOR: older man in a brown suit, white hair, carrying a brass town badge.",
+   "music": "fun",
+   "key_props": "Big Betty: old orange tow truck with visible rust spots and shiny chrome fender. Modern digital scanner: sleek white device with glowing red screen blinking 'ERROR: NO OBD PORT'. Vintage manual wrench: heavy steel bleed key.",
+   "locations": [
+    {
+     "name": "Moonport Town Hall Square",
+     "look": "Cobblestone square in Moonport, historic clock tower, brick fountain, warm golden late-afternoon sunlight casting long diagonal shadows across vintage and modern vehicles."
+    }
+   ],
+   "shots": [
+    {
+     "location": 0,
+     "opening": "Victor standing near his sleek black van in Moonport Town Hall Square, smirking down at Bob's orange truck.",
+     "light": "Warm golden sunset light hitting Victor's slick grey hair and black jacket.",
+     "camera": "Dynamic mix of close-up, wide town square framing, and over-the-shoulder angles.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up on Victor's face as he laughs arrogantly.",
+       "action": "Victor points off-screen with a condescending smirk.",
+       "line": "With that truck?"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Wide shot of Moonport Town Hall Square showing the clock tower, Big Betty, and Victor's sleek van.",
+       "action": "Lina steps forward sharply in front of Bob, crossing her arms defensively.",
+       "line": "Big Betty outworks your plastic toys!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Over-the-shoulder behind Victor looking at Bob and Moon beside Big Betty.",
+       "action": "Bob pats Big Betty's orange fender proudly while Moon watches calmly.",
+       "line": "She never lets us down!"
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "The Town Mayor steps up to a dusty 1950s cast-iron emergency water pump set up in the square.",
+     "light": "Direct afternoon sunlight illuminating the green cast-iron pump and glowing digital screen.",
+     "camera": "Medium shot transitioning to over-the-shoulder and an extreme close-up insert.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium shot of the Mayor pointing to the heavy vintage pump.",
+       "action": "The Mayor checks his pocket watch and gestures to both mechanics.",
+       "line": "First to start it wins!"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Over-the-shoulder behind Victor plugging a digital wire into the analog engine side.",
+       "action": "Victor plugs his sleek scanner into the plain metal casing; nothing connects.",
+       "line": "Where is the scanner port?!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Extreme close-up insert of the digital scanner screen flashing bright red.",
+       "action": "The digital screen blinks red text reading ERROR: NO COMPUTER PORT while Victor sweats.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Moon watching Victor panic, maintaining a calm half-smile beside Big Betty.",
+     "light": "Soft golden rim light accentuating Moon's dark hair and blue overalls.",
+     "camera": "Close-up on Moon, medium shot action, and extreme close-up insert of the key tool.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up on Moon's face as he observes the old motor.",
+       "action": "Moon calmly raises one finger and pushes his round glasses up his nose.",
+       "line": "Analog fuel lock."
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium shot of Moon reaching into Big Betty's side tool compartment.",
+       "action": "Moon pulls out a simple steel manual bleed wrench from a canvas tool wrap.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Extreme close-up insert of Moon's hands turning the manual valve on the engine.",
+       "action": "The wrench loosens the copper valve, releasing a small hiss of trapped air.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "The vintage emergency pump engine shaking and puffing clean gray smoke into the sunlight.",
+     "light": "Bright golden sunset flooding the town square as the motor runs smoothly.",
+     "camera": "Wide shot of victory, over-the-shoulder interaction, and tight reaction close-up.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Wide shot of the vintage engine roaring to life with steady mechanical thrums.",
+       "action": "The Mayor hands Bob a polished brass town maintenance badge; Bob beams with joy.",
+       "line": "Bob's Garage gets the contract!"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Over-the-shoulder behind Bob looking at Victor holding tow cables near his stalled van.",
+       "action": "Victor points sheepishly to his modern tech van's dead engine with an embarrassed grin.",
+       "line": "Can you tow my van?"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up of Bob sitting proudly inside Big Betty's cab alongside Moon and Lina.",
+       "action": "Bob leans out the window, winking with a triumphant smile as Lina gives a cheery wave.",
+       "line": "With this truck?"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "3D render style, warm golden sunset light in Moonport town square. Close-up on Moon pushing his round glasses up with one finger, holding a vintage steel wrench, while Bob in his yellow shirt smiles proudly next to Big Betty's orange fender.",
+   "hook_text": "He mocked the wrong truck",
+   "caption": "Never underestimate a classic tow truck and a smart mechanic! Who was right in the end?\nWhat would you do if your modern tech failed in a contest?\n#sea-moon #animation #mechanic #karma",
+   "clips": [
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"With that truck?\" \"Big Betty outworks your plastic toys!\" \"She never lets us down!\".\nLIGHTING: Warm golden sunset light hitting Victor's slick grey hair and black jacket.\nCAMERA: 9:16 vertical, cinematic, Dynamic mix of close-up, wide town square framing, and over-the-shoulder angles.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Victor standing near his sleek black van in Moonport Town Hall Square, smirking down at Bob's orange truck.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cobblestone square in Moonport, historic clock tower, brick fountain, warm golden late-afternoon sunlight casting long diagonal shadows across vintage and modern vehicles.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Quiet and clever. BOB: short, round man, 50, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. Dramatic and proud. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. Sharp, quick and protective. VICTOR: tall rival garage owner, slick grey hair, shiny black jacket, arrogant smirk. TOWN MAYOR: older man in a brown suit, white hair, carrying a brass town badge.\nKEY PROPS (same look in every clip): Big Betty: old orange tow truck with visible rust spots and shiny chrome fender. Modern digital scanner: sleek white device with glowing red screen blinking 'ERROR: NO OBD PORT'. Vintage manual wrench: heavy steel bleed key.\nACTING:\n[0-3s] SHOT: Close-up on Victor's face as he laughs arrogantly.. Victor points off-screen with a condescending smirk. Says: \"With that truck?\"\n[3-6s] SHOT: Wide shot of Moonport Town Hall Square showing the clock tower, Big Betty, and Victor's sleek van.. Lina steps forward sharply in front of Bob, crossing her arms defensively. Says: \"Big Betty outworks your plastic toys!\"\n[6-8s] SHOT: Over-the-shoulder behind Victor looking at Bob and Moon beside Big Betty.. Bob pats Big Betty's orange fender proudly while Moon watches calmly. Says: \"She never lets us down!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"First to start it wins!\" \"Where is the scanner port?!\".\nLIGHTING: Direct afternoon sunlight illuminating the green cast-iron pump and glowing digital screen.\nCAMERA: 9:16 vertical, cinematic, Medium shot transitioning to over-the-shoulder and an extreme close-up insert.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: The Town Mayor steps up to a dusty 1950s cast-iron emergency water pump set up in the square.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cobblestone square in Moonport, historic clock tower, brick fountain, warm golden late-afternoon sunlight casting long diagonal shadows across vintage and modern vehicles.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Quiet and clever. BOB: short, round man, 50, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. Dramatic and proud. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. Sharp, quick and protective. VICTOR: tall rival garage owner, slick grey hair, shiny black jacket, arrogant smirk. TOWN MAYOR: older man in a brown suit, white hair, carrying a brass town badge.\nKEY PROPS (same look in every clip): Big Betty: old orange tow truck with visible rust spots and shiny chrome fender. Modern digital scanner: sleek white device with glowing red screen blinking 'ERROR: NO OBD PORT'. Vintage manual wrench: heavy steel bleed key.\nACTING:\n[0-3s] SHOT: Medium shot of the Mayor pointing to the heavy vintage pump.. The Mayor checks his pocket watch and gestures to both mechanics. Says: \"First to start it wins!\"\n[3-6s] SHOT: Over-the-shoulder behind Victor plugging a digital wire into the analog engine side.. Victor plugs his sleek scanner into the plain metal casing; nothing connects. Says: \"Where is the scanner port?!\"\n[6-8s] SHOT: Extreme close-up insert of the digital scanner screen flashing bright red.. The digital screen blinks red text reading ERROR: NO COMPUTER PORT while Victor sweats.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Analog fuel lock.\".\nLIGHTING: Soft golden rim light accentuating Moon's dark hair and blue overalls.\nCAMERA: 9:16 vertical, cinematic, Close-up on Moon, medium shot action, and extreme close-up insert of the key tool.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon watching Victor panic, maintaining a calm half-smile beside Big Betty.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cobblestone square in Moonport, historic clock tower, brick fountain, warm golden late-afternoon sunlight casting long diagonal shadows across vintage and modern vehicles.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Quiet and clever. BOB: short, round man, 50, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. Dramatic and proud. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. Sharp, quick and protective. VICTOR: tall rival garage owner, slick grey hair, shiny black jacket, arrogant smirk. TOWN MAYOR: older man in a brown suit, white hair, carrying a brass town badge.\nKEY PROPS (same look in every clip): Big Betty: old orange tow truck with visible rust spots and shiny chrome fender. Modern digital scanner: sleek white device with glowing red screen blinking 'ERROR: NO OBD PORT'. Vintage manual wrench: heavy steel bleed key.\nACTING:\n[0-3s] SHOT: Close-up on Moon's face as he observes the old motor.. Moon calmly raises one finger and pushes his round glasses up his nose. Says: \"Analog fuel lock.\"\n[3-6s] SHOT: Medium shot of Moon reaching into Big Betty's side tool compartment.. Moon pulls out a simple steel manual bleed wrench from a canvas tool wrap.\n[6-8s] SHOT: Extreme close-up insert of Moon's hands turning the manual valve on the engine.. The wrench loosens the copper valve, releasing a small hiss of trapped air.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Bob's Garage gets the contract!\" \"Can you tow my van?\" \"With this truck?\".\nLIGHTING: Bright golden sunset flooding the town square as the motor runs smoothly.\nCAMERA: 9:16 vertical, cinematic, Wide shot of victory, over-the-shoulder interaction, and tight reaction close-up.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: The vintage emergency pump engine shaking and puffing clean gray smoke into the sunlight.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cobblestone square in Moonport, historic clock tower, brick fountain, warm golden late-afternoon sunlight casting long diagonal shadows across vintage and modern vehicles.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Quiet and clever. BOB: short, round man, 50, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. Dramatic and proud. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. Sharp, quick and protective. VICTOR: tall rival garage owner, slick grey hair, shiny black jacket, arrogant smirk. TOWN MAYOR: older man in a brown suit, white hair, carrying a brass town badge.\nKEY PROPS (same look in every clip): Big Betty: old orange tow truck with visible rust spots and shiny chrome fender. Modern digital scanner: sleek white device with glowing red screen blinking 'ERROR: NO OBD PORT'. Vintage manual wrench: heavy steel bleed key.\nACTING:\n[0-3s] SHOT: Wide shot of the vintage engine roaring to life with steady mechanical thrums.. The Mayor hands Bob a polished brass town maintenance badge; Bob beams with joy. Says: \"Bob's Garage gets the contract!\"\n[3-6s] SHOT: Over-the-shoulder behind Bob looking at Victor holding tow cables near his stalled van.. Victor points sheepishly to his modern tech van's dead engine with an embarrassed grin. Says: \"Can you tow my van?\"\n[6-8s] SHOT: Close-up of Bob sitting proudly inside Big Betty's cab alongside Moon and Lina.. Bob leans out the window, winking with a triumphant smile as Lina gives a cheery wave. Says: \"With this truck?\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+   ],
+   "kind": "single",
+   "lib_id": 13,
+   "source": null,
+   "source_title": null
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": "task_gxhZHB8aXiACxX7uDqFWe6XQ18rvVNiz",
+    "t": 1798157925.5625916,
+    "file": "BAACAgQAAxkDAAIICmstuL31b46wwoTs7XnMcGV3KTVdAAKVIgACuAZxUZN5PvVvy3Y6PQQ"
+   },
+   {
+    "id": null,
+    "t": 1798159016.7738338
+   },
+   {
+    "id": "task_A3Cc1DzufT9s7krPJLvx6xrLGjtrd7zJ",
+    "t": 1798158542.257762
+   },
+   {
+    "id": null,
+    "t": 1798159017.240852
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_6eTP2S8ZUZbSgBU9goSwQMBJdWNLdaN7/output_cb611f10291b4c64af1cecf30b860767.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_o3zZM1yDFeAYiZJrUwJyVYYKnMAWTtDf/output_d7f2fdf4767342c881e42c12466e0cd4.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -34,7 +207,8 @@
   "The kid mechanic | Part 1/3",
   "The kid mechanic | Part 2/3",
   "He mocked the young mechanic until this happened",
-  "He left a 50-cent tip... then saved the shop"
+  "He left a 50-cent tip... then saved the shop",
+  "He mocked their rusty tow truck... then this happened"
  ],
  "auto": true,
  "full_auto_v1": true,
@@ -52,7 +226,8 @@
   9,
   10,
   11,
-  12
+  12,
+  13
  ],
  "queue": [],
  "owed": [],
@@ -2021,7 +2196,7 @@
    ]
   }
  },
- "last_single_shape": "reveal",
+ "last_single_shape": "underdog",
  "tiktok_backfill": {
   "done": true,
   "sent": [
