@@ -1,7 +1,180 @@
 {
  "offset": 853478306,
  "slot": "2026-12-24-21",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "He tried to fake a free meal... karma caught him",
+   "why": "Remixes the fake voucher scam with classic Moonport diner karma and an embarrassing backfire.",
+   "story": {
+    "shape": "1",
+    "hook": "Rex slams a fake free-meal voucher onto Bob's diner counter to skip paying a huge bill.",
+    "turn": "Lina flips the ticket over and reveals Rex wrote his own expiration date three years ago.",
+    "callback": "Dessert is on you."
+   },
+   "beat_sheet": [
+    "Rex waves a paper voucher to dodge a $70 bill and arrogantly demands free pie ->",
+    "Chef Gus and Bob are baffled while Moon spots something suspicious on the paper ->",
+    "Lina flips the voucher over, revealing Rex's own handwriting proved it expired three years ago ->",
+    "Chef Gus delivers a massive bill with the dessert, and Lina returns Rex's exact boast."
+   ],
+   "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, confident smile, wearing red zip jacket over white T-shirt and blue jeans. REX: flashy rich young man, slick blond hair, gold sunglasses pushed onto forehead, white blazer. CHEF GUS: big loud cook, bald head, bushy brown beard, clean white apron over grey shirt.",
+   "music": "fun",
+   "key_props": "A grease-stained paper voucher with handwritten blue ballpoint ink on the back reading 'REX - EXPIRED 2021', and a foot-long diner receipt.",
+   "locations": [
+    {
+     "name": "Harbor Diner",
+     "look": "Empty retro seaside diner, red vinyl booths, chrome bar stools, checkered linoleum floor, 3/4 angle looking at counter, golden late-afternoon sunlight streaming through large front sea-view windows onto laminate surfaces."
+    }
+   ],
+   "shots": [
+    {
+     "location": 0,
+     "opening": "Rex slamming a crumpled paper voucher directly onto the diner counter right in front of Bob's startled face.",
+     "light": "Warm golden afternoon sunlight cutting across the counter, highlighting Rex's smug grin.",
+     "camera": "Dynamic handheld moving from close-up impact to snappy over-the-shoulder cuts.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up on Rex's smug face slamming paper down",
+       "action": "Rex smirks arrogantly, tapping his gold ring on the counter voucher.",
+       "line": "I don't pay. Free ticket!"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Over-the-shoulder looking at Bob's alarmed face",
+       "action": "Bob's mustache twitches in panic as he clutches a seventy-dollar receipt.",
+       "line": "Wait, that's seventy dollars!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Medium shot of Rex sliding into red booth",
+       "action": "Rex kicks his feet up on the booth seat and points to the pie display.",
+       "line": "Dessert is on you!"
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Chef Gus picking up the grease-spotted voucher behind the counter, scratching his bald head in confusion.",
+     "light": "Overhead warm diner pendant lights reflecting off Gus's puzzled brow.",
+     "camera": "Steady medium shots contrasting Gus's confusion with Rex's smug confidence.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium close-up of Chef Gus examining paper",
+       "action": "Gus squints at the faded paper, turning it sideways with a deep frown.",
+       "line": "I never printed this."
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium shot of Rex snapping his fingers",
+       "action": "Rex gestures grandly toward the glass dessert case with a mocking wink.",
+       "line": "Triple chocolate pie. Hurry up!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up of Moon sitting nearby",
+       "action": "Moon calmly pushes up his round black glasses with one finger, his eyes narrowing at the voucher.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Lina walking briskly up to the counter in her red zip jacket and plucking the paper straight from Gus's hand.",
+     "light": "Bright window light gleaming across Lina's confident expression and the glossy counter.",
+     "camera": "Snappy push-in on Lina to an extreme macro insert of the evidence.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium shot of Lina stepping forward",
+       "action": "Lina snatches the voucher with a playful smirk, flipping it deftly in her fingers.",
+       "line": "Let me see that."
+      },
+      {
+       "t": "3-6s",
+       "shot": "Extreme close-up insert of the voucher back",
+       "action": "Lina's thumb reveals Rex's sloppy blue cursive handwriting: 'Issued to Rex - Expired 3 years ago'.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Big close-up of Rex's face",
+       "action": "Rex's smug grin freezes and drops into wide-eyed, sweaty horror.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Chef Gus slamming down a towering chocolate sundae alongside a ridiculously long printed paper bill onto Rex's table.",
+     "light": "Golden sunlight bathing the diner booth in warm, satisfying clarity.",
+     "camera": "Medium tracking shot landing on a wide reaction tableau.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium shot of Gus slamming bill and dessert",
+       "action": "Gus drops the foot-long bill right onto Rex's lap with a booming grin.",
+       "line": "Order up, big spender!"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Over-the-shoulder of Lina leaning over the booth",
+       "action": "Lina gives Rex a bright, knowing wink while tapping the enormous total on the receipt.",
+       "line": "Dessert is on you."
+      },
+      {
+       "t": "6-8s",
+       "shot": "Wide shot of diner booth",
+       "action": "Bob laughs heartily wiping a happy tear, Moon sips his soda, and Rex desperately turns inside-out empty pockets.",
+       "line": ""
+      }
+     ]
+    }
+   ],
+   "thumbnail": "Rex sweating in shock at a diner booth as Lina smirks holding a handwritten expired coupon in front of a giant diner bill, 3D animated style.",
+   "hook_text": "He tried to fake it",
+   "caption": "He waved a fake coupon to skip his $70 diner bill, but forgot one tiny detail.\nWould you make him wash dishes or pay double?\n#instantkarma #cartoon #satisfying #moonport",
+   "clips": [
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"I don't pay. Free ticket!\" \"Wait, that's seventy dollars!\" \"Dessert is on you!\".\nLIGHTING: Warm golden afternoon sunlight cutting across the counter, highlighting Rex's smug grin.\nCAMERA: 9:16 vertical, cinematic, Dynamic handheld moving from close-up impact to snappy over-the-shoulder cuts.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex slamming a crumpled paper voucher directly onto the diner counter right in front of Bob's startled face.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty retro seaside diner, red vinyl booths, chrome bar stools, checkered linoleum floor, 3/4 angle looking at counter, golden late-afternoon sunlight streaming through large front sea-view windows onto laminate surfaces.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, confident smile, wearing red zip jacket over white T-shirt and blue jeans. REX: flashy rich young man, slick blond hair, gold sunglasses pushed onto forehead, white blazer. CHEF GUS: big loud cook, bald head, bushy brown beard, clean white apron over grey shirt.\nKEY PROPS (same look in every clip): A grease-stained paper voucher with handwritten blue ballpoint ink on the back reading 'REX - EXPIRED 2021', and a foot-long diner receipt.\nACTING:\n[0-3s] SHOT: Close-up on Rex's smug face slamming paper down. Rex smirks arrogantly, tapping his gold ring on the counter voucher. Says: \"I don't pay. Free ticket!\"\n[3-6s] SHOT: Over-the-shoulder looking at Bob's alarmed face. Bob's mustache twitches in panic as he clutches a seventy-dollar receipt. Says: \"Wait, that's seventy dollars!\"\n[6-8s] SHOT: Medium shot of Rex sliding into red booth. Rex kicks his feet up on the booth seat and points to the pie display. Says: \"Dessert is on you!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"I never printed this.\" \"Triple chocolate pie. Hurry up!\".\nLIGHTING: Overhead warm diner pendant lights reflecting off Gus's puzzled brow.\nCAMERA: 9:16 vertical, cinematic, Steady medium shots contrasting Gus's confusion with Rex's smug confidence.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Chef Gus picking up the grease-spotted voucher behind the counter, scratching his bald head in confusion.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty retro seaside diner, red vinyl booths, chrome bar stools, checkered linoleum floor, 3/4 angle looking at counter, golden late-afternoon sunlight streaming through large front sea-view windows onto laminate surfaces.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, confident smile, wearing red zip jacket over white T-shirt and blue jeans. REX: flashy rich young man, slick blond hair, gold sunglasses pushed onto forehead, white blazer. CHEF GUS: big loud cook, bald head, bushy brown beard, clean white apron over grey shirt.\nKEY PROPS (same look in every clip): A grease-stained paper voucher with handwritten blue ballpoint ink on the back reading 'REX - EXPIRED 2021', and a foot-long diner receipt.\nACTING:\n[0-3s] SHOT: Medium close-up of Chef Gus examining paper. Gus squints at the faded paper, turning it sideways with a deep frown. Says: \"I never printed this.\"\n[3-6s] SHOT: Medium shot of Rex snapping his fingers. Rex gestures grandly toward the glass dessert case with a mocking wink. Says: \"Triple chocolate pie. Hurry up!\"\n[6-8s] SHOT: Close-up of Moon sitting nearby. Moon calmly pushes up his round black glasses with one finger, his eyes narrowing at the voucher.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Let me see that.\".\nLIGHTING: Bright window light gleaming across Lina's confident expression and the glossy counter.\nCAMERA: 9:16 vertical, cinematic, Snappy push-in on Lina to an extreme macro insert of the evidence.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Lina walking briskly up to the counter in her red zip jacket and plucking the paper straight from Gus's hand.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty retro seaside diner, red vinyl booths, chrome bar stools, checkered linoleum floor, 3/4 angle looking at counter, golden late-afternoon sunlight streaming through large front sea-view windows onto laminate surfaces.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, confident smile, wearing red zip jacket over white T-shirt and blue jeans. REX: flashy rich young man, slick blond hair, gold sunglasses pushed onto forehead, white blazer. CHEF GUS: big loud cook, bald head, bushy brown beard, clean white apron over grey shirt.\nKEY PROPS (same look in every clip): A grease-stained paper voucher with handwritten blue ballpoint ink on the back reading 'REX - EXPIRED 2021', and a foot-long diner receipt.\nACTING:\n[0-3s] SHOT: Medium shot of Lina stepping forward. Lina snatches the voucher with a playful smirk, flipping it deftly in her fingers. Says: \"Let me see that.\"\n[3-6s] SHOT: Extreme close-up insert of the voucher back. Lina's thumb reveals Rex's sloppy blue cursive handwriting: 'Issued to Rex - Expired 3 years ago'.\n[6-8s] SHOT: Big close-up of Rex's face. Rex's smug grin freezes and drops into wide-eyed, sweaty horror.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Order up, big spender!\" \"Dessert is on you.\".\nLIGHTING: Golden sunlight bathing the diner booth in warm, satisfying clarity.\nCAMERA: 9:16 vertical, cinematic, Medium tracking shot landing on a wide reaction tableau.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Chef Gus slamming down a towering chocolate sundae alongside a ridiculously long printed paper bill onto Rex's table.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty retro seaside diner, red vinyl booths, chrome bar stools, checkered linoleum floor, 3/4 angle looking at counter, golden late-afternoon sunlight streaming through large front sea-view windows onto laminate surfaces.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, green eyes, confident smile, wearing red zip jacket over white T-shirt and blue jeans. REX: flashy rich young man, slick blond hair, gold sunglasses pushed onto forehead, white blazer. CHEF GUS: big loud cook, bald head, bushy brown beard, clean white apron over grey shirt.\nKEY PROPS (same look in every clip): A grease-stained paper voucher with handwritten blue ballpoint ink on the back reading 'REX - EXPIRED 2021', and a foot-long diner receipt.\nACTING:\n[0-3s] SHOT: Medium shot of Gus slamming bill and dessert. Gus drops the foot-long bill right onto Rex's lap with a booming grin. Says: \"Order up, big spender!\"\n[3-6s] SHOT: Over-the-shoulder of Lina leaning over the booth. Lina gives Rex a bright, knowing wink while tapping the enormous total on the receipt. Says: \"Dessert is on you.\"\n[6-8s] SHOT: Wide shot of diner booth. Bob laughs heartily wiping a happy tear, Moon sips his soda, and Rex desperately turns inside-out empty pockets.\nNatural lip sync, no subtitles, no on-screen text, no logos."
+   ],
+   "kind": "single",
+   "lib_id": 14,
+   "source": null,
+   "source_title": null
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": "task_B2TaB151tytLRQ03b3cam84XQ18PwKi6",
+    "t": 1798161997.03969,
+    "file": "BAACAgQAAxkDAAIIJ2styNYMTKh7fOvb-BmN8UZDkwPCAALOIgACuAZxURpf2dEjWN_GPQQ"
+   },
+   {
+    "id": null,
+    "t": 1798163201.2945895
+   },
+   {
+    "id": null,
+    "t": 1798163201.5343187
+   },
+   {
+    "id": null,
+    "t": 1798163201.775987
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_LR61AZS2eA9mLZCTjj8PrqUADEedzqqW/output_1ec7efb7b6dd4052974635aa4c4df7b1.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_fHSejbRMzVrpbb4CVHw6I3P7SNbHWdvS/output_0d9024ea7ac74b5ca5047664650f7283.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -35,7 +208,8 @@
   "The kid mechanic | Part 2/3",
   "He mocked the young mechanic until this happened",
   "He left a 50-cent tip... then saved the shop",
-  "He mocked their rusty tow truck... then this happened"
+  "He mocked their rusty tow truck... then this happened",
+  "He tried to fake a free meal... karma caught him"
  ],
  "auto": true,
  "full_auto_v1": true,
@@ -54,7 +228,8 @@
   10,
   11,
   12,
-  13
+  13,
+  14
  ],
  "queue": [],
  "owed": [],
@@ -2179,7 +2354,7 @@
    ]
   }
  },
- "last_single_shape": "underdog",
+ "last_single_shape": "karma",
  "tiktok_backfill": {
   "done": true,
   "sent": [
