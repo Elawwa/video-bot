@@ -1,7 +1,187 @@
 {
  "offset": 853478306,
  "slot": "2026-12-25-9",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "The rainy bus stop | Part 1/3",
+   "why": "Remixes the kindness and underdog formulas: a small act of warmth (lending a jacket) under extreme time pressure, leading to an unexpected crisis.",
+   "story": {
+    "shape": "2",
+    "hook": "Lina is stranded at a bus stop in pouring rain with 20 minutes to reach her dream job interview.",
+    "turn": "Bob and Moon rescue her in Big Betty, but Bob forces the sticky gear linkage to conquer the steep hill fast.",
+    "callback": "You lent me your coat."
+   },
+   "beat_sheet": [
+    "Rain strands Lina at the bus stop when her bus is cancelled 20 minutes before her hotel interview -> so Moon and Bob pull up in their tow truck to save her schedule -> so Moon notices her soaked sleeve and gives her his dry navy jacket while Bob pushes the truck up a steep slope -> but the forced gear linkage snaps with a loud clank, leaving them stuck on the hill."
+   ],
+   "characters": "MOON: slim young man, 22, dark messy hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper ponytail, light freckles, green eyes, wearing neat grey interview suit with bright red blouse underneath.",
+   "music": "warm",
+   "key_props": "Grand Bay Hotel job application folder; worn metal gear linkage on orange tow truck dash; Moon's oversized navy mechanic jacket with 'Bob's Garage' stitched on pocket.",
+   "locations": [
+    {
+     "name": "Coast Road Bus Stop",
+     "look": "Lonely coastal bus shelter under heavy rain, 3/4 angle, glowing red LED sign, wet asphalt reflecting streetlights."
+    },
+    {
+     "name": "Steep Hotel Driveway",
+     "look": "Very steep asphalt incline leading to grand hotel gate, 3/4 angle, heavy rainfall lit by tow truck headlights."
+    }
+   ],
+   "shots": [
+    {
+     "location": 0,
+     "opening": "Close-up on Lina's anxious face under the leaking shelter roof as rain pours down.",
+     "light": "Dim streetlamp key light reflecting off wet glass and raindrops on Lina's face.",
+     "camera": "Handheld eye-level close-up switching to low-angle medium shot.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up on Lina looking down at her wristwatch with deep concern.",
+       "action": "Lina taps her wrist watch nervously, eyes wide with panic.",
+       "line": "Twenty minutes left..."
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium shot of digital bus stop sign above Lina.",
+       "action": "The red LED screen flashes from NEXT BUS: 2 MIN to BUS CANCELLED.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up insert of rain dripping straight onto Lina's interview suit sleeve.",
+       "action": "Lina flinches as cold rain soaks her right sleeve, clutching her job folder tight.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Bright headlights cut through the rain as Big Betty, the orange tow truck, skids to a stop.",
+     "light": "Warm orange side glow from tow truck running lights casting warm light on Lina.",
+     "camera": "Dynamic low-angle tracking shot to mid-range cab shot.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium shot of Moon throwing open the passenger door of the orange tow truck.",
+       "action": "Moon leans out into the rain, gesturing urgently for Lina to get inside.",
+       "line": "Get in, Lina!"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Over-the-shoulder shot from Moon looking down at Lina climbing in.",
+       "action": "Lina jumps inside holding a folder labeled Grand Bay Hotel Manager Candidate.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up of Bob wrestling with the truck's gear lever in the driver's seat.",
+       "action": "Bob groans, wincing as he grinds the gear lever into place.",
+       "line": "Second gear's sticky... shortcut time!"
+      }
+     ]
+    },
+    {
+     "location": 1,
+     "opening": "Inside the warm truck cab looking out at rain streaming down the front windshield.",
+     "light": "Soft amber dashboard illumination casting warm reflections on Moon and Lina.",
+     "camera": "Close-up interior dynamic angle shifting to over-the-shoulder wide.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up insert of water dripping off Lina's wet sleeve onto her folder.",
+       "action": "Lina shivers, trying to shield her resume folder with her hand.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium shot of Moon pulling off his heavy navy mechanic jacket.",
+       "action": "Moon slips off his oversized navy work jacket and gently places it over Lina's shoulders.",
+       "line": "Take this. Stay dry."
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up of Lina looking at Moon with a warm, surprised smile.",
+       "action": "Lina pulls the oversized navy jacket tight over her wet suit jacket.",
+       "line": "Thanks, Moon. Lifesaver."
+      }
+     ]
+    },
+    {
+     "location": 1,
+     "opening": "Wide shot outside showing Big Betty roaring up the extremely steep hotel hill in heavy rain.",
+     "light": "Harsh yellow headlights piercing grey rain mist on the steep slope.",
+     "camera": "Low-angle side tracking shot ending on dramatic interior close-up freeze frame.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Wide shot of the orange truck straining up the steep muddy incline.",
+       "action": "Engine roars loudly as the truck slows down on the steep hill.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Close-up insert of Bob's hand violently forcing the gear stick downward.",
+       "action": "Bob slams the lever hard. A loud metallic CLANK echoes, and the stick snaps limp.",
+       "line": "Pushing hard! Hold on!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up on Bob's panicked face as the truck stops mid-slope and engine cuts.",
+       "action": "Bob grabs the steering wheel in terror; Lina gasps in shock looking out the window.",
+       "line": "The shifter... it snapped!"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "3D animated style close-up of a shocked young mechanic with glasses and an emotional driver in an orange truck stranded on a steep rainy hill",
+   "hook_text": "20 minutes to save her dream",
+   "caption": "The rainy bus stop - Part 1/3. Part 2 comes tomorrow. Follow so you don't miss it!\n\nHer job interview was in 20 minutes when the truck suddenly broke down on the hill!\nWhat would you do if you were stuck on this slope?\n#mechanic #kindness #animatedstory #cliffhanger",
+   "clips": [
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Twenty minutes left...\".\nLIGHTING: Dim streetlamp key light reflecting off wet glass and raindrops on Lina's face.\nCAMERA: 9:16 vertical, cinematic, Handheld eye-level close-up switching to low-angle medium shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up on Lina's anxious face under the leaking shelter roof as rain pours down.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Lonely coastal bus shelter under heavy rain, 3/4 angle, glowing red LED sign, wet asphalt reflecting streetlights.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark messy hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper ponytail, light freckles, green eyes, wearing neat grey interview suit with bright red blouse underneath.\nKEY PROPS (same look in every clip): Grand Bay Hotel job application folder; worn metal gear linkage on orange tow truck dash; Moon's oversized navy mechanic jacket with 'Bob's Garage' stitched on pocket.\nACTING:\n[0-3s] SHOT: Close-up on Lina looking down at her wristwatch with deep concern.. Lina taps her wrist watch nervously, eyes wide with panic. Says: \"Twenty minutes left...\"\n[3-6s] SHOT: Medium shot of digital bus stop sign above Lina.. The red LED screen flashes from NEXT BUS: 2 MIN to BUS CANCELLED.\n[6-8s] SHOT: Close-up insert of rain dripping straight onto Lina's interview suit sleeve.. Lina flinches as cold rain soaks her right sleeve, clutching her job folder tight.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Get in, Lina!\" \"Second gear's sticky... shortcut time!\".\nLIGHTING: Warm orange side glow from tow truck running lights casting warm light on Lina.\nCAMERA: 9:16 vertical, cinematic, Dynamic low-angle tracking shot to mid-range cab shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bright headlights cut through the rain as Big Betty, the orange tow truck, skids to a stop.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Lonely coastal bus shelter under heavy rain, 3/4 angle, glowing red LED sign, wet asphalt reflecting streetlights.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark messy hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper ponytail, light freckles, green eyes, wearing neat grey interview suit with bright red blouse underneath.\nKEY PROPS (same look in every clip): Grand Bay Hotel job application folder; worn metal gear linkage on orange tow truck dash; Moon's oversized navy mechanic jacket with 'Bob's Garage' stitched on pocket.\nACTING:\n[0-3s] SHOT: Medium shot of Moon throwing open the passenger door of the orange tow truck.. Moon leans out into the rain, gesturing urgently for Lina to get inside. Says: \"Get in, Lina!\"\n[3-6s] SHOT: Over-the-shoulder shot from Moon looking down at Lina climbing in.. Lina jumps inside holding a folder labeled Grand Bay Hotel Manager Candidate.\n[6-8s] SHOT: Close-up of Bob wrestling with the truck's gear lever in the driver's seat.. Bob groans, wincing as he grinds the gear lever into place. Says: \"Second gear's sticky... shortcut time!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Take this. Stay dry.\" \"Thanks, Moon. Lifesaver.\".\nLIGHTING: Soft amber dashboard illumination casting warm reflections on Moon and Lina.\nCAMERA: 9:16 vertical, cinematic, Close-up interior dynamic angle shifting to over-the-shoulder wide.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Inside the warm truck cab looking out at rain streaming down the front windshield.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Very steep asphalt incline leading to grand hotel gate, 3/4 angle, heavy rainfall lit by tow truck headlights.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark messy hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper ponytail, light freckles, green eyes, wearing neat grey interview suit with bright red blouse underneath.\nKEY PROPS (same look in every clip): Grand Bay Hotel job application folder; worn metal gear linkage on orange tow truck dash; Moon's oversized navy mechanic jacket with 'Bob's Garage' stitched on pocket.\nACTING:\n[0-3s] SHOT: Close-up insert of water dripping off Lina's wet sleeve onto her folder.. Lina shivers, trying to shield her resume folder with her hand.\n[3-6s] SHOT: Medium shot of Moon pulling off his heavy navy mechanic jacket.. Moon slips off his oversized navy work jacket and gently places it over Lina's shoulders. Says: \"Take this. Stay dry.\"\n[6-8s] SHOT: Close-up of Lina looking at Moon with a warm, surprised smile.. Lina pulls the oversized navy jacket tight over her wet suit jacket. Says: \"Thanks, Moon. Lifesaver.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Pushing hard! Hold on!\" \"The shifter... it snapped!\".\nLIGHTING: Harsh yellow headlights piercing grey rain mist on the steep slope.\nCAMERA: 9:16 vertical, cinematic, Low-angle side tracking shot ending on dramatic interior close-up freeze frame.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot outside showing Big Betty roaring up the extremely steep hotel hill in heavy rain.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Very steep asphalt incline leading to grand hotel gate, 3/4 angle, heavy rainfall lit by tow truck headlights.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark messy hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper ponytail, light freckles, green eyes, wearing neat grey interview suit with bright red blouse underneath.\nKEY PROPS (same look in every clip): Grand Bay Hotel job application folder; worn metal gear linkage on orange tow truck dash; Moon's oversized navy mechanic jacket with 'Bob's Garage' stitched on pocket.\nACTING:\n[0-3s] SHOT: Wide shot of the orange truck straining up the steep muddy incline.. Engine roars loudly as the truck slows down on the steep hill.\n[3-6s] SHOT: Close-up insert of Bob's hand violently forcing the gear stick downward.. Bob slams the lever hard. A loud metallic CLANK echoes, and the stick snaps limp. Says: \"Pushing hard! Hold on!\"\n[6-8s] SHOT: Close-up on Bob's panicked face as the truck stops mid-slope and engine cuts.. Bob grabs the steering wheel in terror; Lina gasps in shock looking out the window. Says: \"The shifter... it snapped!\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+   ],
+   "kind": "series",
+   "series": {
+    "id": 6,
+    "title": "The rainy bus stop",
+    "part": 1
+   },
+   "lib_id": null,
+   "source": null,
+   "source_title": null
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": "task_Z8xpVPUIn7dqsUcQpngKvXqsqzrBLOqM",
+    "t": 1798217539.72132,
+    "file": "BAACAgQAAxkDAAIJX2suoKoTy5IbliTHH9IeWYGqKDQ3AAIbJgACuAZ5UQlBY5aA-UjoPQQ"
+   },
+   {
+    "id": null,
+    "t": 1798218752.0362
+   },
+   {
+    "id": null,
+    "t": 1798218752.299318
+   },
+   {
+    "id": null,
+    "t": 1798218752.560645
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_enA8MewhIayTp2xx1VhPiuXc3dwbmGMi/output_1600039811824d91b4df37177d8451d4.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_iiQ6Edzx8Tw2mUdrw8zL5wXDbXlb0KWG/output_e866d48622864a4a8b90d6d99d60e1aa.png",
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_T83IrrALXdH5s4xyO67UvmfbmpBIEPhF/output_71f5e60717ed4da6a54fa52f19bedbc0.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -41,7 +221,8 @@
   "The kid mechanic | Part 3/3",
   "Victor's fake repair | Part 1/3",
   "Victor's fake repair | Part 2/3",
-  "Victor's fake repair | Part 3/3"
+  "Victor's fake repair | Part 3/3",
+  "The rainy bus stop | Part 1/3"
  ],
  "auto": true,
  "full_auto_v1": true,
