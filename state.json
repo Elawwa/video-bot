@@ -1,7 +1,184 @@
 {
  "offset": 853478306,
  "slot": "2026-12-25-21",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "He mocked the humble mechanic... karma arrived at the gala",
+   "why": "Remixes the karma formula by tying an arrogant rival's car breakdown directly to his own botched repair work earlier, exposed by a quiet mechanic.",
+   "story": {
+    "shape": "1",
+    "hook": "Victor mocks Moon and Bob at the Grand Bay Hotel, pointing to the Mechanic of the Year trophy.",
+    "turn": "Moon inspects Victor's stalled luxury car outside and fixes the corroded terminal Victor intentionally ignored.",
+    "callback": "Victor demands the trophy, but the organizer gives it to Moon. Lina smiles: \"The prize is mine? Think again.\""
+   },
+   "beat_sheet": [
+    "Victor mocks Bob and Lina by the gala display -> because Victor wants the Mechanic of the Year award to expand his shop -> so Bob and Lina need to prove their skill.",
+    "Victor walks out to his luxury car and leaves it stalled with headlights flickering -> because Victor did a lazy inspection earlier -> so Moon steps over to check the engine.",
+    "Moon cleans the heavily corroded battery terminal and tightens the bolt -> because Moon notices the exact cause of failure -> so the engine purrs instantly.",
+    "Victor stands up early on stage to accept the award -> but the organizer calls Moon up instead -> so Lina delivers the callback line."
+   ],
+   "characters": "MOON: slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. VICTOR: tall, slick grey hair, shiny black jacket, arrogant smirk.",
+   "music": "fun",
+   "key_props": "A gleaming gold trophy cup with a wrench handle; a car battery with a heavily corroded green ground terminal.",
+   "locations": [
+    {
+     "name": "Grand Bay Hotel Exterior",
+     "look": "Empty grand hotel entrance at dusk, 3/4 angle, warm golden wall sconces casting soft light on marble pillars and polished pavement, deep blue evening sky."
+    },
+    {
+     "name": "Hotel Gala Ballroom",
+     "look": "Empty luxury hotel stage at night, 3/4 angle, bright warm spotlight from above casting a sharp beam on a velvet podium and display table, deep red curtains."
+    }
+   ],
+   "shots": [
+    {
+     "location": 0,
+     "opening": "Close on Victor smirking at the hotel entrance",
+     "light": "Warm wall sconce light hitting Victor's slick hair and greedy smile",
+     "camera": "Vertical 9:16, dynamic tracking shots moving between characters",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up on Victor's face",
+       "action": "Victor points a finger and laughs arrogantly at Bob and Lina, eyes wide with pride.",
+       "line": "The prize is mine."
+      },
+      {
+       "t": "3-6s",
+       "shot": "Over-the-shoulder from Bob",
+       "action": "Bob glares with furrowed brows while Lina crosses her arms, jaw tight in disbelief.",
+       "line": "We'll see about that."
+      },
+      {
+       "t": "6-8s",
+       "shot": "Wide shot of the trophy display",
+       "action": "Victor struts past the gleaming trophy toward his luxury car parked by the curb with flickering headlights.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Victor leaning against his stalled car in frustration",
+     "light": "Flickering amber headlights casting harsh shadows on Victor's sweating face",
+     "camera": "Vertical 9:16, tight framing focusing on tension and expressions",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium shot of Victor",
+       "action": "Victor turns the ignition key twice, but the engine only clicks weakly. He slams the steering wheel.",
+       "line": "Total transmission failure!"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Close-up on Victor's face",
+       "action": "Victor lies smoothly to the hotel organizer walking past, demanding an expensive tow fee.",
+       "line": "Two thousand to fix it."
+      },
+      {
+       "t": "6-8s",
+       "shot": "Wide shot of the curb",
+       "action": "Victor smugly struts away into the hotel doors, leaving his car behind.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Moon stepping up to the stalled luxury car",
+     "light": "Soft golden streetlamp light illuminating the open car hood and Moon's focused face",
+     "camera": "Vertical 9:16, intimate insert and close-up focus",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium shot of Moon",
+       "action": "Moon steps over calmly, pushes up his round glasses with one finger, and pops the hood open.",
+       "line": "Just a loose ground."
+      },
+      {
+       "t": "3-6s",
+       "shot": "Extreme close-up insert on the battery",
+       "action": "Moon scrubs away heavy white corrosion with a wire brush and twists the loose terminal bolt tight.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up on Moon's face",
+       "action": "Moon reaches inside and turns the key; the engine roars to life with a deep, smooth purr.",
+       "line": "Good as new."
+      }
+     ]
+    },
+    {
+     "location": 1,
+     "opening": "Victor standing up proudly in the gala ballroom",
+     "light": "Bright overhead golden spotlight casting a dramatic glow on the stage podium",
+     "camera": "Vertical 9:16, triumphant wide-to-close framing",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium shot of Victor",
+       "action": "Victor stands up early from his table, smoothing his jacket with a confident grin to claim the award.",
+       "line": "Coming through, everyone."
+      },
+      {
+       "t": "3-6s",
+       "shot": "Close-up on the hotel organizer",
+       "action": "The organizer holds the microphone, shakes his head at Victor, and points directly toward Moon in his navy overalls.",
+       "line": "The true mechanic."
+      },
+      {
+       "t": "6-8s",
+       "shot": "Medium shot of Lina and Moon",
+       "action": "Lina smiles warmly, handing the golden trophy to Moon while looking right at shocked Victor.",
+       "line": "The prize is mine?"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://images.unsplash.com/photo-1581092160607-ee22621dd758",
+   "hook_text": "He mocked the wrong mechanic",
+   "caption": "Line 1: He thought his sloppy work would cost a fortune, but the quiet mechanic proved him wrong.\nLine 2: Would you expose his lie or let him pay the price?\nLine 3: #karma #mechanic #satisfying #moonport",
+   "clips": [
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"The prize is mine.\" \"We'll see about that.\".\nLIGHTING: Warm wall sconce light hitting Victor's slick hair and greedy smile\nCAMERA: 9:16 vertical, cinematic, Vertical 9:16, dynamic tracking shots moving between characters. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close on Victor smirking at the hotel entrance\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty grand hotel entrance at dusk, 3/4 angle, warm golden wall sconces casting soft light on marble pillars and polished pavement, deep blue evening sky.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. VICTOR: tall, slick grey hair, shiny black jacket, arrogant smirk.\nKEY PROPS (same look in every clip): A gleaming gold trophy cup with a wrench handle; a car battery with a heavily corroded green ground terminal.\nACTING:\n[0-3s] SHOT: Close-up on Victor's face. Victor points a finger and laughs arrogantly at Bob and Lina, eyes wide with pride. Says: \"The prize is mine.\"\n[3-6s] SHOT: Over-the-shoulder from Bob. Bob glares with furrowed brows while Lina crosses her arms, jaw tight in disbelief. Says: \"We'll see about that.\"\n[6-8s] SHOT: Wide shot of the trophy display. Victor struts past the gleaming trophy toward his luxury car parked by the curb with flickering headlights.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Total transmission failure!\" \"Two thousand to fix it.\".\nLIGHTING: Flickering amber headlights casting harsh shadows on Victor's sweating face\nCAMERA: 9:16 vertical, cinematic, Vertical 9:16, tight framing focusing on tension and expressions. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Victor leaning against his stalled car in frustration\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty grand hotel entrance at dusk, 3/4 angle, warm golden wall sconces casting soft light on marble pillars and polished pavement, deep blue evening sky.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. VICTOR: tall, slick grey hair, shiny black jacket, arrogant smirk.\nKEY PROPS (same look in every clip): A gleaming gold trophy cup with a wrench handle; a car battery with a heavily corroded green ground terminal.\nACTING:\n[0-3s] SHOT: Medium shot of Victor. Victor turns the ignition key twice, but the engine only clicks weakly. He slams the steering wheel. Says: \"Total transmission failure!\"\n[3-6s] SHOT: Close-up on Victor's face. Victor lies smoothly to the hotel organizer walking past, demanding an expensive tow fee. Says: \"Two thousand to fix it.\"\n[6-8s] SHOT: Wide shot of the curb. Victor smugly struts away into the hotel doors, leaving his car behind.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Just a loose ground.\" \"Good as new.\".\nLIGHTING: Soft golden streetlamp light illuminating the open car hood and Moon's focused face\nCAMERA: 9:16 vertical, cinematic, Vertical 9:16, intimate insert and close-up focus. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon stepping up to the stalled luxury car\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty grand hotel entrance at dusk, 3/4 angle, warm golden wall sconces casting soft light on marble pillars and polished pavement, deep blue evening sky.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. VICTOR: tall, slick grey hair, shiny black jacket, arrogant smirk.\nKEY PROPS (same look in every clip): A gleaming gold trophy cup with a wrench handle; a car battery with a heavily corroded green ground terminal.\nACTING:\n[0-3s] SHOT: Medium shot of Moon. Moon steps over calmly, pushes up his round glasses with one finger, and pops the hood open. Says: \"Just a loose ground.\"\n[3-6s] SHOT: Extreme close-up insert on the battery. Moon scrubs away heavy white corrosion with a wire brush and twists the loose terminal bolt tight.\n[6-8s] SHOT: Close-up on Moon's face. Moon reaches inside and turns the key; the engine roars to life with a deep, smooth purr. Says: \"Good as new.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Coming through, everyone.\" \"The true mechanic.\" \"The prize is mine?\".\nLIGHTING: Bright overhead golden spotlight casting a dramatic glow on the stage podium\nCAMERA: 9:16 vertical, cinematic, Vertical 9:16, triumphant wide-to-close framing. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Victor standing up proudly in the gala ballroom\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty luxury hotel stage at night, 3/4 angle, bright warm spotlight from above casting a sharp beam on a velvet podium and display table, deep red curtains.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. VICTOR: tall, slick grey hair, shiny black jacket, arrogant smirk.\nKEY PROPS (same look in every clip): A gleaming gold trophy cup with a wrench handle; a car battery with a heavily corroded green ground terminal.\nACTING:\n[0-3s] SHOT: Medium shot of Victor. Victor stands up early from his table, smoothing his jacket with a confident grin to claim the award. Says: \"Coming through, everyone.\"\n[3-6s] SHOT: Close-up on the hotel organizer. The organizer holds the microphone, shakes his head at Victor, and points directly toward Moon in his navy overalls. Says: \"The true mechanic.\"\n[6-8s] SHOT: Medium shot of Lina and Moon. Lina smiles warmly, handing the golden trophy to Moon while looking right at shocked Victor. Says: \"The prize is mine?\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+   ],
+   "kind": "single",
+   "lib_id": 16,
+   "source": null,
+   "source_title": null
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": "task_2Sp0Nz2jcdRDsdRPw42awBtGmKPo9ymx",
+    "t": 1798232310.861789
+   },
+   {
+    "id": null,
+    "t": 1798232618.0762541
+   },
+   {
+    "id": null,
+    "t": 1798232618.3483279
+   },
+   {
+    "id": null,
+    "t": 1798232618.599279
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_H5BQ2vQJ7jIsw3TRYOfYraDiIgXj7B3r/output_119a18090163436dbc7349cf65c9ac67.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_aMuIgAvHI0QFbeKzMNNdmjnW9KYX6bLC/output_23da011bc80a44a2b5199c0380d9d7ea.png",
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_abApBvJOCXqMsL4L8FM994Fp7w0TD48V/output_fdb2e331856341429dd5e3c7e81e123e.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -43,7 +220,8 @@
   "Victor's fake repair | Part 2/3",
   "Victor's fake repair | Part 3/3",
   "The rainy bus stop | Part 1/3",
-  "The rainy bus stop | Part 2/3"
+  "The rainy bus stop | Part 2/3",
+  "He mocked the humble mechanic... karma arrived at the gala"
  ],
  "auto": true,
  "full_auto_v1": true,
@@ -64,7 +242,8 @@
   12,
   13,
   14,
-  15
+  15,
+  16
  ],
  "queue": [],
  "owed": [],
@@ -3169,7 +3348,7 @@
    ]
   }
  },
- "last_single_shape": "kindness",
+ "last_single_shape": "reveal",
  "tiktok_backfill": {
   "done": true,
   "sent": [
