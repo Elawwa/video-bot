@@ -1,7 +1,185 @@
 {
  "offset": 853478306,
  "slot": "2026-12-25-9",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "Victor's fake repair | Part 2/3",
+   "why": "Karma formula: the arrogant garage owner tries to trap a customer, but shop rules and a simple mechanic observation begin turning the tables.",
+   "story": {
+    "shape": "1",
+    "hook": "Victor forcefully snatches the elderly customer's keys and traps the car on his lot.",
+    "turn": "Lina invokes Victor's own posted policy, allowing Moon to inspect the car and find an unclicked gas cap.",
+    "callback": "A cap doesn't clear an engine code!"
+   },
+   "beat_sheet": [
+    "Victor aggressively pockets Mr. Hale's keys to force a fake engine teardown -> because of this, Bob and Lina march in to intervene.",
+    "Bob blocks Victor while Lina points to Victor's official shop sign guaranteeing second opinions -> so Victor is legally forced to let Moon look.",
+    "Moon ignores Victor's bluster and pops open the fuel door -> revealing the fuel cap dangling unthreaded on its plastic tether.",
+    "Moon tightens the cap with three clicks, but Victor sneers that the code remains -> leaving Mr. Hale terrified as the amber warning light still glares."
+   ],
+   "characters": "MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.",
+   "music": "fun",
+   "key_props": "Leather key fob snatched by Victor; metallic blue sedan fuel door with dangling black threaded gas cap; glowing orange check-engine dashboard light.",
+   "locations": [
+    {
+     "name": "Victor's Speed Shop Exterior",
+     "look": "Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows casting across bay doors."
+    }
+   ],
+   "shots": [
+    {
+     "location": 0,
+     "opening": "Victor grips the leather key fob tightly in his fist, blocking the driver door of the blue sedan.",
+     "light": "Blazing midday coastal sun casting sharp, hard shadows across Victor's sharp cheekbones.",
+     "camera": "Dynamic handheld medium-close tracking into tight character framing.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up on Victor's sneering face as he pocketed the keys",
+       "action": "Victor slams his hip against the sedan door and glares down with aggressive authority.",
+       "line": "This car stays here!"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Over-the-shoulder past Victor onto Mr. Hale cowering back",
+       "action": "Mr. Hale recoils against the fender, trembling hands clutching his worn flat cap to his chest.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Low-angle close-up on Bob marching forward",
+       "action": "Bob's dark eyebrows furrow in fury, mustache twitching with explosive indignation.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Bob steps into frame, inserting his round frame squarely between Victor and the frightened old man.",
+     "light": "Bright sunlight glinting off the metal garage trim and illuminating Bob's bright yellow shirt.",
+     "camera": "Steadicam medium side-profile tracking Lina's sharp gesture.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium shot of Bob puffing out his chest",
+       "action": "Bob plants his work boots wide, pointing a stubby finger right at Victor's chest.",
+       "line": "Hold your horses, Victor!"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Over-the-shoulder from Bob to Lina gesturing firmly",
+       "action": "Lina strides up in her red jacket, tapping a brass sign bolted beside the garage bay.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Extreme close-up insert of the polished wall plaque",
+       "action": "The engraved metal text reads: 'SHOP POLICY: FREE SECOND OPINION BEFORE TEARDOWN.'",
+       "line": "Read your own sign!"
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Victor grits his teeth in frustrated silence while Moon walks calmly past behind him.",
+     "light": "Reflective glare bouncing off the curved metallic blue rear quarter-panel of the car.",
+     "camera": "Smooth horizontal pan following Moon's quiet movement to the fuel door.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Wide medium shot of Moon slipping toward the back fender",
+       "action": "Moon pushes his round black glasses up with one finger, keeping his gaze fixed on the rear panel.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Close-up on Moon's hand pressing the square fuel lid",
+       "action": "Moon's thumb depresses the metal fuel door, popping the hinge open with an audible click.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Extreme close-up insert inside the fuel cavity",
+       "action": "The black plastic gas cap hangs completely unthreaded, swinging loosely from its rubber tether.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Moon reaches into the fuel housing and grasps the loose, dangling gas cap.",
+     "light": "Sharp afternoon sunlight highlighting the dash reflection through the sedan windshield.",
+     "camera": "Snappy rack-focus from Moon's hand to Victor's face, ending on a chilling dashboard close-up.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up on Moon's hands twisting the cap into place",
+       "action": "Moon rotates the plastic cap firmly until it ratchets three distinct mechanical clicks.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium-close of Victor folding his arms with an arrogant smirk",
+       "action": "Victor leans back against the garage wall and laughs mockingly at Moon's action.",
+       "line": "That won't clear the code!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Extreme close-up through windshield of the glowing orange check-engine icon",
+       "action": "The amber engine light remains stubbornly lit; in the glass reflection, Mr. Hale gasps in horror.",
+       "line": ""
+      }
+     ]
+    }
+   ],
+   "thumbnail": "Dramatic vertical close-up of a young mechanic in navy overalls tightening a loose car gas cap while an arrogant shop owner sneers behind him.",
+   "hook_text": "He locked the customer in",
+   "caption": "Victor's fake repair - Part 2/3. Part 3 comes tomorrow. Follow so you don't miss it!\n\nVictor seized the keys for a fake $2,000 engine job, but Moon spotted something loose.\nWill tightening the gas cap save Mr. Hale's pension?\n#mechanic #karma #animation #shorts",
+   "clips": [
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"This car stays here!\".\nLIGHTING: Blazing midday coastal sun casting sharp, hard shadows across Victor's sharp cheekbones.\nCAMERA: 9:16 vertical, cinematic, Dynamic handheld medium-close tracking into tight character framing.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Victor grips the leather key fob tightly in his fist, blocking the driver door of the blue sedan.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows casting across bay doors.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.\nKEY PROPS (same look in every clip): Leather key fob snatched by Victor; metallic blue sedan fuel door with dangling black threaded gas cap; glowing orange check-engine dashboard light.\nACTING:\n[0-3s] SHOT: Close-up on Victor's sneering face as he pocketed the keys. Victor slams his hip against the sedan door and glares down with aggressive authority. Says: \"This car stays here!\"\n[3-6s] SHOT: Over-the-shoulder past Victor onto Mr. Hale cowering back. Mr. Hale recoils against the fender, trembling hands clutching his worn flat cap to his chest.\n[6-8s] SHOT: Low-angle close-up on Bob marching forward. Bob's dark eyebrows furrow in fury, mustache twitching with explosive indignation.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Hold your horses, Victor!\" \"Read your own sign!\".\nLIGHTING: Bright sunlight glinting off the metal garage trim and illuminating Bob's bright yellow shirt.\nCAMERA: 9:16 vertical, cinematic, Steadicam medium side-profile tracking Lina's sharp gesture.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob steps into frame, inserting his round frame squarely between Victor and the frightened old man.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows casting across bay doors.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.\nKEY PROPS (same look in every clip): Leather key fob snatched by Victor; metallic blue sedan fuel door with dangling black threaded gas cap; glowing orange check-engine dashboard light.\nACTING:\n[0-3s] SHOT: Medium shot of Bob puffing out his chest. Bob plants his work boots wide, pointing a stubby finger right at Victor's chest. Says: \"Hold your horses, Victor!\"\n[3-6s] SHOT: Over-the-shoulder from Bob to Lina gesturing firmly. Lina strides up in her red jacket, tapping a brass sign bolted beside the garage bay.\n[6-8s] SHOT: Extreme close-up insert of the polished wall plaque. The engraved metal text reads: 'SHOP POLICY: FREE SECOND OPINION BEFORE TEARDOWN.' Says: \"Read your own sign!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Reflective glare bouncing off the curved metallic blue rear quarter-panel of the car.\nCAMERA: 9:16 vertical, cinematic, Smooth horizontal pan following Moon's quiet movement to the fuel door.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Victor grits his teeth in frustrated silence while Moon walks calmly past behind him.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows casting across bay doors.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.\nKEY PROPS (same look in every clip): Leather key fob snatched by Victor; metallic blue sedan fuel door with dangling black threaded gas cap; glowing orange check-engine dashboard light.\nACTING:\n[0-3s] SHOT: Wide medium shot of Moon slipping toward the back fender. Moon pushes his round black glasses up with one finger, keeping his gaze fixed on the rear panel.\n[3-6s] SHOT: Close-up on Moon's hand pressing the square fuel lid. Moon's thumb depresses the metal fuel door, popping the hinge open with an audible click.\n[6-8s] SHOT: Extreme close-up insert inside the fuel cavity. The black plastic gas cap hangs completely unthreaded, swinging loosely from its rubber tether.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"That won't clear the code!\".\nLIGHTING: Sharp afternoon sunlight highlighting the dash reflection through the sedan windshield.\nCAMERA: 9:16 vertical, cinematic, Snappy rack-focus from Moon's hand to Victor's face, ending on a chilling dashboard close-up.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon reaches into the fuel housing and grasps the loose, dangling gas cap.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows casting across bay doors.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.\nKEY PROPS (same look in every clip): Leather key fob snatched by Victor; metallic blue sedan fuel door with dangling black threaded gas cap; glowing orange check-engine dashboard light.\nACTING:\n[0-3s] SHOT: Close-up on Moon's hands twisting the cap into place. Moon rotates the plastic cap firmly until it ratchets three distinct mechanical clicks.\n[3-6s] SHOT: Medium-close of Victor folding his arms with an arrogant smirk. Victor leans back against the garage wall and laughs mockingly at Moon's action. Says: \"That won't clear the code!\"\n[6-8s] SHOT: Extreme close-up through windshield of the glowing orange check-engine icon. The amber engine light remains stubbornly lit; in the glass reflection, Mr. Hale gasps in horror.\nNatural lip sync, no subtitles, no on-screen text, no logos."
+   ],
+   "kind": "series",
+   "series": {
+    "id": 5,
+    "title": "Victor's fake repair",
+    "part": 2
+   },
+   "lib_id": null,
+   "source": null,
+   "source_title": null
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": "task_CWVb1RFZErjIQjv9RNW6HBWHIy6ZyVwi",
+    "t": 1798201393.6928186,
+    "file": "BAACAgQAAxkDAAIJBmsuYezELybHb3O069qUun84sc81AAKoJAACuAZ5UVIzlxTOjhtdPQQ"
+   },
+   {
+    "id": null,
+    "t": 1798202140.272014
+   },
+   {
+    "id": null,
+    "t": 1798202140.5519812
+   },
+   {
+    "id": null,
+    "t": 1798202140.847069
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_JE63zDHunIAzYCyOhUfxaOef5zRAwcq3/output_9ba6c76710ad4dd4a184b56c9789a16c.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_lTcVN4QVD8U6ahygQSNphd6lxkWO2isk/output_4d27f3f42d55421aae22ec79d0d60328.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -39,7 +217,8 @@
   "He tried to fake a free meal... karma caught him",
   "He stopped for a stranger in the storm... karma returned fast",
   "The kid mechanic | Part 3/3",
-  "Victor's fake repair | Part 1/3"
+  "Victor's fake repair | Part 1/3",
+  "Victor's fake repair | Part 2/3"
  ],
  "auto": true,
  "full_auto_v1": true,
