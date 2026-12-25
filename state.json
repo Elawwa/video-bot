@@ -1,7 +1,189 @@
 {
  "offset": 853478306,
  "slot": "2026-12-25-9",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "Victor's fake repair | Part 1/3",
+   "why": "Remixes the Karma formula where a greedy mechanic tries to overcharge a vulnerable customer, but Moon spots the crucial clue right before the conflict escalates.",
+   "story": {
+    "shape": "1",
+    "hook": "Victor hands elderly Mr. Hale a fake $2,000 estimate for a check-engine light.",
+    "turn": "Moon notices the timing of the engine light right after refueling.",
+    "callback": "Just a loose cap."
+   },
+   "beat_sheet": [
+    "Clip 1: Victor shows Mr. Hale a massive $2,000 repair estimate outside his shop ->",
+    "Clip 2: Bob and Lina watch from across the street as Mr. Hale counts his meager pension savings ->",
+    "Clip 3: Moon steps across the street, pushes his glasses up, and asks when the light turned on ->",
+    "Clip 4: Mr. Hale nods yes, but Victor aggressively snatches the keys and blocks the driver door."
+   ],
+   "characters": "MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.",
+   "music": "fun",
+   "key_props": "Paper repair estimate reading '$2000 - NEW ENGINE', glowing orange check-engine light on car dash, leather key fob snatched by Victor.",
+   "locations": [
+    {
+     "name": "Victor's Speed Shop Exterior",
+     "look": "Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows."
+    },
+    {
+     "name": "The Tide Cup Outdoor Counter",
+     "look": "Cozy coffee shop wooden counter across Harbor Road, warm ambient light, view of Victor's shop across the street."
+    }
+   ],
+   "shots": [
+    {
+     "location": 0,
+     "opening": "Close insert on a printed repair sheet showing '$2000 - NEW ENGINE' outside Victor's Speed Shop.",
+     "light": "Bright direct daylight falling sharply on the estimate paper and Victor's black jacket.",
+     "camera": "Dynamic eye-level framing with quick cut insert.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up insert on the printed paper estimate.",
+       "action": "Victor's thumb points at the total amount on the paper.",
+       "line": "New engine. Two thousand."
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium over-the-shoulder shot of Mr. Hale.",
+       "action": "Mr. Hale stares at the paper, his hands trembling in shock.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up shot inside the car dashboard.",
+       "action": "An orange check-engine light glows brightly behind the steering wheel.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 1,
+     "opening": "Bob watching from behind the coffee counter, wide-eyed in disbelief.",
+     "light": "Warm soft afternoon sunlight illuminating the wooden espresso bar.",
+     "camera": "Reversed over-the-shoulder framing across the street.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up on Bob's face behind the counter.",
+       "action": "Bob gasps in shock, holding both hands to his cheeks.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium shot of Lina pointing across Harbor Road.",
+       "action": "Lina leans over the coffee counter with a worried frown.",
+       "line": "He's counting his pension money."
+      },
+      {
+       "t": "6-8s",
+       "shot": "Telephoto shot across the street to Mr. Hale.",
+       "action": "Mr. Hale slowly pulls a small stack of crumpled bills from his wallet.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Moon stepping off the curb onto the driveway of Victor's Speed Shop.",
+     "light": "Direct afternoon sun highlighting Moon's navy overalls.",
+     "camera": "Low angle tracking shot moving forward.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium shot of Moon walking up to the silver sedan.",
+       "action": "Moon calmly approaches Mr. Hale and Victor.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Extreme close-up of Moon's face.",
+       "action": "Moon pushes his round glasses up his nose with one finger.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Over-the-shoulder shot of Moon speaking to Mr. Hale.",
+       "action": "Moon speaks softly while looking towards the rear of the car.",
+       "line": "Did it start at the pumps?"
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Mr. Hale looking up in realization at Moon's question.",
+     "light": "Harsh sunlight casting strong shadows across the car door.",
+     "camera": "Tight dramatic medium shot framing all three characters.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up on Mr. Hale's face.",
+       "action": "Mr. Hale nods his head quickly in agreement.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Insert close-up of car keys.",
+       "action": "Victor's hand darts in and snatches the keys violently from Mr. Hale's grip.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Medium close-up of Victor blocking the car door.",
+       "action": "Victor slams his forearm over the driver door, glaring down angrily.",
+       "line": "This car stays here!"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "3D render of slick mechanic Victor holding a $2000 repair bill in front of a worried elderly man while Moon watches closely from behind",
+   "hook_text": "He tried to scam an old man",
+   "caption": "Victor's fake repair - Part 1/3. Part 2 comes tomorrow. Follow so you don't miss it!\n\nVictor demanded $2,000 for a simple dashboard light. What would you do if a mechanic tried this on your grandpa?\n#karma #garage #mechanic #scam",
+   "clips": [
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"New engine. Two thousand.\".\nLIGHTING: Bright direct daylight falling sharply on the estimate paper and Victor's black jacket.\nCAMERA: 9:16 vertical, cinematic, Dynamic eye-level framing with quick cut insert.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close insert on a printed repair sheet showing '$2000 - NEW ENGINE' outside Victor's Speed Shop.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.\nKEY PROPS (same look in every clip): Paper repair estimate reading '$2000 - NEW ENGINE', glowing orange check-engine light on car dash, leather key fob snatched by Victor.\nACTING:\n[0-3s] SHOT: Close-up insert on the printed paper estimate.. Victor's thumb points at the total amount on the paper. Says: \"New engine. Two thousand.\"\n[3-6s] SHOT: Medium over-the-shoulder shot of Mr. Hale.. Mr. Hale stares at the paper, his hands trembling in shock.\n[6-8s] SHOT: Close-up shot inside the car dashboard.. An orange check-engine light glows brightly behind the steering wheel.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"He's counting his pension money.\".\nLIGHTING: Warm soft afternoon sunlight illuminating the wooden espresso bar.\nCAMERA: 9:16 vertical, cinematic, Reversed over-the-shoulder framing across the street.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob watching from behind the coffee counter, wide-eyed in disbelief.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cozy coffee shop wooden counter across Harbor Road, warm ambient light, view of Victor's shop across the street.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.\nKEY PROPS (same look in every clip): Paper repair estimate reading '$2000 - NEW ENGINE', glowing orange check-engine light on car dash, leather key fob snatched by Victor.\nACTING:\n[0-3s] SHOT: Close-up on Bob's face behind the counter.. Bob gasps in shock, holding both hands to his cheeks.\n[3-6s] SHOT: Medium shot of Lina pointing across Harbor Road.. Lina leans over the coffee counter with a worried frown. Says: \"He's counting his pension money.\"\n[6-8s] SHOT: Telephoto shot across the street to Mr. Hale.. Mr. Hale slowly pulls a small stack of crumpled bills from his wallet.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Did it start at the pumps?\".\nLIGHTING: Direct afternoon sun highlighting Moon's navy overalls.\nCAMERA: 9:16 vertical, cinematic, Low angle tracking shot moving forward.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon stepping off the curb onto the driveway of Victor's Speed Shop.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.\nKEY PROPS (same look in every clip): Paper repair estimate reading '$2000 - NEW ENGINE', glowing orange check-engine light on car dash, leather key fob snatched by Victor.\nACTING:\n[0-3s] SHOT: Medium shot of Moon walking up to the silver sedan.. Moon calmly approaches Mr. Hale and Victor.\n[3-6s] SHOT: Extreme close-up of Moon's face.. Moon pushes his round glasses up his nose with one finger.\n[6-8s] SHOT: Over-the-shoulder shot of Moon speaking to Mr. Hale.. Moon speaks softly while looking towards the rear of the car. Says: \"Did it start at the pumps?\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"This car stays here!\".\nLIGHTING: Harsh sunlight casting strong shadows across the car door.\nCAMERA: 9:16 vertical, cinematic, Tight dramatic medium shot framing all three characters.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Mr. Hale looking up in realization at Moon's question.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Sleek modern garage entrance on Harbor Road, concrete driveway under warm bright daylight, high-contrast shadows.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark-brown messy hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round man, 50, big black mustache, yellow short-sleeve shirt, brown suspenders. LINA: 23, copper-red ponytail, green eyes, freckles, red zip jacket over white T-shirt. VICTOR: tall, slicked grey hair, shiny black shop jacket, arrogant face. MR. HALE: elderly man, thin white hair, beige cardigan, flat cap, worried gentle face.\nKEY PROPS (same look in every clip): Paper repair estimate reading '$2000 - NEW ENGINE', glowing orange check-engine light on car dash, leather key fob snatched by Victor.\nACTING:\n[0-3s] SHOT: Close-up on Mr. Hale's face.. Mr. Hale nods his head quickly in agreement.\n[3-6s] SHOT: Insert close-up of car keys.. Victor's hand darts in and snatches the keys violently from Mr. Hale's grip.\n[6-8s] SHOT: Medium close-up of Victor blocking the car door.. Victor slams his forearm over the driver door, glaring down angrily. Says: \"This car stays here!\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+   ],
+   "kind": "series",
+   "series": {
+    "id": 5,
+    "title": "Victor's fake repair",
+    "part": 1
+   },
+   "lib_id": null,
+   "source": null,
+   "source_title": null
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": "task_2qCvUA0aohru39JlpEUOroGLgxkKYOvH",
+    "t": 1798191784.1084135
+   },
+   {
+    "id": null,
+    "t": 1798191896.1815567
+   },
+   {
+    "id": null,
+    "t": 1798191896.3940637
+   },
+   {
+    "id": null,
+    "t": 1798191896.5928223
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_JE63zDHunIAzYCyOhUfxaOef5zRAwcq3/output_9ba6c76710ad4dd4a184b56c9789a16c.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_436HvGl0Mj627aLqceuYMQ1wdSju9NqN/output_ff9818409a744141b84fe0950a57ae3e.png",
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_OwJQfVvdLmPoxgvGST83FOsX2Cqe9l4X/output_b7ed1970baa94662bac03662c683e8de.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -38,7 +220,8 @@
   "He mocked their rusty tow truck... then this happened",
   "He tried to fake a free meal... karma caught him",
   "He stopped for a stranger in the storm... karma returned fast",
-  "The kid mechanic | Part 3/3"
+  "The kid mechanic | Part 3/3",
+  "Victor's fake repair | Part 1/3"
  ],
  "auto": true,
  "full_auto_v1": true,
@@ -2462,7 +2645,39 @@
    "made": 1798190197.129644
   }
  ],
- "series_now": null,
+ "series_now": {
+  "id": 5,
+  "part": 1,
+  "fixed": null,
+  "plan": {
+   "id": 5,
+   "title": "Victor's fake repair",
+   "shape": "karma",
+   "place": "Victor's Speed Shop",
+   "music": "fun",
+   "callback": "Just a loose cap.",
+   "parts": [
+    [
+     "Outside Victor's Speed Shop, Victor shows elderly Mr. Hale an orange check-engine light and an estimate: \"New engine. Two thousand.\"",
+     "Across the street at The Tide Cup counter, Bob gasps in shock while Lina spots Mr. Hale counting his small pension savings.",
+     "Moon walks over, pushes his glasses up with one finger, and asks quietly: \"Did the light come on right after the pumps?\"",
+     "Mr. Hale nods yes, but Victor blocks the driver door and snatches the keys: \"This car stays here!\""
+    ],
+    [
+     "Victor blocks the driver door and snatches the keys: \"This car stays here!\"",
+     "Bob steps up chest-first in his yellow shirt, while Lina points to Victor's posted shop policy: \"Free second opinion before teardown.\"",
+     "Moon calmly walks to the rear fender, popping open the fuel door to show the gas cap hanging loose and unclicked.",
+     "Moon twists the cap until it clicks three times, but Victor sneers: \"A cap doesn't clear an engine code!\""
+    ],
+    [
+     "Moon pulls a pocket code scanner from his navy overalls, plugs it under the dash, and shows the live code: \"P0455: Evap leak.\"",
+     "Moon presses reset, the scanner beeps, and the orange engine light on Mr. Hale's dashboard turns completely off.",
+     "Two waiting tourists on Victor's bench grab their keys back from the counter and head across to Bob's Garage.",
+     "Moon hands Mr. Hale his keys with a quiet smile: \"Just a loose cap.\""
+    ]
+   ]
+  }
+ },
  "last_single_shape": "kindness",
  "tiktok_backfill": {
   "done": true,
