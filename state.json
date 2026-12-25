@@ -1,187 +1,7 @@
 {
  "offset": 853478306,
  "slot": "2026-12-25-9",
- "job": {
-  "idea": {
-   "title": "The kid mechanic | Part 3/3",
-   "why": "Underdog mechanic formula: an arrogant dealer rejects a young mechanic, but simple ground-circuit knowledge saves the high-stakes deal and wins the contract.",
-   "story": {
-    "shape": "3",
-    "hook": "Moon investigates the freshly painted chassis ground bolt while Mr. Crane threatens to walk away from Rex Motors in Moonport harbor.",
-    "turn": "Moon scrapes insulating body paint off the chassis ground pad down to bare metal, restoring electrical continuity.",
-    "callback": "Just a kid, right?"
-   },
-   "beat_sheet": [
-    "Rex asks if the ground bolt was painted while Mr. Crane checks his watch -> Rex's mechanic laughs, but Moon pulls out a wire brush.",
-    "Moon scrapes body paint off the chassis connection -> so the electrical ground is fully restored when he tightens the bolt.",
-    "The metallic blue sedan roars to life immediately -> so Mr. Crane revokes Rex's payment and hands the fleet contract to Bob.",
-    "Lina retrieves the discarded contract from the wastebasket -> so Moon delivers the callback line while pushing up his glasses."
-   ],
-   "characters": "MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. REX: flashy young man, slicked blond hair, gold sunglasses, pristine white designer suit. MR. CRANE: tall, stern older gentleman in a sharp charcoal grey suit holding a gold pocket watch.",
-   "music": "fun",
-   "key_props": "A crumpled white overflow service contract in a metal wastebasket, and a thick freshly painted metallic blue sedan chassis bolt.",
-   "locations": [
-    {
-     "name": "Rex Motors Showroom",
-     "look": "Gleaming polished white marble car dealership floor, glass curtain walls overlooking Moonport harbor, bright cool overhead ceiling spotlights casting sharp glossy highlights, 3/4 showroom perspective."
-    }
-   ],
-   "shots": [
-    {
-     "location": 0,
-     "opening": "Rex sweating under bright spotlights, continuing from the moment he demanded answers about the painted ground bolt.",
-     "light": "Cool ceiling spotlights reflecting off white marble floor and glass walls overlooking Moonport harbor.",
-     "camera": "Dynamic waist-level shot tracking quick movement around the engine bay.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium shot of Mr. Crane standing sternly near the glass wall overlooking Moonport harbor, tapping his gold pocket watch impatiently while Rex panics.",
-       "action": "Mr. Crane scowls at his pocket watch while Rex points wildly at the metallic blue sedan engine bay.",
-       "line": "Did you paint that ground?"
-      },
-      {
-       "t": "3-6s",
-       "shot": "Over-the-shoulder shot of Rex's lead mechanic holding a diagnostic tool and laughing condescendingly.",
-       "action": "The technician shakes his head arrogantly, waving a hand to dismiss the suggestion.",
-       "line": "That is ridiculous, kid!"
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up on Moon stepping forward calmly in his navy mechanic overalls, pulling a small wire brush from his pocket.",
-       "action": "Moon pulls out a compact steel wire brush and unscrews the painted chassis bolt with a small socket wrench.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Moon kneeling by the open engine bay of the blue sedan, wire brush in hand.",
-     "light": "Direct overhead spotlight illuminating the metallic blue engine compartment.",
-     "camera": "Tight macro perspective focusing on hands and tool interaction.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Extreme close-up insert of the wire brush aggressively scraping thick blue body paint away from the metallic chassis ground pad.",
-       "action": "The wire brush strips away blue paint to expose clean, bright, raw metal underneath.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Close-up on Moon placing the copper eyelet onto bare steel and tightening the chassis bolt securely.",
-       "action": "Moon seats the ground wire terminal flat against bare metal and torques the bolt down.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Medium reaction shot of Rex biting his lip anxiously while Lina stands behind Moon with a confident smile.",
-       "action": "Rex nervously adjusts his gold sunglasses while Lina crosses her arms with a warm smirk.",
-       "line": "Watch and learn, Rex."
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Moon leaning through the driver window of the metallic blue sedan.",
-     "light": "Bright interior dashboard light mixed with cool showroom spotlights.",
-     "camera": "Low-angle eye-level shot emphasizing dramatic tension and resolution.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Over-the-shoulder shot looking into the cockpit as Moon presses the illuminated starter button.",
-       "action": "The engine roars to life immediately with a deep rumble, headlights flashing bright.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Close-up on Mr. Crane snapping his pocket watch shut with a satisfied nod, snatching his check back from Rex.",
-       "action": "Mr. Crane pulls his payment check right out of Rex's hand, causing Rex's jaw to drop.",
-       "line": "Your bill is canceled!"
-      },
-      {
-       "t": "6-8s",
-       "shot": "Medium shot of Mr. Crane handing a brand-new five-car fleet maintenance contract folder directly to Bob.",
-       "action": "Mr. Crane smiles warmly and hands Bob the signed papers while Bob gasps happily, touching his yellow shirt.",
-       "line": "Bob, the contract is yours."
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Lina standing near the metal wastebasket holding the crumpled service application.",
-     "light": "Warm ambient showroom light highlighting character expressions.",
-     "camera": "Framed medium shot settling into a memorable final portrait.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Close-up on Lina smoothing out the crumpled white overflow service contract retrieved from the bin.",
-       "action": "Lina unrolls the paper with a clever smirk.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Medium shot of Lina placing the crumpled contract into Rex's trembling hands.",
-       "action": "Rex stares down in complete shock and embarrassment as Lina offers her polite smile.",
-       "line": "I believe this is yours."
-      },
-      {
-       "t": "6-8s",
-       "shot": "Tight close-up of Moon pushing up his round black glasses with one finger, sporting his calm half-smile.",
-       "action": "Moon pushes his glasses up his nose, locks eye contact with Rex, and speaks calmly.",
-       "line": "Just a kid, right?"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "A high-contrast 3D vertical close-up of Moon pushing his round black glasses up with one finger, calmly half-smiling while a stunned Rex in a white suit looks at a running luxury sedan in the background.",
-   "hook_text": "He fixed what they couldn't",
-   "caption": "The kid mechanic - Part 3/3. The end. Watch Part 1 and 2 on our page!\n\nRex called him 'just a kid' until a zero-dollar trick saved the entire deal!\nWho was in the right here?\n#karma #underdog #mechanic #wholesome",
-   "clips": [
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Did you paint that ground?\" \"That is ridiculous, kid!\".\nLIGHTING: Cool ceiling spotlights reflecting off white marble floor and glass walls overlooking Moonport harbor.\nCAMERA: 9:16 vertical, cinematic, Dynamic waist-level shot tracking quick movement around the engine bay.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex sweating under bright spotlights, continuing from the moment he demanded answers about the painted ground bolt.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Gleaming polished white marble car dealership floor, glass curtain walls overlooking Moonport harbor, bright cool overhead ceiling spotlights casting sharp glossy highlights, 3/4 showroom perspective.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. REX: flashy young man, slicked blond hair, gold sunglasses, pristine white designer suit. MR. CRANE: tall, stern older gentleman in a sharp charcoal grey suit holding a gold pocket watch.\nKEY PROPS (same look in every clip): A crumpled white overflow service contract in a metal wastebasket, and a thick freshly painted metallic blue sedan chassis bolt.\nACTING:\n[0-3s] SHOT: Medium shot of Mr. Crane standing sternly near the glass wall overlooking Moonport harbor, tapping his gold pocket watch impatiently while Rex panics.. Mr. Crane scowls at his pocket watch while Rex points wildly at the metallic blue sedan engine bay. Says: \"Did you paint that ground?\"\n[3-6s] SHOT: Over-the-shoulder shot of Rex's lead mechanic holding a diagnostic tool and laughing condescendingly.. The technician shakes his head arrogantly, waving a hand to dismiss the suggestion. Says: \"That is ridiculous, kid!\"\n[6-8s] SHOT: Close-up on Moon stepping forward calmly in his navy mechanic overalls, pulling a small wire brush from his pocket.. Moon pulls out a compact steel wire brush and unscrews the painted chassis bolt with a small socket wrench.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Watch and learn, Rex.\".\nLIGHTING: Direct overhead spotlight illuminating the metallic blue engine compartment.\nCAMERA: 9:16 vertical, cinematic, Tight macro perspective focusing on hands and tool interaction.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon kneeling by the open engine bay of the blue sedan, wire brush in hand.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Gleaming polished white marble car dealership floor, glass curtain walls overlooking Moonport harbor, bright cool overhead ceiling spotlights casting sharp glossy highlights, 3/4 showroom perspective.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. REX: flashy young man, slicked blond hair, gold sunglasses, pristine white designer suit. MR. CRANE: tall, stern older gentleman in a sharp charcoal grey suit holding a gold pocket watch.\nKEY PROPS (same look in every clip): A crumpled white overflow service contract in a metal wastebasket, and a thick freshly painted metallic blue sedan chassis bolt.\nACTING:\n[0-3s] SHOT: Extreme close-up insert of the wire brush aggressively scraping thick blue body paint away from the metallic chassis ground pad.. The wire brush strips away blue paint to expose clean, bright, raw metal underneath.\n[3-6s] SHOT: Close-up on Moon placing the copper eyelet onto bare steel and tightening the chassis bolt securely.. Moon seats the ground wire terminal flat against bare metal and torques the bolt down.\n[6-8s] SHOT: Medium reaction shot of Rex biting his lip anxiously while Lina stands behind Moon with a confident smile.. Rex nervously adjusts his gold sunglasses while Lina crosses her arms with a warm smirk. Says: \"Watch and learn, Rex.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Your bill is canceled!\" \"Bob, the contract is yours.\".\nLIGHTING: Bright interior dashboard light mixed with cool showroom spotlights.\nCAMERA: 9:16 vertical, cinematic, Low-angle eye-level shot emphasizing dramatic tension and resolution.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon leaning through the driver window of the metallic blue sedan.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Gleaming polished white marble car dealership floor, glass curtain walls overlooking Moonport harbor, bright cool overhead ceiling spotlights casting sharp glossy highlights, 3/4 showroom perspective.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. REX: flashy young man, slicked blond hair, gold sunglasses, pristine white designer suit. MR. CRANE: tall, stern older gentleman in a sharp charcoal grey suit holding a gold pocket watch.\nKEY PROPS (same look in every clip): A crumpled white overflow service contract in a metal wastebasket, and a thick freshly painted metallic blue sedan chassis bolt.\nACTING:\n[0-3s] SHOT: Over-the-shoulder shot looking into the cockpit as Moon presses the illuminated starter button.. The engine roars to life immediately with a deep rumble, headlights flashing bright.\n[3-6s] SHOT: Close-up on Mr. Crane snapping his pocket watch shut with a satisfied nod, snatching his check back from Rex.. Mr. Crane pulls his payment check right out of Rex's hand, causing Rex's jaw to drop. Says: \"Your bill is canceled!\"\n[6-8s] SHOT: Medium shot of Mr. Crane handing a brand-new five-car fleet maintenance contract folder directly to Bob.. Mr. Crane smiles warmly and hands Bob the signed papers while Bob gasps happily, touching his yellow shirt. Says: \"Bob, the contract is yours.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"I believe this is yours.\" \"Just a kid, right?\".\nLIGHTING: Warm ambient showroom light highlighting character expressions.\nCAMERA: 9:16 vertical, cinematic, Framed medium shot settling into a memorable final portrait.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Lina standing near the metal wastebasket holding the crumpled service application.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Gleaming polished white marble car dealership floor, glass curtain walls overlooking Moonport harbor, bright cool overhead ceiling spotlights casting sharp glossy highlights, 3/4 showroom perspective.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. REX: flashy young man, slicked blond hair, gold sunglasses, pristine white designer suit. MR. CRANE: tall, stern older gentleman in a sharp charcoal grey suit holding a gold pocket watch.\nKEY PROPS (same look in every clip): A crumpled white overflow service contract in a metal wastebasket, and a thick freshly painted metallic blue sedan chassis bolt.\nACTING:\n[0-3s] SHOT: Close-up on Lina smoothing out the crumpled white overflow service contract retrieved from the bin.. Lina unrolls the paper with a clever smirk.\n[3-6s] SHOT: Medium shot of Lina placing the crumpled contract into Rex's trembling hands.. Rex stares down in complete shock and embarrassment as Lina offers her polite smile. Says: \"I believe this is yours.\"\n[6-8s] SHOT: Tight close-up of Moon pushing up his round black glasses with one finger, sporting his calm half-smile.. Moon pushes his glasses up his nose, locks eye contact with Rex, and speaks calmly. Says: \"Just a kid, right?\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
-   ],
-   "kind": "series",
-   "series": {
-    "id": 4,
-    "title": "The kid mechanic",
-    "part": 3
-   },
-   "lib_id": null,
-   "source": null,
-   "source_title": null
-  },
-  "clips": [],
-  "status": "generating",
-  "posted": [],
-  "gen": [
-   {
-    "id": "task_NojW558L0H89RI8FDFC86sWIryZug6s3",
-    "t": 1798184470.933612,
-    "file": "BAACAgQAAxkDAAIIoWsuH7I57g31vG4oKX5xn44E1782AAJLIwACuAZ5URyUB1II8TTJPQQ"
-   },
-   {
-    "id": "task_MXQ8xGXkdpcPIbnMRwT8iIJvaV8qpe7k",
-    "t": 1798186300.6582122,
-    "file": "BAACAgQAAxkDAAIIqWsuJh8SvQe1mMDgoEzScB8vV8lmAAJoIwACuAZ5UY0AAQc4HL7OAz0E"
-   },
-   {
-    "id": "task_x4yNrnoCRjfV6ErPqJwTgD4fyjBOkZ0r",
-    "t": 1798188142.4144845,
-    "file": "BAACAgQAAxkDAAIIsGsuLQ4U7s8U2vFUEtODM7dM2FNxAAKFIwACuAZ5UaaPJng38-j-PQQ"
-   },
-   {
-    "id": null,
-    "t": 1798188656.3587115
-   }
-  ],
-  "assets": {
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_ReCFkRQX8GXNG6r5bWUZqmexYUn0E7Sx/output_72e27c1f99404ddbae5e79a35368107f.png",
-   "locs": [
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_zZ8F3k76xXwbjT3cVcvXuVszXVXtMNEE/output_9a9b30c57fc54a549ee06b5b73931cf3.png"
-   ]
-  }
- },
+ "job": null,
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -2479,55 +2299,170 @@
    },
    "advanced": true,
    "made": 1798183363.4186134
+  },
+  {
+   "idea": {
+    "title": "The kid mechanic | Part 3/3",
+    "why": "Underdog mechanic formula: an arrogant dealer rejects a young mechanic, but simple ground-circuit knowledge saves the high-stakes deal and wins the contract.",
+    "story": {
+     "shape": "3",
+     "hook": "Moon investigates the freshly painted chassis ground bolt while Mr. Crane threatens to walk away from Rex Motors in Moonport harbor.",
+     "turn": "Moon scrapes insulating body paint off the chassis ground pad down to bare metal, restoring electrical continuity.",
+     "callback": "Just a kid, right?"
+    },
+    "beat_sheet": [
+     "Rex asks if the ground bolt was painted while Mr. Crane checks his watch -> Rex's mechanic laughs, but Moon pulls out a wire brush.",
+     "Moon scrapes body paint off the chassis connection -> so the electrical ground is fully restored when he tightens the bolt.",
+     "The metallic blue sedan roars to life immediately -> so Mr. Crane revokes Rex's payment and hands the fleet contract to Bob.",
+     "Lina retrieves the discarded contract from the wastebasket -> so Moon delivers the callback line while pushing up his glasses."
+    ],
+    "characters": "MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. REX: flashy young man, slicked blond hair, gold sunglasses, pristine white designer suit. MR. CRANE: tall, stern older gentleman in a sharp charcoal grey suit holding a gold pocket watch.",
+    "music": "fun",
+    "key_props": "A crumpled white overflow service contract in a metal wastebasket, and a thick freshly painted metallic blue sedan chassis bolt.",
+    "locations": [
+     {
+      "name": "Rex Motors Showroom",
+      "look": "Gleaming polished white marble car dealership floor, glass curtain walls overlooking Moonport harbor, bright cool overhead ceiling spotlights casting sharp glossy highlights, 3/4 showroom perspective."
+     }
+    ],
+    "shots": [
+     {
+      "location": 0,
+      "opening": "Rex sweating under bright spotlights, continuing from the moment he demanded answers about the painted ground bolt.",
+      "light": "Cool ceiling spotlights reflecting off white marble floor and glass walls overlooking Moonport harbor.",
+      "camera": "Dynamic waist-level shot tracking quick movement around the engine bay.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium shot of Mr. Crane standing sternly near the glass wall overlooking Moonport harbor, tapping his gold pocket watch impatiently while Rex panics.",
+        "action": "Mr. Crane scowls at his pocket watch while Rex points wildly at the metallic blue sedan engine bay.",
+        "line": "Did you paint that ground?"
+       },
+       {
+        "t": "3-6s",
+        "shot": "Over-the-shoulder shot of Rex's lead mechanic holding a diagnostic tool and laughing condescendingly.",
+        "action": "The technician shakes his head arrogantly, waving a hand to dismiss the suggestion.",
+        "line": "That is ridiculous, kid!"
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up on Moon stepping forward calmly in his navy mechanic overalls, pulling a small wire brush from his pocket.",
+        "action": "Moon pulls out a compact steel wire brush and unscrews the painted chassis bolt with a small socket wrench.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Moon kneeling by the open engine bay of the blue sedan, wire brush in hand.",
+      "light": "Direct overhead spotlight illuminating the metallic blue engine compartment.",
+      "camera": "Tight macro perspective focusing on hands and tool interaction.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Extreme close-up insert of the wire brush aggressively scraping thick blue body paint away from the metallic chassis ground pad.",
+        "action": "The wire brush strips away blue paint to expose clean, bright, raw metal underneath.",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Close-up on Moon placing the copper eyelet onto bare steel and tightening the chassis bolt securely.",
+        "action": "Moon seats the ground wire terminal flat against bare metal and torques the bolt down.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Medium reaction shot of Rex biting his lip anxiously while Lina stands behind Moon with a confident smile.",
+        "action": "Rex nervously adjusts his gold sunglasses while Lina crosses her arms with a warm smirk.",
+        "line": "Watch and learn, Rex."
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Moon leaning through the driver window of the metallic blue sedan.",
+      "light": "Bright interior dashboard light mixed with cool showroom spotlights.",
+      "camera": "Low-angle eye-level shot emphasizing dramatic tension and resolution.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Over-the-shoulder shot looking into the cockpit as Moon presses the illuminated starter button.",
+        "action": "The engine roars to life immediately with a deep rumble, headlights flashing bright.",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Close-up on Mr. Crane snapping his pocket watch shut with a satisfied nod, snatching his check back from Rex.",
+        "action": "Mr. Crane pulls his payment check right out of Rex's hand, causing Rex's jaw to drop.",
+        "line": "Your bill is canceled!"
+       },
+       {
+        "t": "6-8s",
+        "shot": "Medium shot of Mr. Crane handing a brand-new five-car fleet maintenance contract folder directly to Bob.",
+        "action": "Mr. Crane smiles warmly and hands Bob the signed papers while Bob gasps happily, touching his yellow shirt.",
+        "line": "Bob, the contract is yours."
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Lina standing near the metal wastebasket holding the crumpled service application.",
+      "light": "Warm ambient showroom light highlighting character expressions.",
+      "camera": "Framed medium shot settling into a memorable final portrait.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Close-up on Lina smoothing out the crumpled white overflow service contract retrieved from the bin.",
+        "action": "Lina unrolls the paper with a clever smirk.",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Medium shot of Lina placing the crumpled contract into Rex's trembling hands.",
+        "action": "Rex stares down in complete shock and embarrassment as Lina offers her polite smile.",
+        "line": "I believe this is yours."
+       },
+       {
+        "t": "6-8s",
+        "shot": "Tight close-up of Moon pushing up his round black glasses with one finger, sporting his calm half-smile.",
+        "action": "Moon pushes his glasses up his nose, locks eye contact with Rex, and speaks calmly.",
+        "line": "Just a kid, right?"
+       }
+      ]
+     }
+    ],
+    "thumbnail": "A high-contrast 3D vertical close-up of Moon pushing his round black glasses up with one finger, calmly half-smiling while a stunned Rex in a white suit looks at a running luxury sedan in the background.",
+    "hook_text": "He fixed what they couldn't",
+    "caption": "The kid mechanic - Part 3/3. The end. Watch Part 1 and 2 on our page!\n\nRex called him 'just a kid' until a zero-dollar trick saved the entire deal!\nWho was in the right here?\n#karma #underdog #mechanic #wholesome",
+    "clips": [
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Did you paint that ground?\" \"That is ridiculous, kid!\".\nLIGHTING: Cool ceiling spotlights reflecting off white marble floor and glass walls overlooking Moonport harbor.\nCAMERA: 9:16 vertical, cinematic, Dynamic waist-level shot tracking quick movement around the engine bay.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex sweating under bright spotlights, continuing from the moment he demanded answers about the painted ground bolt.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Gleaming polished white marble car dealership floor, glass curtain walls overlooking Moonport harbor, bright cool overhead ceiling spotlights casting sharp glossy highlights, 3/4 showroom perspective.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. REX: flashy young man, slicked blond hair, gold sunglasses, pristine white designer suit. MR. CRANE: tall, stern older gentleman in a sharp charcoal grey suit holding a gold pocket watch.\nKEY PROPS (same look in every clip): A crumpled white overflow service contract in a metal wastebasket, and a thick freshly painted metallic blue sedan chassis bolt.\nACTING:\n[0-3s] SHOT: Medium shot of Mr. Crane standing sternly near the glass wall overlooking Moonport harbor, tapping his gold pocket watch impatiently while Rex panics.. Mr. Crane scowls at his pocket watch while Rex points wildly at the metallic blue sedan engine bay. Says: \"Did you paint that ground?\"\n[3-6s] SHOT: Over-the-shoulder shot of Rex's lead mechanic holding a diagnostic tool and laughing condescendingly.. The technician shakes his head arrogantly, waving a hand to dismiss the suggestion. Says: \"That is ridiculous, kid!\"\n[6-8s] SHOT: Close-up on Moon stepping forward calmly in his navy mechanic overalls, pulling a small wire brush from his pocket.. Moon pulls out a compact steel wire brush and unscrews the painted chassis bolt with a small socket wrench.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Watch and learn, Rex.\".\nLIGHTING: Direct overhead spotlight illuminating the metallic blue engine compartment.\nCAMERA: 9:16 vertical, cinematic, Tight macro perspective focusing on hands and tool interaction.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon kneeling by the open engine bay of the blue sedan, wire brush in hand.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Gleaming polished white marble car dealership floor, glass curtain walls overlooking Moonport harbor, bright cool overhead ceiling spotlights casting sharp glossy highlights, 3/4 showroom perspective.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. REX: flashy young man, slicked blond hair, gold sunglasses, pristine white designer suit. MR. CRANE: tall, stern older gentleman in a sharp charcoal grey suit holding a gold pocket watch.\nKEY PROPS (same look in every clip): A crumpled white overflow service contract in a metal wastebasket, and a thick freshly painted metallic blue sedan chassis bolt.\nACTING:\n[0-3s] SHOT: Extreme close-up insert of the wire brush aggressively scraping thick blue body paint away from the metallic chassis ground pad.. The wire brush strips away blue paint to expose clean, bright, raw metal underneath.\n[3-6s] SHOT: Close-up on Moon placing the copper eyelet onto bare steel and tightening the chassis bolt securely.. Moon seats the ground wire terminal flat against bare metal and torques the bolt down.\n[6-8s] SHOT: Medium reaction shot of Rex biting his lip anxiously while Lina stands behind Moon with a confident smile.. Rex nervously adjusts his gold sunglasses while Lina crosses her arms with a warm smirk. Says: \"Watch and learn, Rex.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Your bill is canceled!\" \"Bob, the contract is yours.\".\nLIGHTING: Bright interior dashboard light mixed with cool showroom spotlights.\nCAMERA: 9:16 vertical, cinematic, Low-angle eye-level shot emphasizing dramatic tension and resolution.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon leaning through the driver window of the metallic blue sedan.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Gleaming polished white marble car dealership floor, glass curtain walls overlooking Moonport harbor, bright cool overhead ceiling spotlights casting sharp glossy highlights, 3/4 showroom perspective.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. REX: flashy young man, slicked blond hair, gold sunglasses, pristine white designer suit. MR. CRANE: tall, stern older gentleman in a sharp charcoal grey suit holding a gold pocket watch.\nKEY PROPS (same look in every clip): A crumpled white overflow service contract in a metal wastebasket, and a thick freshly painted metallic blue sedan chassis bolt.\nACTING:\n[0-3s] SHOT: Over-the-shoulder shot looking into the cockpit as Moon presses the illuminated starter button.. The engine roars to life immediately with a deep rumble, headlights flashing bright.\n[3-6s] SHOT: Close-up on Mr. Crane snapping his pocket watch shut with a satisfied nod, snatching his check back from Rex.. Mr. Crane pulls his payment check right out of Rex's hand, causing Rex's jaw to drop. Says: \"Your bill is canceled!\"\n[6-8s] SHOT: Medium shot of Mr. Crane handing a brand-new five-car fleet maintenance contract folder directly to Bob.. Mr. Crane smiles warmly and hands Bob the signed papers while Bob gasps happily, touching his yellow shirt. Says: \"Bob, the contract is yours.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"I believe this is yours.\" \"Just a kid, right?\".\nLIGHTING: Warm ambient showroom light highlighting character expressions.\nCAMERA: 9:16 vertical, cinematic, Framed medium shot settling into a memorable final portrait.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Lina standing near the metal wastebasket holding the crumpled service application.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Gleaming polished white marble car dealership floor, glass curtain walls overlooking Moonport harbor, bright cool overhead ceiling spotlights casting sharp glossy highlights, 3/4 showroom perspective.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. REX: flashy young man, slicked blond hair, gold sunglasses, pristine white designer suit. MR. CRANE: tall, stern older gentleman in a sharp charcoal grey suit holding a gold pocket watch.\nKEY PROPS (same look in every clip): A crumpled white overflow service contract in a metal wastebasket, and a thick freshly painted metallic blue sedan chassis bolt.\nACTING:\n[0-3s] SHOT: Close-up on Lina smoothing out the crumpled white overflow service contract retrieved from the bin.. Lina unrolls the paper with a clever smirk.\n[3-6s] SHOT: Medium shot of Lina placing the crumpled contract into Rex's trembling hands.. Rex stares down in complete shock and embarrassment as Lina offers her polite smile. Says: \"I believe this is yours.\"\n[6-8s] SHOT: Tight close-up of Moon pushing up his round black glasses with one finger, sporting his calm half-smile.. Moon pushes his glasses up his nose, locks eye contact with Rex, and speaks calmly. Says: \"Just a kid, right?\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+    ],
+    "kind": "series",
+    "series": {
+     "id": 4,
+     "title": "The kid mechanic",
+     "part": 3
+    },
+    "lib_id": null,
+    "source": null,
+    "source_title": null
+   },
+   "video": "BAACAgQAAxkDAAIIt2suNHRffiQL_o9epukrCbaC0dyCAAKwIwACuAZ5UamEm9XdAXLlPQQ",
+   "posted": [],
+   "assets": {
+    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_ReCFkRQX8GXNG6r5bWUZqmexYUn0E7Sx/output_72e27c1f99404ddbae5e79a35368107f.png",
+    "locs": [
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_zZ8F3k76xXwbjT3cVcvXuVszXVXtMNEE/output_9a9b30c57fc54a549ee06b5b73931cf3.png"
+    ]
+   },
+   "advanced": true,
+   "made": 1798190197.129644
   }
  ],
- "series_now": {
-  "id": 4,
-  "part": 3,
-  "fixed": {
-   "characters": "MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. REX: flashy young man, slicked blond hair, gold sunglasses, pristine white designer suit. MR. CRANE: tall, stern older gentleman in a sharp charcoal grey suit holding a gold pocket watch.",
-   "key_props": "A crumpled white overflow service contract in a metal wastebasket, and a thick freshly painted metallic blue sedan chassis bolt.",
-   "locations": [
-    {
-     "name": "Rex Motors Showroom",
-     "look": "Gleaming polished white marble car dealership floor, glass curtain walls overlooking Moonport harbor, bright cool overhead ceiling spotlights casting sharp glossy highlights, 3/4 showroom perspective."
-    }
-   ],
-   "recap": [
-    "Part 1: Rex tosses Moon's service contract into the bin mocking his youth -> Bob and Lina react indignantly as they are shown the door -> so Mr. Crane arrives demanding his fleet. Mr. Crane checks his watch for his five-car purchase -> but the freshly painted lead vehicle refuses to crank -> so Rex panics under pressure. Rex's technician connects an expensive scanner that detects zero fault codes -> so Rex angrily orders an immediate starter motor replacement while the crew scrambles. Moon walks toward the showroom exit with Bob and Lina -> but stops dead in his tracks upon hearing a single faint rela",
-    "Part 2: Moon hears a relay click -> because Rex blocks him -> so Lina warns Mr. Crane. Lina warns Mr. Crane -> because Rex's team is guessing -> so the new starter fails. The new starter fails -> because of bad diagnosis -> so Mr. Crane cancels the sale. Mr. Crane cancels the sale -> because Rex panics -> so Rex runs outside after Moon."
-   ],
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_ReCFkRQX8GXNG6r5bWUZqmexYUn0E7Sx/output_72e27c1f99404ddbae5e79a35368107f.png"
-  },
-  "plan": {
-   "id": 4,
-   "title": "The kid mechanic",
-   "shape": "underdog",
-   "place": "Rex Motors",
-   "music": "fun",
-   "callback": "Just a kid, right?",
-   "parts": [
-    [
-     "Bob and Moon offer a contract to handle Rex Motors' overflow service, but Rex tosses Moon's resume into the bin: 'Just a kid, right?'",
-     "Mr. Crane arrives to buy five new fleet cars, but the freshly painted lead car refuses to crank.",
-     "Rex's technician connects an expensive diagnostic scanner showing no error codes, so Rex orders an immediate starter replacement.",
-     "Walking out with Bob and Lina, Moon stops cold upon hearing a single faint relay click under the hood."
-    ],
-    [
-     "Moon turns back upon hearing that faint relay click, but Rex blocks his path: 'Staff only, kid.'",
-     "Lina points out to Mr. Crane that Rex's team is guessing with costly parts while his meeting deadline passes.",
-     "The new starter fails to spin, causing Mr. Crane to take out his pen and cancel the five-car purchase.",
-     "A sweating Rex runs outside after Moon, who asks if anyone scraped the fresh body paint off the ground bolt."
-    ],
-    [
-     "Rex's mechanics laugh at the question, but Moon pulls a small wire brush from his navy overalls pocket and unscrews the painted bolt.",
-     "Moon scrapes the insulating body paint down to bare metal and tightens the ground eyelet back onto the chassis.",
-     "The engine roars to life immediately, leading Mr. Crane to cancel Rex's bill and hand the five-car maintenance contract directly to Bob.",
-     "Lina hands Rex the crumpled application back from the bin as Moon pushes up his glasses: 'Just a kid, right?'"
-    ]
-   ]
-  }
- },
+ "series_now": null,
  "last_single_shape": "kindness",
  "tiktok_backfill": {
   "done": true,
@@ -2623,6 +2558,7 @@
  "used_series": [
   1,
   2,
-  3
+  3,
+  4
  ]
 }
