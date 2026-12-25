@@ -2953,7 +2953,39 @@
    "made": 1798215142.7124937
   }
  ],
- "series_now": null,
+ "series_now": {
+  "id": 6,
+  "part": 1,
+  "fixed": null,
+  "plan": {
+   "id": 6,
+   "title": "The rainy bus stop",
+   "shape": "kindness",
+   "place": "Coast Road bus stop",
+   "music": "warm",
+   "callback": "You lent me your coat.",
+   "parts": [
+    [
+     "Rain at the Coast Road bus stop. Lina checks her watch: job interview at the Grand Bay Hotel in 20 minutes. A digital sign reads: Bus Cancelled.",
+     "Bob's orange tow truck stops. Moon opens the passenger door. Lina sees the folder on her lap: Grand Bay Hotel Manager.",
+     "Lina gets in out of the rain. Moon hands her his dry navy jacket because her suit sleeve is soaked.",
+     "At the steep hotel drive, Bob shifts down, but the gear linkage snaps with a loud clank. Cliffhanger: they are stuck on the slope."
+    ],
+    [
+     "Bob pulls the handbrake and groans. Moon slides under the dash with a flashlight. Insert: the shift selector pin has sheared off.",
+     "Moon takes a steel cotter pin from his toolkit and hammers it into the linkage. Bob tests the gear lever: it clicks firmly into place.",
+     "They reach the hotel entrance. Lina steps out, running inside while still wearing Moon's oversized navy jacket over her interview clothes.",
+     "Through the glass doors, the hotel manager looks at Lina's dripping hair and the oversized work jacket and points to the exit. Cliffhanger: her interview is cancelled."
+    ],
+    [
+     "Lina sits in the lobby, defeated. She notices the hotel's commercial floor cleaning machine leaking water and sparking near an outlet.",
+     "Lina calls the phone number stitched on Moon's navy jacket: Bob's Garage. Moon answers and listens to her describe the error code.",
+     "Moon arrives with his tool bag, bypasses the faulty relay on the machine, and gets it running in two minutes while the director watches.",
+     "The director hires Lina on the spot for her quick thinking. A week later, Lina hands Bob the hotel's maintenance contract: You lent me your coat."
+    ]
+   ]
+  }
+ },
  "last_single_shape": "kindness",
  "tiktok_backfill": {
   "done": true,
