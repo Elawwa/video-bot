@@ -151,14 +151,23 @@
   "status": "generating",
   "posted": [],
   "gen": [
-   {},
+   {
+    "id": "task_OuI3KcLor87LfBfhnwvOtJQs0JAiaUFu",
+    "t": 1798253596.387476
+   },
    {
     "id": "task_pjgnZ3aUV5AVeIeq909XVZhHK5rvqitC",
     "t": 1798251624.479028,
     "file": "BAACAgQAAxkDAAIKKmsvJrYcDblZLIN5Gukrj8f65W8MAAI8JQAC9QJ5UY1VKdSDnVGTPQQ"
    },
-   {},
-   {}
+   {
+    "id": null,
+    "t": 1798253820.3905456
+   },
+   {
+    "id": null,
+    "t": 1798253820.6942677
+   }
   ],
   "assets": {
    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_PJnlCo9nkBne53mCrvSaYjLYbq2VwCKe/output_f4eec1b2633644e1a8f3fc6c4e0b255f.png",
