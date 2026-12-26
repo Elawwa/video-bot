@@ -1,7 +1,181 @@
 {
  "offset": 853478306,
  "slot": "2026-12-25-21",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "She gave a street sweeper advice on a coffee cup... then he returned",
+   "why": "Remixes kindness formula with a planted advice tip that turns into a life-changing success.",
+   "story": {
+    "shape": "2",
+    "hook": "Lina writes interview advice on Marco's morning coffee cup before he leaves for his make-or-break job interview.",
+    "turn": "Marco disappears the next day, but leaves an envelope showing he got the hotel job thanks to her tip.",
+    "callback": "The extra cup."
+   },
+   "beat_sheet": [
+    "Lina writes customer service advice on Marco's coffee cup to help him pass his hotel interview -> Marco leaves anxious -> Lina hopes he makes it.",
+    "The next morning Marco's broom is leaning outside but he is missing -> Lina and Moon worry he failed -> the counter is empty.",
+    "A hotel courier delivers an envelope to Lina -> inside is Marco's new concierge ID photo holding the tipped cup -> Lina realizes he succeeded.",
+    "Marco enters wearing his grand hotel suit and buys coffee for the whole line -> Lina hands him his cup -> Lina says 'The extra cup.'"
+   ],
+   "characters": "Moon: slim young man, 22, messy dark-brown hair, round black glasses, navy mechanic overalls over grey long-sleeve. Quiet, calm smile. Bob: short round man, 50, curled black mustache, dark combed-back hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. Emotional and warm. Lina: young woman, 23, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. Confident and kind. Marco: 45, gentle street sweeper turned hotel concierge, wearing orange vest initially, then crisp navy hotel uniform.",
+   "music": "warm",
+   "key_props": "Paper coffee cup with black Sharpie advice 'Smile first, listen close', gold-lettered Grand Bay Hotel envelope containing concierge ID card.",
+   "locations": [
+    {
+     "name": "The Tide Cup",
+     "look": "Cozy seaside cafe with warm wooden counter, coffee machine, large sea view window, soft morning sunlight casting golden glow."
+    }
+   ],
+   "shots": [
+    {
+     "location": 0,
+     "opening": "Extreme close-up on a paper coffee cup as Lina writes in bold marker.",
+     "light": "Warm morning sunlight spilling across the wooden counter onto the paper cup.",
+     "camera": "Handheld close-up panning up to medium over-the-shoulder shot.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Extreme close-up insert on coffee cup.",
+       "action": "Lina's hand finishes writing 'Smile first, listen close' on the cup.",
+       "line": "I can't miss this interview."
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium over-the-shoulder shot of Lina and Marco.",
+       "action": "Lina hands the cup across the counter to Marco in his orange sweeper vest.",
+       "line": "You've got this, Marco."
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up reaction shot of Marco.",
+       "action": "Marco grips the cup tightly, looking nervously toward the grand hotel on the hill.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Wide shot of cafe interior looking toward the glass entrance door.",
+     "light": "Soft blue early morning illumination before sunrise.",
+     "camera": "Static eye-level wide shot cutting to over-the-shoulder medium.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Wide shot of the cafe front door.",
+       "action": "Marco's street sweeper broom stands alone against the glass door, but Marco is nowhere.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Over-the-shoulder shot of Lina holding a filled coffee cup.",
+       "action": "Lina gazes out the window anxiously, holding an extra cup.",
+       "line": "He's never late."
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up of Moon by the register.",
+       "action": "Moon pushes his glasses up with one finger, looking concerned.",
+       "line": "He must have gone."
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Close-up insert of a hand placing a hotel envelope on the wooden counter.",
+     "light": "Bright golden morning sun shining direct through front window.",
+     "camera": "Top-down insert shot moving to medium shot of Lina opening it.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up insert on counter.",
+       "action": "A gloved courier hand slides a sleek gold-embossed envelope onto the desk.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium shot of Lina and Bob.",
+       "action": "Lina slides open the letter while Bob leans over her shoulder, eyes wide.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Extreme close-up insert of photo card.",
+       "action": "Reveals a photo of Marco smiling proudly in a navy concierge suit holding the handwritten cup.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Wide shot of cafe entrance door swinging open warmly.",
+     "light": "Warm inviting indoor cinematic light with bright seaside daylight behind.",
+     "camera": "Wide tracking shot as character enters, moving to close-up reaction.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Wide shot of entrance.",
+       "action": "Marco steps inside dressed in a sharp Grand Bay Hotel concierge suit, smiling brightly.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium shot over counter.",
+       "action": "Marco lays down money for the entire customer line waiting behind him.",
+       "line": "Coffee for everyone today!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up of Lina smiling and handing him his daily cup.",
+       "action": "Lina hands Marco a steaming cup with a warm, triumphant smile.",
+       "line": "The extra cup."
+      }
+     ]
+    }
+   ],
+   "thumbnail": "3D animated style close-up of Lina handing a labeled coffee cup to a street sweeper outside a warm coastal cafe at sunrise.",
+   "hook_text": "She gave him one small tip...",
+   "caption": "A simple word of encouragement can change everything. What is the kindest gesture a stranger ever did for you?\n#TheExtraCup #Moonport #Kindness #Wholesome",
+   "clips": [
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"I can't miss this interview.\" \"You've got this, Marco.\".\nLIGHTING: Warm morning sunlight spilling across the wooden counter onto the paper cup.\nCAMERA: 9:16 vertical, cinematic, Handheld close-up panning up to medium over-the-shoulder shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Extreme close-up on a paper coffee cup as Lina writes in bold marker.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cozy seaside cafe with warm wooden counter, coffee machine, large sea view window, soft morning sunlight casting golden glow.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, navy mechanic overalls over grey long-sleeve. Quiet, calm smile. Bob: short round man, 50, curled black mustache, dark combed-back hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. Emotional and warm. Lina: young woman, 23, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. Confident and kind. Marco: 45, gentle street sweeper turned hotel concierge, wearing orange vest initially, then crisp navy hotel uniform.\nKEY PROPS (same look in every clip): Paper coffee cup with black Sharpie advice 'Smile first, listen close', gold-lettered Grand Bay Hotel envelope containing concierge ID card.\nACTING:\n[0-3s] SHOT: Extreme close-up insert on coffee cup.. Lina's hand finishes writing 'Smile first, listen close' on the cup. Says: \"I can't miss this interview.\"\n[3-6s] SHOT: Medium over-the-shoulder shot of Lina and Marco.. Lina hands the cup across the counter to Marco in his orange sweeper vest. Says: \"You've got this, Marco.\"\n[6-8s] SHOT: Close-up reaction shot of Marco.. Marco grips the cup tightly, looking nervously toward the grand hotel on the hill.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"He's never late.\" \"He must have gone.\".\nLIGHTING: Soft blue early morning illumination before sunrise.\nCAMERA: 9:16 vertical, cinematic, Static eye-level wide shot cutting to over-the-shoulder medium.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot of cafe interior looking toward the glass entrance door.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cozy seaside cafe with warm wooden counter, coffee machine, large sea view window, soft morning sunlight casting golden glow.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, navy mechanic overalls over grey long-sleeve. Quiet, calm smile. Bob: short round man, 50, curled black mustache, dark combed-back hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. Emotional and warm. Lina: young woman, 23, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. Confident and kind. Marco: 45, gentle street sweeper turned hotel concierge, wearing orange vest initially, then crisp navy hotel uniform.\nKEY PROPS (same look in every clip): Paper coffee cup with black Sharpie advice 'Smile first, listen close', gold-lettered Grand Bay Hotel envelope containing concierge ID card.\nACTING:\n[0-3s] SHOT: Wide shot of the cafe front door.. Marco's street sweeper broom stands alone against the glass door, but Marco is nowhere.\n[3-6s] SHOT: Over-the-shoulder shot of Lina holding a filled coffee cup.. Lina gazes out the window anxiously, holding an extra cup. Says: \"He's never late.\"\n[6-8s] SHOT: Close-up of Moon by the register.. Moon pushes his glasses up with one finger, looking concerned. Says: \"He must have gone.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Bright golden morning sun shining direct through front window.\nCAMERA: 9:16 vertical, cinematic, Top-down insert shot moving to medium shot of Lina opening it.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up insert of a hand placing a hotel envelope on the wooden counter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cozy seaside cafe with warm wooden counter, coffee machine, large sea view window, soft morning sunlight casting golden glow.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, navy mechanic overalls over grey long-sleeve. Quiet, calm smile. Bob: short round man, 50, curled black mustache, dark combed-back hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. Emotional and warm. Lina: young woman, 23, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. Confident and kind. Marco: 45, gentle street sweeper turned hotel concierge, wearing orange vest initially, then crisp navy hotel uniform.\nKEY PROPS (same look in every clip): Paper coffee cup with black Sharpie advice 'Smile first, listen close', gold-lettered Grand Bay Hotel envelope containing concierge ID card.\nACTING:\n[0-3s] SHOT: Close-up insert on counter.. A gloved courier hand slides a sleek gold-embossed envelope onto the desk.\n[3-6s] SHOT: Medium shot of Lina and Bob.. Lina slides open the letter while Bob leans over her shoulder, eyes wide.\n[6-8s] SHOT: Extreme close-up insert of photo card.. Reveals a photo of Marco smiling proudly in a navy concierge suit holding the handwritten cup.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Coffee for everyone today!\" \"The extra cup.\".\nLIGHTING: Warm inviting indoor cinematic light with bright seaside daylight behind.\nCAMERA: 9:16 vertical, cinematic, Wide tracking shot as character enters, moving to close-up reaction.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot of cafe entrance door swinging open warmly.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cozy seaside cafe with warm wooden counter, coffee machine, large sea view window, soft morning sunlight casting golden glow.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, navy mechanic overalls over grey long-sleeve. Quiet, calm smile. Bob: short round man, 50, curled black mustache, dark combed-back hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. Emotional and warm. Lina: young woman, 23, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. Confident and kind. Marco: 45, gentle street sweeper turned hotel concierge, wearing orange vest initially, then crisp navy hotel uniform.\nKEY PROPS (same look in every clip): Paper coffee cup with black Sharpie advice 'Smile first, listen close', gold-lettered Grand Bay Hotel envelope containing concierge ID card.\nACTING:\n[0-3s] SHOT: Wide shot of entrance.. Marco steps inside dressed in a sharp Grand Bay Hotel concierge suit, smiling brightly.\n[3-6s] SHOT: Medium shot over counter.. Marco lays down money for the entire customer line waiting behind him. Says: \"Coffee for everyone today!\"\n[6-8s] SHOT: Close-up of Lina smiling and handing him his daily cup.. Lina hands Marco a steaming cup with a warm, triumphant smile. Says: \"The extra cup.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+   ],
+   "kind": "single",
+   "lib_id": 18,
+   "source": null,
+   "source_title": null
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": "task_7efHdsPb8OtB2GGTIhXJnA49XNhsEevX",
+    "t": 1798244906.3516603,
+    "file": "BAACAgQAAxkDAAIKAmsvDH_Mt_48ieTSLtj4aH6PTIQbAAI1JQAC9QJ5UcD-t8SJ6X8dPQQ"
+   },
+   {
+    "id": "task_p56wM5cbEyNFMMSgClqjAWOX2NwhlX9F",
+    "t": 1798245504.6341846,
+    "file": "BAACAgQAAxkDAAIKBWsvDoxKGNnJAn2WgQbycDqKj3IfAAI3JQAC9QJ5UdmkZpyHqK0cPQQ"
+   },
+   {
+    "id": null,
+    "t": 1798246090.959059
+   },
+   {
+    "id": null,
+    "t": 1798246091.1662123
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_GkxrWHbwW8rIPlTeQhlNqDZCzMnBlceC/output_57f15c5760f84b6e8ade0b780bb4e45f.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_j8v1iRhDOb1EKODslUYAXlYW7P2TKWBN/output_9612dce644724a739b525d969f19cd5c.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -45,7 +219,8 @@
   "The rainy bus stop | Part 1/3",
   "The rainy bus stop | Part 2/3",
   "He mocked the humble mechanic... karma arrived at the gala",
-  "He blocked the wrong delivery lane... karma came fast"
+  "He blocked the wrong delivery lane... karma came fast",
+  "She gave a street sweeper advice on a coffee cup... then he returned"
  ],
  "auto": true,
  "full_auto_v1": true,
@@ -68,7 +243,8 @@
   14,
   15,
   16,
-  17
+  17,
+  18
  ],
  "queue": [],
  "owed": [],
@@ -3490,7 +3666,7 @@
    ]
   }
  },
- "last_single_shape": "karma",
+ "last_single_shape": "kindness",
  "tiktok_backfill": {
   "done": true,
   "sent": [
