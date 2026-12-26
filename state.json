@@ -1,188 +1,7 @@
 {
  "offset": 853478306,
  "slot": "2026-12-26-9",
- "job": {
-  "idea": {
-   "title": "Her 1984 car had a secret defect",
-   "why": "Remixes the kindness and reveal shape by replacing a coincidental paper find with expert mechanic knowledge and an old service bulletin.",
-   "story": {
-    "shape": "4",
-    "hook": "Grandma Pearl brings in her classic van with a steering glitch she has endured since 1984.",
-    "turn": "Bob recognizes the symptom as a known 1984 factory defect and Moon installs the official retrofit coupling.",
-    "callback": "Never sent."
-   },
-   "beat_sheet": [
-    "Pearl complains her classic van steering has jerked left since 1984 -> Bob remembers a vintage technical bulletin -> Lina pulls up the 1984 shop manual showing the known factory defect.",
-    "Pearl reveals the dealership dismissed her back in 1984 -> Moon finds the stored updated replacement part on the shop shelf -> Bob promises to fix it immediately.",
-    "Moon unbolts the old defective steering joint under the hood -> Bob installs the official updated steel coupling for free -> the steering column locks smoothly into alignment.",
-    "Pearl turns the wheel effortlessly with one finger -> she realizes the dealer never notified her of the safety recall -> she delivers the warm callback line."
-   ],
-   "characters": "Moon: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm smile, navy mechanic overalls over grey long-sleeve shirt. Bob: short round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. Lina: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. Grandma Pearl: tiny old lady, white bun, round pink glasses, light floral cardigan.",
-   "music": "warm",
-   "key_props": "1984 technical bulletin binder page showing 'Steering Coupling Defect'; brand-new shiny steel vintage steering coupling replacement part.",
-   "locations": [
-    {
-     "name": "Bob's Garage",
-     "look": "Old brick garage with open bay door to harbor road, tools on wall, warm golden sunset light streaming inside, warm wood and metal textures."
-    }
-   ],
-   "shots": [
-    {
-     "location": 0,
-     "opening": "Grandma Pearl sits inside her classic pink van inside the bay, straining to turn the stiff steering wheel.",
-     "light": "Golden sunset light pouring through the bay door across the van dashboard",
-     "camera": "Handheld medium close-up following steering movement",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Close-up on Grandma Pearl gripping the wheel as it clunks hard",
-       "action": "Pearl winces while wrestling with the wheel",
-       "line": "It's jerked left since 1984!"
-      },
-      {
-       "t": "3-6s",
-       "shot": "Over-the-shoulder shot of Bob leaning on the driver window",
-       "action": "Bob frowns, mustache twitching thoughtfully",
-       "line": "Since nineteen eighty-four?"
-      },
-      {
-       "t": "6-8s",
-       "shot": "Wide shot of garage bay with Moon wiping hands",
-       "action": "Moon pushes his round glasses up with one finger",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Lina stands at the vintage wood workbench flipping open a dusty blue 1984 shop manual.",
-     "light": "Warm overhead garage lamp light gleaming on paper pages",
-     "camera": "Smooth tilt down to workbench",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium close-up on Lina scanning the service binder",
-       "action": "Lina taps a diagram on the vintage page",
-       "line": "Look at this bulletin, Dad."
-      },
-      {
-       "t": "3-6s",
-       "shot": "Extreme close-up insert of manual page",
-       "action": "Headline reads: '1984 Steering Coupling Recall Notice'",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up on Pearl looking down through pink glasses",
-       "action": "Pearl sighs softly, holding back frustration",
-       "line": "They said I imagined it."
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Moon pulls a preserved vintage steering joint part off a low wooden shelf.",
-     "light": "Warm side light highlighting the shiny metal part",
-     "camera": "Dynamic low-angle rack focus",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium close-up on Moon handing the heavy steel part to Bob",
-       "action": "Moon hands over the official update part",
-       "line": "Found the retrofit."
-      },
-      {
-       "t": "3-6s",
-       "shot": "Extreme close-up under open hood",
-       "action": "Bob's gloved hands click the new coupling firmly into the column",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Medium close-up on Bob wiping grease from hands with a warm grin",
-       "action": "Bob nods toward Pearl gently",
-       "line": "Try it now, Pearl."
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Pearl sits in the driver seat, placing one single index finger on the steering wheel.",
-     "light": "Soft golden sunset filling the cab interior",
-     "camera": "Slow forward push on Pearl's joyful reaction",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Close-up on steering wheel",
-       "action": "Pearl spins the wheel effortlessly with one finger",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Over-the-shoulder shot of Lina and Bob smiling warmth at Pearl",
-       "action": "Lina smiles softly, leaning on the open window",
-       "line": "That recall notice..."
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up on Grandma Pearl's beaming face behind round pink glasses",
-       "action": "Pearl smiles gently, shaking her head",
-       "line": "Never sent."
-      }
-     ]
-    }
-   ],
-   "thumbnail": "Close-up of Grandma Pearl smiling through pink glasses inside her classic van while Bob holds a shiny metal car part in warm sunset lighting.",
-   "hook_text": "Her car had a 40-year secret",
-   "caption": "She drove with a dangerous steering defect for 40 years until Bob checked the old service manual.\nWhat is the oldest car defect you've ever had to fix?\n#mechanic #wholesome #sea-moon #satisfying",
-   "clips": [
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"It's jerked left since 1984!\" \"Since nineteen eighty-four?\".\nLIGHTING: Golden sunset light pouring through the bay door across the van dashboard\nCAMERA: 9:16 vertical, cinematic, Handheld medium close-up following steering movement. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Grandma Pearl sits inside her classic pink van inside the bay, straining to turn the stiff steering wheel.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage with open bay door to harbor road, tools on wall, warm golden sunset light streaming inside, warm wood and metal textures.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm smile, navy mechanic overalls over grey long-sleeve shirt. Bob: short round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. Lina: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. Grandma Pearl: tiny old lady, white bun, round pink glasses, light floral cardigan.\nKEY PROPS (same look in every clip): 1984 technical bulletin binder page showing 'Steering Coupling Defect'; brand-new shiny steel vintage steering coupling replacement part.\nACTING:\n[0-3s] SHOT: Close-up on Grandma Pearl gripping the wheel as it clunks hard. Pearl winces while wrestling with the wheel Says: \"It's jerked left since 1984!\"\n[3-6s] SHOT: Over-the-shoulder shot of Bob leaning on the driver window. Bob frowns, mustache twitching thoughtfully Says: \"Since nineteen eighty-four?\"\n[6-8s] SHOT: Wide shot of garage bay with Moon wiping hands. Moon pushes his round glasses up with one finger\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Look at this bulletin, Dad.\" \"They said I imagined it.\".\nLIGHTING: Warm overhead garage lamp light gleaming on paper pages\nCAMERA: 9:16 vertical, cinematic, Smooth tilt down to workbench. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Lina stands at the vintage wood workbench flipping open a dusty blue 1984 shop manual.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage with open bay door to harbor road, tools on wall, warm golden sunset light streaming inside, warm wood and metal textures.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm smile, navy mechanic overalls over grey long-sleeve shirt. Bob: short round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. Lina: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. Grandma Pearl: tiny old lady, white bun, round pink glasses, light floral cardigan.\nKEY PROPS (same look in every clip): 1984 technical bulletin binder page showing 'Steering Coupling Defect'; brand-new shiny steel vintage steering coupling replacement part.\nACTING:\n[0-3s] SHOT: Medium close-up on Lina scanning the service binder. Lina taps a diagram on the vintage page Says: \"Look at this bulletin, Dad.\"\n[3-6s] SHOT: Extreme close-up insert of manual page. Headline reads: '1984 Steering Coupling Recall Notice'\n[6-8s] SHOT: Close-up on Pearl looking down through pink glasses. Pearl sighs softly, holding back frustration Says: \"They said I imagined it.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Found the retrofit.\" \"Try it now, Pearl.\".\nLIGHTING: Warm side light highlighting the shiny metal part\nCAMERA: 9:16 vertical, cinematic, Dynamic low-angle rack focus. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon pulls a preserved vintage steering joint part off a low wooden shelf.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage with open bay door to harbor road, tools on wall, warm golden sunset light streaming inside, warm wood and metal textures.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm smile, navy mechanic overalls over grey long-sleeve shirt. Bob: short round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. Lina: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. Grandma Pearl: tiny old lady, white bun, round pink glasses, light floral cardigan.\nKEY PROPS (same look in every clip): 1984 technical bulletin binder page showing 'Steering Coupling Defect'; brand-new shiny steel vintage steering coupling replacement part.\nACTING:\n[0-3s] SHOT: Medium close-up on Moon handing the heavy steel part to Bob. Moon hands over the official update part Says: \"Found the retrofit.\"\n[3-6s] SHOT: Extreme close-up under open hood. Bob's gloved hands click the new coupling firmly into the column\n[6-8s] SHOT: Medium close-up on Bob wiping grease from hands with a warm grin. Bob nods toward Pearl gently Says: \"Try it now, Pearl.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"That recall notice...\" \"Never sent.\".\nLIGHTING: Soft golden sunset filling the cab interior\nCAMERA: 9:16 vertical, cinematic, Slow forward push on Pearl's joyful reaction. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Pearl sits in the driver seat, placing one single index finger on the steering wheel.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage with open bay door to harbor road, tools on wall, warm golden sunset light streaming inside, warm wood and metal textures.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm smile, navy mechanic overalls over grey long-sleeve shirt. Bob: short round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. Lina: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. Grandma Pearl: tiny old lady, white bun, round pink glasses, light floral cardigan.\nKEY PROPS (same look in every clip): 1984 technical bulletin binder page showing 'Steering Coupling Defect'; brand-new shiny steel vintage steering coupling replacement part.\nACTING:\n[0-3s] SHOT: Close-up on steering wheel. Pearl spins the wheel effortlessly with one finger\n[3-6s] SHOT: Over-the-shoulder shot of Lina and Bob smiling warmth at Pearl. Lina smiles softly, leaning on the open window Says: \"That recall notice...\"\n[6-8s] SHOT: Close-up on Grandma Pearl's beaming face behind round pink glasses. Pearl smiles gently, shaking her head Says: \"Never sent.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
-   ],
-   "kind": "single",
-   "lib_id": 20,
-   "source": null,
-   "source_title": null
-  },
-  "clips": [
-   "BAACAgQAAxkDAAIKlmsvbTQdxKWUgvpZQS6uBbvSZfhLAAJjJQAC9QJ5UVHfOcgUDLLrPQQ",
-   "BAACAgQAAxkDAAIKn2svduBPAb_5MIKgGn24k6hOvzd7AAJrJQAC9QJ5UU4xSzdXddpPPQQ",
-   "BAACAgQAAxkDAAIKh2svYetZi4Fn-NKwTd98Hdoo8lSTAAJdJQAC9QJ5UWmBVu-Jc2P0PQQ",
-   "BAACAgQAAxkDAAIKpmsvfetsQf9pVk_j6QGVeFXtbXqyAAJ3JQAC9QJ5UZc6UzxcrJ7GPQQ"
-  ],
-  "status": "generating",
-  "posted": [],
-  "gen": [
-   {
-    "id": "task_vO3CxicqLTPDqRwFlhWwjnROMNpZnzKQ",
-    "t": 1798275820.8923035,
-    "file": "BAACAgQAAxkDAAIKuWsvjCSNlhuB6sY-LYucQXyPLn5pAAKBJQAC9QJ5UaaMn4KdvJyQPQQ"
-   },
-   {
-    "id": "task_6fgyjwohJPGZoiIvEblIpKzSCeyG5U4m",
-    "t": 1798279207.6248245,
-    "file": "BAACAgQAAxkDAAIKwGsvkrmHn39XF9sTp0ZrE35Jw4NKAAKRJQAC9QJ5UXoTDwZ6V3J2PQQ"
-   },
-   {
-    "id": "task_ZEkB3FicxaPis2zumXu4WwoPWdSfIIyU",
-    "t": 1798284221.3315895,
-    "file": "BAACAgQAAxkDAAIK02svp81vZcHHmiiZVui1Dz4b9m0GAAKnJQAC9QJ5UUlM432l38xoPQQ"
-   },
-   {
-    "id": null,
-    "t": 1798297270.938181
-   }
-  ],
-  "assets": {
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_rzz78AVDf1XOkVuJ2Zc3ftFDQrhv3jtA/output_5565ab7114c84dff8fc5dc3ec9b3c60b.png",
-   "locs": [
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_dLiB3ucal8jtIUHQNeKGKmIygYSKBqIQ/output_ecad8d5e535c4d57b7723f6e8e6499ca.png"
-   ]
-  },
-  "auto_retries": 1
- },
+ "job": null,
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -3784,6 +3603,162 @@
    },
    "advanced": true,
    "made": 1798262194.781614
+  },
+  {
+   "idea": {
+    "title": "Her 1984 car had a secret defect",
+    "why": "Remixes the kindness and reveal shape by replacing a coincidental paper find with expert mechanic knowledge and an old service bulletin.",
+    "story": {
+     "shape": "4",
+     "hook": "Grandma Pearl brings in her classic van with a steering glitch she has endured since 1984.",
+     "turn": "Bob recognizes the symptom as a known 1984 factory defect and Moon installs the official retrofit coupling.",
+     "callback": "Never sent."
+    },
+    "beat_sheet": [
+     "Pearl complains her classic van steering has jerked left since 1984 -> Bob remembers a vintage technical bulletin -> Lina pulls up the 1984 shop manual showing the known factory defect.",
+     "Pearl reveals the dealership dismissed her back in 1984 -> Moon finds the stored updated replacement part on the shop shelf -> Bob promises to fix it immediately.",
+     "Moon unbolts the old defective steering joint under the hood -> Bob installs the official updated steel coupling for free -> the steering column locks smoothly into alignment.",
+     "Pearl turns the wheel effortlessly with one finger -> she realizes the dealer never notified her of the safety recall -> she delivers the warm callback line."
+    ],
+    "characters": "Moon: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm smile, navy mechanic overalls over grey long-sleeve shirt. Bob: short round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. Lina: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. Grandma Pearl: tiny old lady, white bun, round pink glasses, light floral cardigan.",
+    "music": "warm",
+    "key_props": "1984 technical bulletin binder page showing 'Steering Coupling Defect'; brand-new shiny steel vintage steering coupling replacement part.",
+    "locations": [
+     {
+      "name": "Bob's Garage",
+      "look": "Old brick garage with open bay door to harbor road, tools on wall, warm golden sunset light streaming inside, warm wood and metal textures."
+     }
+    ],
+    "shots": [
+     {
+      "location": 0,
+      "opening": "Grandma Pearl sits inside her classic pink van inside the bay, straining to turn the stiff steering wheel.",
+      "light": "Golden sunset light pouring through the bay door across the van dashboard",
+      "camera": "Handheld medium close-up following steering movement",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Close-up on Grandma Pearl gripping the wheel as it clunks hard",
+        "action": "Pearl winces while wrestling with the wheel",
+        "line": "It's jerked left since 1984!"
+       },
+       {
+        "t": "3-6s",
+        "shot": "Over-the-shoulder shot of Bob leaning on the driver window",
+        "action": "Bob frowns, mustache twitching thoughtfully",
+        "line": "Since nineteen eighty-four?"
+       },
+       {
+        "t": "6-8s",
+        "shot": "Wide shot of garage bay with Moon wiping hands",
+        "action": "Moon pushes his round glasses up with one finger",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Lina stands at the vintage wood workbench flipping open a dusty blue 1984 shop manual.",
+      "light": "Warm overhead garage lamp light gleaming on paper pages",
+      "camera": "Smooth tilt down to workbench",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium close-up on Lina scanning the service binder",
+        "action": "Lina taps a diagram on the vintage page",
+        "line": "Look at this bulletin, Dad."
+       },
+       {
+        "t": "3-6s",
+        "shot": "Extreme close-up insert of manual page",
+        "action": "Headline reads: '1984 Steering Coupling Recall Notice'",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up on Pearl looking down through pink glasses",
+        "action": "Pearl sighs softly, holding back frustration",
+        "line": "They said I imagined it."
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Moon pulls a preserved vintage steering joint part off a low wooden shelf.",
+      "light": "Warm side light highlighting the shiny metal part",
+      "camera": "Dynamic low-angle rack focus",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium close-up on Moon handing the heavy steel part to Bob",
+        "action": "Moon hands over the official update part",
+        "line": "Found the retrofit."
+       },
+       {
+        "t": "3-6s",
+        "shot": "Extreme close-up under open hood",
+        "action": "Bob's gloved hands click the new coupling firmly into the column",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Medium close-up on Bob wiping grease from hands with a warm grin",
+        "action": "Bob nods toward Pearl gently",
+        "line": "Try it now, Pearl."
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Pearl sits in the driver seat, placing one single index finger on the steering wheel.",
+      "light": "Soft golden sunset filling the cab interior",
+      "camera": "Slow forward push on Pearl's joyful reaction",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Close-up on steering wheel",
+        "action": "Pearl spins the wheel effortlessly with one finger",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Over-the-shoulder shot of Lina and Bob smiling warmth at Pearl",
+        "action": "Lina smiles softly, leaning on the open window",
+        "line": "That recall notice..."
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up on Grandma Pearl's beaming face behind round pink glasses",
+        "action": "Pearl smiles gently, shaking her head",
+        "line": "Never sent."
+       }
+      ]
+     }
+    ],
+    "thumbnail": "Close-up of Grandma Pearl smiling through pink glasses inside her classic van while Bob holds a shiny metal car part in warm sunset lighting.",
+    "hook_text": "Her car had a 40-year secret",
+    "caption": "She drove with a dangerous steering defect for 40 years until Bob checked the old service manual.\nWhat is the oldest car defect you've ever had to fix?\n#mechanic #wholesome #sea-moon #satisfying",
+    "clips": [
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"It's jerked left since 1984!\" \"Since nineteen eighty-four?\".\nLIGHTING: Golden sunset light pouring through the bay door across the van dashboard\nCAMERA: 9:16 vertical, cinematic, Handheld medium close-up following steering movement. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Grandma Pearl sits inside her classic pink van inside the bay, straining to turn the stiff steering wheel.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage with open bay door to harbor road, tools on wall, warm golden sunset light streaming inside, warm wood and metal textures.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm smile, navy mechanic overalls over grey long-sleeve shirt. Bob: short round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. Lina: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. Grandma Pearl: tiny old lady, white bun, round pink glasses, light floral cardigan.\nKEY PROPS (same look in every clip): 1984 technical bulletin binder page showing 'Steering Coupling Defect'; brand-new shiny steel vintage steering coupling replacement part.\nACTING:\n[0-3s] SHOT: Close-up on Grandma Pearl gripping the wheel as it clunks hard. Pearl winces while wrestling with the wheel Says: \"It's jerked left since 1984!\"\n[3-6s] SHOT: Over-the-shoulder shot of Bob leaning on the driver window. Bob frowns, mustache twitching thoughtfully Says: \"Since nineteen eighty-four?\"\n[6-8s] SHOT: Wide shot of garage bay with Moon wiping hands. Moon pushes his round glasses up with one finger\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Look at this bulletin, Dad.\" \"They said I imagined it.\".\nLIGHTING: Warm overhead garage lamp light gleaming on paper pages\nCAMERA: 9:16 vertical, cinematic, Smooth tilt down to workbench. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Lina stands at the vintage wood workbench flipping open a dusty blue 1984 shop manual.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage with open bay door to harbor road, tools on wall, warm golden sunset light streaming inside, warm wood and metal textures.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm smile, navy mechanic overalls over grey long-sleeve shirt. Bob: short round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. Lina: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. Grandma Pearl: tiny old lady, white bun, round pink glasses, light floral cardigan.\nKEY PROPS (same look in every clip): 1984 technical bulletin binder page showing 'Steering Coupling Defect'; brand-new shiny steel vintage steering coupling replacement part.\nACTING:\n[0-3s] SHOT: Medium close-up on Lina scanning the service binder. Lina taps a diagram on the vintage page Says: \"Look at this bulletin, Dad.\"\n[3-6s] SHOT: Extreme close-up insert of manual page. Headline reads: '1984 Steering Coupling Recall Notice'\n[6-8s] SHOT: Close-up on Pearl looking down through pink glasses. Pearl sighs softly, holding back frustration Says: \"They said I imagined it.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Found the retrofit.\" \"Try it now, Pearl.\".\nLIGHTING: Warm side light highlighting the shiny metal part\nCAMERA: 9:16 vertical, cinematic, Dynamic low-angle rack focus. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon pulls a preserved vintage steering joint part off a low wooden shelf.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage with open bay door to harbor road, tools on wall, warm golden sunset light streaming inside, warm wood and metal textures.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm smile, navy mechanic overalls over grey long-sleeve shirt. Bob: short round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. Lina: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. Grandma Pearl: tiny old lady, white bun, round pink glasses, light floral cardigan.\nKEY PROPS (same look in every clip): 1984 technical bulletin binder page showing 'Steering Coupling Defect'; brand-new shiny steel vintage steering coupling replacement part.\nACTING:\n[0-3s] SHOT: Medium close-up on Moon handing the heavy steel part to Bob. Moon hands over the official update part Says: \"Found the retrofit.\"\n[3-6s] SHOT: Extreme close-up under open hood. Bob's gloved hands click the new coupling firmly into the column\n[6-8s] SHOT: Medium close-up on Bob wiping grease from hands with a warm grin. Bob nods toward Pearl gently Says: \"Try it now, Pearl.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"That recall notice...\" \"Never sent.\".\nLIGHTING: Soft golden sunset filling the cab interior\nCAMERA: 9:16 vertical, cinematic, Slow forward push on Pearl's joyful reaction. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Pearl sits in the driver seat, placing one single index finger on the steering wheel.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage with open bay door to harbor road, tools on wall, warm golden sunset light streaming inside, warm wood and metal textures.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm smile, navy mechanic overalls over grey long-sleeve shirt. Bob: short round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. Lina: young woman, 23, copper-red ponytail, light freckles, red zip jacket over white T-shirt and jeans. Grandma Pearl: tiny old lady, white bun, round pink glasses, light floral cardigan.\nKEY PROPS (same look in every clip): 1984 technical bulletin binder page showing 'Steering Coupling Defect'; brand-new shiny steel vintage steering coupling replacement part.\nACTING:\n[0-3s] SHOT: Close-up on steering wheel. Pearl spins the wheel effortlessly with one finger\n[3-6s] SHOT: Over-the-shoulder shot of Lina and Bob smiling warmth at Pearl. Lina smiles softly, leaning on the open window Says: \"That recall notice...\"\n[6-8s] SHOT: Close-up on Grandma Pearl's beaming face behind round pink glasses. Pearl smiles gently, shaking her head Says: \"Never sent.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+    ],
+    "kind": "single",
+    "lib_id": 20,
+    "source": null,
+    "source_title": null
+   },
+   "video": "BAACAgQAAxkDAAILBGsv3WH95PBHujpR3VcJjDRhwUIZAALrJQAC9QJ5URBgrTF4599UPQQ",
+   "posted": [],
+   "assets": {
+    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_rzz78AVDf1XOkVuJ2Zc3ftFDQrhv3jtA/output_5565ab7114c84dff8fc5dc3ec9b3c60b.png",
+    "locs": [
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_dLiB3ucal8jtIUHQNeKGKmIygYSKBqIQ/output_ecad8d5e535c4d57b7723f6e8e6499ca.png"
+    ]
+   },
+   "advanced": true,
+   "made": 1798298978.6476386
   }
  ],
  "series_now": {
