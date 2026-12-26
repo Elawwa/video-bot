@@ -1,181 +1,7 @@
 {
  "offset": 853478306,
  "slot": "2026-12-25-21",
- "job": {
-  "idea": {
-   "title": "He blocked the wrong delivery lane... karma came fast",
-   "why": "Remixes the KARMA shape: an arrogant driver illegally blocks an urgent delivery, only to have his sports car towed away using his own exact words.",
-   "story": {
-    "shape": "1",
-    "hook": "Lina hands Bob an urgent harbor delivery order with ten minutes left before closing.",
-    "turn": "Moon attaches Big Betty's tow winch and slaps an official city towing notice over the sports car.",
-    "callback": "\"Wait, old man.\""
-   },
-   "beat_sheet": [
-    "Lina hands Bob an urgent delivery order while Rex illegally double-parks across the yellow street curb -> because of this Bob is stuck and Rex mocks him -> so Lina alerts Moon who acts with Big Betty to clear the street.",
-    "Bob honks frantically inside his van while Rex ignores him inside the bakery -> because the delivery schedule is slipping -> Lina calls Moon to intervene.",
-    "Moon slaps an official city towing notice onto Rex's sports car and hooks it to Big Betty -> because the yellow curb violation authorizes immediate towing -> the lane is freed.",
-    "Bob drives off to make his delivery while Moon hauls Rex's car away -> Moon repeats Rex's rude line back to him -> Rex is left embarrassed on the sidewalk."
-   ],
-   "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm, clever, quiet. BOB: short, round man, 50, big curled black mustache, thick eyebrows, dark hair, yellow short-sleeve shirt with brown suspenders. Dramatic and emotional. LINA: young woman, 23, wavy copper-red ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. Quick, confident, protective. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit.",
-   "music": "fun",
-   "key_props": "Urgent harbor order paper clipboard, shiny red sports car, bright yellow curb lines, orange hydraulic tow arm on Big Betty tow truck.",
-   "locations": [
-    {
-     "name": "Moonport Market Street",
-     "look": "Narrow brick street with colorful shop fronts, warm golden hour sunlight casting long dramatic shadows across yellow curb markings and cobblestones."
-    }
-   ],
-   "shots": [
-    {
-     "location": 0,
-     "opening": "Tight focus on an urgent delivery paper handed from Lina's hand to Bob's hand.",
-     "light": "Warm side-lighting from the late afternoon sun illuminating the characters' expressions.",
-     "camera": "Dynamic eye-level framing moving from hand-off to street view.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Close-up on Lina handing Bob a stamped clipboard.",
-       "action": "Lina points urgently at the time stamp on the clipboard while Bob holds fresh brake parts.",
-       "line": "Harbor garage closes in ten minutes!"
-      },
-      {
-       "t": "3-6s",
-       "shot": "Medium over-the-shoulder shot of Rex stepping out of his red sports car.",
-       "action": "Rex double-parks across the street lane, tosses keys at Bob's chest, and smirks.",
-       "line": "Wait here, old man."
-      },
-      {
-       "t": "6-8s",
-       "shot": "Extreme close-up insert of the car tire.",
-       "action": "The red car tire sits blatantly over painted yellow curb lines and stencil markings.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Bob inside his delivery van cab, hands gripping the steering wheel frantically.",
-     "light": "Harsh golden glare filtering through the windshield into Bob's stressed face.",
-     "camera": "Intense medium close-up tracking Bob's desperate gestures.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Close-up on Bob in the delivery van driver seat.",
-       "action": "Bob repeatedly presses the horn with sweat beads on his forehead.",
-       "line": "I am missing my delivery!"
-      },
-      {
-       "t": "3-6s",
-       "shot": "Over-the-shoulder shot looking into the bakery window.",
-       "action": "Rex sips an espresso at the window, dismissively waving Bob off with a laugh.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Medium shot on Lina turning to Moon by Big Betty.",
-       "action": "Lina points at Rex's car; Moon calmly pushes his glasses up with one finger.",
-       "line": "Moon, he blocked Dad's lane!"
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Moon stepping smoothly toward the parked red sports car with official gear.",
-     "light": "Low sun beaming behind Moon, creating a sharp silhouette outline.",
-     "camera": "Low-angle medium tracking shot following Moon's decisive movement.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium shot of Moon walking up with a municipal towing citation.",
-       "action": "Moon places an official orange towing sticker on the sports car windshield.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Extreme close-up insert of windshield document.",
-       "action": "The official Moonport Parking Enforcement violation sticker locks firmly onto the glass.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Medium shot of Big Betty's hydraulic winch operating.",
-       "action": "The heavy steel hook attaches to the front axle, lifting the red car into the air.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Bob's delivery van engine revving as the roadway opens up completely.",
-     "light": "Bright golden sunset flooding the cleared street as the van pulls away.",
-     "camera": "Wide tracking shot resolving into a close-up reaction face.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Wide shot of Bob's van driving free while Rex runs outside.",
-       "action": "Bob speeds past into the clear road while Rex spills his coffee in shock.",
-       "line": "Hey! Stop towing my car!"
-      },
-      {
-       "t": "3-6s",
-       "shot": "Close-up on Moon leaning out of Big Betty's window.",
-       "action": "Moon looks down at Rex with a calm half-smile and quiet eyes.",
-       "line": "Wait, old man."
-      },
-      {
-       "t": "6-8s",
-       "shot": "Medium shot of Big Betty driving off into the sunset.",
-       "action": "Big Betty hauls the sports car away while Lina stands beside the curb with a warm smile.",
-       "line": ""
-      }
-     ]
-    }
-   ],
-   "thumbnail": "A high-contrast 3D animated style vertical image of Moon pushing his round black glasses up while leaning out of an orange tow truck window, with a flashy red sports car hooked on the back and a shocked blond man in a white suit shouting on the street curb.",
-   "hook_text": "He blocked the wrong mechanic",
-   "caption": "Rex thought he could park wherever he wanted until Moon showed up with Big Betty!\nWhat would you do if someone double-parked you in?\n#sea-moon #moonport #karma #satisfying",
-   "clips": [
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Harbor garage closes in ten minutes!\" \"Wait here, old man.\".\nLIGHTING: Warm side-lighting from the late afternoon sun illuminating the characters' expressions.\nCAMERA: 9:16 vertical, cinematic, Dynamic eye-level framing moving from hand-off to street view.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Tight focus on an urgent delivery paper handed from Lina's hand to Bob's hand.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Narrow brick street with colorful shop fronts, warm golden hour sunlight casting long dramatic shadows across yellow curb markings and cobblestones.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm, clever, quiet. BOB: short, round man, 50, big curled black mustache, thick eyebrows, dark hair, yellow short-sleeve shirt with brown suspenders. Dramatic and emotional. LINA: young woman, 23, wavy copper-red ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. Quick, confident, protective. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit.\nKEY PROPS (same look in every clip): Urgent harbor order paper clipboard, shiny red sports car, bright yellow curb lines, orange hydraulic tow arm on Big Betty tow truck.\nACTING:\n[0-3s] SHOT: Close-up on Lina handing Bob a stamped clipboard.. Lina points urgently at the time stamp on the clipboard while Bob holds fresh brake parts. Says: \"Harbor garage closes in ten minutes!\"\n[3-6s] SHOT: Medium over-the-shoulder shot of Rex stepping out of his red sports car.. Rex double-parks across the street lane, tosses keys at Bob's chest, and smirks. Says: \"Wait here, old man.\"\n[6-8s] SHOT: Extreme close-up insert of the car tire.. The red car tire sits blatantly over painted yellow curb lines and stencil markings.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"I am missing my delivery!\" \"Moon, he blocked Dad's lane!\".\nLIGHTING: Harsh golden glare filtering through the windshield into Bob's stressed face.\nCAMERA: 9:16 vertical, cinematic, Intense medium close-up tracking Bob's desperate gestures.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob inside his delivery van cab, hands gripping the steering wheel frantically.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Narrow brick street with colorful shop fronts, warm golden hour sunlight casting long dramatic shadows across yellow curb markings and cobblestones.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm, clever, quiet. BOB: short, round man, 50, big curled black mustache, thick eyebrows, dark hair, yellow short-sleeve shirt with brown suspenders. Dramatic and emotional. LINA: young woman, 23, wavy copper-red ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. Quick, confident, protective. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit.\nKEY PROPS (same look in every clip): Urgent harbor order paper clipboard, shiny red sports car, bright yellow curb lines, orange hydraulic tow arm on Big Betty tow truck.\nACTING:\n[0-3s] SHOT: Close-up on Bob in the delivery van driver seat.. Bob repeatedly presses the horn with sweat beads on his forehead. Says: \"I am missing my delivery!\"\n[3-6s] SHOT: Over-the-shoulder shot looking into the bakery window.. Rex sips an espresso at the window, dismissively waving Bob off with a laugh.\n[6-8s] SHOT: Medium shot on Lina turning to Moon by Big Betty.. Lina points at Rex's car; Moon calmly pushes his glasses up with one finger. Says: \"Moon, he blocked Dad's lane!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Low sun beaming behind Moon, creating a sharp silhouette outline.\nCAMERA: 9:16 vertical, cinematic, Low-angle medium tracking shot following Moon's decisive movement.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon stepping smoothly toward the parked red sports car with official gear.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Narrow brick street with colorful shop fronts, warm golden hour sunlight casting long dramatic shadows across yellow curb markings and cobblestones.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm, clever, quiet. BOB: short, round man, 50, big curled black mustache, thick eyebrows, dark hair, yellow short-sleeve shirt with brown suspenders. Dramatic and emotional. LINA: young woman, 23, wavy copper-red ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. Quick, confident, protective. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit.\nKEY PROPS (same look in every clip): Urgent harbor order paper clipboard, shiny red sports car, bright yellow curb lines, orange hydraulic tow arm on Big Betty tow truck.\nACTING:\n[0-3s] SHOT: Medium shot of Moon walking up with a municipal towing citation.. Moon places an official orange towing sticker on the sports car windshield.\n[3-6s] SHOT: Extreme close-up insert of windshield document.. The official Moonport Parking Enforcement violation sticker locks firmly onto the glass.\n[6-8s] SHOT: Medium shot of Big Betty's hydraulic winch operating.. The heavy steel hook attaches to the front axle, lifting the red car into the air.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Hey! Stop towing my car!\" \"Wait, old man.\".\nLIGHTING: Bright golden sunset flooding the cleared street as the van pulls away.\nCAMERA: 9:16 vertical, cinematic, Wide tracking shot resolving into a close-up reaction face.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob's delivery van engine revving as the roadway opens up completely.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Narrow brick street with colorful shop fronts, warm golden hour sunlight casting long dramatic shadows across yellow curb markings and cobblestones.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm, clever, quiet. BOB: short, round man, 50, big curled black mustache, thick eyebrows, dark hair, yellow short-sleeve shirt with brown suspenders. Dramatic and emotional. LINA: young woman, 23, wavy copper-red ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. Quick, confident, protective. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit.\nKEY PROPS (same look in every clip): Urgent harbor order paper clipboard, shiny red sports car, bright yellow curb lines, orange hydraulic tow arm on Big Betty tow truck.\nACTING:\n[0-3s] SHOT: Wide shot of Bob's van driving free while Rex runs outside.. Bob speeds past into the clear road while Rex spills his coffee in shock. Says: \"Hey! Stop towing my car!\"\n[3-6s] SHOT: Close-up on Moon leaning out of Big Betty's window.. Moon looks down at Rex with a calm half-smile and quiet eyes. Says: \"Wait, old man.\"\n[6-8s] SHOT: Medium shot of Big Betty driving off into the sunset.. Big Betty hauls the sports car away while Lina stands beside the curb with a warm smile.\nNatural lip sync, no subtitles, no on-screen text, no logos."
-   ],
-   "kind": "single",
-   "lib_id": 17,
-   "source": null,
-   "source_title": null
-  },
-  "clips": [],
-  "status": "generating",
-  "posted": [],
-  "gen": [
-   {
-    "id": "task_5yHPigsyUh2qCKhj4T9wKrJxApYciLCP",
-    "t": 1798240295.4993715,
-    "file": "BAACAgQAAxkDAAIJ4msu-U07yhJexjUvKm0ZCSTKU0EeAAIsJQAC9QJ5UXNGuSgWCuZxPQQ"
-   },
-   {
-    "id": "task_3g6oBeimXmSvrgfeMcLk2FROaLlamKZR",
-    "t": 1798242158.228595,
-    "file": "BAACAgQAAxkDAAIJ6msvAAExRsg2q1amYxKk1rQ7ETsmXAACLSUAAvUCeVHPhr0k_DuclD0E"
-   },
-   {
-    "id": null,
-    "t": 1798242665.8345928
-   },
-   {
-    "id": null,
-    "t": 1798242666.1150887
-   }
-  ],
-  "assets": {
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_6m4kG7CwPQU1VkNRdmPNDqQKuGoLZidz/output_1693590ef18444eca24914517df5ea5b.png",
-   "locs": [
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_5oT6hQT8q7rxAACUxgcNUjC6PRZemmYS/output_3c4ef3472d964056832833b23e003398.png"
-   ]
-  }
- },
+ "job": null,
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -3455,6 +3281,162 @@
    },
    "advanced": true,
    "made": 1798239135.709604
+  },
+  {
+   "idea": {
+    "title": "He blocked the wrong delivery lane... karma came fast",
+    "why": "Remixes the KARMA shape: an arrogant driver illegally blocks an urgent delivery, only to have his sports car towed away using his own exact words.",
+    "story": {
+     "shape": "1",
+     "hook": "Lina hands Bob an urgent harbor delivery order with ten minutes left before closing.",
+     "turn": "Moon attaches Big Betty's tow winch and slaps an official city towing notice over the sports car.",
+     "callback": "\"Wait, old man.\""
+    },
+    "beat_sheet": [
+     "Lina hands Bob an urgent delivery order while Rex illegally double-parks across the yellow street curb -> because of this Bob is stuck and Rex mocks him -> so Lina alerts Moon who acts with Big Betty to clear the street.",
+     "Bob honks frantically inside his van while Rex ignores him inside the bakery -> because the delivery schedule is slipping -> Lina calls Moon to intervene.",
+     "Moon slaps an official city towing notice onto Rex's sports car and hooks it to Big Betty -> because the yellow curb violation authorizes immediate towing -> the lane is freed.",
+     "Bob drives off to make his delivery while Moon hauls Rex's car away -> Moon repeats Rex's rude line back to him -> Rex is left embarrassed on the sidewalk."
+    ],
+    "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm, clever, quiet. BOB: short, round man, 50, big curled black mustache, thick eyebrows, dark hair, yellow short-sleeve shirt with brown suspenders. Dramatic and emotional. LINA: young woman, 23, wavy copper-red ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. Quick, confident, protective. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit.",
+    "music": "fun",
+    "key_props": "Urgent harbor order paper clipboard, shiny red sports car, bright yellow curb lines, orange hydraulic tow arm on Big Betty tow truck.",
+    "locations": [
+     {
+      "name": "Moonport Market Street",
+      "look": "Narrow brick street with colorful shop fronts, warm golden hour sunlight casting long dramatic shadows across yellow curb markings and cobblestones."
+     }
+    ],
+    "shots": [
+     {
+      "location": 0,
+      "opening": "Tight focus on an urgent delivery paper handed from Lina's hand to Bob's hand.",
+      "light": "Warm side-lighting from the late afternoon sun illuminating the characters' expressions.",
+      "camera": "Dynamic eye-level framing moving from hand-off to street view.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Close-up on Lina handing Bob a stamped clipboard.",
+        "action": "Lina points urgently at the time stamp on the clipboard while Bob holds fresh brake parts.",
+        "line": "Harbor garage closes in ten minutes!"
+       },
+       {
+        "t": "3-6s",
+        "shot": "Medium over-the-shoulder shot of Rex stepping out of his red sports car.",
+        "action": "Rex double-parks across the street lane, tosses keys at Bob's chest, and smirks.",
+        "line": "Wait here, old man."
+       },
+       {
+        "t": "6-8s",
+        "shot": "Extreme close-up insert of the car tire.",
+        "action": "The red car tire sits blatantly over painted yellow curb lines and stencil markings.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Bob inside his delivery van cab, hands gripping the steering wheel frantically.",
+      "light": "Harsh golden glare filtering through the windshield into Bob's stressed face.",
+      "camera": "Intense medium close-up tracking Bob's desperate gestures.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Close-up on Bob in the delivery van driver seat.",
+        "action": "Bob repeatedly presses the horn with sweat beads on his forehead.",
+        "line": "I am missing my delivery!"
+       },
+       {
+        "t": "3-6s",
+        "shot": "Over-the-shoulder shot looking into the bakery window.",
+        "action": "Rex sips an espresso at the window, dismissively waving Bob off with a laugh.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Medium shot on Lina turning to Moon by Big Betty.",
+        "action": "Lina points at Rex's car; Moon calmly pushes his glasses up with one finger.",
+        "line": "Moon, he blocked Dad's lane!"
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Moon stepping smoothly toward the parked red sports car with official gear.",
+      "light": "Low sun beaming behind Moon, creating a sharp silhouette outline.",
+      "camera": "Low-angle medium tracking shot following Moon's decisive movement.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium shot of Moon walking up with a municipal towing citation.",
+        "action": "Moon places an official orange towing sticker on the sports car windshield.",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Extreme close-up insert of windshield document.",
+        "action": "The official Moonport Parking Enforcement violation sticker locks firmly onto the glass.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Medium shot of Big Betty's hydraulic winch operating.",
+        "action": "The heavy steel hook attaches to the front axle, lifting the red car into the air.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Bob's delivery van engine revving as the roadway opens up completely.",
+      "light": "Bright golden sunset flooding the cleared street as the van pulls away.",
+      "camera": "Wide tracking shot resolving into a close-up reaction face.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Wide shot of Bob's van driving free while Rex runs outside.",
+        "action": "Bob speeds past into the clear road while Rex spills his coffee in shock.",
+        "line": "Hey! Stop towing my car!"
+       },
+       {
+        "t": "3-6s",
+        "shot": "Close-up on Moon leaning out of Big Betty's window.",
+        "action": "Moon looks down at Rex with a calm half-smile and quiet eyes.",
+        "line": "Wait, old man."
+       },
+       {
+        "t": "6-8s",
+        "shot": "Medium shot of Big Betty driving off into the sunset.",
+        "action": "Big Betty hauls the sports car away while Lina stands beside the curb with a warm smile.",
+        "line": ""
+       }
+      ]
+     }
+    ],
+    "thumbnail": "A high-contrast 3D animated style vertical image of Moon pushing his round black glasses up while leaning out of an orange tow truck window, with a flashy red sports car hooked on the back and a shocked blond man in a white suit shouting on the street curb.",
+    "hook_text": "He blocked the wrong mechanic",
+    "caption": "Rex thought he could park wherever he wanted until Moon showed up with Big Betty!\nWhat would you do if someone double-parked you in?\n#sea-moon #moonport #karma #satisfying",
+    "clips": [
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Harbor garage closes in ten minutes!\" \"Wait here, old man.\".\nLIGHTING: Warm side-lighting from the late afternoon sun illuminating the characters' expressions.\nCAMERA: 9:16 vertical, cinematic, Dynamic eye-level framing moving from hand-off to street view.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Tight focus on an urgent delivery paper handed from Lina's hand to Bob's hand.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Narrow brick street with colorful shop fronts, warm golden hour sunlight casting long dramatic shadows across yellow curb markings and cobblestones.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm, clever, quiet. BOB: short, round man, 50, big curled black mustache, thick eyebrows, dark hair, yellow short-sleeve shirt with brown suspenders. Dramatic and emotional. LINA: young woman, 23, wavy copper-red ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. Quick, confident, protective. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit.\nKEY PROPS (same look in every clip): Urgent harbor order paper clipboard, shiny red sports car, bright yellow curb lines, orange hydraulic tow arm on Big Betty tow truck.\nACTING:\n[0-3s] SHOT: Close-up on Lina handing Bob a stamped clipboard.. Lina points urgently at the time stamp on the clipboard while Bob holds fresh brake parts. Says: \"Harbor garage closes in ten minutes!\"\n[3-6s] SHOT: Medium over-the-shoulder shot of Rex stepping out of his red sports car.. Rex double-parks across the street lane, tosses keys at Bob's chest, and smirks. Says: \"Wait here, old man.\"\n[6-8s] SHOT: Extreme close-up insert of the car tire.. The red car tire sits blatantly over painted yellow curb lines and stencil markings.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"I am missing my delivery!\" \"Moon, he blocked Dad's lane!\".\nLIGHTING: Harsh golden glare filtering through the windshield into Bob's stressed face.\nCAMERA: 9:16 vertical, cinematic, Intense medium close-up tracking Bob's desperate gestures.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob inside his delivery van cab, hands gripping the steering wheel frantically.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Narrow brick street with colorful shop fronts, warm golden hour sunlight casting long dramatic shadows across yellow curb markings and cobblestones.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm, clever, quiet. BOB: short, round man, 50, big curled black mustache, thick eyebrows, dark hair, yellow short-sleeve shirt with brown suspenders. Dramatic and emotional. LINA: young woman, 23, wavy copper-red ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. Quick, confident, protective. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit.\nKEY PROPS (same look in every clip): Urgent harbor order paper clipboard, shiny red sports car, bright yellow curb lines, orange hydraulic tow arm on Big Betty tow truck.\nACTING:\n[0-3s] SHOT: Close-up on Bob in the delivery van driver seat.. Bob repeatedly presses the horn with sweat beads on his forehead. Says: \"I am missing my delivery!\"\n[3-6s] SHOT: Over-the-shoulder shot looking into the bakery window.. Rex sips an espresso at the window, dismissively waving Bob off with a laugh.\n[6-8s] SHOT: Medium shot on Lina turning to Moon by Big Betty.. Lina points at Rex's car; Moon calmly pushes his glasses up with one finger. Says: \"Moon, he blocked Dad's lane!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Low sun beaming behind Moon, creating a sharp silhouette outline.\nCAMERA: 9:16 vertical, cinematic, Low-angle medium tracking shot following Moon's decisive movement.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon stepping smoothly toward the parked red sports car with official gear.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Narrow brick street with colorful shop fronts, warm golden hour sunlight casting long dramatic shadows across yellow curb markings and cobblestones.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm, clever, quiet. BOB: short, round man, 50, big curled black mustache, thick eyebrows, dark hair, yellow short-sleeve shirt with brown suspenders. Dramatic and emotional. LINA: young woman, 23, wavy copper-red ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. Quick, confident, protective. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit.\nKEY PROPS (same look in every clip): Urgent harbor order paper clipboard, shiny red sports car, bright yellow curb lines, orange hydraulic tow arm on Big Betty tow truck.\nACTING:\n[0-3s] SHOT: Medium shot of Moon walking up with a municipal towing citation.. Moon places an official orange towing sticker on the sports car windshield.\n[3-6s] SHOT: Extreme close-up insert of windshield document.. The official Moonport Parking Enforcement violation sticker locks firmly onto the glass.\n[6-8s] SHOT: Medium shot of Big Betty's hydraulic winch operating.. The heavy steel hook attaches to the front axle, lifting the red car into the air.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Hey! Stop towing my car!\" \"Wait, old man.\".\nLIGHTING: Bright golden sunset flooding the cleared street as the van pulls away.\nCAMERA: 9:16 vertical, cinematic, Wide tracking shot resolving into a close-up reaction face.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob's delivery van engine revving as the roadway opens up completely.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Narrow brick street with colorful shop fronts, warm golden hour sunlight casting long dramatic shadows across yellow curb markings and cobblestones.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, navy mechanic overalls over grey long-sleeve shirt. Calm, clever, quiet. BOB: short, round man, 50, big curled black mustache, thick eyebrows, dark hair, yellow short-sleeve shirt with brown suspenders. Dramatic and emotional. LINA: young woman, 23, wavy copper-red ponytail, light freckles, green eyes, red zip jacket over white T-shirt and jeans. Quick, confident, protective. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit.\nKEY PROPS (same look in every clip): Urgent harbor order paper clipboard, shiny red sports car, bright yellow curb lines, orange hydraulic tow arm on Big Betty tow truck.\nACTING:\n[0-3s] SHOT: Wide shot of Bob's van driving free while Rex runs outside.. Bob speeds past into the clear road while Rex spills his coffee in shock. Says: \"Hey! Stop towing my car!\"\n[3-6s] SHOT: Close-up on Moon leaning out of Big Betty's window.. Moon looks down at Rex with a calm half-smile and quiet eyes. Says: \"Wait, old man.\"\n[6-8s] SHOT: Medium shot of Big Betty driving off into the sunset.. Big Betty hauls the sports car away while Lina stands beside the curb with a warm smile.\nNatural lip sync, no subtitles, no on-screen text, no logos."
+    ],
+    "kind": "single",
+    "lib_id": 17,
+    "source": null,
+    "source_title": null
+   },
+   "video": "BAACAgQAAxkDAAIJ82svBrrrjEuVnKp9VeyeQRo9kJFGAAIxJQAC9QJ5UcRNr_3Z-DSLPQQ",
+   "posted": [],
+   "assets": {
+    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_6m4kG7CwPQU1VkNRdmPNDqQKuGoLZidz/output_1693590ef18444eca24914517df5ea5b.png",
+    "locs": [
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_5oT6hQT8q7rxAACUxgcNUjC6PRZemmYS/output_3c4ef3472d964056832833b23e003398.png"
+    ]
+   },
+   "advanced": true,
+   "made": 1798244026.7392259
   }
  ],
  "series_now": {
