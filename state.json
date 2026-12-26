@@ -1,6 +1,6 @@
 {
  "offset": 853478306,
- "slot": "2026-12-25-21",
+ "slot": "2026-12-26-9",
  "job": {
   "idea": {
    "title": "Her 1984 car had a secret defect",
@@ -151,12 +151,12 @@
   "posted": [],
   "gen": [
    {
-    "id": null,
-    "t": 1798267953.4866483
+    "id": "task_ms14UanzhMxB0D8YNN0kmsmtkx0fdcOi",
+    "t": 1798269595.0282853
    },
    {
     "id": null,
-    "t": 1798267953.692907
+    "t": 1798269706.717922
    },
    {
     "id": "task_D0BF4oafR7VpOom3WoYELrAKLLT6wVK3",
@@ -165,7 +165,7 @@
    },
    {
     "id": null,
-    "t": 1798267953.91451
+    "t": 1798269706.998471
    }
   ],
   "assets": {
@@ -736,159 +736,6 @@
    },
    "advanced": true,
    "made": 1798065192.8868403
-  },
-  {
-   "idea": {
-    "title": "She parked in the wrong spot and learned a lesson",
-    "why": "Remixes the KARMA formula: an arrogant customer disrespects a service worker, ignoring clear signs, leading to immediate poetic consequences.",
-    "story": {
-     "shape": "1",
-     "hook": "Coco disrespects Lina at the counter while illegally parked in a tow-away zone.",
-     "turn": "Moon inspects the illegally parked car and signals Bob to hook it up to Big Betty.",
-     "callback": "\"Hurry up, coffee girl.\""
-    },
-    "beat_sheet": [
-     "Coco snaps at Lina to hurry while her sports car blocks the garage loading bay -> so Moon notices the illegal parking and signals Bob -> who hooks up the car to Big Betty -> so Lina hands back the coffee with Coco's own words as the car gets towed away."
-    ],
-    "characters": "MOON: slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile, wearing a red zip jacket over a white T-shirt. COCO: vain young influencer, stylish outfit, holding a bright pink phone.",
-    "music": "fun",
-    "key_props": "Coco's bright magenta sports car; yellow painted text on pavement reading 'RESERVED FOR TOW TRUCK'; heavy metal tow hook from Big Betty; sealed clear iced coffee cup.",
-    "locations": [
-     {
-      "name": "The Tide Cup & Harbor Road",
-      "look": "Cozy seaside coffee shop interior with wooden counter and large glass window facing Harbor Road and Bob's Garage. Warm sunlight streaming through window, blue sea visible across the brick street."
-     }
-    ],
-    "shots": [
-     {
-      "location": 0,
-      "opening": "Close-up on Coco's glossy face inside The Tide Cup, holding her pink phone, looking impatient.",
-      "light": "Warm morning sunlight filtering through the front window onto Coco's face.",
-      "camera": "Handheld medium close-up following her movement.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Close-up on Coco pointing her pink phone towards the counter, scowling with contempt.",
-        "action": "Coco taps her press-on nails against her phone and glares at Lina.",
-        "line": "Hurry up, coffee girl."
-       },
-       {
-        "t": "3-6s",
-        "shot": "Medium shot over Coco's shoulder showing Lina calmly sealing a plastic lid onto an iced coffee.",
-        "action": "Lina keeps her composure, smiling gently without rushing.",
-        "line": ""
-       },
-       {
-        "t": "6-8s",
-        "shot": "Extreme close-up insert looking down outside at the sports car tire.",
-        "action": "Magenta sports car wheel sits directly over bright yellow painted words on pavement: RESERVED FOR TOW TRUCK.",
-        "line": ""
-       }
-      ]
-     },
-     {
-      "location": 0,
-      "opening": "Over-the-shoulder shot of Coco filming her phone screen inside the shop.",
-      "light": "Soft indoor lamp glow mixed with golden outdoor sunlight.",
-      "camera": "Smooth static shot framed by the coffee shop window.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Over-the-shoulder shot of Coco streaming live on her phone.",
-        "action": "Coco flips her hair and talks into the phone screen with a smirk.",
-        "line": "I park wherever I want!"
-       },
-       {
-        "t": "3-6s",
-        "shot": "Medium shot through the shop glass window looking outside.",
-        "action": "Moon in navy overalls kneels by the car, inspects the tow bay, pushes his glasses up with one finger.",
-        "line": ""
-       },
-       {
-        "t": "6-8s",
-        "shot": "Close-up of Moon outdoors giving a calm nod and thumbs-up off-camera.",
-        "action": "Moon raises his hand with a confident half-smile towards the garage.",
-        "line": ""
-       }
-      ]
-     },
-     {
-      "location": 0,
-      "opening": "Wide shot outside showing orange tow truck Big Betty backing up towards the sports car.",
-      "light": "Bright coastal sunlight with flashing yellow warning strobe lights.",
-      "camera": "Low angle tracking shot moving with the tow truck.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Wide shot outside on Harbor Road.",
-        "action": "Big Betty backs up with yellow roof lights flashing brightly over the illegal car.",
-        "line": ""
-       },
-       {
-        "t": "3-6s",
-        "shot": "Extreme close-up insert under the sports car front axle.",
-        "action": "Bob's gloved hands quickly attach a heavy metal tow hook onto the frame securely.",
-        "line": ""
-       },
-       {
-        "t": "6-8s",
-        "shot": "Close-up of Bob standing by Big Betty's controls.",
-        "action": "Bob winks, twirls his mustache, and pulls the winch lever down.",
-        "line": "Clear for departure!"
-       }
-      ]
-     },
-     {
-      "location": 0,
-      "opening": "Medium shot inside The Tide Cup counter as Lina slides the coffee across.",
-      "light": "Warm indoor lighting highlighting Lina's cheerful expression.",
-      "camera": "Eye-level pan from counter line to window view.",
-      "beats": [
-       {
-        "t": "0-3s",
-        "shot": "Medium shot across the wooden counter.",
-        "action": "Lina slides the completed iced coffee directly to Coco with a polished, calm smile.",
-        "line": ""
-       },
-       {
-        "t": "3-6s",
-        "shot": "Close-up of Lina leaning forward slightly with big green eyes.",
-        "action": "Lina delivers the line with perfect polite cheerfulness.",
-        "line": "Hurry up, coffee girl."
-       },
-       {
-        "t": "6-8s",
-        "shot": "Wide shot through the glass window behind Coco.",
-        "action": "Coco turns around, dropping her phone in shock as Big Betty hauls her magenta sports car down the street.",
-        "line": ""
-       }
-      ]
-     }
-    ],
-    "thumbnail": "3D animated style, close-up of a shocked young female influencer inside a coffee shop looking out the window as an old orange tow truck hauls away her bright pink sports car on a warm sunny street, dramatic expression",
-    "hook_text": "She parked in the wrong spot",
-    "caption": "She thought she owned the road until Big Betty showed up!\nWhat would you do if someone parked in your spot?\n#karma #seamoon #animation #funny",
-    "clips": [
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Hurry up, coffee girl.\".\nLIGHTING: Warm morning sunlight filtering through the front window onto Coco's face.\nCAMERA: 9:16 vertical, cinematic, Handheld medium close-up following her movement.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up on Coco's glossy face inside The Tide Cup, holding her pink phone, looking impatient.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cozy seaside coffee shop interior with wooden counter and large glass window facing Harbor Road and Bob's Garage. Warm sunlight streaming through window, blue sea visible across the brick street.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile, wearing a red zip jacket over a white T-shirt. COCO: vain young influencer, stylish outfit, holding a bright pink phone.\nKEY PROPS (same look in every clip): Coco's bright magenta sports car; yellow painted text on pavement reading 'RESERVED FOR TOW TRUCK'; heavy metal tow hook from Big Betty; sealed clear iced coffee cup.\nACTING:\n[0-3s] SHOT: Close-up on Coco pointing her pink phone towards the counter, scowling with contempt.. Coco taps her press-on nails against her phone and glares at Lina. Says: \"Hurry up, coffee girl.\"\n[3-6s] SHOT: Medium shot over Coco's shoulder showing Lina calmly sealing a plastic lid onto an iced coffee.. Lina keeps her composure, smiling gently without rushing.\n[6-8s] SHOT: Extreme close-up insert looking down outside at the sports car tire.. Magenta sports car wheel sits directly over bright yellow painted words on pavement: RESERVED FOR TOW TRUCK.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"I park wherever I want!\".\nLIGHTING: Soft indoor lamp glow mixed with golden outdoor sunlight.\nCAMERA: 9:16 vertical, cinematic, Smooth static shot framed by the coffee shop window.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Over-the-shoulder shot of Coco filming her phone screen inside the shop.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cozy seaside coffee shop interior with wooden counter and large glass window facing Harbor Road and Bob's Garage. Warm sunlight streaming through window, blue sea visible across the brick street.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile, wearing a red zip jacket over a white T-shirt. COCO: vain young influencer, stylish outfit, holding a bright pink phone.\nKEY PROPS (same look in every clip): Coco's bright magenta sports car; yellow painted text on pavement reading 'RESERVED FOR TOW TRUCK'; heavy metal tow hook from Big Betty; sealed clear iced coffee cup.\nACTING:\n[0-3s] SHOT: Over-the-shoulder shot of Coco streaming live on her phone.. Coco flips her hair and talks into the phone screen with a smirk. Says: \"I park wherever I want!\"\n[3-6s] SHOT: Medium shot through the shop glass window looking outside.. Moon in navy overalls kneels by the car, inspects the tow bay, pushes his glasses up with one finger.\n[6-8s] SHOT: Close-up of Moon outdoors giving a calm nod and thumbs-up off-camera.. Moon raises his hand with a confident half-smile towards the garage.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Clear for departure!\".\nLIGHTING: Bright coastal sunlight with flashing yellow warning strobe lights.\nCAMERA: 9:16 vertical, cinematic, Low angle tracking shot moving with the tow truck.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot outside showing orange tow truck Big Betty backing up towards the sports car.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cozy seaside coffee shop interior with wooden counter and large glass window facing Harbor Road and Bob's Garage. Warm sunlight streaming through window, blue sea visible across the brick street.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile, wearing a red zip jacket over a white T-shirt. COCO: vain young influencer, stylish outfit, holding a bright pink phone.\nKEY PROPS (same look in every clip): Coco's bright magenta sports car; yellow painted text on pavement reading 'RESERVED FOR TOW TRUCK'; heavy metal tow hook from Big Betty; sealed clear iced coffee cup.\nACTING:\n[0-3s] SHOT: Wide shot outside on Harbor Road.. Big Betty backs up with yellow roof lights flashing brightly over the illegal car.\n[3-6s] SHOT: Extreme close-up insert under the sports car front axle.. Bob's gloved hands quickly attach a heavy metal tow hook onto the frame securely.\n[6-8s] SHOT: Close-up of Bob standing by Big Betty's controls.. Bob winks, twirls his mustache, and pulls the winch lever down. Says: \"Clear for departure!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Hurry up, coffee girl.\".\nLIGHTING: Warm indoor lighting highlighting Lina's cheerful expression.\nCAMERA: 9:16 vertical, cinematic, Eye-level pan from counter line to window view.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Medium shot inside The Tide Cup counter as Lina slides the coffee across.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cozy seaside coffee shop interior with wooden counter and large glass window facing Harbor Road and Bob's Garage. Warm sunlight streaming through window, blue sea visible across the brick street.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair over his forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile, wearing a red zip jacket over a white T-shirt. COCO: vain young influencer, stylish outfit, holding a bright pink phone.\nKEY PROPS (same look in every clip): Coco's bright magenta sports car; yellow painted text on pavement reading 'RESERVED FOR TOW TRUCK'; heavy metal tow hook from Big Betty; sealed clear iced coffee cup.\nACTING:\n[0-3s] SHOT: Medium shot across the wooden counter.. Lina slides the completed iced coffee directly to Coco with a polished, calm smile.\n[3-6s] SHOT: Close-up of Lina leaning forward slightly with big green eyes.. Lina delivers the line with perfect polite cheerfulness. Says: \"Hurry up, coffee girl.\"\n[6-8s] SHOT: Wide shot through the glass window behind Coco.. Coco turns around, dropping her phone in shock as Big Betty hauls her magenta sports car down the street.\nNatural lip sync, no subtitles, no on-screen text, no logos."
-    ],
-    "kind": "single",
-    "lib_id": 9,
-    "source": null,
-    "source_title": null
-   },
-   "video": "BAACAgQAAxkDAAIGjGssqElWZCldQ29SMUybL9YP-xeeAAK1HwACMEhpUeuzgS4F0P3DPQQ",
-   "posted": [],
-   "assets": {
-    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_94LwDFiO4UxfGQyoAVBQpjZxZJcS9YBZ/output_3d7946b5d56a4e82bd79a0fffb47fafe.png",
-    "locs": [
-     "https://platform-outputs.agnes-ai.space/images/t2i/task_hlcecdAAVqiD6ye2xGYXUTOy39tqtzvu/output_9c5a030cd4164607b47c5b0fd8a12be6.png"
-    ]
-   },
-   "advanced": true,
-   "made": 1798088777.9498918
   },
   {
    "idea": {
@@ -4083,6 +3930,13 @@
     "part": 2
    },
    "at": 1798226509.7623627
+  },
+  {
+   "title": "She parked in the wrong spot and learned a lesson",
+   "video": "BAACAgQAAxkDAAIGjGssqElWZCldQ29SMUybL9YP-xeeAAK1HwACMEhpUeuzgS4F0P3DPQQ",
+   "kind": "single",
+   "series": null,
+   "at": 1798268496.77489
   }
  ],
  "used_series": [
