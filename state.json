@@ -1,7 +1,190 @@
 {
  "offset": 853478306,
  "slot": "2026-12-26-9",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "The rainy bus stop | Part 3/3",
+   "why": "Underdog formula: kindness and clever mechanical knowledge turn cold rejection into total success.",
+   "story": {
+    "shape": "3",
+    "hook": "Lina is turned away from her job interview, wet and defeated.",
+    "turn": "Lina calls Moon using the phone number on his jacket to fix the hotel's broken machine.",
+    "callback": "You lent me your coat."
+   },
+   "beat_sheet": [
+    "Strict manager rejects wet Lina -> so Lina sits defeated until the hotel's floor machine sparks violently -> threatening their main event.",
+    "Lina notices the garage phone number on Moon's jacket -> so she calls Moon and describes the error code -> prompting him to rush to the hotel.",
+    "Moon bridges the faulty relay on the machine -> so it restarts perfectly in two minutes -> impressing the hotel director.",
+    "One week later Lina visits Bob's Garage with a signed hotel maintenance contract -> so she returns Moon's jacket -> saying 'You lent me your coat.'"
+   ],
+   "characters": "MOON: slim young man, 22, dark messy hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper ponytail, light freckles, green eyes, wearing neat grey interview suit with bright red blouse underneath.",
+   "music": "warm",
+   "key_props": "Moon's oversized navy mechanic jacket with 'Bob's Garage' stitched on pocket; floor scrubber showing red error code 'E-04'; framed hotel maintenance contract.",
+   "locations": [
+    {
+     "name": "Grand Bay Hotel Lobby",
+     "look": "Grand marble lobby, golden chandelier overhead, wet floor cleaner near outlet, floor-to-ceiling glass entrance doors showing rain outside, warm amber interior glow, 3/4 angle."
+    },
+    {
+     "name": "Bob's Garage",
+     "look": "Old brick garage, large open door facing golden harbor sunset, cluttered wooden workbench with tools, warm side light from garage lamp, 3/4 angle."
+    }
+   ],
+   "shots": [
+    {
+     "location": 0,
+     "opening": "Strict manager pointing cold-heartedly toward glass exit doors at wet Lina in oversized jacket.",
+     "light": "Cold glass entrance daylight cutting into warm golden lobby chandelier light.",
+     "camera": "Dynamic narrative framing, hard cuts between shots.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "over-the-shoulder shot of manager pointing strictly at glass exit door",
+       "action": "Manager frowns coldly while pointing out.",
+       "line": "Interview is cancelled."
+      },
+      {
+       "t": "3-6s",
+       "shot": "medium shot of Lina sitting on lobby bench, looking defeated",
+       "action": "Lina lowers her head, clutching her wet folder tightly.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "extreme close-up insert of heavy floor cleaning machine sparking near outlet",
+       "action": "Sparks fly from floor scrubber as red LED displays E-04 error code.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Lina staring at the sparking floor cleaner while clutching her jacket sleeve.",
+     "light": "Pulsing red alarm flash from cleaner blending with warm lobby chandeliers.",
+     "camera": "Focused storytelling shots tracking key details.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "close-up of navy jacket chest pocket stitch",
+       "action": "Lina's fingers trace yellow stitched text reading Bob's Garage 555-0199.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "medium shot of Lina pressing call button on smartphone",
+       "action": "Lina puts phone to ear urgently while watching machine smoke.",
+       "line": "Moon, error code E-04!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "over-the-shoulder shot of Moon answering phone inside garage",
+       "action": "Moon listens calmly while picking up wire-strippers from bench.",
+       "line": "Bypass the secondary relay."
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Moon kneeling in lobby by open hatch of heavy floor machine.",
+     "light": "Bright halogen flashlight beam crossing soft golden lobby chandeliers.",
+     "camera": "Crisp medium and close-up action framing.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "medium shot of Moon opening floor scrubber side panel with screwdriver",
+       "action": "Moon pushes glasses up with one finger while inspects burnt wires.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "extreme close-up insert of Moon's fingers bridging relay pin with copper jumper wire",
+       "action": "Moon clips wire cleanly into place, fixing connection.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "wide shot of machine humming to life with smooth green running lights",
+       "action": "Hotel director gasps in relief while manager looks stunned.",
+       "line": "You saved our opening!"
+      }
+     ]
+    },
+    {
+     "location": 1,
+     "opening": "One week later inside Bob's Garage with golden evening sun beaming through open bay doors.",
+     "light": "Warm golden hour sunlight flooding across garage workbench and floor.",
+     "camera": "Warm cinematic resolution sequence, clear steady angles.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "wide shot of Bob's Garage as Lina steps inside carrying framed paper",
+       "action": "Lina walks in confidently wearing sharp red blazer, smiling brightly.",
+       "line": "Got something for you."
+      },
+      {
+       "t": "3-6s",
+       "shot": "medium shot over Bob's shoulder as Lina places framed document on desk",
+       "action": "Bob puts hand over heart dramatically while reading Grand Bay Maintenance Contract.",
+       "line": "Their full contract?!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "close-up of Moon smiling warmly as Lina hands him his dry folded navy jacket",
+       "action": "Lina hands navy jacket to Moon with deep grateful smile.",
+       "line": "You lent me your coat."
+      }
+     ]
+    }
+   ],
+   "thumbnail": "3D animated style, wet Lina sitting in lobby looking at sparking floor scrubber, high contrast amber light",
+   "hook_text": "They rejected her... huge mistake",
+   "caption": "The rainy bus stop - Part 3/3. The end. Watch Part 1 and 2 on our page!\n\nKindness always finds its way back home. What would you have done in her place?\n#kindness #wholesome #carpentry #mechanic",
+   "clips": [
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Interview is cancelled.\".\nLIGHTING: Cold glass entrance daylight cutting into warm golden lobby chandelier light.\nCAMERA: 9:16 vertical, cinematic, Dynamic narrative framing, hard cuts between shots.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Strict manager pointing cold-heartedly toward glass exit doors at wet Lina in oversized jacket.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Grand marble lobby, golden chandelier overhead, wet floor cleaner near outlet, floor-to-ceiling glass entrance doors showing rain outside, warm amber interior glow, 3/4 angle.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark messy hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper ponytail, light freckles, green eyes, wearing neat grey interview suit with bright red blouse underneath.\nKEY PROPS (same look in every clip): Moon's oversized navy mechanic jacket with 'Bob's Garage' stitched on pocket; floor scrubber showing red error code 'E-04'; framed hotel maintenance contract.\nACTING:\n[0-3s] SHOT: over-the-shoulder shot of manager pointing strictly at glass exit door. Manager frowns coldly while pointing out. Says: \"Interview is cancelled.\"\n[3-6s] SHOT: medium shot of Lina sitting on lobby bench, looking defeated. Lina lowers her head, clutching her wet folder tightly.\n[6-8s] SHOT: extreme close-up insert of heavy floor cleaning machine sparking near outlet. Sparks fly from floor scrubber as red LED displays E-04 error code.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Moon, error code E-04!\" \"Bypass the secondary relay.\".\nLIGHTING: Pulsing red alarm flash from cleaner blending with warm lobby chandeliers.\nCAMERA: 9:16 vertical, cinematic, Focused storytelling shots tracking key details.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Lina staring at the sparking floor cleaner while clutching her jacket sleeve.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Grand marble lobby, golden chandelier overhead, wet floor cleaner near outlet, floor-to-ceiling glass entrance doors showing rain outside, warm amber interior glow, 3/4 angle.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark messy hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper ponytail, light freckles, green eyes, wearing neat grey interview suit with bright red blouse underneath.\nKEY PROPS (same look in every clip): Moon's oversized navy mechanic jacket with 'Bob's Garage' stitched on pocket; floor scrubber showing red error code 'E-04'; framed hotel maintenance contract.\nACTING:\n[0-3s] SHOT: close-up of navy jacket chest pocket stitch. Lina's fingers trace yellow stitched text reading Bob's Garage 555-0199.\n[3-6s] SHOT: medium shot of Lina pressing call button on smartphone. Lina puts phone to ear urgently while watching machine smoke. Says: \"Moon, error code E-04!\"\n[6-8s] SHOT: over-the-shoulder shot of Moon answering phone inside garage. Moon listens calmly while picking up wire-strippers from bench. Says: \"Bypass the secondary relay.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"You saved our opening!\".\nLIGHTING: Bright halogen flashlight beam crossing soft golden lobby chandeliers.\nCAMERA: 9:16 vertical, cinematic, Crisp medium and close-up action framing.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Moon kneeling in lobby by open hatch of heavy floor machine.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Grand marble lobby, golden chandelier overhead, wet floor cleaner near outlet, floor-to-ceiling glass entrance doors showing rain outside, warm amber interior glow, 3/4 angle.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark messy hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper ponytail, light freckles, green eyes, wearing neat grey interview suit with bright red blouse underneath.\nKEY PROPS (same look in every clip): Moon's oversized navy mechanic jacket with 'Bob's Garage' stitched on pocket; floor scrubber showing red error code 'E-04'; framed hotel maintenance contract.\nACTING:\n[0-3s] SHOT: medium shot of Moon opening floor scrubber side panel with screwdriver. Moon pushes glasses up with one finger while inspects burnt wires.\n[3-6s] SHOT: extreme close-up insert of Moon's fingers bridging relay pin with copper jumper wire. Moon clips wire cleanly into place, fixing connection.\n[6-8s] SHOT: wide shot of machine humming to life with smooth green running lights. Hotel director gasps in relief while manager looks stunned. Says: \"You saved our opening!\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Got something for you.\" \"Their full contract?!\" \"You lent me your coat.\".\nLIGHTING: Warm golden hour sunlight flooding across garage workbench and floor.\nCAMERA: 9:16 vertical, cinematic, Warm cinematic resolution sequence, clear steady angles.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: One week later inside Bob's Garage with golden evening sun beaming through open bay doors.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old brick garage, large open door facing golden harbor sunset, cluttered wooden workbench with tools, warm side light from garage lamp, 3/4 angle.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, dark messy hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey shirt. BOB: short round man, 50, big curled mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper ponytail, light freckles, green eyes, wearing neat grey interview suit with bright red blouse underneath.\nKEY PROPS (same look in every clip): Moon's oversized navy mechanic jacket with 'Bob's Garage' stitched on pocket; floor scrubber showing red error code 'E-04'; framed hotel maintenance contract.\nACTING:\n[0-3s] SHOT: wide shot of Bob's Garage as Lina steps inside carrying framed paper. Lina walks in confidently wearing sharp red blazer, smiling brightly. Says: \"Got something for you.\"\n[3-6s] SHOT: medium shot over Bob's shoulder as Lina places framed document on desk. Bob puts hand over heart dramatically while reading Grand Bay Maintenance Contract. Says: \"Their full contract?!\"\n[6-8s] SHOT: close-up of Moon smiling warmly as Lina hands him his dry folded navy jacket. Lina hands navy jacket to Moon with deep grateful smile. Says: \"You lent me your coat.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+   ],
+   "kind": "series",
+   "series": {
+    "id": 6,
+    "title": "The rainy bus stop",
+    "part": 3
+   },
+   "lib_id": null,
+   "source": null,
+   "source_title": null
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": "task_wpP77SZNdJevh0QDky3mLsIoZMElswB5",
+    "t": 1798302624.6555967,
+    "file": "BAACAgQAAxkDAAILJmsv7qnyAAEKmZUm2HkL-rgiDZ1DHwACpCAAAvUCgVHIYHx-qaFp_j0E"
+   },
+   {
+    "id": null,
+    "t": 1798303639.7020173
+   },
+   {
+    "id": null,
+    "t": 1798303639.9292986
+   },
+   {
+    "id": null,
+    "t": 1798303640.1584783
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_enA8MewhIayTp2xx1VhPiuXc3dwbmGMi/output_1600039811824d91b4df37177d8451d4.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_7rMtHKFIWzMTooxUmZBnYmsc68HCx3sH/output_fac04a176b7a4103a8925e31230a1db9.png",
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_1PT7vgxXMBjHsreotXckPMDIOuZowhd6/output_82a395fbbdf547b58e8ad9624a8a6776.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -48,7 +231,8 @@
   "He blocked the wrong delivery lane... karma came fast",
   "She gave a street sweeper advice on a coffee cup... then he returned",
   "She demanded free coffee for clout... instant karma",
-  "Her 1984 car had a secret defect"
+  "Her 1984 car had a secret defect",
+  "The rainy bus stop | Part 3/3"
  ],
  "auto": true,
  "full_auto_v1": true,
