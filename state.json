@@ -1,183 +1,7 @@
 {
  "offset": 853478306,
  "slot": "2026-12-26-21",
- "job": {
-  "idea": {
-   "title": "He mocked her vintage cart... until the power blew",
-   "why": "Underdog formula where an arrogant modern competitor is undone by his own excessive electrical load while simple mechanical craftsmanship wins",
-   "story": {
-    "shape": "3",
-    "hook": "An arrogant coffee chain manager sets up three power-hungry digital espresso machines on Moonport Market Street and mocks Lina's vintage cart.",
-    "turn": "The chain's triple boilers trip the old market circuit breaker, but Moon has already prepped Lina's cart with an off-grid propane line.",
-    "callback": "\"Little shop.\""
-   },
-   "beat_sheet": [
-    "A chain manager jams three high-draw espresso towers into an old stall outlet and mocks Lina's manual cart -> while Moon calmly inspects their cart's copper propane gas line -> setting up the off-grid solution.",
-    "The morning market rush hits and the manager fires all three electric boilers simultaneously -> overloading the fragile 15-amp street circuit -> so the breaker pops and kills his digital setup.",
-    "With customers grumbling in the blackout, Moon pushes his glasses and lights the manual burner -> allowing Lina to pull rich off-grid espresso -> which draws the entire crowd over.",
-    "The defeated manager sheepishly steps up to buy a cup with his dead tablet -> so Lina serves him with a bright smile and repeats his own words -> leaving him humbled."
-   ],
-   "characters": "Moon: slim 22-year-old mechanic, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short round 50-year-old, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. Lina: 23-year-old, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident smile, wearing a red zip jacket over white T-shirt and jeans. Greg: 30-year-old slick chain manager, gelled blond undercut, sharp charcoal barista apron over modern grey button-up, smug expression.",
-   "music": "fun",
-   "key_props": "A vintage polished brass manual lever espresso machine fitted with an under-boiler copper propane burner, and a weather-beaten cast-iron market breaker box marked '15A MAX'.",
-   "locations": [
-    {
-     "name": "Moonport Market Street",
-     "look": "Cobblestone pedestrian market lined with striped canvas vendor stalls and weathered brick facades, 3/4 angle, warm early morning seaside sunlight raking low across stalls, amber and terracotta palette.",
-     "lighting": "Low morning seaside sunlight casting long sharp shadows across cobblestones."
-    }
-   ],
-   "shots": [
-    {
-     "location": 0,
-     "opening": "Close-up on the smug manager sneering against the bustling morning market stalls.",
-     "light": "Warm morning sunlight catching the manager's slicked hair and chrome kiosk.",
-     "camera": "Dynamic punch-in followed by establishing street whip, ending in low insert.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Close-up on manager's smirking face with Market Street canopies behind",
-       "action": "Greg holds a heavy black three-prong power splitter, sneering across the cobblestones.",
-       "line": "\"You're finished, little shop.\""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Wide shot of Moonport Market Street showing both competing stalls",
-       "action": "Greg forcefully jams three heavy-duty power cords into an antique wall outlet marked '15A MAX' next to Lina's brass cart.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Low-angle close-up at Lina's cart",
-       "action": "Moon calmly kneels, tightening the brass fitting on a copper propane gas line connected beneath Lina's manual lever machine.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Wide shot of the bustling market street as morning commuters swarm the chain stall.",
-     "light": "Direct warm morning sunlight glinting off chrome towers and copper piping.",
-     "camera": "Handheld eye-level drift between the stalls, cutting into a crisp macro insert.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Wide street shot of Moonport Market Street",
-       "action": "Dozens of market shoppers crowd Greg's sleek digital kiosk while Bob watches nervously beside Lina's quiet wooden cart.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Medium over-the-shoulder behind Greg inside his kiosk",
-       "action": "Greg smirks arrogantly and taps all three digital touchscreen towers at once, their digital power meters spiking instantly.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Extreme close-up insert of the old 15A wall breaker box",
-       "action": "A sharp blue electrical spark snaps inside the socket, the metal breaker lever flips down, and all digital kiosk lights die black.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Medium shot of the darkened chain kiosk with dead screens as customers grumble.",
-     "light": "Warm morning light contrasted by the sudden loss of kiosk electric glow.",
-     "camera": "Reaction pan from panicked manager to Moon's calculated movement, ending on rich macro insert.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium shot of Greg frantically tapping his black screen",
-       "action": "Greg frantically slaps his dead digital console as market shoppers grumble in frustration around him.",
-       "line": "\"Reboot! Reboot now!\""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Medium close-up of Moon and Lina behind their cart",
-       "action": "Moon calmly pushes his round glasses up with one index finger, striking a match to ignite the quiet blue propane flame under Lina's brass boiler.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Extreme close-up of the brass group head",
-       "action": "Lina pulls the heavy spring lever down smoothly, sending thick golden-brown espresso streaming effortlessly into a ceramic cup.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Wide shot of the market crowd turning toward the fragrant steam rising from Lina's cart.",
-     "light": "Bright golden seaside sun illuminating the steam and warm smiles.",
-     "camera": "Smooth tracking shot following the migrating line, ending on a punchy two-shot.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Wide shot of Moonport Market Street",
-       "action": "The entire line of customers abandons Greg's dead stall and rushes eagerly toward Lina's steaming brass machine.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Medium close-up of Greg approaching Lina's counter",
-       "action": "Greg shuffles forward at the end of the line, head bowed, clutching his lifeless tablet as Bob chuckles proudly in the background.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up on Lina serving Greg over the wooden counter",
-       "action": "Lina sets a hot porcelain cup of rich crema directly in front of Greg, beaming with an amused, confident smile.",
-       "line": "\"Little shop.\""
-      }
-     ]
-    }
-   ],
-   "thumbnail": "High-contrast cinematic 3D style frame of a confident red-haired young woman in a red jacket pulling a gleaming brass espresso lever while a defeated man in an apron stares at a dead black tablet in the background.",
-   "hook_text": "He mocked her vintage cart",
-   "caption": "High-tech towers mean nothing when the seaside market circuit pops!\nWould you trust antique brass or digital touchscreens for your morning coffee?\n#Moonport #Karma #CoffeeWar #Underdog",
-   "clips": [
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"\"You're finished, little shop.\"\".\nLIGHTING: Warm morning sunlight catching the manager's slicked hair and chrome kiosk.\nCAMERA: 9:16 vertical, cinematic, Dynamic punch-in followed by establishing street whip, ending in low insert.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up on the smug manager sneering against the bustling morning market stalls.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cobblestone pedestrian market lined with striped canvas vendor stalls and weathered brick facades, 3/4 angle, warm early morning seaside sunlight raking low across stalls, amber and terracotta palette.\nCHARACTERS (same outfits all video): Moon: slim 22-year-old mechanic, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short round 50-year-old, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. Lina: 23-year-old, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident smile, wearing a red zip jacket over white T-shirt and jeans. Greg: 30-year-old slick chain manager, gelled blond undercut, sharp charcoal barista apron over modern grey button-up, smug expression.\nKEY PROPS (same look in every clip): A vintage polished brass manual lever espresso machine fitted with an under-boiler copper propane burner, and a weather-beaten cast-iron market breaker box marked '15A MAX'.\nACTING:\n[0-3s] SHOT: Close-up on manager's smirking face with Market Street canopies behind. Greg holds a heavy black three-prong power splitter, sneering across the cobblestones. Says: \"\"You're finished, little shop.\"\"\n[3-6s] SHOT: Wide shot of Moonport Market Street showing both competing stalls. Greg forcefully jams three heavy-duty power cords into an antique wall outlet marked '15A MAX' next to Lina's brass cart.\n[6-8s] SHOT: Low-angle close-up at Lina's cart. Moon calmly kneels, tightening the brass fitting on a copper propane gas line connected beneath Lina's manual lever machine.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Direct warm morning sunlight glinting off chrome towers and copper piping.\nCAMERA: 9:16 vertical, cinematic, Handheld eye-level drift between the stalls, cutting into a crisp macro insert.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot of the bustling market street as morning commuters swarm the chain stall.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cobblestone pedestrian market lined with striped canvas vendor stalls and weathered brick facades, 3/4 angle, warm early morning seaside sunlight raking low across stalls, amber and terracotta palette.\nCHARACTERS (same outfits all video): Moon: slim 22-year-old mechanic, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short round 50-year-old, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. Lina: 23-year-old, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident smile, wearing a red zip jacket over white T-shirt and jeans. Greg: 30-year-old slick chain manager, gelled blond undercut, sharp charcoal barista apron over modern grey button-up, smug expression.\nKEY PROPS (same look in every clip): A vintage polished brass manual lever espresso machine fitted with an under-boiler copper propane burner, and a weather-beaten cast-iron market breaker box marked '15A MAX'.\nACTING:\n[0-3s] SHOT: Wide street shot of Moonport Market Street. Dozens of market shoppers crowd Greg's sleek digital kiosk while Bob watches nervously beside Lina's quiet wooden cart.\n[3-6s] SHOT: Medium over-the-shoulder behind Greg inside his kiosk. Greg smirks arrogantly and taps all three digital touchscreen towers at once, their digital power meters spiking instantly.\n[6-8s] SHOT: Extreme close-up insert of the old 15A wall breaker box. A sharp blue electrical spark snaps inside the socket, the metal breaker lever flips down, and all digital kiosk lights die black.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"\"Reboot! Reboot now!\"\".\nLIGHTING: Warm morning light contrasted by the sudden loss of kiosk electric glow.\nCAMERA: 9:16 vertical, cinematic, Reaction pan from panicked manager to Moon's calculated movement, ending on rich macro insert.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Medium shot of the darkened chain kiosk with dead screens as customers grumble.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cobblestone pedestrian market lined with striped canvas vendor stalls and weathered brick facades, 3/4 angle, warm early morning seaside sunlight raking low across stalls, amber and terracotta palette.\nCHARACTERS (same outfits all video): Moon: slim 22-year-old mechanic, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short round 50-year-old, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. Lina: 23-year-old, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident smile, wearing a red zip jacket over white T-shirt and jeans. Greg: 30-year-old slick chain manager, gelled blond undercut, sharp charcoal barista apron over modern grey button-up, smug expression.\nKEY PROPS (same look in every clip): A vintage polished brass manual lever espresso machine fitted with an under-boiler copper propane burner, and a weather-beaten cast-iron market breaker box marked '15A MAX'.\nACTING:\n[0-3s] SHOT: Medium shot of Greg frantically tapping his black screen. Greg frantically slaps his dead digital console as market shoppers grumble in frustration around him. Says: \"\"Reboot! Reboot now!\"\"\n[3-6s] SHOT: Medium close-up of Moon and Lina behind their cart. Moon calmly pushes his round glasses up with one index finger, striking a match to ignite the quiet blue propane flame under Lina's brass boiler.\n[6-8s] SHOT: Extreme close-up of the brass group head. Lina pulls the heavy spring lever down smoothly, sending thick golden-brown espresso streaming effortlessly into a ceramic cup.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"\"Little shop.\"\".\nLIGHTING: Bright golden seaside sun illuminating the steam and warm smiles.\nCAMERA: 9:16 vertical, cinematic, Smooth tracking shot following the migrating line, ending on a punchy two-shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot of the market crowd turning toward the fragrant steam rising from Lina's cart.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cobblestone pedestrian market lined with striped canvas vendor stalls and weathered brick facades, 3/4 angle, warm early morning seaside sunlight raking low across stalls, amber and terracotta palette.\nCHARACTERS (same outfits all video): Moon: slim 22-year-old mechanic, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short round 50-year-old, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. Lina: 23-year-old, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident smile, wearing a red zip jacket over white T-shirt and jeans. Greg: 30-year-old slick chain manager, gelled blond undercut, sharp charcoal barista apron over modern grey button-up, smug expression.\nKEY PROPS (same look in every clip): A vintage polished brass manual lever espresso machine fitted with an under-boiler copper propane burner, and a weather-beaten cast-iron market breaker box marked '15A MAX'.\nACTING:\n[0-3s] SHOT: Wide shot of Moonport Market Street. The entire line of customers abandons Greg's dead stall and rushes eagerly toward Lina's steaming brass machine.\n[3-6s] SHOT: Medium close-up of Greg approaching Lina's counter. Greg shuffles forward at the end of the line, head bowed, clutching his lifeless tablet as Bob chuckles proudly in the background.\n[6-8s] SHOT: Close-up on Lina serving Greg over the wooden counter. Lina sets a hot porcelain cup of rich crema directly in front of Greg, beaming with an amused, confident smile. Says: \"\"Little shop.\"\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
-   ],
-   "kind": "single",
-   "lib_id": 21,
-   "source": null,
-   "source_title": null
-  },
-  "clips": [],
-  "status": "generating",
-  "posted": [],
-  "gen": [
-   {
-    "id": "task_zjrPwPr3dgUKT0NDetCuM2Qkan41TRp2",
-    "t": 1798320699.0525577,
-    "file": "BAACAgQAAxkDAAILhmswMyIzZ0wFDRLnEJ0UvFIhYP7lAAIdIQAC9QKBUT_0-mo8qxOKPQQ"
-   },
-   {
-    "id": "task_9IgzbizbYuAcj22EXxiNPVqxhH78e1pn",
-    "t": 1798323071.307979,
-    "file": "BAACAgQAAxkDAAILkGswPSS_xodzA63mLw1J-Gou_LGFAAIsIQAC9QKBUcM4uNUDkI-QPQQ"
-   },
-   {
-    "id": "task_lctu8qZRUSO0xvoJOrJCEcMZKM7i8v1F",
-    "t": 1798324923.7834885,
-    "file": "BAACAgQAAxkDAAILl2swQ7gDiWyuWmeOaO_EqPhnnl74AAIxIQAC9QKBUaNEeq3HCdZgPQQ"
-   },
-   {
-    "id": null,
-    "t": 1798326063.7057545
-   }
-  ],
-  "assets": {
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_fkgSU1aXET0YqJSgqigV4GKfzcNGIEkd/output_b2fb21db9e064f729b6e8fc7cb0181fe.png",
-   "locs": [
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_KxHB2ENFvkt9Mxn4Mlg3at4VEAQAmMGC/output_527eb715a8d2498b9b6651525eeabb59.png"
-   ]
-  }
- },
+ "job": null,
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -3938,6 +3762,163 @@
    },
    "advanced": true,
    "made": 1798319411.9558525
+  },
+  {
+   "idea": {
+    "title": "He mocked her vintage cart... until the power blew",
+    "why": "Underdog formula where an arrogant modern competitor is undone by his own excessive electrical load while simple mechanical craftsmanship wins",
+    "story": {
+     "shape": "3",
+     "hook": "An arrogant coffee chain manager sets up three power-hungry digital espresso machines on Moonport Market Street and mocks Lina's vintage cart.",
+     "turn": "The chain's triple boilers trip the old market circuit breaker, but Moon has already prepped Lina's cart with an off-grid propane line.",
+     "callback": "\"Little shop.\""
+    },
+    "beat_sheet": [
+     "A chain manager jams three high-draw espresso towers into an old stall outlet and mocks Lina's manual cart -> while Moon calmly inspects their cart's copper propane gas line -> setting up the off-grid solution.",
+     "The morning market rush hits and the manager fires all three electric boilers simultaneously -> overloading the fragile 15-amp street circuit -> so the breaker pops and kills his digital setup.",
+     "With customers grumbling in the blackout, Moon pushes his glasses and lights the manual burner -> allowing Lina to pull rich off-grid espresso -> which draws the entire crowd over.",
+     "The defeated manager sheepishly steps up to buy a cup with his dead tablet -> so Lina serves him with a bright smile and repeats his own words -> leaving him humbled."
+    ],
+    "characters": "Moon: slim 22-year-old mechanic, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short round 50-year-old, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. Lina: 23-year-old, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident smile, wearing a red zip jacket over white T-shirt and jeans. Greg: 30-year-old slick chain manager, gelled blond undercut, sharp charcoal barista apron over modern grey button-up, smug expression.",
+    "music": "fun",
+    "key_props": "A vintage polished brass manual lever espresso machine fitted with an under-boiler copper propane burner, and a weather-beaten cast-iron market breaker box marked '15A MAX'.",
+    "locations": [
+     {
+      "name": "Moonport Market Street",
+      "look": "Cobblestone pedestrian market lined with striped canvas vendor stalls and weathered brick facades, 3/4 angle, warm early morning seaside sunlight raking low across stalls, amber and terracotta palette.",
+      "lighting": "Low morning seaside sunlight casting long sharp shadows across cobblestones."
+     }
+    ],
+    "shots": [
+     {
+      "location": 0,
+      "opening": "Close-up on the smug manager sneering against the bustling morning market stalls.",
+      "light": "Warm morning sunlight catching the manager's slicked hair and chrome kiosk.",
+      "camera": "Dynamic punch-in followed by establishing street whip, ending in low insert.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Close-up on manager's smirking face with Market Street canopies behind",
+        "action": "Greg holds a heavy black three-prong power splitter, sneering across the cobblestones.",
+        "line": "\"You're finished, little shop.\""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Wide shot of Moonport Market Street showing both competing stalls",
+        "action": "Greg forcefully jams three heavy-duty power cords into an antique wall outlet marked '15A MAX' next to Lina's brass cart.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Low-angle close-up at Lina's cart",
+        "action": "Moon calmly kneels, tightening the brass fitting on a copper propane gas line connected beneath Lina's manual lever machine.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Wide shot of the bustling market street as morning commuters swarm the chain stall.",
+      "light": "Direct warm morning sunlight glinting off chrome towers and copper piping.",
+      "camera": "Handheld eye-level drift between the stalls, cutting into a crisp macro insert.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Wide street shot of Moonport Market Street",
+        "action": "Dozens of market shoppers crowd Greg's sleek digital kiosk while Bob watches nervously beside Lina's quiet wooden cart.",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Medium over-the-shoulder behind Greg inside his kiosk",
+        "action": "Greg smirks arrogantly and taps all three digital touchscreen towers at once, their digital power meters spiking instantly.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Extreme close-up insert of the old 15A wall breaker box",
+        "action": "A sharp blue electrical spark snaps inside the socket, the metal breaker lever flips down, and all digital kiosk lights die black.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Medium shot of the darkened chain kiosk with dead screens as customers grumble.",
+      "light": "Warm morning light contrasted by the sudden loss of kiosk electric glow.",
+      "camera": "Reaction pan from panicked manager to Moon's calculated movement, ending on rich macro insert.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium shot of Greg frantically tapping his black screen",
+        "action": "Greg frantically slaps his dead digital console as market shoppers grumble in frustration around him.",
+        "line": "\"Reboot! Reboot now!\""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Medium close-up of Moon and Lina behind their cart",
+        "action": "Moon calmly pushes his round glasses up with one index finger, striking a match to ignite the quiet blue propane flame under Lina's brass boiler.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Extreme close-up of the brass group head",
+        "action": "Lina pulls the heavy spring lever down smoothly, sending thick golden-brown espresso streaming effortlessly into a ceramic cup.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Wide shot of the market crowd turning toward the fragrant steam rising from Lina's cart.",
+      "light": "Bright golden seaside sun illuminating the steam and warm smiles.",
+      "camera": "Smooth tracking shot following the migrating line, ending on a punchy two-shot.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Wide shot of Moonport Market Street",
+        "action": "The entire line of customers abandons Greg's dead stall and rushes eagerly toward Lina's steaming brass machine.",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Medium close-up of Greg approaching Lina's counter",
+        "action": "Greg shuffles forward at the end of the line, head bowed, clutching his lifeless tablet as Bob chuckles proudly in the background.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up on Lina serving Greg over the wooden counter",
+        "action": "Lina sets a hot porcelain cup of rich crema directly in front of Greg, beaming with an amused, confident smile.",
+        "line": "\"Little shop.\""
+       }
+      ]
+     }
+    ],
+    "thumbnail": "High-contrast cinematic 3D style frame of a confident red-haired young woman in a red jacket pulling a gleaming brass espresso lever while a defeated man in an apron stares at a dead black tablet in the background.",
+    "hook_text": "He mocked her vintage cart",
+    "caption": "High-tech towers mean nothing when the seaside market circuit pops!\nWould you trust antique brass or digital touchscreens for your morning coffee?\n#Moonport #Karma #CoffeeWar #Underdog",
+    "clips": [
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"\"You're finished, little shop.\"\".\nLIGHTING: Warm morning sunlight catching the manager's slicked hair and chrome kiosk.\nCAMERA: 9:16 vertical, cinematic, Dynamic punch-in followed by establishing street whip, ending in low insert.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up on the smug manager sneering against the bustling morning market stalls.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cobblestone pedestrian market lined with striped canvas vendor stalls and weathered brick facades, 3/4 angle, warm early morning seaside sunlight raking low across stalls, amber and terracotta palette.\nCHARACTERS (same outfits all video): Moon: slim 22-year-old mechanic, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short round 50-year-old, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. Lina: 23-year-old, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident smile, wearing a red zip jacket over white T-shirt and jeans. Greg: 30-year-old slick chain manager, gelled blond undercut, sharp charcoal barista apron over modern grey button-up, smug expression.\nKEY PROPS (same look in every clip): A vintage polished brass manual lever espresso machine fitted with an under-boiler copper propane burner, and a weather-beaten cast-iron market breaker box marked '15A MAX'.\nACTING:\n[0-3s] SHOT: Close-up on manager's smirking face with Market Street canopies behind. Greg holds a heavy black three-prong power splitter, sneering across the cobblestones. Says: \"\"You're finished, little shop.\"\"\n[3-6s] SHOT: Wide shot of Moonport Market Street showing both competing stalls. Greg forcefully jams three heavy-duty power cords into an antique wall outlet marked '15A MAX' next to Lina's brass cart.\n[6-8s] SHOT: Low-angle close-up at Lina's cart. Moon calmly kneels, tightening the brass fitting on a copper propane gas line connected beneath Lina's manual lever machine.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines (none).\nLIGHTING: Direct warm morning sunlight glinting off chrome towers and copper piping.\nCAMERA: 9:16 vertical, cinematic, Handheld eye-level drift between the stalls, cutting into a crisp macro insert.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot of the bustling market street as morning commuters swarm the chain stall.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cobblestone pedestrian market lined with striped canvas vendor stalls and weathered brick facades, 3/4 angle, warm early morning seaside sunlight raking low across stalls, amber and terracotta palette.\nCHARACTERS (same outfits all video): Moon: slim 22-year-old mechanic, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short round 50-year-old, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. Lina: 23-year-old, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident smile, wearing a red zip jacket over white T-shirt and jeans. Greg: 30-year-old slick chain manager, gelled blond undercut, sharp charcoal barista apron over modern grey button-up, smug expression.\nKEY PROPS (same look in every clip): A vintage polished brass manual lever espresso machine fitted with an under-boiler copper propane burner, and a weather-beaten cast-iron market breaker box marked '15A MAX'.\nACTING:\n[0-3s] SHOT: Wide street shot of Moonport Market Street. Dozens of market shoppers crowd Greg's sleek digital kiosk while Bob watches nervously beside Lina's quiet wooden cart.\n[3-6s] SHOT: Medium over-the-shoulder behind Greg inside his kiosk. Greg smirks arrogantly and taps all three digital touchscreen towers at once, their digital power meters spiking instantly.\n[6-8s] SHOT: Extreme close-up insert of the old 15A wall breaker box. A sharp blue electrical spark snaps inside the socket, the metal breaker lever flips down, and all digital kiosk lights die black.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"\"Reboot! Reboot now!\"\".\nLIGHTING: Warm morning light contrasted by the sudden loss of kiosk electric glow.\nCAMERA: 9:16 vertical, cinematic, Reaction pan from panicked manager to Moon's calculated movement, ending on rich macro insert.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Medium shot of the darkened chain kiosk with dead screens as customers grumble.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cobblestone pedestrian market lined with striped canvas vendor stalls and weathered brick facades, 3/4 angle, warm early morning seaside sunlight raking low across stalls, amber and terracotta palette.\nCHARACTERS (same outfits all video): Moon: slim 22-year-old mechanic, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short round 50-year-old, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. Lina: 23-year-old, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident smile, wearing a red zip jacket over white T-shirt and jeans. Greg: 30-year-old slick chain manager, gelled blond undercut, sharp charcoal barista apron over modern grey button-up, smug expression.\nKEY PROPS (same look in every clip): A vintage polished brass manual lever espresso machine fitted with an under-boiler copper propane burner, and a weather-beaten cast-iron market breaker box marked '15A MAX'.\nACTING:\n[0-3s] SHOT: Medium shot of Greg frantically tapping his black screen. Greg frantically slaps his dead digital console as market shoppers grumble in frustration around him. Says: \"\"Reboot! Reboot now!\"\"\n[3-6s] SHOT: Medium close-up of Moon and Lina behind their cart. Moon calmly pushes his round glasses up with one index finger, striking a match to ignite the quiet blue propane flame under Lina's brass boiler.\n[6-8s] SHOT: Extreme close-up of the brass group head. Lina pulls the heavy spring lever down smoothly, sending thick golden-brown espresso streaming effortlessly into a ceramic cup.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"\"Little shop.\"\".\nLIGHTING: Bright golden seaside sun illuminating the steam and warm smiles.\nCAMERA: 9:16 vertical, cinematic, Smooth tracking shot following the migrating line, ending on a punchy two-shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot of the market crowd turning toward the fragrant steam rising from Lina's cart.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Cobblestone pedestrian market lined with striped canvas vendor stalls and weathered brick facades, 3/4 angle, warm early morning seaside sunlight raking low across stalls, amber and terracotta palette.\nCHARACTERS (same outfits all video): Moon: slim 22-year-old mechanic, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short round 50-year-old, big curled black mustache, thick eyebrows, rosy cheeks, wearing a yellow short-sleeve shirt with brown suspenders. Lina: 23-year-old, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident smile, wearing a red zip jacket over white T-shirt and jeans. Greg: 30-year-old slick chain manager, gelled blond undercut, sharp charcoal barista apron over modern grey button-up, smug expression.\nKEY PROPS (same look in every clip): A vintage polished brass manual lever espresso machine fitted with an under-boiler copper propane burner, and a weather-beaten cast-iron market breaker box marked '15A MAX'.\nACTING:\n[0-3s] SHOT: Wide shot of Moonport Market Street. The entire line of customers abandons Greg's dead stall and rushes eagerly toward Lina's steaming brass machine.\n[3-6s] SHOT: Medium close-up of Greg approaching Lina's counter. Greg shuffles forward at the end of the line, head bowed, clutching his lifeless tablet as Bob chuckles proudly in the background.\n[6-8s] SHOT: Close-up on Lina serving Greg over the wooden counter. Lina sets a hot porcelain cup of rich crema directly in front of Greg, beaming with an amused, confident smile. Says: \"\"Little shop.\"\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+    ],
+    "kind": "single",
+    "lib_id": 21,
+    "source": null,
+    "source_title": null
+   },
+   "video": "BAACAgQAAxkDAAILoGswS1SxYcU_K1sZg7n2NoPk3-zlAAI6IQAC9QKBUT81j2gPrzCCPQQ",
+   "posted": [],
+   "assets": {
+    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_fkgSU1aXET0YqJSgqigV4GKfzcNGIEkd/output_b2fb21db9e064f729b6e8fc7cb0181fe.png",
+    "locs": [
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_KxHB2ENFvkt9Mxn4Mlg3at4VEAQAmMGC/output_527eb715a8d2498b9b6651525eeabb59.png"
+    ]
+   },
+   "advanced": true,
+   "made": 1798327125.450678
   }
  ],
  "series_now": null,
