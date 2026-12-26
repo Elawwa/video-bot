@@ -155,10 +155,22 @@
   "status": "generating",
   "posted": [],
   "gen": [
-   {},
-   {},
-   {},
-   {}
+   {
+    "id": "task_vO3CxicqLTPDqRwFlhWwjnROMNpZnzKQ",
+    "t": 1798275820.8923035
+   },
+   {
+    "id": null,
+    "t": 1798276259.841058
+   },
+   {
+    "id": null,
+    "t": 1798276260.1123884
+   },
+   {
+    "id": null,
+    "t": 1798276260.3819978
+   }
   ],
   "assets": {
    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_rzz78AVDf1XOkVuJ2Zc3ftFDQrhv3jtA/output_5565ab7114c84dff8fc5dc3ec9b3c60b.png",
