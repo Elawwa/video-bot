@@ -1,7 +1,173 @@
 {
  "offset": 853478306,
  "slot": "2026-12-25-21",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "She demanded free coffee for clout... instant karma",
+   "why": "Karma formula remix: an arrogant influencer demands free luxury, but her viral brag accidentally brings a stampede of paying customers.",
+   "story": {
+    "shape": "1",
+    "hook": "Coco sneeringly demands free specialty coffee in exchange for exposure to her two million fans.",
+    "turn": "Coco's viral video shows the shop's logo, prompting thousands of nearby fans to sprint to Harbor Road.",
+    "callback": "Thanks for the content!"
+   },
+   "beat_sheet": [
+    "Coco slams her card down and demands free coffee for exposure -> Lina calmly accepts and hands over the drink -> so Coco posts the video to brag.",
+    "Coco records the drink with the shop sign in frame and walks out without paying -> Bob fumes, but Moon spots the live viewer count skyrocketing -> so the post goes instantly viral.",
+    "Coco's phone blows up with comments rushing to Harbor Road -> a massive crowd suddenly swarms down the street -> so a huge queue surrounds the Tide Cup.",
+    "Lina rings up a flood of eager paying customers -> Coco gets stranded outside unable to get back in -> so Lina waves through the window with Coco's own catchphrase."
+   ],
+   "characters": "MOON: slim young man, 22, messy dark-brown hair falling over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: short, round man, 50, curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, warm confident smile, wearing red zip jacket over white T-shirt and denim apron. COCO: vain young influencer, slick high bun, oversized sunglasses on head, wearing pastel purple puff jacket and gold hoop earrings.",
+   "music": "fun",
+   "key_props": "Coco's metallic-pink smartphone displaying viral video comments, and a clear iced coffee cup stamped with the sea-blue Tide Cup harbor logo.",
+   "locations": [
+    {
+     "name": "The Tide Cup",
+     "look": "Empty seaside coffee shop counter, polished oak wood, chrome espresso machine, large glass window overlooking sunny harbor, warm golden sunlight streaming across the counter.",
+     "palette": "warm amber, sea blue, espresso brown"
+    }
+   ],
+   "shots": [
+    {
+     "location": 0,
+     "opening": "Close-up on Coco's sharp face as she thrusts her oversized pink smartphone across the counter.",
+     "light": "Warm golden morning sun streaming through front windows onto counter.",
+     "camera": "Dynamic cinema style, tight vertical framing, crisp punchy cuts.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up of Coco's sneering face pushing phone forward",
+       "action": "Coco taps her pink phone aggressively on the counter.",
+       "line": "Two million fans. Free coffee."
+      },
+      {
+       "t": "3-6s",
+       "shot": "Over-the-shoulder shot past Coco toward Lina and Bob",
+       "action": "Bob gasps in disbelief while Lina maintains a relaxed, knowing smile.",
+       "line": "Only the best for you."
+      },
+      {
+       "t": "6-8s",
+       "shot": "Insert shot of counter",
+       "action": "Lina slides a frosted iced latte with the Tide Cup logo across the polished wood.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Coco snatching the iced coffee cup from the counter in front of Lina.",
+     "light": "Direct warm sunlight catching the frosted condensation on the plastic cup.",
+     "camera": "Medium track following Coco's movements toward the door.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium shot of Coco filming herself with the cup",
+       "action": "Coco poses, holds cup near the shop sign, and films a story.",
+       "line": "It's for the content!"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Over-the-shoulder shot behind Lina watching Coco walk away",
+       "action": "Coco pushes through the glass door outside without saying thank you.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up of Moon leaning against counter",
+       "action": "Moon pushes his glasses up with one finger, watching Coco's live feed.",
+       "line": "Check the comments."
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Extreme close-up of Coco's phone screen outside on the sidewalk.",
+     "light": "Bright seaside daylight reflecting against the smartphone screen.",
+     "camera": "Snappy rack-focus from phone screen to street background.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Extreme close-up insert of smartphone screen",
+       "action": "Comments rapidly scroll: 'Tide Cup Moonport?', 'On my way!', 'Best coffee!'",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Close-up of Coco looking up in sudden alarm",
+       "action": "Coco gasps as loud footsteps and chatter rumble down Harbor Road.",
+       "line": "Wait... what?"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Wide shot looking out the Tide Cup window",
+       "action": "Dozens of young tourists and locals sprint down the street toward the entrance.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Wide shot inside Tide Cup packed with an eager line out the door.",
+     "light": "Bright cheerful interior sunlight, warm bustling glow.",
+     "camera": "Locked-off wide transitioning to a crisp punch-in close-up on Lina.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Wide shot of the buzzing shop interior",
+       "action": "Bob happily rings the register while customers eagerly wave twenty-dollar bills.",
+       "line": "Ten lattes, coming up!"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium shot through the front window of Coco outside",
+       "action": "Coco is trapped outside behind the huge queue, unable to get back inside.",
+       "line": "Excuse me! I'm famous!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up of Lina smiling through the window",
+       "action": "Lina holds up a steaming cup and waves cheerfully at Coco.",
+       "line": "Thanks for the content!"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "High-contrast 3D animated scene inside a bright coffee shop: a red-haired barista smiling cheerfully through the glass window, waving at a flustered blonde influencer stuck outside behind a massive crowd of customers holding cash.",
+   "hook_text": "She demanded free coffee...",
+   "caption": "An influencer demanded free coffee for clout... then karma delivered a massive crowd!\nWould you have given her the free drink?\n#karma #thetidecup #satisfying #moonport",
+   "clips": [
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Two million fans. Free coffee.\" \"Only the best for you.\".\nLIGHTING: Warm golden morning sun streaming through front windows onto counter.\nCAMERA: 9:16 vertical, cinematic, Dynamic cinema style, tight vertical framing, crisp punchy cuts.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up on Coco's sharp face as she thrusts her oversized pink smartphone across the counter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty seaside coffee shop counter, polished oak wood, chrome espresso machine, large glass window overlooking sunny harbor, warm golden sunlight streaming across the counter.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair falling over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: short, round man, 50, curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, warm confident smile, wearing red zip jacket over white T-shirt and denim apron. COCO: vain young influencer, slick high bun, oversized sunglasses on head, wearing pastel purple puff jacket and gold hoop earrings.\nKEY PROPS (same look in every clip): Coco's metallic-pink smartphone displaying viral video comments, and a clear iced coffee cup stamped with the sea-blue Tide Cup harbor logo.\nACTING:\n[0-3s] SHOT: Close-up of Coco's sneering face pushing phone forward. Coco taps her pink phone aggressively on the counter. Says: \"Two million fans. Free coffee.\"\n[3-6s] SHOT: Over-the-shoulder shot past Coco toward Lina and Bob. Bob gasps in disbelief while Lina maintains a relaxed, knowing smile. Says: \"Only the best for you.\"\n[6-8s] SHOT: Insert shot of counter. Lina slides a frosted iced latte with the Tide Cup logo across the polished wood.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"It's for the content!\" \"Check the comments.\".\nLIGHTING: Direct warm sunlight catching the frosted condensation on the plastic cup.\nCAMERA: 9:16 vertical, cinematic, Medium track following Coco's movements toward the door.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Coco snatching the iced coffee cup from the counter in front of Lina.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty seaside coffee shop counter, polished oak wood, chrome espresso machine, large glass window overlooking sunny harbor, warm golden sunlight streaming across the counter.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair falling over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: short, round man, 50, curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, warm confident smile, wearing red zip jacket over white T-shirt and denim apron. COCO: vain young influencer, slick high bun, oversized sunglasses on head, wearing pastel purple puff jacket and gold hoop earrings.\nKEY PROPS (same look in every clip): Coco's metallic-pink smartphone displaying viral video comments, and a clear iced coffee cup stamped with the sea-blue Tide Cup harbor logo.\nACTING:\n[0-3s] SHOT: Medium shot of Coco filming herself with the cup. Coco poses, holds cup near the shop sign, and films a story. Says: \"It's for the content!\"\n[3-6s] SHOT: Over-the-shoulder shot behind Lina watching Coco walk away. Coco pushes through the glass door outside without saying thank you.\n[6-8s] SHOT: Close-up of Moon leaning against counter. Moon pushes his glasses up with one finger, watching Coco's live feed. Says: \"Check the comments.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Wait... what?\".\nLIGHTING: Bright seaside daylight reflecting against the smartphone screen.\nCAMERA: 9:16 vertical, cinematic, Snappy rack-focus from phone screen to street background.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Extreme close-up of Coco's phone screen outside on the sidewalk.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty seaside coffee shop counter, polished oak wood, chrome espresso machine, large glass window overlooking sunny harbor, warm golden sunlight streaming across the counter.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair falling over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: short, round man, 50, curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, warm confident smile, wearing red zip jacket over white T-shirt and denim apron. COCO: vain young influencer, slick high bun, oversized sunglasses on head, wearing pastel purple puff jacket and gold hoop earrings.\nKEY PROPS (same look in every clip): Coco's metallic-pink smartphone displaying viral video comments, and a clear iced coffee cup stamped with the sea-blue Tide Cup harbor logo.\nACTING:\n[0-3s] SHOT: Extreme close-up insert of smartphone screen. Comments rapidly scroll: 'Tide Cup Moonport?', 'On my way!', 'Best coffee!'\n[3-6s] SHOT: Close-up of Coco looking up in sudden alarm. Coco gasps as loud footsteps and chatter rumble down Harbor Road. Says: \"Wait... what?\"\n[6-8s] SHOT: Wide shot looking out the Tide Cup window. Dozens of young tourists and locals sprint down the street toward the entrance.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Ten lattes, coming up!\" \"Excuse me! I'm famous!\" \"Thanks for the content!\".\nLIGHTING: Bright cheerful interior sunlight, warm bustling glow.\nCAMERA: 9:16 vertical, cinematic, Locked-off wide transitioning to a crisp punch-in close-up on Lina.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide shot inside Tide Cup packed with an eager line out the door.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Empty seaside coffee shop counter, polished oak wood, chrome espresso machine, large glass window overlooking sunny harbor, warm golden sunlight streaming across the counter.\nCHARACTERS (same outfits all video): MOON: slim young man, 22, messy dark-brown hair falling over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: short, round man, 50, curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, warm confident smile, wearing red zip jacket over white T-shirt and denim apron. COCO: vain young influencer, slick high bun, oversized sunglasses on head, wearing pastel purple puff jacket and gold hoop earrings.\nKEY PROPS (same look in every clip): Coco's metallic-pink smartphone displaying viral video comments, and a clear iced coffee cup stamped with the sea-blue Tide Cup harbor logo.\nACTING:\n[0-3s] SHOT: Wide shot of the buzzing shop interior. Bob happily rings the register while customers eagerly wave twenty-dollar bills. Says: \"Ten lattes, coming up!\"\n[3-6s] SHOT: Medium shot through the front window of Coco outside. Coco is trapped outside behind the huge queue, unable to get back inside. Says: \"Excuse me! I'm famous!\"\n[6-8s] SHOT: Close-up of Lina smiling through the window. Lina holds up a steaming cup and waves cheerfully at Coco. Says: \"Thanks for the content!\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+   ],
+   "kind": "single",
+   "lib_id": 19,
+   "source": null,
+   "source_title": null
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {},
+   {
+    "id": "task_pjgnZ3aUV5AVeIeq909XVZhHK5rvqitC",
+    "t": 1798251624.479028,
+    "file": "BAACAgQAAxkDAAIKKmsvJrYcDblZLIN5Gukrj8f65W8MAAI8JQAC9QJ5UY1VKdSDnVGTPQQ"
+   },
+   {},
+   {}
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_PJnlCo9nkBne53mCrvSaYjLYbq2VwCKe/output_f4eec1b2633644e1a8f3fc6c4e0b255f.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_plPv1edXqc8n645S7twv1NVO1So3lMUt/output_23b11846653442348075a44999e893e1.png"
+   ]
+  },
+  "auto_retries": 1
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -46,7 +212,8 @@
   "The rainy bus stop | Part 2/3",
   "He mocked the humble mechanic... karma arrived at the gala",
   "He blocked the wrong delivery lane... karma came fast",
-  "She gave a street sweeper advice on a coffee cup... then he returned"
+  "She gave a street sweeper advice on a coffee cup... then he returned",
+  "She demanded free coffee for clout... instant karma"
  ],
  "auto": true,
  "full_auto_v1": true,
@@ -70,7 +237,8 @@
   15,
   16,
   17,
-  18
+  18,
+  19
  ],
  "queue": [],
  "owed": [],
@@ -3648,7 +3816,7 @@
    ]
   }
  },
- "last_single_shape": "kindness",
+ "last_single_shape": "karma",
  "tiktok_backfill": {
   "done": true,
   "sent": [
