@@ -164,18 +164,9 @@
     "t": 1798302624.6555967,
     "file": "BAACAgQAAxkDAAILJmsv7qnyAAEKmZUm2HkL-rgiDZ1DHwACpCAAAvUCgVHIYHx-qaFp_j0E"
    },
-   {
-    "id": null,
-    "t": 1798303639.7020173
-   },
-   {
-    "id": null,
-    "t": 1798303639.9292986
-   },
-   {
-    "id": null,
-    "t": 1798303640.1584783
-   }
+   {},
+   {},
+   {}
   ],
   "assets": {
    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_enA8MewhIayTp2xx1VhPiuXc3dwbmGMi/output_1600039811824d91b4df37177d8451d4.png",
@@ -183,7 +174,8 @@
     "https://platform-outputs.agnes-ai.space/images/t2i/task_7rMtHKFIWzMTooxUmZBnYmsc68HCx3sH/output_fac04a176b7a4103a8925e31230a1db9.png",
     "https://platform-outputs.agnes-ai.space/images/t2i/task_1PT7vgxXMBjHsreotXckPMDIOuZowhd6/output_82a395fbbdf547b58e8ad9624a8a6776.png"
    ]
-  }
+  },
+  "auto_retries": 1
  },
  "history": [
   "When you accidentally activate car vengeance mode",
