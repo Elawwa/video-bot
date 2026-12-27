@@ -1,187 +1,7 @@
 {
  "offset": 853478306,
  "slot": "2026-12-27-9",
- "job": {
-  "idea": {
-   "title": "He mocked the vintage engine... then lost the biggest contract",
-   "why": "Remixing the Underdog and Karma formulas where clever engineering beats arrogance without luck.",
-   "story": {
-    "shape": "3",
-    "hook": "Rex mocks Bob's vintage racing mechanics at the dealership.",
-    "turn": "Bob's custom-built engine passes the strict stress test with ease.",
-    "callback": "Probably some old rich guy."
-   },
-   "beat_sheet": [
-    "Rex mocks Bob's garage mechanics -> because he thinks modern cars need shiny showrooms -> so Bob enters the municipal fleet contract bid.",
-    "Rex displays his fleet of high-end sports cars -> but the city requires high-torque reliability over flash -> so Moon prepares the vintage-tuned engine using a 1990s racing setup.",
-    "The city inspector runs the stress test on both engines -> and Rex's car overheats while Bob's engine passes perfectly -> so Bob wins the entire municipal contract.",
-    "Rex drops his pen in shock as Bob delivers the paperwork -> with Lina and Moon standing firmly behind them -> so Bob leaves with the callback line."
-   ],
-   "characters": "MOON: slim young man, about 22, messy dark-brown hair falling over forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit, arrogant smirk.",
-   "music": "fun",
-   "key_props": "A gleaming 1990s silver racing trophy with a faded engraved plaque, and a signed municipal fleet contract document.",
-   "locations": [
-    {
-     "name": "Rex Motors showroom",
-     "look": "Shiny white tiled floor, floor-to-ceiling glass windows reflecting the afternoon sun, luxury sports cars under warm overhead spotlights casting clean reflections on polished hoods."
-    },
-    {
-     "name": "Bob's Garage",
-     "look": "Old red brick walls, open doorway letting in golden harbor sunlight, metal shelves stacked with engine parts, oil-stained concrete floor, tools neatly hung on pegboards."
-    }
-   ],
-   "shots": [
-    {
-     "location": 0,
-     "opening": "Rex crosses his arms tightly in front of a high-end sports car, sneering at the camera.",
-     "light": "Warm overhead showroom spotlights casting sharp reflections on the polished car hood and Rex's white suit.",
-     "camera": "Dynamic vertical tracking shots with smooth pushes on character reactions.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Close-up on Rex sneering",
-       "action": "Rex crosses his arms, shaking his head with a condescending smirk at Bob.",
-       "line": "We need real mechanics!"
-      },
-      {
-       "t": "3-6s",
-       "shot": "Over-the-shoulder past Rex",
-       "action": "Bob stands calmly holding a vintage 1990s racing trophy, his eyebrows raised in quiet confidence.",
-       "line": " Experience beats flash."
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up on Moon",
-       "action": "Moon pushes his round glasses up with one finger, holding a heavy toolbox with a calm half-smile.",
-       "line": ""
-      }
-     ]
-    },
-    {
-     "location": 1,
-     "opening": "Bob paces anxiously outside the garage next to Big Betty, holding the sealed municipal bid letter.",
-     "light": "Golden hour sunlight streaming through the open garage door, casting long warm shadows on the brick wall.",
-     "camera": "Handheld subtle push-ins highlighting character tension and focus.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium shot of Bob pacing",
-       "action": "Bob holds the sealed envelope tightly, looking worried while Lina watches the street.",
-       "line": "They only want big dealerships."
-      },
-      {
-       "t": "3-6s",
-       "shot": "Close-up insert on the envelope",
-       "action": "Lina's hand taps the official municipal seal stamped in red ink on heavy paper.",
-       "line": "Read the specs, Dad."
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up on Lina's confident face",
-       "action": "Lina smiles warmly, crossing her arms in her red zip jacket.",
-       "line": "Torque wins this test."
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Rex sits back comfortably in his leather swivel chair, laughing as he reviews the municipal testing sheet.",
-     "light": "Bright daylight pouring through the office window, highlighting dust motes and contract papers on the mahogany desk.",
-     "camera": "Quick whip pans and hard cuts emphasizing the sudden shift in power.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Medium shot of Rex laughing",
-       "action": "Rex leans back in his leather chair, tossing a golden pen onto his desk with total overconfidence.",
-       "line": "You never stood a chance."
-      },
-      {
-       "t": "3-6s",
-       "shot": "Extreme close-up insert on the contract",
-       "action": "The official municipal stamp clearly displays Bob's Garage winning the municipal fleet overhaul contract.",
-       "line": ""
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up on Rex's face",
-       "action": "Rex's smile instantly vanishes, his eyes widening in total disbelief as he stares at the signature line.",
-       "line": "Wait... how?"
-      }
-     ]
-    },
-    {
-     "location": 0,
-     "opening": "Bob walks firmly into the Rex Motors office, placing the signed contract squarely on the polished desk.",
-     "light": "Soft warm afternoon light spilling across the office desk, illuminating Bob's bright yellow shirt.",
-     "camera": "Steady push-in to a powerful two-shot ending on Bob and Rex.",
-     "beats": [
-      {
-       "t": "0-3s",
-       "shot": "Wide shot of the office entrance",
-       "action": "Bob walks in wearing his yellow shirt, with Moon and Lina right behind him, stepping up to the desk.",
-       "line": ""
-      },
-      {
-       "t": "3-6s",
-       "shot": "Close-up on Bob tapping the desk",
-       "action": "Bob taps the contract with a warm, knowing smile while Rex drops his pen in shock.",
-       "line": "Let's review your contract, kid."
-      },
-      {
-       "t": "6-8s",
-       "shot": "Close-up on Bob and Lina smiling",
-       "action": "Bob nods knowingly while Lina gives a bright, confident smile straight to the camera.",
-       "line": "Probably some old rich guy."
-      }
-     ]
-    }
-   ],
-   "thumbnail": "A dramatic close-up of Bob tapping a signed contract on a sleek desk with a confident smile, while Rex drops his pen in shock in the background.",
-   "hook_text": "He mocked the vintage engine... then lost everything",
-   "caption": "line 1: Never underestimate a mechanic who built his reputation from the ground up.\nline 2: Who was right in the end, the flashy showroom or the garage?\nline 3: #karma #underdog #mechanic #satisfying",
-   "clips": [
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"We need real mechanics!\" \" Experience beats flash.\".\nLIGHTING: Warm overhead showroom spotlights casting sharp reflections on the polished car hood and Rex's white suit.\nCAMERA: 9:16 vertical, cinematic, Dynamic vertical tracking shots with smooth pushes on character reactions.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex crosses his arms tightly in front of a high-end sports car, sneering at the camera.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Shiny white tiled floor, floor-to-ceiling glass windows reflecting the afternoon sun, luxury sports cars under warm overhead spotlights casting clean reflections on polished hoods.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair falling over forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit, arrogant smirk.\nKEY PROPS (same look in every clip): A gleaming 1990s silver racing trophy with a faded engraved plaque, and a signed municipal fleet contract document.\nACTING:\n[0-3s] SHOT: Close-up on Rex sneering. Rex crosses his arms, shaking his head with a condescending smirk at Bob. Says: \"We need real mechanics!\"\n[3-6s] SHOT: Over-the-shoulder past Rex. Bob stands calmly holding a vintage 1990s racing trophy, his eyebrows raised in quiet confidence. Says: \" Experience beats flash.\"\n[6-8s] SHOT: Close-up on Moon. Moon pushes his round glasses up with one finger, holding a heavy toolbox with a calm half-smile.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"They only want big dealerships.\" \"Read the specs, Dad.\" \"Torque wins this test.\".\nLIGHTING: Golden hour sunlight streaming through the open garage door, casting long warm shadows on the brick wall.\nCAMERA: 9:16 vertical, cinematic, Handheld subtle push-ins highlighting character tension and focus.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob paces anxiously outside the garage next to Big Betty, holding the sealed municipal bid letter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old red brick walls, open doorway letting in golden harbor sunlight, metal shelves stacked with engine parts, oil-stained concrete floor, tools neatly hung on pegboards.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair falling over forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit, arrogant smirk.\nKEY PROPS (same look in every clip): A gleaming 1990s silver racing trophy with a faded engraved plaque, and a signed municipal fleet contract document.\nACTING:\n[0-3s] SHOT: Medium shot of Bob pacing. Bob holds the sealed envelope tightly, looking worried while Lina watches the street. Says: \"They only want big dealerships.\"\n[3-6s] SHOT: Close-up insert on the envelope. Lina's hand taps the official municipal seal stamped in red ink on heavy paper. Says: \"Read the specs, Dad.\"\n[6-8s] SHOT: Close-up on Lina's confident face. Lina smiles warmly, crossing her arms in her red zip jacket. Says: \"Torque wins this test.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"You never stood a chance.\" \"Wait... how?\".\nLIGHTING: Bright daylight pouring through the office window, highlighting dust motes and contract papers on the mahogany desk.\nCAMERA: 9:16 vertical, cinematic, Quick whip pans and hard cuts emphasizing the sudden shift in power.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex sits back comfortably in his leather swivel chair, laughing as he reviews the municipal testing sheet.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Shiny white tiled floor, floor-to-ceiling glass windows reflecting the afternoon sun, luxury sports cars under warm overhead spotlights casting clean reflections on polished hoods.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair falling over forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit, arrogant smirk.\nKEY PROPS (same look in every clip): A gleaming 1990s silver racing trophy with a faded engraved plaque, and a signed municipal fleet contract document.\nACTING:\n[0-3s] SHOT: Medium shot of Rex laughing. Rex leans back in his leather chair, tossing a golden pen onto his desk with total overconfidence. Says: \"You never stood a chance.\"\n[3-6s] SHOT: Extreme close-up insert on the contract. The official municipal stamp clearly displays Bob's Garage winning the municipal fleet overhaul contract.\n[6-8s] SHOT: Close-up on Rex's face. Rex's smile instantly vanishes, his eyes widening in total disbelief as he stares at the signature line. Says: \"Wait... how?\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Let's review your contract, kid.\" \"Probably some old rich guy.\".\nLIGHTING: Soft warm afternoon light spilling across the office desk, illuminating Bob's bright yellow shirt.\nCAMERA: 9:16 vertical, cinematic, Steady push-in to a powerful two-shot ending on Bob and Rex.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob walks firmly into the Rex Motors office, placing the signed contract squarely on the polished desk.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Shiny white tiled floor, floor-to-ceiling glass windows reflecting the afternoon sun, luxury sports cars under warm overhead spotlights casting clean reflections on polished hoods.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair falling over forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit, arrogant smirk.\nKEY PROPS (same look in every clip): A gleaming 1990s silver racing trophy with a faded engraved plaque, and a signed municipal fleet contract document.\nACTING:\n[0-3s] SHOT: Wide shot of the office entrance. Bob walks in wearing his yellow shirt, with Moon and Lina right behind him, stepping up to the desk.\n[3-6s] SHOT: Close-up on Bob tapping the desk. Bob taps the contract with a warm, knowing smile while Rex drops his pen in shock. Says: \"Let's review your contract, kid.\"\n[6-8s] SHOT: Close-up on Bob and Lina smiling. Bob nods knowingly while Lina gives a bright, confident smile straight to the camera. Says: \"Probably some old rich guy.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
-   ],
-   "kind": "single",
-   "lib_id": 24,
-   "source": null,
-   "source_title": null
-  },
-  "clips": [],
-  "status": "generating",
-  "posted": [],
-  "gen": [
-   {
-    "id": null,
-    "t": 1798359671.0603478
-   },
-   {
-    "id": "task_LAcykFWcWruk1DlHLeN5ZU0U4OxiMeS3",
-    "t": 1798352366.0679483,
-    "file": "BAACAgQAAxkDAAIMQ2swsHy2yl85maj2upi10KGP0aFfAAKBIQAC9QKBUcs-yIjpWgRzPQQ"
-   },
-   {
-    "id": "task_egGqMbIQ9jafAkc9ULUQtUUI2dWMT0e7",
-    "t": 1798355192.6551147,
-    "file": "BAACAgQAAxkDAAIMU2swu10Hg4ZGAAHuPmE7_URPnt-p2wACmSEAAvUCgVFPn0M0mQWBDz0E"
-   },
-   {
-    "id": "task_707JnFsrZ64vw0eswIE4JNOh73XuHVGB",
-    "t": 1798350329.0025015,
-    "file": "BAACAgQAAxkDAAIMO2swqFTyZpuI2a97LUbuVziSmyZQAAJ4IQAC9QKBUc_jeLZV6E0yPQQ"
-   }
-  ],
-  "assets": {
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_SCEhF89hwdCiBTXiSjjCSzGf32IOEDkr/output_ef22c30026e44035bdb96a7fd9e0a515.png",
-   "locs": [
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_OOYHotWft7QCfBCpmPE4f7B7JnboTMm8/output_5dc7c8d9d9f2492caff637290ab65c90.png",
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_prORoMM7eAnzTa45CbciuqNIOXQLClxO/output_9d0b41ce33f341fea8147f5b03ea69db.png"
-   ]
-  }
- },
+ "job": null,
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -4261,6 +4081,167 @@
    },
    "advanced": true,
    "made": 1798346568.536344
+  },
+  {
+   "idea": {
+    "title": "He mocked the vintage engine... then lost the biggest contract",
+    "why": "Remixing the Underdog and Karma formulas where clever engineering beats arrogance without luck.",
+    "story": {
+     "shape": "3",
+     "hook": "Rex mocks Bob's vintage racing mechanics at the dealership.",
+     "turn": "Bob's custom-built engine passes the strict stress test with ease.",
+     "callback": "Probably some old rich guy."
+    },
+    "beat_sheet": [
+     "Rex mocks Bob's garage mechanics -> because he thinks modern cars need shiny showrooms -> so Bob enters the municipal fleet contract bid.",
+     "Rex displays his fleet of high-end sports cars -> but the city requires high-torque reliability over flash -> so Moon prepares the vintage-tuned engine using a 1990s racing setup.",
+     "The city inspector runs the stress test on both engines -> and Rex's car overheats while Bob's engine passes perfectly -> so Bob wins the entire municipal contract.",
+     "Rex drops his pen in shock as Bob delivers the paperwork -> with Lina and Moon standing firmly behind them -> so Bob leaves with the callback line."
+    ],
+    "characters": "MOON: slim young man, about 22, messy dark-brown hair falling over forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit, arrogant smirk.",
+    "music": "fun",
+    "key_props": "A gleaming 1990s silver racing trophy with a faded engraved plaque, and a signed municipal fleet contract document.",
+    "locations": [
+     {
+      "name": "Rex Motors showroom",
+      "look": "Shiny white tiled floor, floor-to-ceiling glass windows reflecting the afternoon sun, luxury sports cars under warm overhead spotlights casting clean reflections on polished hoods."
+     },
+     {
+      "name": "Bob's Garage",
+      "look": "Old red brick walls, open doorway letting in golden harbor sunlight, metal shelves stacked with engine parts, oil-stained concrete floor, tools neatly hung on pegboards."
+     }
+    ],
+    "shots": [
+     {
+      "location": 0,
+      "opening": "Rex crosses his arms tightly in front of a high-end sports car, sneering at the camera.",
+      "light": "Warm overhead showroom spotlights casting sharp reflections on the polished car hood and Rex's white suit.",
+      "camera": "Dynamic vertical tracking shots with smooth pushes on character reactions.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Close-up on Rex sneering",
+        "action": "Rex crosses his arms, shaking his head with a condescending smirk at Bob.",
+        "line": "We need real mechanics!"
+       },
+       {
+        "t": "3-6s",
+        "shot": "Over-the-shoulder past Rex",
+        "action": "Bob stands calmly holding a vintage 1990s racing trophy, his eyebrows raised in quiet confidence.",
+        "line": " Experience beats flash."
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up on Moon",
+        "action": "Moon pushes his round glasses up with one finger, holding a heavy toolbox with a calm half-smile.",
+        "line": ""
+       }
+      ]
+     },
+     {
+      "location": 1,
+      "opening": "Bob paces anxiously outside the garage next to Big Betty, holding the sealed municipal bid letter.",
+      "light": "Golden hour sunlight streaming through the open garage door, casting long warm shadows on the brick wall.",
+      "camera": "Handheld subtle push-ins highlighting character tension and focus.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium shot of Bob pacing",
+        "action": "Bob holds the sealed envelope tightly, looking worried while Lina watches the street.",
+        "line": "They only want big dealerships."
+       },
+       {
+        "t": "3-6s",
+        "shot": "Close-up insert on the envelope",
+        "action": "Lina's hand taps the official municipal seal stamped in red ink on heavy paper.",
+        "line": "Read the specs, Dad."
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up on Lina's confident face",
+        "action": "Lina smiles warmly, crossing her arms in her red zip jacket.",
+        "line": "Torque wins this test."
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Rex sits back comfortably in his leather swivel chair, laughing as he reviews the municipal testing sheet.",
+      "light": "Bright daylight pouring through the office window, highlighting dust motes and contract papers on the mahogany desk.",
+      "camera": "Quick whip pans and hard cuts emphasizing the sudden shift in power.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Medium shot of Rex laughing",
+        "action": "Rex leans back in his leather chair, tossing a golden pen onto his desk with total overconfidence.",
+        "line": "You never stood a chance."
+       },
+       {
+        "t": "3-6s",
+        "shot": "Extreme close-up insert on the contract",
+        "action": "The official municipal stamp clearly displays Bob's Garage winning the municipal fleet overhaul contract.",
+        "line": ""
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up on Rex's face",
+        "action": "Rex's smile instantly vanishes, his eyes widening in total disbelief as he stares at the signature line.",
+        "line": "Wait... how?"
+       }
+      ]
+     },
+     {
+      "location": 0,
+      "opening": "Bob walks firmly into the Rex Motors office, placing the signed contract squarely on the polished desk.",
+      "light": "Soft warm afternoon light spilling across the office desk, illuminating Bob's bright yellow shirt.",
+      "camera": "Steady push-in to a powerful two-shot ending on Bob and Rex.",
+      "beats": [
+       {
+        "t": "0-3s",
+        "shot": "Wide shot of the office entrance",
+        "action": "Bob walks in wearing his yellow shirt, with Moon and Lina right behind him, stepping up to the desk.",
+        "line": ""
+       },
+       {
+        "t": "3-6s",
+        "shot": "Close-up on Bob tapping the desk",
+        "action": "Bob taps the contract with a warm, knowing smile while Rex drops his pen in shock.",
+        "line": "Let's review your contract, kid."
+       },
+       {
+        "t": "6-8s",
+        "shot": "Close-up on Bob and Lina smiling",
+        "action": "Bob nods knowingly while Lina gives a bright, confident smile straight to the camera.",
+        "line": "Probably some old rich guy."
+       }
+      ]
+     }
+    ],
+    "thumbnail": "A dramatic close-up of Bob tapping a signed contract on a sleek desk with a confident smile, while Rex drops his pen in shock in the background.",
+    "hook_text": "He mocked the vintage engine... then lost everything",
+    "caption": "line 1: Never underestimate a mechanic who built his reputation from the ground up.\nline 2: Who was right in the end, the flashy showroom or the garage?\nline 3: #karma #underdog #mechanic #satisfying",
+    "clips": [
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"We need real mechanics!\" \" Experience beats flash.\".\nLIGHTING: Warm overhead showroom spotlights casting sharp reflections on the polished car hood and Rex's white suit.\nCAMERA: 9:16 vertical, cinematic, Dynamic vertical tracking shots with smooth pushes on character reactions.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex crosses his arms tightly in front of a high-end sports car, sneering at the camera.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Shiny white tiled floor, floor-to-ceiling glass windows reflecting the afternoon sun, luxury sports cars under warm overhead spotlights casting clean reflections on polished hoods.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair falling over forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit, arrogant smirk.\nKEY PROPS (same look in every clip): A gleaming 1990s silver racing trophy with a faded engraved plaque, and a signed municipal fleet contract document.\nACTING:\n[0-3s] SHOT: Close-up on Rex sneering. Rex crosses his arms, shaking his head with a condescending smirk at Bob. Says: \"We need real mechanics!\"\n[3-6s] SHOT: Over-the-shoulder past Rex. Bob stands calmly holding a vintage 1990s racing trophy, his eyebrows raised in quiet confidence. Says: \" Experience beats flash.\"\n[6-8s] SHOT: Close-up on Moon. Moon pushes his round glasses up with one finger, holding a heavy toolbox with a calm half-smile.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"They only want big dealerships.\" \"Read the specs, Dad.\" \"Torque wins this test.\".\nLIGHTING: Golden hour sunlight streaming through the open garage door, casting long warm shadows on the brick wall.\nCAMERA: 9:16 vertical, cinematic, Handheld subtle push-ins highlighting character tension and focus.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob paces anxiously outside the garage next to Big Betty, holding the sealed municipal bid letter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Old red brick walls, open doorway letting in golden harbor sunlight, metal shelves stacked with engine parts, oil-stained concrete floor, tools neatly hung on pegboards.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair falling over forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit, arrogant smirk.\nKEY PROPS (same look in every clip): A gleaming 1990s silver racing trophy with a faded engraved plaque, and a signed municipal fleet contract document.\nACTING:\n[0-3s] SHOT: Medium shot of Bob pacing. Bob holds the sealed envelope tightly, looking worried while Lina watches the street. Says: \"They only want big dealerships.\"\n[3-6s] SHOT: Close-up insert on the envelope. Lina's hand taps the official municipal seal stamped in red ink on heavy paper. Says: \"Read the specs, Dad.\"\n[6-8s] SHOT: Close-up on Lina's confident face. Lina smiles warmly, crossing her arms in her red zip jacket. Says: \"Torque wins this test.\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"You never stood a chance.\" \"Wait... how?\".\nLIGHTING: Bright daylight pouring through the office window, highlighting dust motes and contract papers on the mahogany desk.\nCAMERA: 9:16 vertical, cinematic, Quick whip pans and hard cuts emphasizing the sudden shift in power.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex sits back comfortably in his leather swivel chair, laughing as he reviews the municipal testing sheet.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Shiny white tiled floor, floor-to-ceiling glass windows reflecting the afternoon sun, luxury sports cars under warm overhead spotlights casting clean reflections on polished hoods.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair falling over forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit, arrogant smirk.\nKEY PROPS (same look in every clip): A gleaming 1990s silver racing trophy with a faded engraved plaque, and a signed municipal fleet contract document.\nACTING:\n[0-3s] SHOT: Medium shot of Rex laughing. Rex leans back in his leather chair, tossing a golden pen onto his desk with total overconfidence. Says: \"You never stood a chance.\"\n[3-6s] SHOT: Extreme close-up insert on the contract. The official municipal stamp clearly displays Bob's Garage winning the municipal fleet overhaul contract.\n[6-8s] SHOT: Close-up on Rex's face. Rex's smile instantly vanishes, his eyes widening in total disbelief as he stares at the signature line. Says: \"Wait... how?\"\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Let's review your contract, kid.\" \"Probably some old rich guy.\".\nLIGHTING: Soft warm afternoon light spilling across the office desk, illuminating Bob's bright yellow shirt.\nCAMERA: 9:16 vertical, cinematic, Steady push-in to a powerful two-shot ending on Bob and Rex.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob walks firmly into the Rex Motors office, placing the signed contract squarely on the polished desk.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Shiny white tiled floor, floor-to-ceiling glass windows reflecting the afternoon sun, luxury sports cars under warm overhead spotlights casting clean reflections on polished hoods.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair falling over forehead, round black glasses, thin face, calm half-smile. Wears navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes. Wears a yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in a high ponytail, light freckles, big green eyes, warm confident smile. Wears a red zip jacket over a white T-shirt and jeans. REX: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit, arrogant smirk.\nKEY PROPS (same look in every clip): A gleaming 1990s silver racing trophy with a faded engraved plaque, and a signed municipal fleet contract document.\nACTING:\n[0-3s] SHOT: Wide shot of the office entrance. Bob walks in wearing his yellow shirt, with Moon and Lina right behind him, stepping up to the desk.\n[3-6s] SHOT: Close-up on Bob tapping the desk. Bob taps the contract with a warm, knowing smile while Rex drops his pen in shock. Says: \"Let's review your contract, kid.\"\n[6-8s] SHOT: Close-up on Bob and Lina smiling. Bob nods knowingly while Lina gives a bright, confident smile straight to the camera. Says: \"Probably some old rich guy.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+    ],
+    "kind": "single",
+    "lib_id": 24,
+    "source": null,
+    "source_title": null
+   },
+   "video": "BAACAgQAAxkDAAIMbGsw0P4gzZ2rh-g3TkwmoRVPPwhBAAKtIQAC9QKBUZxTeZIyjZNhPQQ",
+   "posted": [],
+   "assets": {
+    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_SCEhF89hwdCiBTXiSjjCSzGf32IOEDkr/output_ef22c30026e44035bdb96a7fd9e0a515.png",
+    "locs": [
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_OOYHotWft7QCfBCpmPE4f7B7JnboTMm8/output_5dc7c8d9d9f2492caff637290ab65c90.png",
+     "https://platform-outputs.agnes-ai.space/images/t2i/task_prORoMM7eAnzTa45CbciuqNIOXQLClxO/output_9d0b41ce33f341fea8147f5b03ea69db.png"
+    ]
+   },
+   "advanced": true,
+   "made": 1798361343.1863527
   }
  ],
  "series_now": null,
