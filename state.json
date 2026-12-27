@@ -1,6 +1,6 @@
 {
  "offset": 853478306,
- "slot": "2026-12-26-21",
+ "slot": "2026-12-27-9",
  "job": {
   "idea": {
    "title": "He mocked the vintage engine... then lost the biggest contract",
@@ -156,7 +156,7 @@
   "gen": [
    {
     "id": null,
-    "t": 1798353068.5827374
+    "t": 1798356066.5516531
    },
    {
     "id": "task_LAcykFWcWruk1DlHLeN5ZU0U4OxiMeS3",
@@ -164,8 +164,9 @@
     "file": "BAACAgQAAxkDAAIMQ2swsHy2yl85maj2upi10KGP0aFfAAKBIQAC9QKBUcs-yIjpWgRzPQQ"
    },
    {
-    "id": null,
-    "t": 1798353068.84234
+    "id": "task_egGqMbIQ9jafAkc9ULUQtUUI2dWMT0e7",
+    "t": 1798355192.6551147,
+    "file": "BAACAgQAAxkDAAIMU2swu10Hg4ZGAAHuPmE7_URPnt-p2wACmSEAAvUCgVFPn0M0mQWBDz0E"
    },
    {
     "id": "task_707JnFsrZ64vw0eswIE4JNOh73XuHVGB",
@@ -265,7 +266,9 @@
   24
  ],
  "queue": [],
- "owed": [],
+ "owed": [
+  "single"
+ ],
  "ready": [
   {
    "idea": {
