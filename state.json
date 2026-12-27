@@ -764,55 +764,173 @@
     "t": 1798409420.8455641,
     "file": "BAACAgQAAxkDAAINSmsxjo0ocMAVN-QdIT30dOCul1lpAAJEIgACC1uRUSQiD_XGu3QePQQ"
    },
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
+   {
+    "id": "task_m92b2yfRPooaId4lCTLgBzS6sw4RO2CD",
+    "t": 1798413135.3938756,
+    "file": "BAACAgQAAxkDAAINXGsxnI19ksiiMqj1Rw-s7oMnyQcUAAJRIgACC1uRUQ6m9GMDUwz2PQQ"
+   },
+   {
+    "id": null,
+    "t": 1798414258.8936899
+   },
+   {
+    "id": null,
+    "t": 1798414259.1236706
+   },
+   {
+    "id": null,
+    "t": 1798414259.3629463
+   },
+   {
+    "id": null,
+    "t": 1798414259.598368
+   },
+   {
+    "id": null,
+    "t": 1798414259.8320642
+   },
+   {
+    "id": null,
+    "t": 1798414260.0704362
+   },
+   {
+    "id": null,
+    "t": 1798414260.3082407
+   },
+   {
+    "id": null,
+    "t": 1798414260.5431373
+   },
+   {
+    "id": null,
+    "t": 1798414260.781399
+   },
+   {
+    "id": null,
+    "t": 1798414261.0145228
+   },
+   {
+    "id": null,
+    "t": 1798414261.2401772
+   },
+   {
+    "id": null,
+    "t": 1798414261.4718552
+   },
+   {
+    "id": null,
+    "t": 1798414261.708581
+   },
+   {
+    "id": null,
+    "t": 1798414261.953225
+   },
+   {
+    "id": null,
+    "t": 1798414262.185503
+   },
+   {
+    "id": null,
+    "t": 1798414262.4132037
+   },
+   {
+    "id": null,
+    "t": 1798414262.6539438
+   },
+   {
+    "id": null,
+    "t": 1798414262.8895123
+   },
+   {
+    "id": null,
+    "t": 1798414263.1290064
+   },
+   {
+    "id": null,
+    "t": 1798414263.3641953
+   },
+   {
+    "id": null,
+    "t": 1798414263.5929198
+   },
+   {
+    "id": null,
+    "t": 1798414263.8350809
+   },
    {
     "id": "task_B1Dyd5TNsI1vnOaKCFges4ckTSJPGICl",
     "t": 1798407508.7173092,
     "file": "BAACAgQAAxkDAAINSGsxjN5UEynp6YC4U6HqFLyReEyEAAJBIgACC1uRUZOdgdSheBgzPQQ"
    },
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
+   {
+    "id": null,
+    "t": 1798414264.0796545
+   },
+   {
+    "id": null,
+    "t": 1798414264.3272407
+   },
+   {
+    "id": null,
+    "t": 1798414264.5577018
+   },
+   {
+    "id": null,
+    "t": 1798414264.791939
+   },
+   {
+    "id": null,
+    "t": 1798414265.0328865
+   },
+   {
+    "id": null,
+    "t": 1798414265.2678185
+   },
    {
     "id": "task_dszT3anpTvguxP13cdmenoBwmaTDgORs",
     "t": 1798405688.2738862,
     "file": "BAACAgQAAxkDAAINPmsxgZ52eLOHZ_OfBOjwWKNNfAkYAAI5IgACC1uRUesZI0FwTJsEPQQ"
    },
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {}
+   {
+    "id": null,
+    "t": 1798414265.5017781
+   },
+   {
+    "id": null,
+    "t": 1798414265.7448866
+   },
+   {
+    "id": null,
+    "t": 1798414265.985103
+   },
+   {
+    "id": null,
+    "t": 1798414266.2170396
+   },
+   {
+    "id": null,
+    "t": 1798414266.4524155
+   },
+   {
+    "id": null,
+    "t": 1798414266.6891117
+   },
+   {
+    "id": null,
+    "t": 1798414266.9246264
+   },
+   {
+    "id": null,
+    "t": 1798414267.1574993
+   },
+   {
+    "id": null,
+    "t": 1798414267.3836443
+   },
+   {
+    "id": null,
+    "t": 1798414267.6145344
+   }
   ],
   "assets": {
    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_ci9sIiY10y4hzRM1wajuu2SimRADkpBC/output_a948abf89d78421d86b16cdd3b4ea8b5.png",
