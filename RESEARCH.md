@@ -11,3 +11,8 @@
 - Style lock: "3D animated feature film, not live action, not photorealistic..."
 - Every finished clip is checked by Gemini; broken faces/hands/morphing -> made again once.
 - First 0.15 s and last 0.25 s of every clip are cut (AI clips drift at start/end).
+## Hook lesson (radthtechnology reel, 27 Dec): "a good hook in 4 moves"
+1. Don't say hi: start with the crash. 2. Don't say what's inside: open a question, answer at the end.
+3. One specific strange detail ("I bought a used car for $200. There was a note in the glovebox. It had my name on it.").
+4. No backstory first ("But first, about my channel..." = people leave). Plus: "Comment BOX" keyword call-to-action, cute fluffy 3D cat presenter, solid colour backgrounds, the video loops to its first shot.
+-> In the bot: hook_text rules + a one-word comment invitation in every caption.

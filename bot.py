@@ -390,7 +390,7 @@ Rules:
 - SHARE TEST: a viewer must want to SEND this to a friend. Give it one strong feeling: justice for someone humble, an unexpected kindness, or a very smart move. Shares push a video far more than likes.
 - THE ENDING: the payoff + one short line in the last 3 seconds, then the video ends at once (no slow ending, no waving, no walking away). If you can, make the last frame look like the first frame, so the video loops and people watch it twice.
 - The title says what happens in a curious way and uses words people search for (karma, kindness, mechanic, satisfying, wholesome). Every title must have a NEW shape: never "He mocked/laughed at ... karma ..." again. Examples of different shapes: "The $3 repair that saved a wedding", "Nobody believed the quiet kid", "Why the old truck won", "She paid for a stranger's coffee".
-- "hook_text" is 3 to 7 big words shown on screen in the first 3 seconds. It makes people NEED to see the end, without spoiling it: "He mocked the wrong mechanic", "She had no idea who he was", "Never laugh at an old truck".
+- "hook_text" is 3 to 8 big words shown on screen in the first 3 seconds. THE HOOK RULES: (1) start with the crash, the most dramatic or strange moment, never an intro; (2) never say what's inside: open a question and keep the answer for the end; (3) use one specific, strange detail people must understand ("He paid $200. There was a note inside.", "She found her name on the receipt", "The cat wouldn't leave the car"); (4) no backstory first. Bad: "A story about kindness". Good: "The old man left a note in the tip jar".
 - Characters: one outfit each for the whole video. In "characters", first copy Moon's, Bob's and Lina's face and body description exactly, then their outfit for this story, then any side characters.
 - Locations: 1 to 2 places, each described empty, seen from a 3/4 angle, with ONE motivated light source and how it falls on faces.
 - Describe what characters DO and how their FACE reacts, never what they are.
@@ -407,7 +407,7 @@ Return JSON:
  "shots": [{n} objects, one per 8-second clip: {{"location": index into locations, "opening": "the first frame of this clip, continuing the last frame of the clip before", "light": "one motivated source and how it falls on the faces", "camera": "overall camera style for this clip", "beats": [{{"t": "0-4s", "shot": "shot size, angle and camera move, e.g. slow push-in, close-up on the boy's face", "action": "what happens and how the face reacts", "line": "2-6 spoken words or empty"}}, {{"t": "4-8s", "shot": "...", "action": "...", "line": "..."}}]}}],
  "thumbnail": "image prompt for an emotional, high-contrast vertical thumbnail showing the key moment, no text",
  "hook_text": "3-7 words, see the rule above",
- "caption": "line 1: a curiosity sentence about the story; line 2: a direct question that viewers want to answer in the comments (what would you do? / who was right?); line 3: 4 hashtags"}}""")
+ "caption": "line 1: a curiosity sentence about the story (do not give away the ending); line 2: a direct question that viewers want to answer (what would you do? / who was right?); line 3: a one-word comment invitation, e.g. 'Comment 🐱 if you would do the same' or 'Comment KARMA if he deserved it'; line 4: 4 hashtags"}}""")
         if isinstance(idea, dict):
             try:
                 idea["clips"] = [build_prompt(idea, i) for i in range(n)]
