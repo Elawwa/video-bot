@@ -66,5 +66,27 @@
     "min_scene": 11.6,
     "min_minutes": 8.1,
     "kbps": 1000
-  }
+  },
+  "topics": [
+    "a mystery: something goes missing in town and Lina and Moon solve it with clues",
+    "a cooking contest or a food stall that is about to fail",
+    "a big sports match: an underdog team or player",
+    "school: a student nobody believes in",
+    "a storm at sea: a rescue at the harbor",
+    "a funny mix-up: Bob gets the wrong idea and it snowballs",
+    "a lost dog or cat that has to get home (a real animal, it does not talk)",
+    "a scammer arrives in town and gets outsmarted",
+    "a wedding or birthday that almost goes wrong",
+    "an old person's last wish or a promise kept",
+    "a small shop against a big rich company",
+    "a talent show or music contest",
+    "a job interview where kindness matters",
+    "a kid's invention or science project",
+    "a holiday or festival day in Moonport",
+    "a race (boats, bikes or karts)",
+    "a fisherman's bad luck and a clever idea",
+    "a new neighbour nobody trusts at first",
+    "money found on the street: what is the right thing to do",
+    "a hotel or restaurant guest who is very rude"
+  ]
 }
