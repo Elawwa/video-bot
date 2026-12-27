@@ -1182,7 +1182,8 @@ def cut_film(item, d):
     idea, kk = item["idea"], voice()
     import soundfile as sf
     scenes, parts, subs, chapters, clock = idea["scenes"], [], [], [], 0.0
-    min_T = max(CFG["film"].get("min_scene", 11.6), (CFG["film"].get("min_minutes", 8.1) * 60) / max(len(scenes), 1))
+    # long enough for 8 minutes, but never stretch a scene past 1.6x speed (no frozen pictures)
+    min_T = max(CFG["film"].get("min_scene", 11.6), min((CFG["film"].get("min_minutes", 8.1) * 60) / max(len(scenes), 1), 12.8))
     vb = CFG["film"].get("kbps", 1300)  # over 8 minutes so YouTube can show mid-roll ads
     for i, (sc, fid) in enumerate(zip(scenes, item["clips"])):
         clip, wav, out = Path(d, f"c{i}.mp4"), Path(d, f"n{i}.wav"), Path(d, f"s{i}.mp4")
