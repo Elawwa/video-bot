@@ -1,7 +1,181 @@
 {
  "offset": 853478306,
  "slot": "2026-12-26-21",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "He mocked grandpa's old kart... karma hit the track",
+   "why": "Karma remix where a rich snob mocks Bob's old kart and gets beaten by a smart tire strategy.",
+   "story": {
+    "shape": "1",
+    "hook": "Rex revs his sleek rental kart and sneers at Bob: \"Grandpa can't drive.\"",
+    "turn": "Rex's tires overheat on the hairpin, letting Bob cut the inner apex on Moon's tuned cold-tire setup.",
+    "callback": "Grandpa can't drive."
+   },
+   "beat_sheet": [
+    "Rex mocks Bob's battered garage kart on the charity track -> so Rex takes an early aggressive lead -> so Rex's tires overheat on the hairpin -> so Bob passes him and uses his own line as payback.",
+    "Rex drifts corners to show off -> so Moon calmly signals Bob lap times from the pit wall -> so Bob maintains steady grip on cold-compound tires -> so Bob crosses the finish line first.",
+    "Rex loses rear grip on the sharp hairpin -> so Bob cuts the tight inner apex -> so Rex spins wide in a cloud of smoke -> so Bob pulls up beside him.",
+    "Bob cruises across the finish line first -> so he pulls up beside Rex's smoking tires -> so Bob tips his yellow helmet -> so Bob delivers the final callback line."
+   ],
+   "characters": "Moon: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes, wearing a yellow short-sleeve shirt with brown suspenders and a yellow helmet. Lina: young woman, 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, warm confident smile, wearing a red zip jacket over a white T-shirt and jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit, red racing gloves.",
+   "music": "fun",
+   "key_props": "A battered yellow-and-black garage kart with durable cold-compound tires, and a white pit lap-time board with black numbers.",
+   "locations": [
+    {
+     "name": "Moonport Stadium",
+     "look": "Small seaside asphalt charity track, blue stadium seats, white safety tires, golden afternoon sunlight from the harbor reflecting off the tarmac, warm and vibrant palette, 40 words."
+    }
+   ],
+   "shots": [
+    {
+     "location": 0,
+     "opening": "Rex sitting in his sleek rental kart, sneering down at Bob.",
+     "light": "Bright golden afternoon sun casting sharp shadows across the asphalt.",
+     "camera": "Dynamic handheld tracking shots following the karts.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up on Rex's face behind gold sunglasses, smirking arrogantly",
+       "action": "Rex revs his sleek engine and points at Bob's battered garage kart.",
+       "line": "Grandpa can't drive."
+      },
+      {
+       "t": "3-6s",
+       "shot": "Over-the-shoulder from Bob looking at Rex",
+       "action": "Bob adjusts his yellow helmet calmly, revealing durable cold-compound tires on his kart.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Wide shot of the starting grid under stadium floodlights",
+       "action": "Both karts launch forward off the starting line as the green flag drops.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Rex's kart drifting wide around the first corner.",
+     "light": "Warm low-angle sun gleaming off the polished red body of Rex's kart.",
+     "camera": "Low-angle tracking shots emphasizing speed and movement.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Wide shot of the track curve",
+       "action": "Rex takes an aggressive drift around the corner to show off, smoking his tires.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Over-the-shoulder from the pit wall",
+       "action": "Moon calmly holds up a white lap-time board showing steady numbers.",
+       "line": "Steady pace, Bob."
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up on Bob's focused eyes through his yellow visor",
+       "action": "Bob grips the steering wheel tightly, maintaining his smooth racing line.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Rex's tires smoking heavily as he approaches the hairpin.",
+     "light": "Soft golden hour light fading into cooler blue shadows near the stadium wall.",
+     "camera": "Tension-building medium close-ups shifting to extreme inserts.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Insert close-up of Rex's overheated rear tires losing tread grip",
+       "action": "Rex slams the brakes too hard, causing the rear tires to lock up and slide.",
+       "line": "Whoa!"
+      },
+      {
+       "t": "3-6s",
+       "shot": "Wide shot of the sharp hairpin turn",
+       "action": "Rex spins wide across the track, kicking up a cloud of white smoke.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Over-the-shoulder from Bob's viewpoint",
+       "action": "Bob smoothly cuts the tight inner apex using Moon's tuned cold-tire setup.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Bob crossing the checkered finish line.",
+     "light": "Glowing amber stadium lights turning on against the dusk sky.",
+     "camera": "Celebratory wide shots and expressive face close-ups.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Wide shot of the finish line",
+       "action": "Bob cruises across the checkered finish line in first place.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium shot beside Rex's smoking kart",
+       "action": "Bob pulls up right beside Rex, who sits stunned in his stalled vehicle.",
+       "line": ""
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up on Bob tipping his yellow helmet with a warm grin",
+       "action": "Bob looks right at Rex and delivers the final line as Lina cheers from the pit.",
+       "line": "Grandpa can't drive."
+      }
+     ]
+    }
+   ],
+   "thumbnail": "A confident older man in a yellow helmet sitting in a garage kart, looking down smugly at a shocked young man in a white suit whose sports kart is smoking beside him.",
+   "hook_text": "He mocked grandpa's old kart",
+   "caption": "Line 1: Never judge a racer by his age or his battered kart.\nLine 2: Who was in the wrong here? Drop your thoughts below!\nLine 3: #karma #racing #underdog #satisfying",
+   "clips": [
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Grandpa can't drive.\".\nLIGHTING: Bright golden afternoon sun casting sharp shadows across the asphalt.\nCAMERA: 9:16 vertical, cinematic, Dynamic handheld tracking shots following the karts.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex sitting in his sleek rental kart, sneering down at Bob.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Small seaside asphalt charity track, blue stadium seats, white safety tires, golden afternoon sunlight from the harbor reflecting off the tarmac, warm and vibrant palette, 40 words.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes, wearing a yellow short-sleeve shirt with brown suspenders and a yellow helmet. Lina: young woman, 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, warm confident smile, wearing a red zip jacket over a white T-shirt and jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit, red racing gloves.\nKEY PROPS (same look in every clip): A battered yellow-and-black garage kart with durable cold-compound tires, and a white pit lap-time board with black numbers.\nACTING:\n[0-3s] SHOT: Close-up on Rex's face behind gold sunglasses, smirking arrogantly. Rex revs his sleek engine and points at Bob's battered garage kart. Says: \"Grandpa can't drive.\"\n[3-6s] SHOT: Over-the-shoulder from Bob looking at Rex. Bob adjusts his yellow helmet calmly, revealing durable cold-compound tires on his kart.\n[6-8s] SHOT: Wide shot of the starting grid under stadium floodlights. Both karts launch forward off the starting line as the green flag drops.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Steady pace, Bob.\".\nLIGHTING: Warm low-angle sun gleaming off the polished red body of Rex's kart.\nCAMERA: 9:16 vertical, cinematic, Low-angle tracking shots emphasizing speed and movement.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex's kart drifting wide around the first corner.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Small seaside asphalt charity track, blue stadium seats, white safety tires, golden afternoon sunlight from the harbor reflecting off the tarmac, warm and vibrant palette, 40 words.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes, wearing a yellow short-sleeve shirt with brown suspenders and a yellow helmet. Lina: young woman, 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, warm confident smile, wearing a red zip jacket over a white T-shirt and jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit, red racing gloves.\nKEY PROPS (same look in every clip): A battered yellow-and-black garage kart with durable cold-compound tires, and a white pit lap-time board with black numbers.\nACTING:\n[0-3s] SHOT: Wide shot of the track curve. Rex takes an aggressive drift around the corner to show off, smoking his tires.\n[3-6s] SHOT: Over-the-shoulder from the pit wall. Moon calmly holds up a white lap-time board showing steady numbers. Says: \"Steady pace, Bob.\"\n[6-8s] SHOT: Close-up on Bob's focused eyes through his yellow visor. Bob grips the steering wheel tightly, maintaining his smooth racing line.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Whoa!\".\nLIGHTING: Soft golden hour light fading into cooler blue shadows near the stadium wall.\nCAMERA: 9:16 vertical, cinematic, Tension-building medium close-ups shifting to extreme inserts.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Rex's tires smoking heavily as he approaches the hairpin.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Small seaside asphalt charity track, blue stadium seats, white safety tires, golden afternoon sunlight from the harbor reflecting off the tarmac, warm and vibrant palette, 40 words.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes, wearing a yellow short-sleeve shirt with brown suspenders and a yellow helmet. Lina: young woman, 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, warm confident smile, wearing a red zip jacket over a white T-shirt and jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit, red racing gloves.\nKEY PROPS (same look in every clip): A battered yellow-and-black garage kart with durable cold-compound tires, and a white pit lap-time board with black numbers.\nACTING:\n[0-3s] SHOT: Insert close-up of Rex's overheated rear tires losing tread grip. Rex slams the brakes too hard, causing the rear tires to lock up and slide. Says: \"Whoa!\"\n[3-6s] SHOT: Wide shot of the sharp hairpin turn. Rex spins wide across the track, kicking up a cloud of white smoke.\n[6-8s] SHOT: Over-the-shoulder from Bob's viewpoint. Bob smoothly cuts the tight inner apex using Moon's tuned cold-tire setup.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Grandpa can't drive.\".\nLIGHTING: Glowing amber stadium lights turning on against the dusk sky.\nCAMERA: 9:16 vertical, cinematic, Celebratory wide shots and expressive face close-ups.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Bob crossing the checkered finish line.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Small seaside asphalt charity track, blue stadium seats, white safety tires, golden afternoon sunlight from the harbor reflecting off the tarmac, warm and vibrant palette, 40 words.\nCHARACTERS (same outfits all video): Moon: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. Bob: short, round man, 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, big expressive eyes, wearing a yellow short-sleeve shirt with brown suspenders and a yellow helmet. Lina: young woman, 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, warm confident smile, wearing a red zip jacket over a white T-shirt and jeans. Rex: flashy rich young man, slicked-back blond hair, gold sunglasses, white suit, red racing gloves.\nKEY PROPS (same look in every clip): A battered yellow-and-black garage kart with durable cold-compound tires, and a white pit lap-time board with black numbers.\nACTING:\n[0-3s] SHOT: Wide shot of the finish line. Bob cruises across the checkered finish line in first place.\n[3-6s] SHOT: Medium shot beside Rex's smoking kart. Bob pulls up right beside Rex, who sits stunned in his stalled vehicle.\n[6-8s] SHOT: Close-up on Bob tipping his yellow helmet with a warm grin. Bob looks right at Rex and delivers the final line as Lina cheers from the pit. Says: \"Grandpa can't drive.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+   ],
+   "kind": "single",
+   "lib_id": 22,
+   "source": null,
+   "source_title": null
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": "task_iL44pgz9LKmxgUwJMyILqVPxTGqZ7RgN",
+    "t": 1798329552.7354028,
+    "file": "BAACAgQAAxkDAAILu2swVeRB8xO-cGrmgN6TchmsyINZAAI8IQAC9QKBUXQ0joNPAVEePQQ"
+   },
+   {
+    "id": "task_Pg8KeWSfceP0MbcWNAlhPMRZi2FLhJ3K",
+    "t": 1798330033.416211,
+    "file": "BAACAgQAAxkDAAILv2swWR0K9m-ot6_g4G-EU4nAoh33AAJBIQAC9QKBUfZOodnBI8kVPQQ"
+   },
+   {
+    "id": null,
+    "t": 1798330763.2986667
+   },
+   {
+    "id": "task_Blh0zobi6ZE7HU62xR5KrkjgWB93Qupv",
+    "t": 1798330670.3082325
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_YqDKW3Zy8HT9P34XBsyf8ktoxnL00G3h/output_1affd16fcd304e12b876c7ca6134f8ce.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_ol6QKcPk8xTezlUChNFxc5WIB3XO9CzZ/output_fee97da4dfd3437f94c07237a0ab80d0.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -50,7 +224,8 @@
   "She demanded free coffee for clout... instant karma",
   "Her 1984 car had a secret defect",
   "The rainy bus stop | Part 3/3",
-  "He mocked her vintage cart... until the power blew"
+  "He mocked her vintage cart... until the power blew",
+  "He mocked grandpa's old kart... karma hit the track"
  ],
  "auto": true,
  "full_auto_v1": true,
@@ -77,7 +252,8 @@
   18,
   19,
   20,
-  21
+  21,
+  22
  ],
  "queue": [],
  "owed": [],
@@ -3922,7 +4098,7 @@
   }
  ],
  "series_now": null,
- "last_single_shape": "underdog",
+ "last_single_shape": "karma",
  "tiktok_backfill": {
   "done": true,
   "sent": [
