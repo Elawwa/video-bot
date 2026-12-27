@@ -520,13 +520,14 @@ def make_assets(idea, keep_char=None):
     char = keep_char if url_alive(keep_char) else agnes_image(f"{CFG['style']}. Character sheet on a plain light-grey background. {idea['characters']} "
                        "Every character shown full body from the front, from 3/4 and from the back, same outfit in every view, neutral pose, no text.",
                        ("1344x768", "768x1344"))
-    locs = [agnes_image(f"{CFG['style']}. {l['look']} Empty place, no people, no text.") for l in idea["locations"]]
+    size = ("1344x768", "768x1344") if idea.get("aspect") == "16:9" else ("768x1344",)
+    locs = [agnes_image(f"{CFG['style']}. {l['look']} Empty place, no people, no text.", size) for l in idea["locations"]]
     return {"char": char, "locs": locs}
 
 
 def submit_clip(job, i):
     prompt = job["idea"]["clips"][i]
-    body = {"model": VIDEO_MODEL, "prompt": prompt, "mode": "text", "seconds": "8", "size": "720P", "aspect_ratio": "9:16"}
+    body = {"model": VIDEO_MODEL, "prompt": prompt, "mode": "text", "seconds": "8", "size": "720P", "aspect_ratio": job["idea"].get("aspect", "9:16")}
     a = job.get("assets") or {}
     loc = (a.get("locs") or [None] * 9)[int(job["idea"]["shots"][i]["location"])]
     pics = [p for p in (loc, a.get("char")) if p]
@@ -574,7 +575,7 @@ def store_clip(url, i):
             path = small
         with open(path, "rb") as fh:
             msg = tg("sendVideo", files={"video": (f"clip{i + 1}.mp4", fh, "video/mp4")}, chat_id=env("TELEGRAM_CHAT_ID"),
-                     caption=f"Clip {i + 1}/{CFG['clips']} is ready", disable_notification="true")
+                     caption=f"Clip {i + 1} is ready", disable_notification="true")
     return (msg.get("video") or msg.get("document"))["file_id"]
 
 
@@ -689,6 +690,8 @@ def series_done_part(s, idea, assets=None):
 
 
 def new_job(s, kind="single"):
+    if kind == "film":
+        return new_film(s)
     kind = "single"  # owner: series parts got very low reach, so every video is one complete story now
     used = s.setdefault("used_ideas", [])
     series = None
@@ -849,6 +852,11 @@ def burn(src, captions, out, titles=()):
 # ---------------- Step 5: check + preview ----------------
 def build(s):
     job = s["job"]
+    if job["idea"].get("kind") == "film":
+        s.setdefault("films_ready", []).append({"idea": job["idea"], "clips": job["clips"], "made": time.time()})
+        s["job"] = None
+        job["status"] = "shelved"
+        return say(f"📦 Long film ready: “{job['idea']['title']}” ({len(job['clips'])} scenes). It goes to YouTube at {CFG['film']['hour']}:00.")
     say("🛠 I have all the clips. Joining and checking...")
     with tempfile.TemporaryDirectory() as d:
         paths = []
@@ -1002,6 +1010,200 @@ def compile_week(s):
             "or verify the channel with your phone (youtube.com/verify) so I can post it next week.\n\n" + title + "\n\n" + desc)
     else:
         raise RuntimeError(f"YouTube refused the weekly episode: {res.get('message', res['__typename'])}")
+
+
+# ---------------- Long YouTube film (one a day) ----------------
+FILM_RULES = """THIS IS A LONG YOUTUBE FILM (about 3 minutes), told by a warm narrator over animated scenes.
+What makes people watch to the end (from channels that got monetized with AI films):
+- A real story with a beginning, middle and end, not random pictures. One hero, one clear want, real stakes.
+- SCENE 1 is the hook: show the most dramatic moment first ("Everyone in Moonport laughed at him. Three days later, they needed him."), then go back to the start.
+- Every 3-4 scenes something changes: a new problem, a surprise, a clue, a choice. No dead middle, no repeating, no long explanations.
+- The payoff comes near the end and pays off something planted early. The last scene is short: one strong image and one line. No "thanks for watching".
+- The narrator talks like a great storyteller: simple, vivid English, short sentences, present tense, a little humor. Max 26 words per scene.
+- The pictures SHOW the story: faces, actions, close-ups of the key object. No one talks on screen (no lip movement); only the narrator speaks, plus natural sounds."""
+
+
+def film_prompt(idea, i):
+    sc = idea["scenes"][i]
+    loc = idea["locations"][int(sc["location"])]
+    return (f"{CFG['style']}.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\n"
+            f"LIGHTING: {sc['light']}\nCAMERA: 16:9 widescreen, cinematic, {sc['camera']}. One continuous shot with gentle camera movement.\n"
+            "ASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\n"
+            f"LOCATION: {loc['look']}\nCHARACTERS (same outfits all film): {idea['characters']}\n"
+            + (f"KEY PROPS (same look every scene): {idea['key_props']}\n" if idea.get("key_props") else "")
+            + f"ACTION: {sc['action']}\nNo subtitles, no on-screen text, no logos.")
+
+
+def make_film(s):
+    n = CFG["film"]["scenes"]
+    old = [f["title"] for f in s.get("films", [])][-60:] + [a["title"] for a in s.get("archive", [])][-40:]
+    problem = ""
+    for attempt in range(3):
+        idea = gemini(f"""You write long animated films for the YouTube channel "Sea Moon".
+OUR WORLD (every story happens here):
+{WORLD}
+Our stars: {CFG['cast']}
+{STORY_BIBLE}
+{FILM_RULES}
+Write ONE brand-new film of exactly {n} scenes. It must be a different story from all of these (no same idea, place or twist): {json.dumps(old)}
+NEVER include anything about race, skin colour, religion, nationality, ethnicity or countries. Lina is never romantic or sexy. No violence.
+{problem}
+Return JSON:
+{{"title": "max 70 characters, curious, with words people search for, not starting with 'When' or 'He mocked'",
+ "description": "3 short sentences for YouTube, simple English",
+ "tags": ["8 search tags"],
+ "music": "warm or fun",
+ "characters": "exact look and outfit of every character in the film (our stars + max 2 others)",
+ "key_props": "the 1-3 objects that matter, exact look",
+ "locations": [{{"look": "one place, very detailed, max 4 places in the whole film"}}],
+ "scenes": [{{"chapter": "a short chapter name ONLY on the first scene of a new part (4-6 parts in the film), else empty",
+              "narration": "what the narrator says over this scene, max 26 words",
+              "action": "what we SEE, very concrete, who does what, faces and objects",
+              "location": 0, "light": "lighting", "camera": "shot type and movement"}}]}}""")
+        text = json.dumps(idea)
+        bad = BANNED.findall(text)
+        scenes = idea.get("scenes") or []
+        if bad:
+            problem = f"Your last film used words about race, religion or nationality: {bad}. Remove them completely."
+        elif not (n - 3 <= len(scenes) <= n + 2) or not idea.get("locations"):
+            problem = f"Your last film had {len(scenes)} scenes. It must have exactly {n}."
+        else:
+            for sc in scenes:
+                sc["location"] = min(int(sc.get("location") or 0), len(idea["locations"]) - 1)
+            if not scenes[0].get("chapter"):
+                scenes[0]["chapter"] = "The beginning"
+            idea.update(kind="film", aspect="16:9", shots=scenes)
+            idea["clips"] = [film_prompt(idea, i) for i in range(len(scenes))]
+            return idea
+    raise RuntimeError("Could not write a good film script: " + problem)
+
+
+def new_film(s):
+    say("🎬 Writing today's long YouTube film (about 3 minutes)...")
+    idea = make_film(s)
+    s.setdefault("films", []).append({"title": idea["title"], "at": time.time()})
+    s["films"] = s["films"][-200:]
+    say(f"🎬 Film: {idea['title']}\n{len(idea['scenes'])} scenes · YouTube")
+    s["job"] = {"idea": idea, "clips": [], "status": "clips", "posted": []}
+    if env("AGNES_API_KEY"):
+        start_generation(s["job"])
+        say("🎥 Making the film scenes now. This takes several hours; short videos keep posting from the stock.")
+    else:
+        send_prompts(s["job"])
+
+
+KOKORO = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
+
+
+def voice():
+    """Free narrator voice (Kokoro, Apache license), downloaded once per run."""
+    home = Path.home() / ".kokoro"
+    home.mkdir(exist_ok=True)
+    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "kokoro-onnx", "soundfile"], check=True)
+    for f in ("kokoro-v1.0.int8.onnx", "voices-v1.0.bin"):
+        if not (home / f).exists():
+            r = requests.get(KOKORO + f, timeout=300)
+            r.raise_for_status()
+            (home / f).write_bytes(r.content)
+    from kokoro_onnx import Kokoro
+    return Kokoro(str(home / "kokoro-v1.0.int8.onnx"), str(home / "voices-v1.0.bin"))
+
+
+def film_ass(path, subs):
+    clean = lambda x: str(x).replace("{", "").replace("}", "").replace("\\", "")
+    lines = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1280", "PlayResY: 720", "", "[V4+ Styles]",
+             "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV",
+             "Style: S,DejaVu Sans,40,&H00FFFFFF,&H00000000,-1,1,3,1,2,120,120,46", "", "[Events]", "Format: Layer, Start, End, Style, Text"]
+    lines += [f"Dialogue: 0,{ts(a)},{ts(b)},S,{clean(x)}" for a, b, x in subs]
+    Path(path).write_text("\n".join(lines), encoding="utf-8")
+
+
+def cut_film(item, d):
+    """Narration + scenes -> one 16:9 film with music, subtitles and chapters."""
+    idea, kk = item["idea"], voice()
+    import soundfile as sf
+    scenes, parts, subs, chapters, clock = idea["scenes"], [], [], [], 0.0
+    total_guess = len(scenes) * 9.5 + 4
+    vb = max(450, min(1800, int(45e6 * 8 / total_guess / 1000) - 120))  # keeps it under Telegram's 50 MB
+    for i, (sc, fid) in enumerate(zip(scenes, item["clips"])):
+        clip, wav, out = Path(d, f"c{i}.mp4"), Path(d, f"n{i}.wav"), Path(d, f"s{i}.mp4")
+        download(fid, clip)
+        text = str(sc.get("narration", "")).strip()
+        nar = 0.0
+        if text:
+            a, sr = kk.create(text, voice=CFG["film"].get("voice", "am_michael"), speed=CFG["film"].get("speed", 1.0), lang="en-us")
+            sf.write(str(wav), a, sr)
+            nar = len(a) / sr
+        c = seconds(clip)
+        T = max(nar + 0.6, 4.0)
+        slow = min(max(T / c, 1.0), 1.6)
+        vf = (f"setpts={slow:.3f}*PTS,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,fps=24,"
+              f"tpad=stop_mode=clone:stop_duration={T:.2f},trim=duration={T:.2f},setsar=1,format=yuv420p")
+        amb = "[0:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.28,apad[amb]" if has_audio(clip) else "anullsrc=r=48000:cl=stereo[amb]"
+        cmd = ["ffmpeg", "-v", "error", "-y", "-i", str(clip)]
+        if text:
+            cmd += ["-i", str(wav)]
+            af = f"{amb};[1:a]aresample=48000,aformat=channel_layouts=stereo,adelay=250|250,apad[nar];[amb][nar]amix=inputs=2:duration=longest:normalize=0[a]"
+        else:
+            af = amb.replace("[amb]", "[a]")
+        subprocess.run(cmd + ["-filter_complex", f"[0:v]{vf}[v];{af}", "-map", "[v]", "-map", "[a]", "-t", f"{T:.2f}",
+                              "-c:v", "libx264", "-preset", "veryfast", "-b:v", f"{vb}k", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", str(out)], check=True)
+        if sc.get("chapter"):
+            chapters.append((clock, sc["chapter"]))
+        words = text.split()
+        for k in range(0, len(words), 7):  # short subtitle lines, timed by word count
+            a0 = clock + 0.25 + nar * k / max(len(words), 1)
+            b0 = clock + 0.25 + nar * min(k + 7, len(words)) / max(len(words), 1)
+            subs.append((a0, b0, " ".join(words[k:k + 7])))
+        parts.append(out)
+        clock += T
+    end = Path(d, "end.mp4")
+    card("Subscribe for a new film every day", "Sea Moon · Moonport stories", 4, end, vb)
+    parts.append(end)
+    listing = Path(d, "list.txt")
+    listing.write_text("".join(f"file '{p}'\n" for p in parts))
+    raw, ass, final = Path(d, "raw.mp4"), Path(d, "subs.ass"), Path(d, "film.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(listing), "-c", "copy", str(raw)], check=True)
+    raw = add_music(raw, idea.get("music", "warm"), Path(d, "music.mp4"))
+    film_ass(ass, subs)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-vf", f"ass={ass}", "-c:v", "libx264", "-preset", "veryfast",
+                    "-b:v", f"{vb}k", "-maxrate", f"{int(vb * 1.4)}k", "-bufsize", f"{2 * vb}k", "-c:a", "copy",
+                    "-movflags", "+faststart", str(final)], check=True)
+    if chapters and chapters[0][0] > 0:
+        chapters.insert(0, (0.0, "The beginning"))
+    chapters = [c for k, c in enumerate(chapters) if k == 0 or c[0] - chapters[k - 1][0] >= 10]
+    return final, clock + 4, chapters
+
+
+def post_film(s):
+    """At the film hour: cut the next ready film and send it to YouTube (and to Telegram for you)."""
+    item = s["films_ready"][0]
+    idea = item["idea"]
+    fresh_title(s, idea)
+    say(f"🎞 Cutting today's long film: “{idea['title']}” (5-10 minutes)...")
+    with tempfile.TemporaryDirectory() as d:
+        final, total, chapters = cut_film(item, Path(d))
+        mb = final.stat().st_size / 1e6
+        with open(final, "rb") as fh:
+            tg("sendVideo", files={"video": ("film.mp4", fh, "video/mp4")}, chat_id=env("TELEGRAM_CHAT_ID"), supports_streaming="true",
+               caption=f"🎞 {idea['title']}\n{int(total // 60)}:{int(total % 60):02} min · {mb:.0f} MB")
+        desc = (idea.get("description", "") + "\n\nA new Moonport film with Moon, Bob and Lina every day. Subscribe so you don't miss the next one!\n"
+                + ("\nChapters:\n" + "\n".join(f"{int(a // 60)}:{int(a % 60):02} {n}" for a, n in chapters) if len(chapters) >= 3 else "")
+                + "\n\n" + " ".join("#" + re.sub(r"\W", "", t) for t in (idea.get("tags") or [])[:5]) + " #animation #story")
+        yt = [c for c in buffer_channels() if c["service"] == "youtube"]
+        if not yt:
+            raise RuntimeError("No YouTube channel in Buffer")
+        res = post_to(yt[0], upload(final, yt[0]["org"]), idea["title"], desc)
+    s["films_ready"].pop(0)
+    s["film_owed"] = False
+    if res["__typename"] == "PostActionSuccess":
+        s["archive"] = (s.get("archive", []) + [{"title": idea["title"], "video": None, "kind": "film", "at": time.time()}])[-60:]
+        say(f"✅ Long film sent to YouTube: {idea['title']}")
+    elif day_limit(res):
+        say("⚠️ YouTube's daily limit is used up, so the film could not be posted today. The film is the video above: you can upload it yourself.\n\n"
+            + idea["title"] + "\n\n" + desc)
+    else:
+        raise RuntimeError(f"YouTube refused the film: {res.get('message', res['__typename'])}")
 
 
 # ---------------- Step 6: publish ----------------
@@ -1357,6 +1559,8 @@ def choose_next(s):
         return queue.pop(0)
     owed = s.get("owed", [])
     ready = [kind_of(r["idea"]) for r in s.get("ready", [])]
+    if CFG.get("film") and len(s.get("films_ready", [])) < CFG["film"].get("ahead", 2) and ready.count("single") >= CFG["film"].get("min_shorts", 3):
+        return "film"
     ahead = CFG.get("ahead", {"single": 1, "series": 1})
     need = [k for k in ahead if ready.count(k) < ahead[k] + owed.count(k)]
     return min(need, key=lambda k: (k not in owed, next_slot_in(k))) if need else None
@@ -1431,6 +1635,21 @@ def main():
             save(s)
     if s["auto"]:
         post_owed(s)
+    fh = CFG.get("film", {}).get("hour")
+    if fh is not None and now.hour >= fh and s.get("film_slot") != str(now.date()):
+        s["film_slot"], s["film_owed"] = str(now.date()), True
+        if not s.get("films_ready"):
+            say(f"⏰ {fh}:00: today's long film is not ready yet. I will post it the moment it is finished.")
+        save(s)
+    if s["auto"] and s.get("film_owed") and s.get("films_ready") and time.time() - T0 < 15 * 60 and s.get("film_fail", 0) < 3:
+        n_before = len(s["films_ready"])
+        guarded(post_film, s)
+        s["film_fail"] = 0 if len(s.get("films_ready", [])) < n_before else s.get("film_fail", 0) + 1
+        if s["film_fail"] >= 3:
+            say("⚠️ The long film failed 3 times today, so I stopped trying until tomorrow.")
+        save(s)
+    if s.get("film_slot") != str(now.date()):
+        s["film_fail"] = 0
     wk = CFG.get("weekly", {})
     week = f"{now.isocalendar()[0]}-{now.isocalendar()[1]}"
     weekly_done_now = False

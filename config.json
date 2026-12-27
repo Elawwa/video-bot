@@ -1,7 +1,6 @@
 {
   "timezone": "Africa/Cairo",
   "post_hours": [
-    9,
     21
   ],
   "clips": 4,
@@ -37,18 +36,15 @@
   },
   "music_volume": 0.22,
   "slots": {
-    "9": "single",
     "21": "single"
   },
   "platforms": {
     "single": [
       "instagram",
-      "tiktok",
-      "youtube"
+      "tiktok"
     ],
     "series": [
       "instagram",
-      "youtube",
       "tiktok"
     ]
   },
@@ -57,5 +53,13 @@
     "series": 0
   },
   "weekly": {},
-  "youtube_slot": "21"
+  "youtube_slot": "none",
+  "film": {
+    "hour": 20,
+    "scenes": 18,
+    "voice": "am_michael",
+    "speed": 1.0,
+    "ahead": 2,
+    "min_shorts": 3
+  }
 }
