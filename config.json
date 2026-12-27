@@ -88,5 +88,9 @@
     "a new neighbour nobody trusts at first",
     "money found on the street: what is the right thing to do",
     "a hotel or restaurant guest who is very rude"
-  ]
+  ],
+  "extras": {
+    "15": "post",
+    "22": "story"
+  }
 }

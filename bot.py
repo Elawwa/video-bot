@@ -1239,6 +1239,84 @@ def post_film(s):
         raise RuntimeError(f"YouTube refused the film: {res.get('message', res['__typename'])}")
 
 
+# ---------------- Extra posts: a picture post (Instagram + TikTok) and an Instagram story ----------------
+def last_short(s, today_only=False):
+    items = [a for a in s.get("archive", []) if a.get("kind") == "single" and a.get("video")]
+    if today_only:
+        items = [a for a in items if time.time() - a["at"] < 6 * 3600]
+    return items[-1] if items else None
+
+
+def social_post(s, c_ig, c_tt):
+    """A picture from our latest short with a big question on it: people answer in the comments."""
+    item = last_short(s)
+    if not item:
+        return say("🖼 No short to make today's picture post from yet.")
+    r = gemini(f"""Our cartoon short "{item['title']}" was posted. Write a picture post that makes people comment.
+Return JSON: {{"question": "a question for the picture, max 8 words, simple English (What would you do? / Who was right? / Would you forgive him?)",
+ "caption": "line 1: one curious sentence about the story; line 2: the question again + 'Tell us in the comments 👇'; line 3: 'Full story on our page' ; line 4: 4 hashtags"}}""")
+    q = str(r.get("question", "What would you do?")).replace("{", "").replace("}", "").replace("\\", "")[:60]
+    with tempfile.TemporaryDirectory() as d:
+        vid, frame, ass, out = Path(d, "v.mp4"), Path(d, "f.jpg"), Path(d, "t.ass"), Path(d, "post.jpg")
+        download(item["video"], vid)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{seconds(vid) * 0.62:.2f}", "-i", str(vid), "-frames:v", "1", str(frame)], check=True)
+        ass.write_text("\n".join(["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1350", "", "[V4+ Styles]",
+            "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV",
+            "Style: Q,DejaVu Sans,84,&H00FFFFFF,&H00000000,-1,1,7,3,8,70,70,90", "", "[Events]", "Format: Layer, Start, End, Style, Text",
+            f"Dialogue: 0,0:00:00.00,0:00:05.00,Q,{q.upper()}"]), encoding="utf-8")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", str(frame), "-vf",
+                        f"scale=1080:1350:force_original_aspect_ratio=increase,crop=1080:1350,ass={ass}", "-frames:v", "1", "-q:v", "3", str(out)], check=True)
+        photo(out.read_bytes(), "🖼 Today's picture post")
+        for c in (c_ig, c_tt):
+            if not c or (c["service"] == "tiktok" and s.get("tt_photo_off")):
+                continue
+            inp = {"text": r.get("caption", q), "channelId": c["id"], "schedulingType": "automatic", "mode": "shareNow",
+                   "assets": [{"image": {"id": upload(out, c["org"])}}]}
+            if c["service"] == "instagram":
+                inp["metadata"] = {"instagram": {"type": "post", "shouldShareToFeed": True}}
+            try:
+                res = buffer_gql("""mutation P($i: CreatePostInput!) { createPost(input: $i) { __typename
+                    ... on PostActionSuccess { post { id } } ... on MutationError { message } } }""", {"i": inp})["createPost"]
+            except RuntimeError as e:
+                res = {"__typename": "error", "message": str(e)}
+            if res["__typename"] == "PostActionSuccess":
+                say(f"✅ Picture post sent to {c['service']}")
+            elif c["service"] == "tiktok":
+                s["tt_photo_off"] = True
+                say(f"ℹ️ TikTok did not take the picture post through Buffer ({res.get('message', '')[:150]}), so pictures go to Instagram only.")
+            else:
+                say(f"⚠️ Instagram refused the picture post: {res.get('message', '')[:200]}")
+
+
+def story(s, c_ig):
+    """Today's short again as an Instagram story, so followers see it at the top of their app."""
+    item = last_short(s, today_only=True)
+    if not item or not c_ig:
+        return
+    with tempfile.TemporaryDirectory() as d:
+        vid = Path(d, "story.mp4")
+        download(item["video"], vid)
+        inp = {"text": "", "channelId": c_ig["id"], "schedulingType": "automatic", "mode": "shareNow",
+               "assets": [{"video": {"id": upload(vid, c_ig["org"])}}], "metadata": {"instagram": {"type": "story"}}}
+        res = buffer_gql("""mutation P($i: CreatePostInput!) { createPost(input: $i) { __typename
+            ... on PostActionSuccess { post { id } } ... on MutationError { message } } }""", {"i": inp})["createPost"]
+    say("✅ Story sent to Instagram" if res["__typename"] == "PostActionSuccess" else f"⚠️ Instagram story refused: {res.get('message', '')[:200]}")
+
+
+def extras(s, now):
+    for hour, kind in CFG.get("extras", {}).items():
+        key = f"{now.date()}-{kind}"
+        if now.hour < int(hour) or key in s.setdefault("extras_done", []):
+            continue
+        s["extras_done"] = (s["extras_done"] + [key])[-20:]
+        save(s)
+        chans = buffer_channels()
+        ig = next((c for c in chans if c["service"] == "instagram"), None)
+        tt = next((c for c in chans if c["service"] == "tiktok"), None)
+        guarded(social_post, s, ig, tt) if kind == "post" else guarded(story, s, ig)
+        save(s)
+
+
 # ---------------- Step 6: publish ----------------
 def buffer_gql(query, variables=None):
     r = requests.post("https://api.buffer.com", timeout=60, json={"query": query, "variables": variables or {}},
@@ -1264,11 +1342,12 @@ def buffer_channels():
 
 def upload(path, org):
     b64 = lambda t: base64.b64encode(t.encode()).decode()
+    name = "image.jpg" if str(path).lower().endswith((".jpg", ".jpeg", ".png")) else "video.mp4"
     data = Path(path).read_bytes()
     r = requests.post("https://uploads.buffer.com/uploads", data=data, timeout=180, headers={
         "Authorization": f"Bearer {env('BUFFER_API_KEY')}", "Tus-Resumable": "1.0.0",
         "Content-Type": "application/offset+octet-stream", "Upload-Length": str(len(data)),
-        "Upload-Metadata": f"filename {b64('video.mp4')},organizationId {b64(org)}"})
+        "Upload-Metadata": f"filename {b64(name)},organizationId {b64(org)}"})
     if r.status_code != 201:
         raise RuntimeError(f"Buffer upload: {r.status_code} {r.text[:300]}")
     return r.json()["id"]
@@ -1679,6 +1758,8 @@ def main():
             save(s)
     if s["auto"]:
         post_owed(s)
+    if s["auto"] and time.time() - T0 < 15 * 60:
+        guarded(extras, s, now)
     fh = CFG.get("film", {}).get("hour")
     every = CFG.get("film", {}).get("every_days", 1)
     last = s.get("film_last")
