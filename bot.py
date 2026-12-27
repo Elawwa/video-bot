@@ -1193,7 +1193,7 @@ def post_film(s):
         yt = [c for c in buffer_channels() if c["service"] == "youtube"]
         if not yt:
             raise RuntimeError("No YouTube channel in Buffer")
-        res = post_to(yt[0], upload(final, yt[0]["org"]), idea["title"], desc)
+        res = post_to(yt[0], upload(final, yt[0]["org"]), idea["title"], desc, long=True)
     s["films_ready"].pop(0)
     s["film_owed"] = False
     if res["__typename"] == "PostActionSuccess":
@@ -1241,16 +1241,27 @@ def upload(path, org):
     return r.json()["id"]
 
 
-def post_to(c, asset, title, caption):
+def post_to(c, asset, title, caption, long=False):
+    yt_meta = {"title": title[:100], "categoryId": "1" if long else CFG["youtube_category_id"], "madeForKids": False,
+               "type": "regularVideo" if long else "short"}  # a cartoon for everyone, not "made for kids" (that turns off most ads)
     meta = ({"instagram": {"type": "reel", "shouldShareToFeed": True}} if c["service"] == "instagram" else
-            {"youtube": {"title": title[:100], "categoryId": CFG["youtube_category_id"]}} if c["service"] == "youtube" else None)
+            {"youtube": yt_meta} if c["service"] == "youtube" else
+            {"tiktok": {"isAiGenerated": True}} if c["service"] == "tiktok" else None)
     inp = {"text": caption, "channelId": c["id"], "schedulingType": "automatic", "mode": "shareNow",
            "assets": [{"video": {"id": asset, "metadata": {"thumbnailOffset": 1500}}}] if c["service"] == "tiktok"
            else [{"video": {"id": asset}}]}
     if meta:
         inp["metadata"] = meta
-    return buffer_gql("""mutation P($i: CreatePostInput!) { createPost(input: $i) {
-        __typename ... on PostActionSuccess { post { id } } ... on MutationError { message } } }""", {"i": inp})["createPost"]
+    q = """mutation P($i: CreatePostInput!) { createPost(input: $i) {
+        __typename ... on PostActionSuccess { post { id } } ... on MutationError { message } } }"""
+    try:
+        return buffer_gql(q, {"i": inp})["createPost"]
+    except RuntimeError as e:
+        if c["service"] != "tiktok" or "metadata" not in inp:
+            raise
+        print("TikTok AI label not accepted, posting without it:", e)
+        inp.pop("metadata")
+        return buffer_gql(q, {"i": inp})["createPost"]
 
 
 TIKTOK_GAP = 3 * 3600  # old videos go to TikTok one by one, 3 hours apart, so TikTok does not see a flood

@@ -59,7 +59,7 @@
     "scenes": 18,
     "voice": "am_michael",
     "speed": 1.0,
-    "ahead": 2,
-    "min_shorts": 3
+    "ahead": 7,
+    "min_shorts": 5
   }
 }
