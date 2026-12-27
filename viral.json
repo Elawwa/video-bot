@@ -1,0 +1,368 @@
+[
+ {
+  "title": "He gave the kid his only ice cream",
+  "shape": "kindness",
+  "place": "Pearl's ice cream truck",
+  "wordless": true,
+  "music": "warm",
+  "beats": [
+   "Hot harbor afternoon. A small boy's ice cream falls on the ground; his lip shakes. Behind him Moon looks at the one coin left in his palm, then at his own new cone.",
+   "Moon kneels and hands the boy his cone. The boy lights up and runs off. Moon licks the melted drop on his thumb and smiles; Biscuit the cat licks the drop on the ground next to him."
+  ],
+  "callback": "(no words)",
+  "id": 1001
+ },
+ {
+  "title": "Bob's secret winter coat",
+  "shape": "kindness",
+  "place": "Moonport Market Street",
+  "wordless": true,
+  "music": "warm",
+  "beats": [
+   "Snowy market. Bob, in a thin torn coat, stares at a warm red coat in a shop window, checks his wallet, shakes his head and walks on. Lina, inside the coffee shop window, sees it.",
+   "Evening at the garage: Bob opens a box on his workbench: the warm coat, with a note in Lina's handwriting, a small heart drawn on it. Bob's mustache trembles; he hugs the coat."
+  ],
+  "callback": "(no words)",
+  "id": 1002
+ },
+ {
+  "title": "The stray cat that saved the garage",
+  "shape": "underdog",
+  "place": "Bob's Garage",
+  "wordless": true,
+  "music": "fun",
+  "beats": [
+   "Night at the garage. Biscuit the orange cat hisses and paws at a sparking power cable behind a car. Bob, half asleep on a chair, waves him away.",
+   "Biscuit knocks a wrench off the bench; the bang wakes Bob, who sees smoke and flips the main switch just in time. Bob stares at the cat. The next morning Biscuit sleeps on Bob's chair in a tiny bed made from a tool box."
+  ],
+  "callback": "(no words)",
+  "id": 1003
+ },
+ {
+  "title": "Nobody bought the old man's flowers",
+  "shape": "kindness",
+  "place": "Town hall square",
+  "wordless": true,
+  "music": "warm",
+  "beats": [
+   "Rain on the square. An old man sits behind a full bucket of flowers; people walk past without looking. Moon, Bob and Lina watch from under the coffee shop awning.",
+   "Lina buys one flower and hands it to a passing stranger with a smile; Bob and Moon copy her. One minute later a line of smiling people with flowers fills the square, and the old man's bucket is empty."
+  ],
+  "callback": "(no words)",
+  "id": 1004
+ },
+ {
+  "title": "The kid who saved his allowance for a month",
+  "shape": "kindness",
+  "place": "Bob's Garage",
+  "wordless": true,
+  "music": "warm",
+  "beats": [
+   "A boy pours a jar of coins on the garage counter next to his old bike with a broken chain. Moon counts: not enough. The boy's face falls.",
+   "Moon slides the coins back into the jar, fixes the chain in seconds, and adds a shiny new bell. The boy rides away ringing the bell; Moon puts one single coin in the tip jar, and Bob pretends not to see."
+  ],
+  "callback": "(no words)",
+  "id": 1005
+ },
+ {
+  "title": "Big Betty never gives up",
+  "shape": "underdog",
+  "place": "Coast Road bus stop",
+  "wordless": true,
+  "music": "fun",
+  "beats": [
+   "Stormy coast road. A shiny new tow truck slides into a ditch next to a stuck school bus. Children look out of the bus windows, scared.",
+   "Bob's old orange tow truck Big Betty rattles up, smoke and squeaks, and pulls both the bus and the shiny truck out. The kids press happy faces to the glass; Bob pats Betty's dashboard like a horse."
+  ],
+  "callback": "(no words)",
+  "id": 1006
+ },
+ {
+  "title": "The lonely chair at the diner",
+  "shape": "kindness",
+  "place": "Harbor Diner",
+  "wordless": true,
+  "music": "warm",
+  "beats": [
+   "Harbor Diner on a holiday. Every table is full of families except one: an old woman alone with one candle on a tiny cake. Lina notices from the counter.",
+   "Lina, Bob and Moon carry their plates to her table and sit down. Bob lights a sparkler, Moon slides over a present wrapped in a napkin. The old woman laughs with tears in her eyes."
+  ],
+  "callback": "(no words)",
+  "id": 1007
+ },
+ {
+  "title": "He fixed the wheelchair for free",
+  "shape": "kindness",
+  "place": "Bob's Garage",
+  "wordless": true,
+  "music": "warm",
+  "beats": [
+   "A girl in a squeaky, broken wheelchair waits outside the garage while her mother counts coins. Moon sees the bent wheel through the window.",
+   "Moon fixes the wheel, adds a bright red bell and racing stripes. The girl spins in a happy circle in the street; her mother tries to pay and Moon just pushes his glasses up and shakes his head."
+  ],
+  "callback": "(no words)",
+  "id": 1008
+ },
+ {
+  "title": "Bob's 30-year-old trophy",
+  "shape": "reveal",
+  "place": "Bob's Garage",
+  "wordless": true,
+  "music": "warm",
+  "beats": [
+   "A cocky young racer laughs at Bob's old orange tow truck. Bob says nothing, opens a dusty cupboard in the garage.",
+   "Inside: a gold 1995 Moonport champion trophy and a photo of young Bob in a racing suit. The racer's smile disappears. Bob winks and closes the cupboard."
+  ],
+  "callback": "(no words)",
+  "id": 1009
+ },
+ {
+  "title": "The fisherman's last net",
+  "shape": "underdog",
+  "place": "Fish market and pier",
+  "wordless": true,
+  "music": "warm",
+  "beats": [
+   "Dawn at the pier. An old fisherman pulls up his only net: torn, empty. He sits down, defeated. Moon and Lina watch from the market.",
+   "Next dawn the old man finds a new net folded on his boat with a note drawn by Lina: a smiling fish. He throws it out and it comes back full and shining. He laughs at the sky."
+  ],
+  "callback": "(no words)",
+  "id": 1010
+ },
+ {
+  "title": "Lina's first customer",
+  "shape": "kindness",
+  "place": "The Tide Cup",
+  "wordless": true,
+  "music": "warm",
+  "beats": [
+   "Opening day at The Tide Cup, years ago. Little Lina sits alone at the empty coffee shop, chin on her hands. Nobody comes in.",
+   "The door bell rings: young Bob, in his best yellow shirt, buys one coffee, then comes back as a 'new customer' in sunglasses, then again in a hat. Lina laughs so hard she cries."
+  ],
+  "callback": "(no words)",
+  "id": 1011
+ },
+ {
+  "title": "The puppy at the bus stop",
+  "shape": "kindness",
+  "place": "Coast Road bus stop",
+  "wordless": true,
+  "music": "warm",
+  "beats": [
+   "Rainy evening. A wet puppy waits at the bus stop, looking at every bus door. Moon stops his scooter and watches.",
+   "Moon sits next to the puppy and holds his jacket over it. The last bus comes; a little girl jumps out crying with a 'LOST DOG' poster, and the puppy leaps into her arms. Moon smiles in the rain."
+  ],
+  "callback": "(no words)",
+  "id": 1012
+ },
+ {
+  "title": "They laughed at his old truck until the storm",
+  "shape": "underdog",
+  "place": "Rex Motors",
+  "music": "fun",
+  "beats": [
+   "Rex shows off his new shiny tow truck at Rex Motors and laughs at Big Betty: 'Retire that junk, old man.' Bob just smiles. Plant: Betty's huge old winch.",
+   "That night a storm hits; a fishing boat breaks loose and drifts toward the rocks with a family on board. Rex's new truck spins its wheels in the wet sand.",
+   "Bob backs Big Betty to the edge, Moon hooks the old winch to the boat line. The winch groans but holds.",
+   "The boat is pulled safely onto the beach. Rex, soaked, stares at Betty. Bob pats the truck: 'Still want her to retire?'"
+  ],
+  "callback": "Retire that junk",
+  "id": 1013,
+  "wordless": false
+ },
+ {
+  "title": "He paid for the poor man's groceries. Then he found out who he was",
+  "shape": "reveal",
+  "place": "Moonport Market Street",
+  "music": "warm",
+  "beats": [
+   "At the market, an old man in a worn coat counts coins for bread and milk; the cashier sighs loudly. Moon pays for it quietly. Plant: the old man looks closely at Moon's tool belt.",
+   "The next week a young bully tries to buy Bob's garage cheap: 'Sign or I take it to court.' Bob looks scared.",
+   "The old man from the market walks in, in a suit: he is the town judge, and he recognizes Moon. He reads the bully's contract and finds the trick in the small print.",
+   "The bully leaves fast. The judge shakes Moon's hand: 'Kindness comes back, son.' Moon pushes up his glasses and smiles."
+  ],
+  "callback": "Kindness comes back",
+  "id": 1014,
+  "wordless": false
+ },
+ {
+  "title": "A dad's silent sacrifice",
+  "shape": "kindness",
+  "place": "Bob's Garage",
+  "music": "warm",
+  "beats": [
+   "Lina needs money for a new espresso machine to save The Tide Cup; the bank says no. Bob says 'Don't worry, sweetie.' Plant: Bob's beloved vintage racing helmet on the shelf.",
+   "Bob quietly takes the helmet to an antique shop and comes back with cash in an envelope and an empty shelf.",
+   "Lina gets her machine and her coffee shop is full again. She brings Bob a coffee and freezes: the shelf is empty.",
+   "Lina, with Moon's help, finds the helmet in the antique shop and buys it back with her first week's profits. Bob opens the box and cries into his mustache: 'You didn't have to.' Lina: 'Neither did you.'"
+  ],
+  "callback": "You didn't have to",
+  "id": 1015,
+  "wordless": false
+ },
+ {
+  "title": "The rich kid mocked the poor kid's shoes",
+  "shape": "karma",
+  "place": "Moonport High School",
+  "music": "fun",
+  "beats": [
+   "School race day. A rich kid laughs at a quiet boy's taped-up old sneakers: 'You'll lose in those trash shoes.' Plant: the boy runs to school every day because he has no bus money.",
+   "The race starts; the rich kid in expensive shoes sprints ahead, showing off to the crowd.",
+   "The rich kid gets tired halfway; the quiet boy, steady like every morning, passes him.",
+   "The quiet boy wins. Moon, Bob and Lina cheer from the crowd; next day the boy finds new sneakers in his locker with a note: 'From your fans.'"
+  ],
+  "callback": "trash shoes",
+  "id": 1016,
+  "wordless": false
+ },
+ {
+  "title": "The scammer picked the wrong garage",
+  "shape": "karma",
+  "place": "Bob's Garage",
+  "music": "fun",
+  "beats": [
+   "A smooth man in a suit tells Bob his 'rare engine' needs a part only he sells, for 900 dollars. Bob almost pays. Plant: Moon notices a cheap sticker under the 'rare' part.",
+   "Moon asks to hold the part, peels the sticker: it's a 10-dollar part painted gold.",
+   "Lina calmly records the man on her phone while he keeps lying; he notices and starts to sweat.",
+   "The man runs out, leaving his fake parts; Bob throws them in the scrap bin. Lina waves: 'Have a nice day!'"
+  ],
+  "callback": "Have a nice day",
+  "id": 1017,
+  "wordless": false
+ },
+ {
+  "title": "The cat that waited at the harbor every day",
+  "shape": "kindness",
+  "place": "Fish market and pier",
+  "music": "warm",
+  "beats": [
+   "Every day at sunset, Biscuit the orange cat sits at the end of the pier, looking at the sea. Lina asks Moon why. Plant: an old sailor's cap next to the cat.",
+   "Bob remembers: the cat belonged to an old sailor who left on a long trip a year ago.",
+   "One evening a ship horn sounds; Biscuit stands up, tail high.",
+   "An old sailor walks down the gangway, sees the cat, drops his bag and kneels. The cat runs into his arms. Moon, Bob and Lina watch, Bob crying into his mustache."
+  ],
+  "callback": "(none)",
+  "id": 1018,
+  "wordless": false
+ },
+ {
+  "title": "She was fired for being kind",
+  "shape": "karma",
+  "place": "Grand Bay Hotel",
+  "music": "warm",
+  "beats": [
+   "At the Grand Bay Hotel a young waitress gives free soup to a tired old man; the manager fires her on the spot: 'We are not a charity.'",
+   "Lina hires her at The Tide Cup the same day.",
+   "A week later the old man returns to the hotel with a lawyer: he is the hotel's new owner, checking how staff treat guests.",
+   "The manager loses his job; the owner offers the waitress the manager position. She looks at Lina, smiles, and stays at The Tide Cup."
+  ],
+  "callback": "We are not a charity",
+  "id": 1019,
+  "wordless": false
+ },
+ {
+  "title": "The kid's homemade boat beat the rich team",
+  "shape": "underdog",
+  "place": "Fish market and pier",
+  "music": "fun",
+  "beats": [
+   "Boat race sign-up. A rich team laughs at a boy's boat made of old barrels and a bedsheet sail. Plant: Moon notices the boy's clever rudder design.",
+   "Moon and Bob help the boy fix the leak at the garage overnight.",
+   "Race day: the rich team's fancy boat is fast but heavy in the waves; the barrel boat rides over them.",
+   "The barrel boat crosses first. The boy holds up a tiny trophy; the rich team captain, soaked, asks for his rudder design."
+  ],
+  "callback": "(none)",
+  "id": 1020,
+  "wordless": false
+ },
+ {
+  "title": "He found a wallet with 1000 dollars",
+  "shape": "kindness",
+  "place": "Coast Road bus stop",
+  "music": "warm",
+  "beats": [
+   "Moon finds a fat wallet at the bus stop: 1000 dollars and a hospital appointment card. He could fix the garage roof with this money.",
+   "Moon rides across town in the rain to the hospital.",
+   "A worried mother is at the desk, crying; the money was for her son's surgery.",
+   "Moon hands over the wallet. Months later a healthy boy runs into the garage with a drawing of Moon as a superhero; Bob pins it on the wall."
+  ],
+  "callback": "(none)",
+  "id": 1021,
+  "wordless": false
+ },
+ {
+  "title": "The new neighbour everybody feared",
+  "shape": "reveal",
+  "place": "Moonport Market Street",
+  "music": "warm",
+  "beats": [
+   "A big, scary-looking man with tattoos moves next to the garage; people cross the street to avoid him. Bob is nervous. Plant: he carries a small toolbox with tiny tools.",
+   "At night, strange noises come from his house; Bob is sure he is up to something.",
+   "Lina peeks in the window: he is repairing old toys, hundreds of them.",
+   "Holiday morning: every child on the street finds a fixed toy on their doorstep. Bob knocks on his door and offers him a coffee."
+  ],
+  "callback": "(none)",
+  "id": 1022,
+  "wordless": false
+ },
+ {
+  "title": "The talent show nobody believed in",
+  "shape": "underdog",
+  "place": "Town hall square",
+  "music": "fun",
+  "beats": [
+   "Talent show. A shy boy with a stutter signs up to sing; kids laugh. Plant: Lina hears him sing perfectly alone behind the coffee shop.",
+   "On stage he freezes, the crowd giggles.",
+   "Lina starts clapping a rhythm, Bob joins on a bucket drum, Moon on a wrench and pipe.",
+   "The boy closes his eyes and sings beautifully; the whole square goes silent, then stands and claps for him."
+  ],
+  "callback": "(none)",
+  "id": 1023,
+  "wordless": false
+ },
+ {
+  "title": "The grandpa's last ride",
+  "shape": "kindness",
+  "place": "Bob's Garage",
+  "music": "warm",
+  "beats": [
+   "An old man brings his rusted 1960s car to the garage: 'I want to drive it once more, for my late wife.' The engine is dead. Plant: their wedding photo on the dashboard.",
+   "Moon and Bob work all night, finding old parts in the scrapyard.",
+   "At sunrise the engine coughs and roars.",
+   "The old man drives slowly along the harbor where he proposed, the wedding photo on the dashboard; Moon, Bob and Lina wave from the road, Bob in tears."
+  ],
+  "callback": "(none)",
+  "id": 1024,
+  "wordless": false
+ },
+ {
+  "title": "She returned the extra change. It changed her life",
+  "shape": "karma",
+  "place": "The Tide Cup",
+  "music": "warm",
+  "beats": [
+   "A businessman gives a young student 100 dollars too much change by mistake at The Tide Cup and leaves.",
+   "The student runs after him through the market in the rain.",
+   "She catches him at his car and gives back the money; he stares at her.",
+   "The next day he returns: he owns a company and offers her an internship. Lina gives her a free coffee: 'Honesty tastes good.'"
+  ],
+  "callback": "Honesty tastes good",
+  "id": 1025,
+  "wordless": false
+ },
+ {
+  "title": "The food stall that was about to close",
+  "shape": "kindness",
+  "place": "Moonport Market Street",
+  "music": "warm",
+  "beats": [
+   "An old couple's food stall has no customers; a sign says 'CLOSING FRIDAY.' Lina tastes their soup: amazing.",
+   "Lina films a short video of the soup and posts it from The Tide Cup.",
+   "Next morning, a line around the block.",
+   "The couple tears up the 'CLOSING' sign; Bob is first in line with three bowls."
+  ],
+  "callback": "(none)",
+  "id": 1026,
+  "wordless": false
+ }
+]

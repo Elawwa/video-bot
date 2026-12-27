@@ -26,6 +26,8 @@ Look: 3D animated movie style, warm cinematic light, golden sunsets over the har
 - Never shown in a romantic or sexy way.
 - Her mom passed away when she was small; Bob raised her alone. Mentioned gently, only in warm reveal stories.
 
+**BISCUIT**: Moon's cat. A small orange tabby street cat with a white chest, green eyes and one bent left ear. Moon found him in the rain under Big Betty. He behaves like a real cat (never talks), sleeps on Bob's chair, follows Moon everywhere, and sometimes notices danger first.
+
 **Together**: a small found family. Bob is loud, Moon is quiet, Lina is sharp. Running jokes: Bob crying at happy endings; Moon's glasses push; Lina's "Have a nice day!" smile when someone gets what they deserve; Big Betty, the tow truck everyone laughs at.
 
 ## SIDE CHARACTERS (use at most 2 per video)

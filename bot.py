@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent
 CFG = json.loads((ROOT / "config.json").read_text())
 STATE_FILE = ROOT / "state.json"
 WORLD = (ROOT / "world.md").read_text() if (ROOT / "world.md").exists() else ""
-LIBRARY = json.loads((ROOT / "ideas.json").read_text()) if (ROOT / "ideas.json").exists() else []
+LIBRARY = [x for f in ("viral.json", "ideas.json") if (ROOT / f).exists() for x in json.loads((ROOT / f).read_text())]
 SERIES = json.loads((ROOT / "series.json").read_text()) if (ROOT / "series.json").exists() else []
 env = lambda k: os.environ.get(k, "").strip()
 
@@ -208,6 +208,7 @@ WATCHABLE (people stay to the end):
 BANNED CLICHES (instant fail): a secret millionaire/owner reveal from nowhere; an old photo or poster on a wall that "reveals" the past; the whole crowd clapping or cheering as the payoff; a fix that happens in one second without showing how; a villain who is stupid for no reason; a random celebrity; "it was a dream"; Bob crying as the only ending (Bob may cry in at most 1 of 4 stories).
 
 OUR STARS:
+- BISCUIT, Moon's orange cat (a real cat, never talks), can appear in any story; cats and pets make people stop scrolling.
 - MOON, BOB and LINA star in EVERY video, always with the same faces and hair (Moon's glasses, Bob's mustache, Lina's red ponytail and freckles). The world and their jobs can change, and their clothes can fit that world, but Moon always wears something navy, Bob something yellow and Lina something red. Add 0 to 2 side characters if the story needs them.
 - Moon is the calm, clever, quiet one: he notices the small detail and fixes it with real knowledge. Bob is dramatic and warm: he can brag and learn, get wronged, or get the happy surprise. Lina is Bob's daughter and Moon's best friend: quick, confident and kind; she often catches the lie or says the final line. Lina is never shown in a romantic or sexy way.
 - Realistic proportions and everyday clothes. Very expressive faces.
@@ -230,6 +231,10 @@ def story_map(n):
     return "\n".join(f"- Clip {i + 1}: {ACTS[k]}" for i, k in enumerate(idx))
 
 
+QUALITY = ("LOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, "
+           "shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.")
+
+
 def build_prompt(idea, i):
     """One clip prompt in the fixed order: audio, lighting, camera, assets, acting."""
     sh = idea["shots"][i]
@@ -237,8 +242,9 @@ def build_prompt(idea, i):
     beats = sh["beats"]
     lines = " ".join(f'"{b["line"]}"' for b in beats if b.get("line"))
     acting = "\n".join(f'[{b["t"]}] ' + (f'SHOT: {b["shot"]}. ' if b.get("shot") else "") + f'{b["action"]}' + (f' Says: "{b["line"]}"' if b.get("line") else "") for b in beats)
-    return (f"{CFG['style']}.\n"
-            f"AUDIO: no music, natural sound effects only, plus the spoken lines {lines or '(none)'}.\n"
+    return (f"{CFG['style']}.\n{QUALITY}\n"
+            + ("AUDIO: no speech at all, no lip movement, only natural sound effects (the story is told by faces and actions).\n" if idea.get("wordless") else
+               f"AUDIO: no music, natural sound effects only, plus the spoken lines {lines or '(none)'}.\n") +
             f"LIGHTING: {sh['light']}\n"
             f"CAMERA: 9:16 vertical, cinematic, {sh['camera']}. This clip is {len(beats)} SHOTS joined by hard cuts.\n"
             + (f"OPENING FRAME: {sh['opening']}\n" if sh.get("opening") else "") +
@@ -247,7 +253,7 @@ def build_prompt(idea, i):
             f"CHARACTERS (same outfits all video): {idea['characters']}\n"
             + (f"KEY PROPS (same look in every clip): {idea['key_props']}\n" if idea.get("key_props") else "") +
             f"ACTING:\n{acting}\n"
-            "Natural lip sync, no subtitles, no on-screen text, no logos.")
+            + ("No subtitles, no on-screen text, no logos." if idea.get("wordless") else "Natural lip sync, no subtitles, no on-screen text, no logos."))
 
 
 def scene_text(idea, i):
@@ -334,6 +340,7 @@ def make_idea(history, used=(), series=None, prefer=None, topic=None, avoid_plac
     """series = {"entry": a series from series.json, "part": 1-3, "fixed": {...} from part 1 or None}"""
     n = CFG["clips"]
     pick = None
+    wordless = False
     if series:
         source, part = None, series["part"]
         pitches = series_pitch(series["entry"], part)
@@ -342,7 +349,9 @@ def make_idea(history, used=(), series=None, prefer=None, topic=None, avoid_plac
         free = [x for x in free if x["place"] not in avoid_places] or free  # a different place from the last videos
         pick = next((x for x in free if x["shape"] == prefer), None) or next(iter(free), None)
         if pick:
-            pick = punch_up(pick)
+            n, wordless = len(pick["beats"]), bool(pick.get("wordless"))
+            if not wordless:
+                pick = punch_up(pick)
     if pick:
         source = None
         pitches = [f"IDEA #{pick['id']} FROM OUR LIBRARY: \"{pick['title']}\" ({pick['shape']}, at {pick['place']}). "
@@ -376,8 +385,8 @@ Rules:
 - No famous people, no existing movie characters, no brands, no copied lines.
 - NEVER include anything about race, skin colour, religion, nationality, ethnicity or country stereotypes: no jokes about them, no accents played for laughs, no religious places, clothes, symbols or prayers, no flags.
 - THE FIRST SECOND DECIDES EVERYTHING (half of our viewers swipe away in the first second). Clip 1, shot 1 (0-3s) is NOT a calm wide shot: it starts in the middle of the conflict, close on a face (shock, anger, a smirk) or a hand doing the key action, with the first line spoken in the first second. The place is shown later.
-- DIRECTION like a movie: every clip has 3 SHOTS (0-3s, 3-6s, 6-8s) joined by hard cuts. Mix: a wide shot to show the place, over-the-shoulder shots for talking, big close-ups for reactions, and an extreme close-up insert of the key object (a ticket, an envelope, cash, a logo, a key). Never 3 wide shots in a row.
-- Each shot has ONE action and at most ONE line of 2 to 6 words (or none).
+- DIRECTION like a movie: every clip has 2 SHOTS (0-4s, 4-8s) joined by one hard cut (more cuts make the AI morph faces). Mostly MEDIUM CLOSE-UPS and CLOSE-UPS (faces big, which keeps them consistent), one gentle camera move per shot (slow push-in, tracking, low angle), and an extreme close-up insert of the key object when it matters (a ticket, cash, a key). Wide shots only to show a place, at most once per video.
+- Each shot is written like a shot list: ONE subject, ONE clear visible action, how the FACE reacts, and at most ONE line of 2 to 6 words (or none). Short and concrete beats long and poetic.
 - SHARE TEST: a viewer must want to SEND this to a friend. Give it one strong feeling: justice for someone humble, an unexpected kindness, or a very smart move. Shares push a video far more than likes.
 - THE ENDING: the payoff + one short line in the last 3 seconds, then the video ends at once (no slow ending, no waving, no walking away). If you can, make the last frame look like the first frame, so the video loops and people watch it twice.
 - The title says what happens in a curious way and uses words people search for (karma, kindness, mechanic, satisfying, wholesome). Every title must have a NEW shape: never "He mocked/laughed at ... karma ..." again. Examples of different shapes: "The $3 repair that saved a wedding", "Nobody believed the quiet kid", "Why the old truck won", "She paid for a stranger's coffee".
@@ -385,7 +394,7 @@ Rules:
 - Characters: one outfit each for the whole video. In "characters", first copy Moon's, Bob's and Lina's face and body description exactly, then their outfit for this story, then any side characters.
 - Locations: 1 to 2 places, each described empty, seen from a 3/4 angle, with ONE motivated light source and how it falls on faces.
 - Describe what characters DO and how their FACE reacts, never what they are.
-- Dialogue in {CFG['language']}.
+- Dialogue in {CFG['language']}.{chr(10) + "- THIS IS A WORDLESS VIDEO: nobody speaks, every line is empty. The story is told only by faces, actions, objects and music, so it works in every country. Big clear emotions, simple actions, a 16-second story with a twist and a warm or satisfying payoff." if wordless else ""}
 Return JSON:
 {{"title": "curiosity title under 70 chars",
  "why": "one sentence: which formula this remixes",
@@ -395,7 +404,7 @@ Return JSON:
  "music": "warm (kindness, wholesome, emotional) or fun (karma, funny, underdog)",
  "key_props": "exact look of the 1-2 objects that matter to the story (the setup and the payoff), 30 words",
  "locations": [{{"name": "short name", "look": "empty place, 3/4 angle, ONE light source and how it falls, palette, 40 words"}}],
- "shots": [{n} objects, one per 8-second clip: {{"location": index into locations, "opening": "the first frame of this clip, continuing the last frame of the clip before", "light": "one motivated source and how it falls on the faces", "camera": "overall camera style for this clip", "beats": [{{"t": "0-3s", "shot": "shot size and angle, e.g. close-up on the boy's face", "action": "what happens and how the face reacts", "line": "2-6 spoken words or empty"}}, {{"t": "3-6s", "shot": "...", "action": "...", "line": "..."}}, {{"t": "6-8s", "shot": "...", "action": "...", "line": "..."}}]}}],
+ "shots": [{n} objects, one per 8-second clip: {{"location": index into locations, "opening": "the first frame of this clip, continuing the last frame of the clip before", "light": "one motivated source and how it falls on the faces", "camera": "overall camera style for this clip", "beats": [{{"t": "0-4s", "shot": "shot size, angle and camera move, e.g. slow push-in, close-up on the boy's face", "action": "what happens and how the face reacts", "line": "2-6 spoken words or empty"}}, {{"t": "4-8s", "shot": "...", "action": "...", "line": "..."}}]}}],
  "thumbnail": "image prompt for an emotional, high-contrast vertical thumbnail showing the key moment, no text",
  "hook_text": "3-7 words, see the rule above",
  "caption": "line 1: a curiosity sentence about the story; line 2: a direct question that viewers want to answer in the comments (what would you do? / who was right?); line 3: 4 hashtags"}}""")
@@ -461,6 +470,12 @@ Return JSON: {{"score": 1-10, "failed": ["points that are false"], "fix": "2 sen
         else:
             idea["kind"] = "single"
         idea["lib_id"] = pick["id"] if pick else None
+        if wordless:
+            idea["wordless"] = True
+            for sh in idea.get("shots", []):
+                for b in sh.get("beats", []):
+                    b["line"] = ""
+            idea["clips"] = [build_prompt(idea, k) for k in range(len(idea["shots"]))]
         idea["source"] = source["id"] if source else None
         idea["source_title"] = source["title"] if source else None
         return idea
@@ -590,6 +605,22 @@ def store_clip(url, i):
     return (msg.get("video") or msg.get("document"))["file_id"]
 
 
+def clip_ok(url, prompt):
+    """Watch one finished clip. Broken faces/hands, morphing or a clip that ignores the action is made again (once)."""
+    try:
+        with tempfile.TemporaryDirectory() as d:
+            raw, small = Path(d, "c.mp4"), Path(d, "s.mp4")
+            raw.write_bytes(requests.get(url, timeout=180).content)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-vf", "scale=-2:360", "-c:v", "libx264", "-crf", "34",
+                            "-an", str(small)], check=True)
+            r = gemini(f"""You check one AI animation clip before it goes in a video. The clip should show: {prompt[-900:]}
+Return JSON: {{"score": 1-10 (10 = looks like a real animated film), "broken": true or false (true if a face or hand melts or changes, a body morphs, characters swap looks, or the main action is missing), "why": "short"}}""", video=small)
+        return not (r.get("broken") is True or (isinstance(r.get("score"), (int, float)) and r["score"] < 5)), r.get("why", "")
+    except Exception as e:
+        print("clip check skipped:", type(e).__name__, e)
+        return True, ""
+
+
 def nclips(job):
     return len(job["idea"]["clips"]) if job and job.get("idea") else CFG["clips"]
 
@@ -624,7 +655,12 @@ def generate(s):
                 g.setdefault("t", time.time() - 30 * 60)  # old task with no start time: give it 15 more minutes
                 state, info = poll_clip(g["id"])
                 if state == "done":
-                    g["file"] = store_clip(info, i)
+                    ok, why = clip_ok(info, job["idea"]["clips"][i]) if not g.get("redo") and CFG.get("check_clips", True) else (True, "")
+                    if ok:
+                        g["file"] = store_clip(info, i)
+                    else:
+                        g["redo"], g["id"] = 1, None
+                        say(f"🔁 Clip {i + 1} looked broken ({why[:120]}), so I am making it again.")
                 elif state == "failed":
                     problem, g["id"] = info, None
                 elif time.time() - g["t"] > LOST_AFTER:
@@ -782,7 +818,7 @@ def kbps(total_seconds):
     return max(500, min(3000, int(15.0e6 * 8 / max(total_seconds, 1) / 1000) - 110))
 
 
-def add_music(src, mood, out):
+def add_music(src, mood, out, volume=None):
     """Free CC0 background music under the dialogue. If anything fails, keep the video without music."""
     tracks = CFG.get("music", {})
     pool = tracks.get(mood) or tracks.get("fun") or []
@@ -795,7 +831,7 @@ def add_music(src, mood, out):
         r.raise_for_status()
         song.write_bytes(r.content)
         dur = seconds(src)
-        f = (f"[1:a]aresample=48000,aformat=channel_layouts=stereo,volume={CFG.get('music_volume', 0.22)},"
+        f = (f"[1:a]aresample=48000,aformat=channel_layouts=stereo,volume={volume or CFG.get('music_volume', 0.22)},"
              f"afade=t=in:d=0.8,afade=t=out:st={max(dur - 2, 0):.2f}:d=2[m];"
              "[0:a]asplit=2[dlg][key];[m][key]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=350[md];"
              "[dlg][md]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]")
@@ -814,12 +850,13 @@ def join(paths, out):
     for p in paths:
         cmd += ["-i", str(p)]
     for i, p in enumerate(paths):
-        f += f"[{i}:v]scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,fps=24,setsar=1,format=yuv420p[v{i}];"
+        d = seconds(p)
+        f += f"[{i}:v]trim=start=0.15:end={max(d - 0.25, 1):.2f},setpts=PTS-STARTPTS,scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,fps=24,setsar=1,format=yuv420p[v{i}];"
         if has_audio(p):
-            f += f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo[a{i}];"
+            f += f"[{i}:a]atrim=start=0.15:end={max(d - 0.25, 1):.2f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[a{i}];"
         else:
             dur = subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)], text=True).strip()
-            f += f"anullsrc=r=48000:cl=stereo,atrim=duration={dur}[a{i}];"
+            f += f"anullsrc=r=48000:cl=stereo,atrim=duration={max(d - 0.4, 1):.2f}[a{i}];"
         tags += f"[v{i}][a{i}]"
     f += f"{tags}concat=n={len(paths)}:v=1:a=1[v][raw];[raw]loudnorm=I=-16:TP=-1.5,aresample=48000[a]"
     subprocess.run(cmd + ["-filter_complex", f, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "fast",
@@ -884,7 +921,7 @@ def build(s):
             download(fid, paths[-1])
         joined, final = Path(d, "joined.mp4"), Path(d, "final.mp4")
         join(paths, joined)
-        joined = add_music(joined, job["idea"].get("music", "fun"), Path(d, "music.mp4"))
+        joined = add_music(joined, job["idea"].get("music", "fun"), Path(d, "music.mp4"), 0.6 if job["idea"].get("wordless") else None)
         report, final_src, good, unsafe, caps = "", joined, False, False, []
         titles = series_titles(job["idea"], seconds(joined))
         small = Path(d, "check.mp4")
@@ -1046,8 +1083,8 @@ What makes people watch to the end (from channels that got monetized with AI fil
 def film_prompt(idea, i):
     sc = idea["scenes"][i]
     loc = idea["locations"][int(sc["location"])]
-    return (f"{CFG['style']}.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\n"
-            f"LIGHTING: {sc['light']}\nCAMERA: 16:9 widescreen, cinematic, {sc['camera']}. One continuous shot with gentle camera movement.\n"
+    return (f"{CFG['style']}.\n{QUALITY}\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\n"
+            f"LIGHTING: {sc['light']}\nCAMERA: 16:9 widescreen, cinematic, {sc['camera']}. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\n"
             "ASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\n"
             f"LOCATION: {loc['look']}\nCHARACTERS (same outfits all film): {idea['characters']}\n"
             + (f"KEY PROPS (same look every scene): {idea['key_props']}\n" if idea.get("key_props") else "")
