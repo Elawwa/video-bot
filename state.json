@@ -1,7 +1,179 @@
 {
  "offset": 853478306,
  "slot": "2026-12-26-21",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "A kid's torn boot almost ruined the final... until the mechanic stepped in",
+   "why": "Remixes the KINDNESS formula: quiet hero solves a small urgent problem with trade skills, leading to an emotional payoff.",
+   "story": {
+    "shape": "2",
+    "hook": "Toby is barred from playing in the football final because his sole ripped off.",
+    "turn": "Moon uses heavy navy nylon cord from his tool bag to hand-stitch the boot sole back on through the fence.",
+    "callback": "Navy lace holds."
+   },
+   "beat_sheet": [
+    "Coach Ray forbids Toby from playing due to a torn boot sole -> Toby panics as kickoff approaches -> so Bob, Lina, and Moon step up at the fence.",
+    "Coach gives a two-minute deadline -> Moon pushes up his glasses and grabs his heavy cord -> so Moon offers to stitch the boot immediately.",
+    "Moon hand-stitches the leather sole through the factory eyelets with navy cord -> Toby laces up tight -> so he charges onto the field just in time.",
+    "Toby scores the winning goal and points to Moon in gratitude -> Bob cries tears of joy -> so Moon closes the story with 'Navy lace holds.'"
+   ],
+   "characters": "MOON: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident smile, wearing red zip jacket over white T-shirt. TOBY: 9-year-old boy, oversized blue football jersey number 7, big expressive eyes. COACH RAY: middle-aged coach, red cap, blue tracksuit, silver whistle.",
+   "music": "warm",
+   "key_props": "Toby's worn football boot with sole peeled off; spool of heavy-duty navy nylon cord and curved leather needle.",
+   "locations": [
+    {
+     "name": "Moonport Stadium Sideline",
+     "look": "Chain-link fence separating spectator walkway from green turf pitch, blue plastic bench, warm golden sunset light casting long diagonal shadows."
+    }
+   ],
+   "shots": [
+    {
+     "location": 0,
+     "opening": "Close-up on 9-year-old Toby sitting on the bench staring at his ruined football boot.",
+     "light": "Golden sunset light from the side highlighting tears in Toby's eyes.",
+     "camera": "Handheld emotional close-up shifting to medium over-the-shoulder.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Close-up on Toby's panicked face holding his boot with the sole hanging loose.",
+       "action": "Toby clutches the broken boot as Coach Ray points sternly toward the bench.",
+       "line": "Without proper gear, you can't play."
+      },
+      {
+       "t": "3-6s",
+       "shot": "Over-the-shoulder shot behind Coach Ray looking down at Toby.",
+       "action": "Toby hugs the boot tightly to his chest, eyes wide with desperation.",
+       "line": "Please Coach! It's the final!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Medium shot through the chain-link fence showing Bob, Lina, and Moon watching.",
+       "action": "Bob gasps dramatically touching his mustache; Lina frowns in sympathy, while Moon stands calm holding his tool bag.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Medium shot of Coach Ray pointing at his wrist watch.",
+     "light": "Direct warm golden sunlight on Coach Ray and the fence.",
+     "camera": "Static low-angle looking up at Coach Ray, moving quickly into close-up on Moon.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Medium shot of Coach Ray shaking his head firmly.",
+       "action": "Coach Ray taps his watch with a serious expression.",
+       "line": "Two minutes until kickoff."
+      },
+      {
+       "t": "3-6s",
+       "shot": "Close-up of Moon pushing up his round black glasses with one finger.",
+       "action": "Moon pushes his glasses up, eyes focusing sharply on the boot.",
+       "line": "Pass it over, Toby."
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up of Moon's hands opening his tool bag.",
+       "action": "Moon reaches into his navy overalls and pulls out a heavy spool of navy nylon cord and a leather needle.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Extreme close-up insert of Moon's steady hands lacing the navy cord.",
+     "light": "Focused rim light highlighting the tight navy cord and black leather.",
+     "camera": "Tight macro insert shot jumping to medium reaction shot.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Extreme close-up insert of Moon's hands rapidly stitching through factory eyelets.",
+       "action": "Moon pulls the heavy navy cord tight, securely binding the rubber sole back to the upper shoe.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium shot across the chain-link fence.",
+       "action": "Moon ties a swift double knot, snips the cord, and hands the boot back over the fence.",
+       "line": "Tie it tight, kid."
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up of Toby rapidly slipping the boot on and stomping hard on the grass.",
+       "action": "Toby smiles brightly as the sole stays firm against the turf.",
+       "line": ""
+      }
+     ]
+    },
+    {
+     "location": 0,
+     "opening": "Wide tracking shot of Toby sprinting on the field toward the ball.",
+     "light": "Bright stadium floodlights mixing with warm sunset orange.",
+     "camera": "Dynamic side tracking shot to a close-up reaction group shot.",
+     "beats": [
+      {
+       "t": "0-3s",
+       "shot": "Wide tracking shot on the green field.",
+       "action": "Toby strikes the ball hard into the top corner of the net for the winning goal.",
+       "line": ""
+      },
+      {
+       "t": "3-6s",
+       "shot": "Medium shot at the fence as Toby runs over pointing at Moon.",
+       "action": "Toby points at his fixed boot and cheers; Bob wipes a happy tear with a yellow handkerchief while Lina cheers.",
+       "line": "We won! Look!"
+      },
+      {
+       "t": "6-8s",
+       "shot": "Close-up of Moon leaning against the fence with a calm half-smile.",
+       "action": "Moon pushes his black glasses up softly with one finger.",
+       "line": "Navy lace holds."
+      }
+     ]
+    }
+   ],
+   "thumbnail": "High-contrast vertical close-up of Moon's calm face pushing up his round glasses with one hand while holding a heavy navy nylon cord through a stadium fence, warm sunset light",
+   "hook_text": "His dream match was over",
+   "caption": "Toby was about to be benched for the biggest game of his life until a mechanic noticed the small detail.\nWhat would you do if a kid's dream was on the line?\n#Moonport #WholesomeStories #Kindness #3DAnimation",
+   "clips": [
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Without proper gear, you can't play.\" \"Please Coach! It's the final!\".\nLIGHTING: Golden sunset light from the side highlighting tears in Toby's eyes.\nCAMERA: 9:16 vertical, cinematic, Handheld emotional close-up shifting to medium over-the-shoulder.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Close-up on 9-year-old Toby sitting on the bench staring at his ruined football boot.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Chain-link fence separating spectator walkway from green turf pitch, blue plastic bench, warm golden sunset light casting long diagonal shadows.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident smile, wearing red zip jacket over white T-shirt. TOBY: 9-year-old boy, oversized blue football jersey number 7, big expressive eyes. COACH RAY: middle-aged coach, red cap, blue tracksuit, silver whistle.\nKEY PROPS (same look in every clip): Toby's worn football boot with sole peeled off; spool of heavy-duty navy nylon cord and curved leather needle.\nACTING:\n[0-3s] SHOT: Close-up on Toby's panicked face holding his boot with the sole hanging loose.. Toby clutches the broken boot as Coach Ray points sternly toward the bench. Says: \"Without proper gear, you can't play.\"\n[3-6s] SHOT: Over-the-shoulder shot behind Coach Ray looking down at Toby.. Toby hugs the boot tightly to his chest, eyes wide with desperation. Says: \"Please Coach! It's the final!\"\n[6-8s] SHOT: Medium shot through the chain-link fence showing Bob, Lina, and Moon watching.. Bob gasps dramatically touching his mustache; Lina frowns in sympathy, while Moon stands calm holding his tool bag.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Two minutes until kickoff.\" \"Pass it over, Toby.\".\nLIGHTING: Direct warm golden sunlight on Coach Ray and the fence.\nCAMERA: 9:16 vertical, cinematic, Static low-angle looking up at Coach Ray, moving quickly into close-up on Moon.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Medium shot of Coach Ray pointing at his wrist watch.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Chain-link fence separating spectator walkway from green turf pitch, blue plastic bench, warm golden sunset light casting long diagonal shadows.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident smile, wearing red zip jacket over white T-shirt. TOBY: 9-year-old boy, oversized blue football jersey number 7, big expressive eyes. COACH RAY: middle-aged coach, red cap, blue tracksuit, silver whistle.\nKEY PROPS (same look in every clip): Toby's worn football boot with sole peeled off; spool of heavy-duty navy nylon cord and curved leather needle.\nACTING:\n[0-3s] SHOT: Medium shot of Coach Ray shaking his head firmly.. Coach Ray taps his watch with a serious expression. Says: \"Two minutes until kickoff.\"\n[3-6s] SHOT: Close-up of Moon pushing up his round black glasses with one finger.. Moon pushes his glasses up, eyes focusing sharply on the boot. Says: \"Pass it over, Toby.\"\n[6-8s] SHOT: Close-up of Moon's hands opening his tool bag.. Moon reaches into his navy overalls and pulls out a heavy spool of navy nylon cord and a leather needle.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"Tie it tight, kid.\".\nLIGHTING: Focused rim light highlighting the tight navy cord and black leather.\nCAMERA: 9:16 vertical, cinematic, Tight macro insert shot jumping to medium reaction shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Extreme close-up insert of Moon's steady hands lacing the navy cord.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Chain-link fence separating spectator walkway from green turf pitch, blue plastic bench, warm golden sunset light casting long diagonal shadows.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident smile, wearing red zip jacket over white T-shirt. TOBY: 9-year-old boy, oversized blue football jersey number 7, big expressive eyes. COACH RAY: middle-aged coach, red cap, blue tracksuit, silver whistle.\nKEY PROPS (same look in every clip): Toby's worn football boot with sole peeled off; spool of heavy-duty navy nylon cord and curved leather needle.\nACTING:\n[0-3s] SHOT: Extreme close-up insert of Moon's hands rapidly stitching through factory eyelets.. Moon pulls the heavy navy cord tight, securely binding the rubber sole back to the upper shoe.\n[3-6s] SHOT: Medium shot across the chain-link fence.. Moon ties a swift double knot, snips the cord, and hands the boot back over the fence. Says: \"Tie it tight, kid.\"\n[6-8s] SHOT: Close-up of Toby rapidly slipping the boot on and stomping hard on the grass.. Toby smiles brightly as the sole stays firm against the turf.\nNatural lip sync, no subtitles, no on-screen text, no logos.",
+    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: no music, natural sound effects only, plus the spoken lines \"We won! Look!\" \"Navy lace holds.\".\nLIGHTING: Bright stadium floodlights mixing with warm sunset orange.\nCAMERA: 9:16 vertical, cinematic, Dynamic side tracking shot to a close-up reaction group shot.. This clip is 3 SHOTS joined by hard cuts.\nOPENING FRAME: Wide tracking shot of Toby sprinting on the field toward the ball.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Chain-link fence separating spectator walkway from green turf pitch, blue plastic bench, warm golden sunset light casting long diagonal shadows.\nCHARACTERS (same outfits all video): MOON: slim young man, about 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: short, round man, about 50, big curled black mustache, thick eyebrows, combed-back dark hair, rosy cheeks, wearing yellow short-sleeve shirt with brown suspenders. LINA: young woman, about 23, wavy copper-red hair in high ponytail, light freckles, big green eyes, confident smile, wearing red zip jacket over white T-shirt. TOBY: 9-year-old boy, oversized blue football jersey number 7, big expressive eyes. COACH RAY: middle-aged coach, red cap, blue tracksuit, silver whistle.\nKEY PROPS (same look in every clip): Toby's worn football boot with sole peeled off; spool of heavy-duty navy nylon cord and curved leather needle.\nACTING:\n[0-3s] SHOT: Wide tracking shot on the green field.. Toby strikes the ball hard into the top corner of the net for the winning goal.\n[3-6s] SHOT: Medium shot at the fence as Toby runs over pointing at Moon.. Toby points at his fixed boot and cheers; Bob wipes a happy tear with a yellow handkerchief while Lina cheers. Says: \"We won! Look!\"\n[6-8s] SHOT: Close-up of Moon leaning against the fence with a calm half-smile.. Moon pushes his black glasses up softly with one finger. Says: \"Navy lace holds.\"\nNatural lip sync, no subtitles, no on-screen text, no logos."
+   ],
+   "kind": "single",
+   "lib_id": 23,
+   "source": null,
+   "source_title": null
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": null,
+    "t": 1798336595.9330933
+   },
+   {
+    "id": "task_D1ObX5uzoOYITu4G7CYszcQz5EFF6k3B",
+    "t": 1798336452.4613953
+   },
+   {
+    "id": null,
+    "t": 1798336596.4200294
+   },
+   {
+    "id": null,
+    "t": 1798336596.629933
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_8exuFOXyFADggACC9qQCUonyI0M7nYlo/output_6a73c463e21e480eb2279a86da88cdff.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_xZByU4xOeVtDjJdkNfwzGtsfD5uCE6sO/output_1a4d89ec34f7417aab863516e46a113e.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -51,7 +223,8 @@
   "Her 1984 car had a secret defect",
   "The rainy bus stop | Part 3/3",
   "He mocked her vintage cart... until the power blew",
-  "He mocked grandpa's old kart... karma hit the track"
+  "He mocked grandpa's old kart... karma hit the track",
+  "A kid's torn boot almost ruined the final... until the mechanic stepped in"
  ],
  "auto": true,
  "full_auto_v1": true,
@@ -79,7 +252,8 @@
   19,
   20,
   21,
-  22
+  22,
+  23
  ],
  "queue": [],
  "owed": [],
@@ -4080,7 +4254,7 @@
   }
  ],
  "series_now": null,
- "last_single_shape": "karma",
+ "last_single_shape": "kindness",
  "tiktok_backfill": {
   "done": true,
   "sent": [
