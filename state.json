@@ -4244,7 +4244,39 @@
    "made": 1798361343.1863527
   }
  ],
- "series_now": null,
+ "series_now": {
+  "id": 7,
+  "part": 1,
+  "fixed": null,
+  "plan": {
+   "id": 7,
+   "title": "The secret recipe",
+   "shape": "reveal",
+   "place": "Harbor Diner",
+   "music": "warm",
+   "callback": "Same as hers.",
+   "parts": [
+    [
+     "Chef Gus hangs a sign on the Harbor Diner: \"Closing Friday.\" The new hill restaurant has taken all his customers.",
+     "Bob eats alone at the counter. Gus says his food is fine, people just want something new.",
+     "Lina sees a pie in the hill restaurant's window with a big sign: \"Moonport's old famous pie\". She frowns.",
+     "Lina tastes it. Cliffhanger: she puts the fork down and says, \"That's not how Mom made it.\""
+    ],
+    [
+     "At home, Bob opens an old tin box. Insert: a worn recipe card in Lina's mom's handwriting. Lina touches it gently.",
+     "Bob says her mom used to bake this pie for the diner every Sunday, years ago. Gus remembers.",
+     "Lina, Moon and Gus bake all night. The first pie burns. Moon fixes the oven's broken temperature dial.",
+     "Friday morning, the diner has one last day. Cliffhanger: only three people come in."
+    ],
+    [
+     "Grandma Pearl tastes the pie, stops, and asks who made it. She remembers it from long ago.",
+     "Pearl tells everyone at the market. By noon there is a line out of the door, old people telling young people about it.",
+     "Gus takes the \"Closing\" sign down. The hill restaurant quietly removes its \"famous pie\" sign.",
+     "Pearl takes another bite and smiles at Lina: \"Same as hers.\""
+    ]
+   ]
+  }
+ },
  "last_single_shape": "reveal",
  "tiktok_backfill": {
   "done": true,
