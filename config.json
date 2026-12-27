@@ -41,7 +41,8 @@
   "platforms": {
     "single": [
       "instagram",
-      "tiktok"
+      "tiktok",
+      "youtube"
     ],
     "series": [
       "instagram",
@@ -56,10 +57,14 @@
   "youtube_slot": "none",
   "film": {
     "hour": 20,
-    "scenes": 18,
+    "scenes": 42,
     "voice": "am_michael",
     "speed": 1.0,
     "ahead": 7,
-    "min_shorts": 5
+    "min_shorts": 5,
+    "every_days": 2,
+    "min_scene": 11.6,
+    "min_minutes": 8.1,
+    "kbps": 1000
   }
 }

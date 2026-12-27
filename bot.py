@@ -369,7 +369,9 @@ Rules:
 - THE FIRST SECOND DECIDES EVERYTHING (half of our viewers swipe away in the first second). Clip 1, shot 1 (0-3s) is NOT a calm wide shot: it starts in the middle of the conflict, close on a face (shock, anger, a smirk) or a hand doing the key action, with the first line spoken in the first second. The place is shown later.
 - DIRECTION like a movie: every clip has 3 SHOTS (0-3s, 3-6s, 6-8s) joined by hard cuts. Mix: a wide shot to show the place, over-the-shoulder shots for talking, big close-ups for reactions, and an extreme close-up insert of the key object (a ticket, an envelope, cash, a logo, a key). Never 3 wide shots in a row.
 - Each shot has ONE action and at most ONE line of 2 to 6 words (or none).
-- The title says what happens in a curious way and uses words people search for (karma, kindness, mechanic, revenge, satisfying, wholesome), like "He laughed at her old truck... karma came fast" or "She paid for a stranger's coffee. Then this happened".
+- SHARE TEST: a viewer must want to SEND this to a friend. Give it one strong feeling: justice for someone humble, an unexpected kindness, or a very smart move. Shares push a video far more than likes.
+- THE ENDING: the payoff + one short line in the last 3 seconds, then the video ends at once (no slow ending, no waving, no walking away). If you can, make the last frame look like the first frame, so the video loops and people watch it twice.
+- The title says what happens in a curious way and uses words people search for (karma, kindness, mechanic, satisfying, wholesome). Every title must have a NEW shape: never "He mocked/laughed at ... karma ..." again. Examples of different shapes: "The $3 repair that saved a wedding", "Nobody believed the quiet kid", "Why the old truck won", "She paid for a stranger's coffee".
 - "hook_text" is 3 to 7 big words shown on screen in the first 3 seconds. It makes people NEED to see the end, without spoiling it: "He mocked the wrong mechanic", "She had no idea who he was", "Never laugh at an old truck".
 - Characters: one outfit each for the whole video. In "characters", first copy Moon's, Bob's and Lina's face and body description exactly, then their outfit for this story, then any side characters.
 - Locations: 1 to 2 places, each described empty, seen from a 3/4 angle, with ONE motivated light source and how it falls on faces.
@@ -1013,13 +1015,14 @@ def compile_week(s):
 
 
 # ---------------- Long YouTube film (one a day) ----------------
-FILM_RULES = """THIS IS A LONG YOUTUBE FILM (about 3 minutes), told by a warm narrator over animated scenes.
+FILM_RULES = """THIS IS A LONG YOUTUBE FILM (about 8 minutes), told by a warm narrator over animated scenes.
 What makes people watch to the end (from channels that got monetized with AI films):
 - A real story with a beginning, middle and end, not random pictures. One hero, one clear want, real stakes.
 - SCENE 1 is the hook: show the most dramatic moment first ("Everyone in Moonport laughed at him. Three days later, they needed him."), then go back to the start.
 - Every 3-4 scenes something changes: a new problem, a surprise, a clue, a choice. No dead middle, no repeating, no long explanations.
 - The payoff comes near the end and pays off something planted early. The last scene is short: one strong image and one line. No "thanks for watching".
-- The narrator talks like a great storyteller: simple, vivid English, short sentences, present tense, a little humor. Max 26 words per scene.
+- The narrator talks like a great storyteller: simple, vivid English, short sentences, present tense, a little humor. 22 to 30 words per scene.
+- 8 minutes is long: build it in 5-6 parts (chapters), each with its own small goal, problem and surprise, so there is always a reason to keep watching.
 - The pictures SHOW the story: faces, actions, close-ups of the key object. No one talks on screen (no lip movement); only the narrator speaks, plus natural sounds."""
 
 
@@ -1057,7 +1060,7 @@ Return JSON:
  "key_props": "the 1-3 objects that matter, exact look",
  "locations": [{{"look": "one place, very detailed, max 4 places in the whole film"}}],
  "scenes": [{{"chapter": "a short chapter name ONLY on the first scene of a new part (4-6 parts in the film), else empty",
-              "narration": "what the narrator says over this scene, max 26 words",
+              "narration": "what the narrator says over this scene, 22-30 words",
               "action": "what we SEE, very concrete, who does what, faces and objects",
               "location": 0, "light": "lighting", "camera": "shot type and movement"}}]}}""")
         text = json.dumps(idea)
@@ -1065,7 +1068,7 @@ Return JSON:
         scenes = idea.get("scenes") or []
         if bad:
             problem = f"Your last film used words about race, religion or nationality: {bad}. Remove them completely."
-        elif not (n - 3 <= len(scenes) <= n + 2) or not idea.get("locations"):
+        elif not (n - 2 <= len(scenes) <= n + 3) or not idea.get("locations"):
             problem = f"Your last film had {len(scenes)} scenes. It must have exactly {n}."
         else:
             for sc in scenes:
@@ -1079,7 +1082,7 @@ Return JSON:
 
 
 def new_film(s):
-    say("🎬 Writing today's long YouTube film (about 3 minutes)...")
+    say("🎬 Writing the next long YouTube film (about 8 minutes)...")
     idea = make_film(s)
     s.setdefault("films", []).append({"title": idea["title"], "at": time.time()})
     s["films"] = s["films"][-200:]
@@ -1123,8 +1126,8 @@ def cut_film(item, d):
     idea, kk = item["idea"], voice()
     import soundfile as sf
     scenes, parts, subs, chapters, clock = idea["scenes"], [], [], [], 0.0
-    total_guess = len(scenes) * 9.5 + 4
-    vb = max(450, min(1800, int(45e6 * 8 / total_guess / 1000) - 120))  # keeps it under Telegram's 50 MB
+    min_T = max(CFG["film"].get("min_scene", 11.6), (CFG["film"].get("min_minutes", 8.1) * 60) / max(len(scenes), 1))
+    vb = CFG["film"].get("kbps", 1300)  # over 8 minutes so YouTube can show mid-roll ads
     for i, (sc, fid) in enumerate(zip(scenes, item["clips"])):
         clip, wav, out = Path(d, f"c{i}.mp4"), Path(d, f"n{i}.wav"), Path(d, f"s{i}.mp4")
         download(fid, clip)
@@ -1135,7 +1138,7 @@ def cut_film(item, d):
             sf.write(str(wav), a, sr)
             nar = len(a) / sr
         c = seconds(clip)
-        T = max(nar + 0.6, 4.0)
+        T = max(nar + 0.6, min_T)
         slow = min(max(T / c, 1.0), 1.6)
         vf = (f"setpts={slow:.3f}*PTS,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,fps=24,"
               f"tpad=stop_mode=clone:stop_duration={T:.2f},trim=duration={T:.2f},setsar=1,format=yuv420p")
@@ -1169,22 +1172,32 @@ def cut_film(item, d):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-vf", f"ass={ass}", "-c:v", "libx264", "-preset", "veryfast",
                     "-b:v", f"{vb}k", "-maxrate", f"{int(vb * 1.4)}k", "-bufsize", f"{2 * vb}k", "-c:a", "copy",
                     "-movflags", "+faststart", str(final)], check=True)
+    small = Path(d, "preview.mp4")  # a small copy for Telegram (bots may send 50 MB at most)
+    pv = max(300, int(45e6 * 8 / (clock + 4) / 1000) - 110)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(final), "-vf", "scale=-2:480", "-c:v", "libx264", "-preset", "veryfast",
+                    "-b:v", f"{pv}k", "-c:a", "aac", "-b:a", "64k", "-movflags", "+faststart", str(small)], check=True)
     if chapters and chapters[0][0] > 0:
         chapters.insert(0, (0.0, "The beginning"))
     chapters = [c for k, c in enumerate(chapters) if k == 0 or c[0] - chapters[k - 1][0] >= 10]
-    return final, clock + 4, chapters
+    return final, clock + 4, chapters, small
+
+
+def today():
+    return str(datetime.now(ZoneInfo(CFG["timezone"])).date())
 
 
 def post_film(s):
     """At the film hour: cut the next ready film and send it to YouTube (and to Telegram for you)."""
+    if s.get("yt_day") == today():
+        return say("⏳ Today's YouTube post is already used, so the film goes out tomorrow.")
     item = s["films_ready"][0]
     idea = item["idea"]
     fresh_title(s, idea)
     say(f"🎞 Cutting today's long film: “{idea['title']}” (5-10 minutes)...")
     with tempfile.TemporaryDirectory() as d:
-        final, total, chapters = cut_film(item, Path(d))
+        final, total, chapters, small = cut_film(item, Path(d))
         mb = final.stat().st_size / 1e6
-        with open(final, "rb") as fh:
+        with open(small, "rb") as fh:
             tg("sendVideo", files={"video": ("film.mp4", fh, "video/mp4")}, chat_id=env("TELEGRAM_CHAT_ID"), supports_streaming="true",
                caption=f"🎞 {idea['title']}\n{int(total // 60)}:{int(total % 60):02} min · {mb:.0f} MB")
         desc = (idea.get("description", "") + "\n\nA new Moonport film with Moon, Bob and Lina every day. Subscribe so you don't miss the next one!\n"
@@ -1197,6 +1210,7 @@ def post_film(s):
     s["films_ready"].pop(0)
     s["film_owed"] = False
     if res["__typename"] == "PostActionSuccess":
+        s["yt_day"], s["film_last"] = today(), today()
         s["archive"] = (s.get("archive", []) + [{"title": idea["title"], "video": None, "kind": "film", "at": time.time()}])[-60:]
         say(f"✅ Long film sent to YouTube: {idea['title']}")
     elif day_limit(res):
@@ -1368,8 +1382,8 @@ def publish(s, item=None):
                 continue  # already done on an earlier try: never post twice
             if c["service"] not in allowed:
                 continue
-            if c["service"] == "youtube" and not s.get("yt_now"):
-                continue  # YouTube gets only the 21:00 video
+            if c["service"] == "youtube" and (s.get("yt_day") == today() or (s.get("film_owed") and s.get("films_ready"))):
+                continue  # one YouTube post a day: the long film on film days, else this short
             if c["org"] not in assets:
                 assets[c["org"]] = upload(path, c["org"])
             res = post_to(c, assets[c["org"]], idea["title"], idea["caption"])
@@ -1384,7 +1398,7 @@ def publish(s, item=None):
                 raise RuntimeError(f"{c['service']}: {res.get('message', res['__typename'])}\nFix it and send /ok to try again.")
             job["posted"].append(c["id"])
             if c["service"] == "youtube":
-                s["yt_now"] = False
+                s["yt_day"] = today()
             save(s)
             say(f"✅ Sent to {c['service']} ({c['name']})")
     if job["posted"]:
@@ -1647,7 +1661,10 @@ def main():
     if s["auto"]:
         post_owed(s)
     fh = CFG.get("film", {}).get("hour")
-    if fh is not None and now.hour >= fh and s.get("film_slot") != str(now.date()):
+    every = CFG.get("film", {}).get("every_days", 1)
+    last = s.get("film_last")
+    film_day = not last or (now.date() - datetime.strptime(last, "%Y-%m-%d").date()).days >= every
+    if fh is not None and film_day and now.hour >= fh and s.get("film_slot") != str(now.date()):
         s["film_slot"], s["film_owed"] = str(now.date()), True
         if not s.get("films_ready"):
             say(f"⏰ {fh}:00: today's long film is not ready yet. I will post it the moment it is finished.")
