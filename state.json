@@ -1,456 +1,7 @@
 {
  "offset": 853478306,
  "slot": "2026-12-27-21",
- "job": {
-  "idea": {
-   "title": "Rival Mechanic Charged $4,000 Until A Mirror Revealed The Truth",
-   "description": "A rival mechanic claims Bob's garage ruined a wealthy landlord's vintage car. Victor charges thousands for a brand-new engine that quickly overheats on Harbor Hill. Moon uses one simple tool to uncover the truth and save the garage.",
-   "tags": [
-    "sea moon",
-    "mechanic karma",
-    "animated story",
-    "bob garage",
-    "clever mechanic",
-    "moonport",
-    "satisfying revenge",
-    "underdog cartoon"
-   ],
-   "music": "warm and bouncy acoustic guitar that turns tense, then builds into a triumphant upbeat finish",
-   "characters": "MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.",
-   "key_props": "Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.",
-   "locations": [
-    {
-     "look": "Bob's Garage: rustic red brick shop on Harbor Road, wooden workbench with organized vintage wrenches, open garage door overlooking warm blue ocean water, Big Betty tow truck parked outside."
-    },
-    {
-     "look": "Victor's Speed Shop: glossy modern garage across the street, polished grey concrete floor, chrome toolboxes, bright white overhead LED tubes, large neon sign."
-    },
-    {
-     "look": "Harbor Hill Road: steep cobblestone incline bordered by stone walls, palm trees, colorful seaside houses, and a panoramic view of the harbor below."
-    },
-    {
-     "look": "Town Hall Square: open seaside plaza with smooth cobblestones, a central stone fountain, wooden benches, and the old clock tower casting long afternoon shadows."
-    }
-   ],
-   "scenes": [
-    {
-     "chapter": "The Boiling Point",
-     "narration": "Moonport stopped to watch the smoke billow. Victor demanded Bob lose his garage, but Moon stepped forward holding only a small silver mirror.",
-     "action": "Harbor Hill Road. Thick white radiator steam pours from Mr. Crane's maroon vintage sedan. Victor points an accusatory finger at Bob, while Moon steps forward calmly extending an inspection mirror.",
-     "location": 2,
-     "light": "dramatic late afternoon sunlight cut by thick white steam",
-     "camera": "wide establishing shot pushing into a tight close-up of Moon's steady eyes behind his round glasses"
-    },
-    {
-     "chapter": "The Honest Diagnosis",
-     "narration": "Two days earlier, Mr. Crane paced outside Bob’s Garage, tapping his gold pocket watch. His vintage sedan always overheated on the steep harbor hill.",
-     "action": "Bob's Garage exterior. Mr. Crane snaps open his gold pocket watch, scowling impatiently as Bob wipes his brow with an oily rag beside the open hood.",
-     "location": 0,
-     "light": "bright warm morning sunlight",
-     "camera": "medium shot tracking Mr. Crane's pacing, cutting to a close-up of the clicking gold pocket watch"
-    },
-    {
-     "chapter": "",
-     "narration": "Moon pushed his black glasses up and checked the radiator hose. Bob smiled warmly and quoted fifty dollars for a simple stuck thermostat.",
-     "action": "Inside Bob's Garage. Moon pushes his glasses up with one finger, squeezing the rubber radiator hose. Bob holds up an open palm, gesturing gently to Mr. Crane.",
-     "location": 0,
-     "light": "golden harbor light streaming through the open garage bay",
-     "camera": "over-the-shoulder shot past Bob onto Moon testing the hose, ending on Bob's reassuring smile"
-    },
-    {
-     "chapter": "",
-     "narration": "Victor marched across from his speed shop, laughing loudly. He told Crane that Bob’s cheap garage was hiding a cracked, ruined engine block.",
-     "action": "Victor strides across Harbor Road, clapping his hands mockingly in his glossy black jacket. He stands between Crane and Bob, sneering down at Bob's toolbox.",
-     "location": 0,
-     "light": "direct midday sunlight with sharp shadows",
-     "camera": "low-angle tracking shot on Victor's confident walk, cutting to Bob's shocked, defensive expression"
-    },
-    {
-     "chapter": "",
-     "narration": "Victor threw big technical words around until Mr. Crane panicked. Victor promised a brand-new factory engine, guaranteed in forty-eight hours.",
-     "action": "Victor gestures wildly at the engine bay with theatrical grimaces. Mr. Crane's eyes widen with alarm as he clutches his car keys nervously.",
-     "location": 0,
-     "light": "warm natural daylight",
-     "camera": "medium two-shot of Victor dominating the conversation while Mr. Crane shrinks with worry"
-    },
-    {
-     "chapter": "",
-     "narration": "Victor slammed down a four-thousand-dollar invoice. Crane snatched his keys from Bob and warned that Moonport had no room for amateur mechanics.",
-     "action": "Victor slaps a crisp paper bill onto the car's fender. Mr. Crane yanks the brass ignition key away from Bob's outstretched hand, glaring sternly at Bob.",
-     "location": 0,
-     "light": "bright harsh daylight",
-     "camera": "close-up insert of the invoice marked '$4,000 ENGINE REPLACEMENT', tilting up to Crane snatching the keys"
-    },
-    {
-     "chapter": "",
-     "narration": "Inside the quiet garage, Bob slumped against a tire, heartbroken. Lina handed him warm coffee and watched Victor's shiny shop across the street.",
-     "action": "Bob sits dejectedly on a stack of tires, head down. Lina steps in from The Tide Cup, handing him a red ceramic coffee mug while eyeing Victor's shop suspiciously.",
-     "location": 0,
-     "light": "soft warm interior shop light with blue ocean reflections",
-     "camera": "slow pull-back shot framing Bob and Lina in the garage door frame"
-    },
-    {
-     "chapter": "The Rushed Job",
-     "narration": "Through the glass, Moon observed Victor rushing on the phone. Victor tossed unopened instruction sheets and packaging straight into the trash bin.",
-     "action": "Through the clean glass of Victor's Speed Shop, Moon watches Victor arguing into a smartphone while hurriedly bolting parts onto an engine lift and kicking cardboard boxes aside.",
-     "location": 1,
-     "light": "sterile cold neon lighting inside Victor's shop",
-     "camera": "over-the-shoulder shot from Moon's perspective across the street, zooming in through Victor's window"
-    },
-    {
-     "chapter": "",
-     "narration": "On Friday, Mr. Crane stood outside Victor’s Speed Shop. Victor proudly revved the polished engine, boasting about his four-thousand-dollar miracle.",
-     "action": "Victor stands beside the glistening maroon sedan, gunning the throttle with a smug grin. Mr. Crane inspects the gleaming chrome air filter with cautious approval.",
-     "location": 1,
-     "light": "crisp morning sunlight glinting off chrome parts",
-     "camera": "low-angle wide shot of Victor boasting with open arms before the crowd"
-    },
-    {
-     "chapter": "",
-     "narration": "Victor dared Crane to test the car up Harbor Hill, right past Bob’s Garage, to prove which shop truly owned the harbor.",
-     "action": "Victor points dramatically toward the steep cobblestone hill. Bob and Lina watch from across the road as Crane slides into the driver's seat and puts the car in gear.",
-     "location": 1,
-     "light": "bright morning light with deep shadows on the road",
-     "camera": "panning shot from Victor's arrogant pointing hand across to Bob's worried face"
-    },
-    {
-     "chapter": "The Breakdown",
-     "narration": "Halfway up the steep incline, the engine violently hissed. Thick white steam erupted through the hood, and the temperature gauge slammed into the red.",
-     "action": "Harbor Hill Road. The sedan coughs violently and stutters to a stop. Heavy clouds of boiling steam gush out from the grille as water splashes under the front bumper.",
-     "location": 2,
-     "light": "bright seaside sun contrasting with billowing white vapor",
-     "camera": "dynamic side tracking shot that shudders as the car halts, cutting to an insert of the dashboard needle pegged in the RED"
-    },
-    {
-     "chapter": "",
-     "narration": "Victor ran up the hill, sweating. Facing an enraged Mr. Crane, Victor pointed across the road and accused Bob of sabotaging the fuel.",
-     "action": "Victor sprints up the hill, his black jacket flapping. Mr. Crane coughs in the steam, red-faced with anger. Victor frantically points his finger downhill toward Bob.",
-     "location": 2,
-     "light": "dramatic sunbeams filtering through rising steam",
-     "camera": "medium shot of Victor panting and pointing, cutting to Crane's furious scowl"
-    },
-    {
-     "chapter": "",
-     "narration": "A crowd formed around the smoking car. Crane pulled out his pocket watch, threatening to shut Bob's Garage down forever unless someone gave an answer.",
-     "action": "Townspeople stop on the sidewalks. Mr. Crane aggressively shakes his pocket watch in Bob's face, demanding justice, while Bob holds up his hands in defense.",
-     "location": 2,
-     "light": "golden late afternoon rim lighting",
-     "camera": "wide crowd shot tightening quickly onto Mr. Crane confronting Bob"
-    },
-    {
-     "chapter": "The Mirror Test",
-     "narration": "Moon never raised his voice. He calmly walked past Victor, clicked open a telescoping inspection mirror, and slid it behind the front grille.",
-     "action": "Moon pushes past Victor without a word. He extends a long silver telescoping wand with a round mirror on the end, kneeling down before the steaming chrome grille.",
-     "location": 2,
-     "light": "low warm sunlight reflecting off the circular inspection mirror",
-     "camera": "low-angle tracking shot following Moon's calm steps down to a close-up of his hands sliding the mirror into the grille"
-    },
-    {
-     "chapter": "",
-     "narration": "Sunlight bounced off the small mirror. Behind the chrome bars, a sheet of clear protective shipping plastic was melted tight across the cooling fins.",
-     "action": "Through the mirror's angled reflection, the new radiator core is visible: completely sealed off by shriveled, melted clear plastic cling wrap, suffocating airflow.",
-     "location": 2,
-     "light": "bright focused beam of reflected mirror sunlight revealing the engine cavity",
-     "camera": "extreme close-up insert shot inside the mirror reflection showing the melted clear film"
-    },
-    {
-     "chapter": "",
-     "narration": "Moon used long pliers to peel away the melted plastic. He revealed a bright red warning label: remove protective film before installation.",
-     "action": "Moon slides needle-nose pliers through the slats and pulls out a scorched sheet of clear film. The bright red tab dangling from it clearly reads: 'REMOVE BEFORE INSTALL'.",
-     "location": 2,
-     "light": "direct golden afternoon light highlighting the red warning label",
-     "camera": "close-up of Moon's steady hand holding up the plastic sheet, pulling back to show the crowd gasping"
-    },
-    {
-     "chapter": "The Final Bill",
-     "narration": "Victor turned pale as the crowd gasped. Mr. Crane snatched his four-thousand-dollar check from Victor’s hand and ripped it right down the middle.",
-     "action": "Victor's jaw drops as townspeople murmur and shake their heads. Mr. Crane furiously yanks the signed check straight out of Victor's jacket pocket and tears it in two.",
-     "location": 2,
-     "light": "warm golden sunset glow over the harbor street",
-     "camera": "tight focus on Victor's shocked expression, cutting to Crane's hands tearing the check in half"
-    },
-    {
-     "chapter": "",
-     "narration": "Back at the garage, Lina handed Crane a fair receipt with a warm smile, while Bob wiped away a happy tear beside Moon.",
-     "action": "Outside Bob's Garage. The repaired sedan idles smoothly. Lina hands Mr. Crane a neat fifty-dollar receipt. Bob dabs a tear with his yellow sleeve, while Moon offers his quiet half-smile.",
-     "location": 0,
-     "light": "gorgeous golden-hour sunset reflecting off the harbor water",
-     "camera": "slow panning wide shot from Lina and Crane across to Bob hugging Moon beside Big Betty"
-    }
-   ],
-   "kind": "film",
-   "aspect": "16:9",
-   "shots": [
-    {
-     "chapter": "The Boiling Point",
-     "narration": "Moonport stopped to watch the smoke billow. Victor demanded Bob lose his garage, but Moon stepped forward holding only a small silver mirror.",
-     "action": "Harbor Hill Road. Thick white radiator steam pours from Mr. Crane's maroon vintage sedan. Victor points an accusatory finger at Bob, while Moon steps forward calmly extending an inspection mirror.",
-     "location": 2,
-     "light": "dramatic late afternoon sunlight cut by thick white steam",
-     "camera": "wide establishing shot pushing into a tight close-up of Moon's steady eyes behind his round glasses"
-    },
-    {
-     "chapter": "The Honest Diagnosis",
-     "narration": "Two days earlier, Mr. Crane paced outside Bob’s Garage, tapping his gold pocket watch. His vintage sedan always overheated on the steep harbor hill.",
-     "action": "Bob's Garage exterior. Mr. Crane snaps open his gold pocket watch, scowling impatiently as Bob wipes his brow with an oily rag beside the open hood.",
-     "location": 0,
-     "light": "bright warm morning sunlight",
-     "camera": "medium shot tracking Mr. Crane's pacing, cutting to a close-up of the clicking gold pocket watch"
-    },
-    {
-     "chapter": "",
-     "narration": "Moon pushed his black glasses up and checked the radiator hose. Bob smiled warmly and quoted fifty dollars for a simple stuck thermostat.",
-     "action": "Inside Bob's Garage. Moon pushes his glasses up with one finger, squeezing the rubber radiator hose. Bob holds up an open palm, gesturing gently to Mr. Crane.",
-     "location": 0,
-     "light": "golden harbor light streaming through the open garage bay",
-     "camera": "over-the-shoulder shot past Bob onto Moon testing the hose, ending on Bob's reassuring smile"
-    },
-    {
-     "chapter": "",
-     "narration": "Victor marched across from his speed shop, laughing loudly. He told Crane that Bob’s cheap garage was hiding a cracked, ruined engine block.",
-     "action": "Victor strides across Harbor Road, clapping his hands mockingly in his glossy black jacket. He stands between Crane and Bob, sneering down at Bob's toolbox.",
-     "location": 0,
-     "light": "direct midday sunlight with sharp shadows",
-     "camera": "low-angle tracking shot on Victor's confident walk, cutting to Bob's shocked, defensive expression"
-    },
-    {
-     "chapter": "",
-     "narration": "Victor threw big technical words around until Mr. Crane panicked. Victor promised a brand-new factory engine, guaranteed in forty-eight hours.",
-     "action": "Victor gestures wildly at the engine bay with theatrical grimaces. Mr. Crane's eyes widen with alarm as he clutches his car keys nervously.",
-     "location": 0,
-     "light": "warm natural daylight",
-     "camera": "medium two-shot of Victor dominating the conversation while Mr. Crane shrinks with worry"
-    },
-    {
-     "chapter": "",
-     "narration": "Victor slammed down a four-thousand-dollar invoice. Crane snatched his keys from Bob and warned that Moonport had no room for amateur mechanics.",
-     "action": "Victor slaps a crisp paper bill onto the car's fender. Mr. Crane yanks the brass ignition key away from Bob's outstretched hand, glaring sternly at Bob.",
-     "location": 0,
-     "light": "bright harsh daylight",
-     "camera": "close-up insert of the invoice marked '$4,000 ENGINE REPLACEMENT', tilting up to Crane snatching the keys"
-    },
-    {
-     "chapter": "",
-     "narration": "Inside the quiet garage, Bob slumped against a tire, heartbroken. Lina handed him warm coffee and watched Victor's shiny shop across the street.",
-     "action": "Bob sits dejectedly on a stack of tires, head down. Lina steps in from The Tide Cup, handing him a red ceramic coffee mug while eyeing Victor's shop suspiciously.",
-     "location": 0,
-     "light": "soft warm interior shop light with blue ocean reflections",
-     "camera": "slow pull-back shot framing Bob and Lina in the garage door frame"
-    },
-    {
-     "chapter": "The Rushed Job",
-     "narration": "Through the glass, Moon observed Victor rushing on the phone. Victor tossed unopened instruction sheets and packaging straight into the trash bin.",
-     "action": "Through the clean glass of Victor's Speed Shop, Moon watches Victor arguing into a smartphone while hurriedly bolting parts onto an engine lift and kicking cardboard boxes aside.",
-     "location": 1,
-     "light": "sterile cold neon lighting inside Victor's shop",
-     "camera": "over-the-shoulder shot from Moon's perspective across the street, zooming in through Victor's window"
-    },
-    {
-     "chapter": "",
-     "narration": "On Friday, Mr. Crane stood outside Victor’s Speed Shop. Victor proudly revved the polished engine, boasting about his four-thousand-dollar miracle.",
-     "action": "Victor stands beside the glistening maroon sedan, gunning the throttle with a smug grin. Mr. Crane inspects the gleaming chrome air filter with cautious approval.",
-     "location": 1,
-     "light": "crisp morning sunlight glinting off chrome parts",
-     "camera": "low-angle wide shot of Victor boasting with open arms before the crowd"
-    },
-    {
-     "chapter": "",
-     "narration": "Victor dared Crane to test the car up Harbor Hill, right past Bob’s Garage, to prove which shop truly owned the harbor.",
-     "action": "Victor points dramatically toward the steep cobblestone hill. Bob and Lina watch from across the road as Crane slides into the driver's seat and puts the car in gear.",
-     "location": 1,
-     "light": "bright morning light with deep shadows on the road",
-     "camera": "panning shot from Victor's arrogant pointing hand across to Bob's worried face"
-    },
-    {
-     "chapter": "The Breakdown",
-     "narration": "Halfway up the steep incline, the engine violently hissed. Thick white steam erupted through the hood, and the temperature gauge slammed into the red.",
-     "action": "Harbor Hill Road. The sedan coughs violently and stutters to a stop. Heavy clouds of boiling steam gush out from the grille as water splashes under the front bumper.",
-     "location": 2,
-     "light": "bright seaside sun contrasting with billowing white vapor",
-     "camera": "dynamic side tracking shot that shudders as the car halts, cutting to an insert of the dashboard needle pegged in the RED"
-    },
-    {
-     "chapter": "",
-     "narration": "Victor ran up the hill, sweating. Facing an enraged Mr. Crane, Victor pointed across the road and accused Bob of sabotaging the fuel.",
-     "action": "Victor sprints up the hill, his black jacket flapping. Mr. Crane coughs in the steam, red-faced with anger. Victor frantically points his finger downhill toward Bob.",
-     "location": 2,
-     "light": "dramatic sunbeams filtering through rising steam",
-     "camera": "medium shot of Victor panting and pointing, cutting to Crane's furious scowl"
-    },
-    {
-     "chapter": "",
-     "narration": "A crowd formed around the smoking car. Crane pulled out his pocket watch, threatening to shut Bob's Garage down forever unless someone gave an answer.",
-     "action": "Townspeople stop on the sidewalks. Mr. Crane aggressively shakes his pocket watch in Bob's face, demanding justice, while Bob holds up his hands in defense.",
-     "location": 2,
-     "light": "golden late afternoon rim lighting",
-     "camera": "wide crowd shot tightening quickly onto Mr. Crane confronting Bob"
-    },
-    {
-     "chapter": "The Mirror Test",
-     "narration": "Moon never raised his voice. He calmly walked past Victor, clicked open a telescoping inspection mirror, and slid it behind the front grille.",
-     "action": "Moon pushes past Victor without a word. He extends a long silver telescoping wand with a round mirror on the end, kneeling down before the steaming chrome grille.",
-     "location": 2,
-     "light": "low warm sunlight reflecting off the circular inspection mirror",
-     "camera": "low-angle tracking shot following Moon's calm steps down to a close-up of his hands sliding the mirror into the grille"
-    },
-    {
-     "chapter": "",
-     "narration": "Sunlight bounced off the small mirror. Behind the chrome bars, a sheet of clear protective shipping plastic was melted tight across the cooling fins.",
-     "action": "Through the mirror's angled reflection, the new radiator core is visible: completely sealed off by shriveled, melted clear plastic cling wrap, suffocating airflow.",
-     "location": 2,
-     "light": "bright focused beam of reflected mirror sunlight revealing the engine cavity",
-     "camera": "extreme close-up insert shot inside the mirror reflection showing the melted clear film"
-    },
-    {
-     "chapter": "",
-     "narration": "Moon used long pliers to peel away the melted plastic. He revealed a bright red warning label: remove protective film before installation.",
-     "action": "Moon slides needle-nose pliers through the slats and pulls out a scorched sheet of clear film. The bright red tab dangling from it clearly reads: 'REMOVE BEFORE INSTALL'.",
-     "location": 2,
-     "light": "direct golden afternoon light highlighting the red warning label",
-     "camera": "close-up of Moon's steady hand holding up the plastic sheet, pulling back to show the crowd gasping"
-    },
-    {
-     "chapter": "The Final Bill",
-     "narration": "Victor turned pale as the crowd gasped. Mr. Crane snatched his four-thousand-dollar check from Victor’s hand and ripped it right down the middle.",
-     "action": "Victor's jaw drops as townspeople murmur and shake their heads. Mr. Crane furiously yanks the signed check straight out of Victor's jacket pocket and tears it in two.",
-     "location": 2,
-     "light": "warm golden sunset glow over the harbor street",
-     "camera": "tight focus on Victor's shocked expression, cutting to Crane's hands tearing the check in half"
-    },
-    {
-     "chapter": "",
-     "narration": "Back at the garage, Lina handed Crane a fair receipt with a warm smile, while Bob wiped away a happy tear beside Moon.",
-     "action": "Outside Bob's Garage. The repaired sedan idles smoothly. Lina hands Mr. Crane a neat fifty-dollar receipt. Bob dabs a tear with his yellow sleeve, while Moon offers his quiet half-smile.",
-     "location": 0,
-     "light": "gorgeous golden-hour sunset reflecting off the harbor water",
-     "camera": "slow panning wide shot from Lina and Crane across to Bob hugging Moon beside Big Betty"
-    }
-   ],
-   "clips": [
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: dramatic late afternoon sunlight cut by thick white steam\nCAMERA: 16:9 widescreen, cinematic, wide establishing shot pushing into a tight close-up of Moon's steady eyes behind his round glasses. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Road: steep cobblestone incline bordered by stone walls, palm trees, colorful seaside houses, and a panoramic view of the harbor below.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Harbor Hill Road. Thick white radiator steam pours from Mr. Crane's maroon vintage sedan. Victor points an accusatory finger at Bob, while Moon steps forward calmly extending an inspection mirror.\nNo subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright warm morning sunlight\nCAMERA: 16:9 widescreen, cinematic, medium shot tracking Mr. Crane's pacing, cutting to a close-up of the clicking gold pocket watch. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: rustic red brick shop on Harbor Road, wooden workbench with organized vintage wrenches, open garage door overlooking warm blue ocean water, Big Betty tow truck parked outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Bob's Garage exterior. Mr. Crane snaps open his gold pocket watch, scowling impatiently as Bob wipes his brow with an oily rag beside the open hood.\nNo subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: golden harbor light streaming through the open garage bay\nCAMERA: 16:9 widescreen, cinematic, over-the-shoulder shot past Bob onto Moon testing the hose, ending on Bob's reassuring smile. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: rustic red brick shop on Harbor Road, wooden workbench with organized vintage wrenches, open garage door overlooking warm blue ocean water, Big Betty tow truck parked outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Inside Bob's Garage. Moon pushes his glasses up with one finger, squeezing the rubber radiator hose. Bob holds up an open palm, gesturing gently to Mr. Crane.\nNo subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: direct midday sunlight with sharp shadows\nCAMERA: 16:9 widescreen, cinematic, low-angle tracking shot on Victor's confident walk, cutting to Bob's shocked, defensive expression. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: rustic red brick shop on Harbor Road, wooden workbench with organized vintage wrenches, open garage door overlooking warm blue ocean water, Big Betty tow truck parked outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Victor strides across Harbor Road, clapping his hands mockingly in his glossy black jacket. He stands between Crane and Bob, sneering down at Bob's toolbox.\nNo subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: warm natural daylight\nCAMERA: 16:9 widescreen, cinematic, medium two-shot of Victor dominating the conversation while Mr. Crane shrinks with worry. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: rustic red brick shop on Harbor Road, wooden workbench with organized vintage wrenches, open garage door overlooking warm blue ocean water, Big Betty tow truck parked outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Victor gestures wildly at the engine bay with theatrical grimaces. Mr. Crane's eyes widen with alarm as he clutches his car keys nervously.\nNo subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright harsh daylight\nCAMERA: 16:9 widescreen, cinematic, close-up insert of the invoice marked '$4,000 ENGINE REPLACEMENT', tilting up to Crane snatching the keys. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: rustic red brick shop on Harbor Road, wooden workbench with organized vintage wrenches, open garage door overlooking warm blue ocean water, Big Betty tow truck parked outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Victor slaps a crisp paper bill onto the car's fender. Mr. Crane yanks the brass ignition key away from Bob's outstretched hand, glaring sternly at Bob.\nNo subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: soft warm interior shop light with blue ocean reflections\nCAMERA: 16:9 widescreen, cinematic, slow pull-back shot framing Bob and Lina in the garage door frame. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: rustic red brick shop on Harbor Road, wooden workbench with organized vintage wrenches, open garage door overlooking warm blue ocean water, Big Betty tow truck parked outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Bob sits dejectedly on a stack of tires, head down. Lina steps in from The Tide Cup, handing him a red ceramic coffee mug while eyeing Victor's shop suspiciously.\nNo subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: sterile cold neon lighting inside Victor's shop\nCAMERA: 16:9 widescreen, cinematic, over-the-shoulder shot from Moon's perspective across the street, zooming in through Victor's window. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Victor's Speed Shop: glossy modern garage across the street, polished grey concrete floor, chrome toolboxes, bright white overhead LED tubes, large neon sign.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Through the clean glass of Victor's Speed Shop, Moon watches Victor arguing into a smartphone while hurriedly bolting parts onto an engine lift and kicking cardboard boxes aside.\nNo subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: crisp morning sunlight glinting off chrome parts\nCAMERA: 16:9 widescreen, cinematic, low-angle wide shot of Victor boasting with open arms before the crowd. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Victor's Speed Shop: glossy modern garage across the street, polished grey concrete floor, chrome toolboxes, bright white overhead LED tubes, large neon sign.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Victor stands beside the glistening maroon sedan, gunning the throttle with a smug grin. Mr. Crane inspects the gleaming chrome air filter with cautious approval.\nNo subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright morning light with deep shadows on the road\nCAMERA: 16:9 widescreen, cinematic, panning shot from Victor's arrogant pointing hand across to Bob's worried face. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Victor's Speed Shop: glossy modern garage across the street, polished grey concrete floor, chrome toolboxes, bright white overhead LED tubes, large neon sign.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Victor points dramatically toward the steep cobblestone hill. Bob and Lina watch from across the road as Crane slides into the driver's seat and puts the car in gear.\nNo subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright seaside sun contrasting with billowing white vapor\nCAMERA: 16:9 widescreen, cinematic, dynamic side tracking shot that shudders as the car halts, cutting to an insert of the dashboard needle pegged in the RED. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Road: steep cobblestone incline bordered by stone walls, palm trees, colorful seaside houses, and a panoramic view of the harbor below.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Harbor Hill Road. The sedan coughs violently and stutters to a stop. Heavy clouds of boiling steam gush out from the grille as water splashes under the front bumper.\nNo subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: dramatic sunbeams filtering through rising steam\nCAMERA: 16:9 widescreen, cinematic, medium shot of Victor panting and pointing, cutting to Crane's furious scowl. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Road: steep cobblestone incline bordered by stone walls, palm trees, colorful seaside houses, and a panoramic view of the harbor below.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Victor sprints up the hill, his black jacket flapping. Mr. Crane coughs in the steam, red-faced with anger. Victor frantically points his finger downhill toward Bob.\nNo subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: golden late afternoon rim lighting\nCAMERA: 16:9 widescreen, cinematic, wide crowd shot tightening quickly onto Mr. Crane confronting Bob. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Road: steep cobblestone incline bordered by stone walls, palm trees, colorful seaside houses, and a panoramic view of the harbor below.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Townspeople stop on the sidewalks. Mr. Crane aggressively shakes his pocket watch in Bob's face, demanding justice, while Bob holds up his hands in defense.\nNo subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: low warm sunlight reflecting off the circular inspection mirror\nCAMERA: 16:9 widescreen, cinematic, low-angle tracking shot following Moon's calm steps down to a close-up of his hands sliding the mirror into the grille. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Road: steep cobblestone incline bordered by stone walls, palm trees, colorful seaside houses, and a panoramic view of the harbor below.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Moon pushes past Victor without a word. He extends a long silver telescoping wand with a round mirror on the end, kneeling down before the steaming chrome grille.\nNo subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright focused beam of reflected mirror sunlight revealing the engine cavity\nCAMERA: 16:9 widescreen, cinematic, extreme close-up insert shot inside the mirror reflection showing the melted clear film. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Road: steep cobblestone incline bordered by stone walls, palm trees, colorful seaside houses, and a panoramic view of the harbor below.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Through the mirror's angled reflection, the new radiator core is visible: completely sealed off by shriveled, melted clear plastic cling wrap, suffocating airflow.\nNo subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: direct golden afternoon light highlighting the red warning label\nCAMERA: 16:9 widescreen, cinematic, close-up of Moon's steady hand holding up the plastic sheet, pulling back to show the crowd gasping. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Road: steep cobblestone incline bordered by stone walls, palm trees, colorful seaside houses, and a panoramic view of the harbor below.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Moon slides needle-nose pliers through the slats and pulls out a scorched sheet of clear film. The bright red tab dangling from it clearly reads: 'REMOVE BEFORE INSTALL'.\nNo subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: warm golden sunset glow over the harbor street\nCAMERA: 16:9 widescreen, cinematic, tight focus on Victor's shocked expression, cutting to Crane's hands tearing the check in half. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Road: steep cobblestone incline bordered by stone walls, palm trees, colorful seaside houses, and a panoramic view of the harbor below.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Victor's jaw drops as townspeople murmur and shake their heads. Mr. Crane furiously yanks the signed check straight out of Victor's jacket pocket and tears it in two.\nNo subtitles, no on-screen text, no logos.",
-    "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: gorgeous golden-hour sunset reflecting off the harbor water\nCAMERA: 16:9 widescreen, cinematic, slow panning wide shot from Lina and Crane across to Bob hugging Moon beside Big Betty. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: rustic red brick shop on Harbor Road, wooden workbench with organized vintage wrenches, open garage door overlooking warm blue ocean water, Big Betty tow truck parked outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Outside Bob's Garage. The repaired sedan idles smoothly. Lina hands Mr. Crane a neat fifty-dollar receipt. Bob dabs a tear with his yellow sleeve, while Moon offers his quiet half-smile.\nNo subtitles, no on-screen text, no logos."
-   ]
-  },
-  "clips": [],
-  "status": "generating",
-  "posted": [],
-  "gen": [
-   {
-    "id": "task_OwVzmLB92UyOY6vyJ06UOYECgcymmsxm",
-    "t": 1798364811.5960417,
-    "file": "BAACAgQAAxkDAAIMhWsw4RgHSGkSwp0_6I7KSgNdbLH1AAKaHQACC1uJUU2EdMDvzLD-PQQ"
-   },
-   {
-    "id": "task_nmg0ycB6SW191WPysHU4oNjC6PZbVn1N",
-    "t": 1798370334.5077343,
-    "file": "BAACAgQAAxkDAAIMm2sw9nIFeta7ZuJy6Vx306C3nPqQAAK6HQACC1uJUVJJGQ398AoMPQQ"
-   },
-   {
-    "id": "task_7AHiUOUzAlZhEwMTeY5F6Bk1jAh1PUdx",
-    "t": 1798382682.2413442,
-    "file": "BAACAgQAAxkDAAIM0GsxKDgY2s9dviboDmSLEQABQLGp2QACFR4AAgtbiVEvpSbnIBSGmz0E"
-   },
-   {
-    "id": "task_B9L7TLRCdc8vgeEDvYOYDIWIXeG8Ysg1",
-    "t": 1798384569.5591393,
-    "file": "BAACAgQAAxkDAAIM12sxL0dnTtrUtdlL9wKGpP8vTlVSAAIhHgACC1uJUXB7X3AjIJzhPQQ"
-   },
-   {
-    "id": "task_rMuwdGg2elhc8jALZiRa9iFRWyy4YDbk",
-    "t": 1798362944.532594,
-    "file": "BAACAgQAAxkDAAIMfWsw2YqTIMHyaW_AdLh5a3pO6-ZqAAKIHQACC1uJUW1JV0C0m2YhPQQ"
-   },
-   {
-    "id": "task_tpZ1C5MHgRcEB829s7BrNrrGAlPdz4CK",
-    "t": 1798391077.9788802,
-    "file": "BAACAgQAAxkDAAIM72sxSIQzv5LaBF76iBgg-esGYJL_AALqIQACC1uRUUtcCCsraZYjPQQ"
-   },
-   {
-    "id": "task_LIqQ38WTNaeTGlDvvCkYaQTZ0Vx05Eqf",
-    "t": 1798378203.4582622,
-    "file": "BAACAgQAAxkDAAIMumsxFYbFqnUqzQzGBeQxKT5LE9-TAALwHQACC1uJUWsvk7boFUz5PQQ"
-   },
-   {
-    "id": "task_vg5IWnkOWxcYUqWFI67J5ByPcU5FODL0",
-    "t": 1798388309.2670815,
-    "file": "BAACAgQAAxkDAAIM5WsxPZRjS2qeP-Sso5Crrg6dG0z1AAJeHgACC1uJUUVmfIlvLjZYPQQ"
-   },
-   {
-    "id": "task_ui4an0lF6YbgNI3sfIRL1jx7FC7BjlRj",
-    "t": 1798376106.9546466,
-    "file": "BAACAgQAAxkDAAIMs2sxEEjAL4Sna-5HX984voG9GlCfAALmHQACC1uJUQQZ4SBOn8pvPQQ"
-   },
-   {
-    "id": "task_1VODuMF7Q3jfvokr1bWylDc3MDMV5KeJ",
-    "t": 1798372241.3091714,
-    "file": "BAACAgQAAxkDAAIMoWsw_YE4JS_QK68LNWWxGCNYleItAALNHQACC1uJUVrgHmHG5_vOPQQ"
-   },
-   {
-    "id": "task_TNHCPhwDVqWTqnh5M383BloAQMyOluQ8",
-    "t": 1798374252.5075135,
-    "file": "BAACAgQAAxkDAAIMq2sxCFao-wQ5MXUU47sHeQWkTMAMAALdHQACC1uJUR5OQ_UOwqjYPQQ"
-   },
-   {
-    "id": "task_Tyw53Kjo77irC0YDGlU46NaNK8NErw9G",
-    "t": 1798401768.5485275,
-    "file": "BAACAgQAAxkDAAINJGsxcaBQU9q3XuHazUOWrAABV_dzqwACJSIAAgtbkVFaqhTMAkIkiD0E"
-   },
-   {
-    "id": "task_pXqQStcOu8DWiMkTh2abBoEgPrpPlKLy",
-    "t": 1798395399.432673,
-    "file": "BAACAgQAAxkDAAINAWsxWhNe5tPgyPaiooDsB16iSQABCAAC-iEAAgtbkVFQspjFeFiufj0E"
-   },
-   {
-    "id": "task_7AsBPM4rDqiSulKpPOiqKQEgXx8tkATH",
-    "t": 1798393488.4931908,
-    "file": "BAACAgQAAxkDAAIM-msxUsImtNTOQ4zOLKiM8Wz4RBgOAALwIQACC1uRUakynaIPqyJUPQQ"
-   },
-   {
-    "id": null,
-    "t": 1798402878.0903814
-   },
-   {
-    "id": "task_nSKBLiPzKUUfo3kWWu3D9KFTFSLDDC6Q",
-    "t": 1798366631.4733229,
-    "file": "BAACAgQAAxkDAAIMjGsw6CrrFtAQLzTwBXsOUyXfB65lAAKhHQACC1uJUS_C-YF9NafVPQQ"
-   },
-   {
-    "id": "task_cZY0YScxzvl0ctHVoYAjp7hvmAVngVkc",
-    "t": 1798368495.4602134,
-    "file": "BAACAgQAAxkDAAIMk2sw7xiNfheUcQhbXQ-z2_4Q4-C_AAKsHQACC1uJUeB71Ehjfgl5PQQ"
-   },
-   {
-    "id": "task_E53oyd9DQDqYvS1SFcbrG7cmsLdUyZxR",
-    "t": 1798386482.9254947,
-    "file": "BAACAgQAAxkDAAIM3msxNlZy2KUb-CypsG6Iyqg2L1CzAAIsHgACC1uJUbQGt9zk4aKEPQQ"
-   }
-  ],
-  "assets": {
-   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_YF96v6gWz1uJoVZ8NzOmqNNABRdwrD3B/output_47c78c5ec8de44afbf7c7bd707cf9e83.png",
-   "locs": [
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_QOqTZmV09RFuMBqQ2ZCJKPqg74qS4CSx/output_f2fc72356d7a4bc2b98c87683d641990.png",
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_SZoDwTtW2xiLiXWjkxU5RHUVgRuD1oS1/output_194fc00194ab43dabaa4e6c4efcc736e.png",
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_yGqlFgxakjmcrDFW1HAjySzfxRIuSNqj/output_1c9c2bcd2c6c40f79859849caddf2505.png",
-    "https://platform-outputs.agnes-ai.space/images/t2i/task_AjqIoHIVPlrqXrprRyeQRqJRyZmd4Fll/output_f0a007942353402baebb8c6541966584.png"
-   ]
-  }
- },
+ "job": null,
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -4722,5 +4273,375 @@
  ],
  "film_slot": "2026-12-27",
  "film_owed": true,
- "yt_day": "2026-12-27"
+ "yt_day": "2026-12-27",
+ "films_ready": [
+  {
+   "idea": {
+    "title": "Rival Mechanic Charged $4,000 Until A Mirror Revealed The Truth",
+    "description": "A rival mechanic claims Bob's garage ruined a wealthy landlord's vintage car. Victor charges thousands for a brand-new engine that quickly overheats on Harbor Hill. Moon uses one simple tool to uncover the truth and save the garage.",
+    "tags": [
+     "sea moon",
+     "mechanic karma",
+     "animated story",
+     "bob garage",
+     "clever mechanic",
+     "moonport",
+     "satisfying revenge",
+     "underdog cartoon"
+    ],
+    "music": "warm and bouncy acoustic guitar that turns tense, then builds into a triumphant upbeat finish",
+    "characters": "MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.",
+    "key_props": "Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.",
+    "locations": [
+     {
+      "look": "Bob's Garage: rustic red brick shop on Harbor Road, wooden workbench with organized vintage wrenches, open garage door overlooking warm blue ocean water, Big Betty tow truck parked outside."
+     },
+     {
+      "look": "Victor's Speed Shop: glossy modern garage across the street, polished grey concrete floor, chrome toolboxes, bright white overhead LED tubes, large neon sign."
+     },
+     {
+      "look": "Harbor Hill Road: steep cobblestone incline bordered by stone walls, palm trees, colorful seaside houses, and a panoramic view of the harbor below."
+     },
+     {
+      "look": "Town Hall Square: open seaside plaza with smooth cobblestones, a central stone fountain, wooden benches, and the old clock tower casting long afternoon shadows."
+     }
+    ],
+    "scenes": [
+     {
+      "chapter": "The Boiling Point",
+      "narration": "Moonport stopped to watch the smoke billow. Victor demanded Bob lose his garage, but Moon stepped forward holding only a small silver mirror.",
+      "action": "Harbor Hill Road. Thick white radiator steam pours from Mr. Crane's maroon vintage sedan. Victor points an accusatory finger at Bob, while Moon steps forward calmly extending an inspection mirror.",
+      "location": 2,
+      "light": "dramatic late afternoon sunlight cut by thick white steam",
+      "camera": "wide establishing shot pushing into a tight close-up of Moon's steady eyes behind his round glasses"
+     },
+     {
+      "chapter": "The Honest Diagnosis",
+      "narration": "Two days earlier, Mr. Crane paced outside Bob’s Garage, tapping his gold pocket watch. His vintage sedan always overheated on the steep harbor hill.",
+      "action": "Bob's Garage exterior. Mr. Crane snaps open his gold pocket watch, scowling impatiently as Bob wipes his brow with an oily rag beside the open hood.",
+      "location": 0,
+      "light": "bright warm morning sunlight",
+      "camera": "medium shot tracking Mr. Crane's pacing, cutting to a close-up of the clicking gold pocket watch"
+     },
+     {
+      "chapter": "",
+      "narration": "Moon pushed his black glasses up and checked the radiator hose. Bob smiled warmly and quoted fifty dollars for a simple stuck thermostat.",
+      "action": "Inside Bob's Garage. Moon pushes his glasses up with one finger, squeezing the rubber radiator hose. Bob holds up an open palm, gesturing gently to Mr. Crane.",
+      "location": 0,
+      "light": "golden harbor light streaming through the open garage bay",
+      "camera": "over-the-shoulder shot past Bob onto Moon testing the hose, ending on Bob's reassuring smile"
+     },
+     {
+      "chapter": "",
+      "narration": "Victor marched across from his speed shop, laughing loudly. He told Crane that Bob’s cheap garage was hiding a cracked, ruined engine block.",
+      "action": "Victor strides across Harbor Road, clapping his hands mockingly in his glossy black jacket. He stands between Crane and Bob, sneering down at Bob's toolbox.",
+      "location": 0,
+      "light": "direct midday sunlight with sharp shadows",
+      "camera": "low-angle tracking shot on Victor's confident walk, cutting to Bob's shocked, defensive expression"
+     },
+     {
+      "chapter": "",
+      "narration": "Victor threw big technical words around until Mr. Crane panicked. Victor promised a brand-new factory engine, guaranteed in forty-eight hours.",
+      "action": "Victor gestures wildly at the engine bay with theatrical grimaces. Mr. Crane's eyes widen with alarm as he clutches his car keys nervously.",
+      "location": 0,
+      "light": "warm natural daylight",
+      "camera": "medium two-shot of Victor dominating the conversation while Mr. Crane shrinks with worry"
+     },
+     {
+      "chapter": "",
+      "narration": "Victor slammed down a four-thousand-dollar invoice. Crane snatched his keys from Bob and warned that Moonport had no room for amateur mechanics.",
+      "action": "Victor slaps a crisp paper bill onto the car's fender. Mr. Crane yanks the brass ignition key away from Bob's outstretched hand, glaring sternly at Bob.",
+      "location": 0,
+      "light": "bright harsh daylight",
+      "camera": "close-up insert of the invoice marked '$4,000 ENGINE REPLACEMENT', tilting up to Crane snatching the keys"
+     },
+     {
+      "chapter": "",
+      "narration": "Inside the quiet garage, Bob slumped against a tire, heartbroken. Lina handed him warm coffee and watched Victor's shiny shop across the street.",
+      "action": "Bob sits dejectedly on a stack of tires, head down. Lina steps in from The Tide Cup, handing him a red ceramic coffee mug while eyeing Victor's shop suspiciously.",
+      "location": 0,
+      "light": "soft warm interior shop light with blue ocean reflections",
+      "camera": "slow pull-back shot framing Bob and Lina in the garage door frame"
+     },
+     {
+      "chapter": "The Rushed Job",
+      "narration": "Through the glass, Moon observed Victor rushing on the phone. Victor tossed unopened instruction sheets and packaging straight into the trash bin.",
+      "action": "Through the clean glass of Victor's Speed Shop, Moon watches Victor arguing into a smartphone while hurriedly bolting parts onto an engine lift and kicking cardboard boxes aside.",
+      "location": 1,
+      "light": "sterile cold neon lighting inside Victor's shop",
+      "camera": "over-the-shoulder shot from Moon's perspective across the street, zooming in through Victor's window"
+     },
+     {
+      "chapter": "",
+      "narration": "On Friday, Mr. Crane stood outside Victor’s Speed Shop. Victor proudly revved the polished engine, boasting about his four-thousand-dollar miracle.",
+      "action": "Victor stands beside the glistening maroon sedan, gunning the throttle with a smug grin. Mr. Crane inspects the gleaming chrome air filter with cautious approval.",
+      "location": 1,
+      "light": "crisp morning sunlight glinting off chrome parts",
+      "camera": "low-angle wide shot of Victor boasting with open arms before the crowd"
+     },
+     {
+      "chapter": "",
+      "narration": "Victor dared Crane to test the car up Harbor Hill, right past Bob’s Garage, to prove which shop truly owned the harbor.",
+      "action": "Victor points dramatically toward the steep cobblestone hill. Bob and Lina watch from across the road as Crane slides into the driver's seat and puts the car in gear.",
+      "location": 1,
+      "light": "bright morning light with deep shadows on the road",
+      "camera": "panning shot from Victor's arrogant pointing hand across to Bob's worried face"
+     },
+     {
+      "chapter": "The Breakdown",
+      "narration": "Halfway up the steep incline, the engine violently hissed. Thick white steam erupted through the hood, and the temperature gauge slammed into the red.",
+      "action": "Harbor Hill Road. The sedan coughs violently and stutters to a stop. Heavy clouds of boiling steam gush out from the grille as water splashes under the front bumper.",
+      "location": 2,
+      "light": "bright seaside sun contrasting with billowing white vapor",
+      "camera": "dynamic side tracking shot that shudders as the car halts, cutting to an insert of the dashboard needle pegged in the RED"
+     },
+     {
+      "chapter": "",
+      "narration": "Victor ran up the hill, sweating. Facing an enraged Mr. Crane, Victor pointed across the road and accused Bob of sabotaging the fuel.",
+      "action": "Victor sprints up the hill, his black jacket flapping. Mr. Crane coughs in the steam, red-faced with anger. Victor frantically points his finger downhill toward Bob.",
+      "location": 2,
+      "light": "dramatic sunbeams filtering through rising steam",
+      "camera": "medium shot of Victor panting and pointing, cutting to Crane's furious scowl"
+     },
+     {
+      "chapter": "",
+      "narration": "A crowd formed around the smoking car. Crane pulled out his pocket watch, threatening to shut Bob's Garage down forever unless someone gave an answer.",
+      "action": "Townspeople stop on the sidewalks. Mr. Crane aggressively shakes his pocket watch in Bob's face, demanding justice, while Bob holds up his hands in defense.",
+      "location": 2,
+      "light": "golden late afternoon rim lighting",
+      "camera": "wide crowd shot tightening quickly onto Mr. Crane confronting Bob"
+     },
+     {
+      "chapter": "The Mirror Test",
+      "narration": "Moon never raised his voice. He calmly walked past Victor, clicked open a telescoping inspection mirror, and slid it behind the front grille.",
+      "action": "Moon pushes past Victor without a word. He extends a long silver telescoping wand with a round mirror on the end, kneeling down before the steaming chrome grille.",
+      "location": 2,
+      "light": "low warm sunlight reflecting off the circular inspection mirror",
+      "camera": "low-angle tracking shot following Moon's calm steps down to a close-up of his hands sliding the mirror into the grille"
+     },
+     {
+      "chapter": "",
+      "narration": "Sunlight bounced off the small mirror. Behind the chrome bars, a sheet of clear protective shipping plastic was melted tight across the cooling fins.",
+      "action": "Through the mirror's angled reflection, the new radiator core is visible: completely sealed off by shriveled, melted clear plastic cling wrap, suffocating airflow.",
+      "location": 2,
+      "light": "bright focused beam of reflected mirror sunlight revealing the engine cavity",
+      "camera": "extreme close-up insert shot inside the mirror reflection showing the melted clear film"
+     },
+     {
+      "chapter": "",
+      "narration": "Moon used long pliers to peel away the melted plastic. He revealed a bright red warning label: remove protective film before installation.",
+      "action": "Moon slides needle-nose pliers through the slats and pulls out a scorched sheet of clear film. The bright red tab dangling from it clearly reads: 'REMOVE BEFORE INSTALL'.",
+      "location": 2,
+      "light": "direct golden afternoon light highlighting the red warning label",
+      "camera": "close-up of Moon's steady hand holding up the plastic sheet, pulling back to show the crowd gasping"
+     },
+     {
+      "chapter": "The Final Bill",
+      "narration": "Victor turned pale as the crowd gasped. Mr. Crane snatched his four-thousand-dollar check from Victor’s hand and ripped it right down the middle.",
+      "action": "Victor's jaw drops as townspeople murmur and shake their heads. Mr. Crane furiously yanks the signed check straight out of Victor's jacket pocket and tears it in two.",
+      "location": 2,
+      "light": "warm golden sunset glow over the harbor street",
+      "camera": "tight focus on Victor's shocked expression, cutting to Crane's hands tearing the check in half"
+     },
+     {
+      "chapter": "",
+      "narration": "Back at the garage, Lina handed Crane a fair receipt with a warm smile, while Bob wiped away a happy tear beside Moon.",
+      "action": "Outside Bob's Garage. The repaired sedan idles smoothly. Lina hands Mr. Crane a neat fifty-dollar receipt. Bob dabs a tear with his yellow sleeve, while Moon offers his quiet half-smile.",
+      "location": 0,
+      "light": "gorgeous golden-hour sunset reflecting off the harbor water",
+      "camera": "slow panning wide shot from Lina and Crane across to Bob hugging Moon beside Big Betty"
+     }
+    ],
+    "kind": "film",
+    "aspect": "16:9",
+    "shots": [
+     {
+      "chapter": "The Boiling Point",
+      "narration": "Moonport stopped to watch the smoke billow. Victor demanded Bob lose his garage, but Moon stepped forward holding only a small silver mirror.",
+      "action": "Harbor Hill Road. Thick white radiator steam pours from Mr. Crane's maroon vintage sedan. Victor points an accusatory finger at Bob, while Moon steps forward calmly extending an inspection mirror.",
+      "location": 2,
+      "light": "dramatic late afternoon sunlight cut by thick white steam",
+      "camera": "wide establishing shot pushing into a tight close-up of Moon's steady eyes behind his round glasses"
+     },
+     {
+      "chapter": "The Honest Diagnosis",
+      "narration": "Two days earlier, Mr. Crane paced outside Bob’s Garage, tapping his gold pocket watch. His vintage sedan always overheated on the steep harbor hill.",
+      "action": "Bob's Garage exterior. Mr. Crane snaps open his gold pocket watch, scowling impatiently as Bob wipes his brow with an oily rag beside the open hood.",
+      "location": 0,
+      "light": "bright warm morning sunlight",
+      "camera": "medium shot tracking Mr. Crane's pacing, cutting to a close-up of the clicking gold pocket watch"
+     },
+     {
+      "chapter": "",
+      "narration": "Moon pushed his black glasses up and checked the radiator hose. Bob smiled warmly and quoted fifty dollars for a simple stuck thermostat.",
+      "action": "Inside Bob's Garage. Moon pushes his glasses up with one finger, squeezing the rubber radiator hose. Bob holds up an open palm, gesturing gently to Mr. Crane.",
+      "location": 0,
+      "light": "golden harbor light streaming through the open garage bay",
+      "camera": "over-the-shoulder shot past Bob onto Moon testing the hose, ending on Bob's reassuring smile"
+     },
+     {
+      "chapter": "",
+      "narration": "Victor marched across from his speed shop, laughing loudly. He told Crane that Bob’s cheap garage was hiding a cracked, ruined engine block.",
+      "action": "Victor strides across Harbor Road, clapping his hands mockingly in his glossy black jacket. He stands between Crane and Bob, sneering down at Bob's toolbox.",
+      "location": 0,
+      "light": "direct midday sunlight with sharp shadows",
+      "camera": "low-angle tracking shot on Victor's confident walk, cutting to Bob's shocked, defensive expression"
+     },
+     {
+      "chapter": "",
+      "narration": "Victor threw big technical words around until Mr. Crane panicked. Victor promised a brand-new factory engine, guaranteed in forty-eight hours.",
+      "action": "Victor gestures wildly at the engine bay with theatrical grimaces. Mr. Crane's eyes widen with alarm as he clutches his car keys nervously.",
+      "location": 0,
+      "light": "warm natural daylight",
+      "camera": "medium two-shot of Victor dominating the conversation while Mr. Crane shrinks with worry"
+     },
+     {
+      "chapter": "",
+      "narration": "Victor slammed down a four-thousand-dollar invoice. Crane snatched his keys from Bob and warned that Moonport had no room for amateur mechanics.",
+      "action": "Victor slaps a crisp paper bill onto the car's fender. Mr. Crane yanks the brass ignition key away from Bob's outstretched hand, glaring sternly at Bob.",
+      "location": 0,
+      "light": "bright harsh daylight",
+      "camera": "close-up insert of the invoice marked '$4,000 ENGINE REPLACEMENT', tilting up to Crane snatching the keys"
+     },
+     {
+      "chapter": "",
+      "narration": "Inside the quiet garage, Bob slumped against a tire, heartbroken. Lina handed him warm coffee and watched Victor's shiny shop across the street.",
+      "action": "Bob sits dejectedly on a stack of tires, head down. Lina steps in from The Tide Cup, handing him a red ceramic coffee mug while eyeing Victor's shop suspiciously.",
+      "location": 0,
+      "light": "soft warm interior shop light with blue ocean reflections",
+      "camera": "slow pull-back shot framing Bob and Lina in the garage door frame"
+     },
+     {
+      "chapter": "The Rushed Job",
+      "narration": "Through the glass, Moon observed Victor rushing on the phone. Victor tossed unopened instruction sheets and packaging straight into the trash bin.",
+      "action": "Through the clean glass of Victor's Speed Shop, Moon watches Victor arguing into a smartphone while hurriedly bolting parts onto an engine lift and kicking cardboard boxes aside.",
+      "location": 1,
+      "light": "sterile cold neon lighting inside Victor's shop",
+      "camera": "over-the-shoulder shot from Moon's perspective across the street, zooming in through Victor's window"
+     },
+     {
+      "chapter": "",
+      "narration": "On Friday, Mr. Crane stood outside Victor’s Speed Shop. Victor proudly revved the polished engine, boasting about his four-thousand-dollar miracle.",
+      "action": "Victor stands beside the glistening maroon sedan, gunning the throttle with a smug grin. Mr. Crane inspects the gleaming chrome air filter with cautious approval.",
+      "location": 1,
+      "light": "crisp morning sunlight glinting off chrome parts",
+      "camera": "low-angle wide shot of Victor boasting with open arms before the crowd"
+     },
+     {
+      "chapter": "",
+      "narration": "Victor dared Crane to test the car up Harbor Hill, right past Bob’s Garage, to prove which shop truly owned the harbor.",
+      "action": "Victor points dramatically toward the steep cobblestone hill. Bob and Lina watch from across the road as Crane slides into the driver's seat and puts the car in gear.",
+      "location": 1,
+      "light": "bright morning light with deep shadows on the road",
+      "camera": "panning shot from Victor's arrogant pointing hand across to Bob's worried face"
+     },
+     {
+      "chapter": "The Breakdown",
+      "narration": "Halfway up the steep incline, the engine violently hissed. Thick white steam erupted through the hood, and the temperature gauge slammed into the red.",
+      "action": "Harbor Hill Road. The sedan coughs violently and stutters to a stop. Heavy clouds of boiling steam gush out from the grille as water splashes under the front bumper.",
+      "location": 2,
+      "light": "bright seaside sun contrasting with billowing white vapor",
+      "camera": "dynamic side tracking shot that shudders as the car halts, cutting to an insert of the dashboard needle pegged in the RED"
+     },
+     {
+      "chapter": "",
+      "narration": "Victor ran up the hill, sweating. Facing an enraged Mr. Crane, Victor pointed across the road and accused Bob of sabotaging the fuel.",
+      "action": "Victor sprints up the hill, his black jacket flapping. Mr. Crane coughs in the steam, red-faced with anger. Victor frantically points his finger downhill toward Bob.",
+      "location": 2,
+      "light": "dramatic sunbeams filtering through rising steam",
+      "camera": "medium shot of Victor panting and pointing, cutting to Crane's furious scowl"
+     },
+     {
+      "chapter": "",
+      "narration": "A crowd formed around the smoking car. Crane pulled out his pocket watch, threatening to shut Bob's Garage down forever unless someone gave an answer.",
+      "action": "Townspeople stop on the sidewalks. Mr. Crane aggressively shakes his pocket watch in Bob's face, demanding justice, while Bob holds up his hands in defense.",
+      "location": 2,
+      "light": "golden late afternoon rim lighting",
+      "camera": "wide crowd shot tightening quickly onto Mr. Crane confronting Bob"
+     },
+     {
+      "chapter": "The Mirror Test",
+      "narration": "Moon never raised his voice. He calmly walked past Victor, clicked open a telescoping inspection mirror, and slid it behind the front grille.",
+      "action": "Moon pushes past Victor without a word. He extends a long silver telescoping wand with a round mirror on the end, kneeling down before the steaming chrome grille.",
+      "location": 2,
+      "light": "low warm sunlight reflecting off the circular inspection mirror",
+      "camera": "low-angle tracking shot following Moon's calm steps down to a close-up of his hands sliding the mirror into the grille"
+     },
+     {
+      "chapter": "",
+      "narration": "Sunlight bounced off the small mirror. Behind the chrome bars, a sheet of clear protective shipping plastic was melted tight across the cooling fins.",
+      "action": "Through the mirror's angled reflection, the new radiator core is visible: completely sealed off by shriveled, melted clear plastic cling wrap, suffocating airflow.",
+      "location": 2,
+      "light": "bright focused beam of reflected mirror sunlight revealing the engine cavity",
+      "camera": "extreme close-up insert shot inside the mirror reflection showing the melted clear film"
+     },
+     {
+      "chapter": "",
+      "narration": "Moon used long pliers to peel away the melted plastic. He revealed a bright red warning label: remove protective film before installation.",
+      "action": "Moon slides needle-nose pliers through the slats and pulls out a scorched sheet of clear film. The bright red tab dangling from it clearly reads: 'REMOVE BEFORE INSTALL'.",
+      "location": 2,
+      "light": "direct golden afternoon light highlighting the red warning label",
+      "camera": "close-up of Moon's steady hand holding up the plastic sheet, pulling back to show the crowd gasping"
+     },
+     {
+      "chapter": "The Final Bill",
+      "narration": "Victor turned pale as the crowd gasped. Mr. Crane snatched his four-thousand-dollar check from Victor’s hand and ripped it right down the middle.",
+      "action": "Victor's jaw drops as townspeople murmur and shake their heads. Mr. Crane furiously yanks the signed check straight out of Victor's jacket pocket and tears it in two.",
+      "location": 2,
+      "light": "warm golden sunset glow over the harbor street",
+      "camera": "tight focus on Victor's shocked expression, cutting to Crane's hands tearing the check in half"
+     },
+     {
+      "chapter": "",
+      "narration": "Back at the garage, Lina handed Crane a fair receipt with a warm smile, while Bob wiped away a happy tear beside Moon.",
+      "action": "Outside Bob's Garage. The repaired sedan idles smoothly. Lina hands Mr. Crane a neat fifty-dollar receipt. Bob dabs a tear with his yellow sleeve, while Moon offers his quiet half-smile.",
+      "location": 0,
+      "light": "gorgeous golden-hour sunset reflecting off the harbor water",
+      "camera": "slow panning wide shot from Lina and Crane across to Bob hugging Moon beside Big Betty"
+     }
+    ],
+    "clips": [
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: dramatic late afternoon sunlight cut by thick white steam\nCAMERA: 16:9 widescreen, cinematic, wide establishing shot pushing into a tight close-up of Moon's steady eyes behind his round glasses. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Road: steep cobblestone incline bordered by stone walls, palm trees, colorful seaside houses, and a panoramic view of the harbor below.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Harbor Hill Road. Thick white radiator steam pours from Mr. Crane's maroon vintage sedan. Victor points an accusatory finger at Bob, while Moon steps forward calmly extending an inspection mirror.\nNo subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright warm morning sunlight\nCAMERA: 16:9 widescreen, cinematic, medium shot tracking Mr. Crane's pacing, cutting to a close-up of the clicking gold pocket watch. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: rustic red brick shop on Harbor Road, wooden workbench with organized vintage wrenches, open garage door overlooking warm blue ocean water, Big Betty tow truck parked outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Bob's Garage exterior. Mr. Crane snaps open his gold pocket watch, scowling impatiently as Bob wipes his brow with an oily rag beside the open hood.\nNo subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: golden harbor light streaming through the open garage bay\nCAMERA: 16:9 widescreen, cinematic, over-the-shoulder shot past Bob onto Moon testing the hose, ending on Bob's reassuring smile. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: rustic red brick shop on Harbor Road, wooden workbench with organized vintage wrenches, open garage door overlooking warm blue ocean water, Big Betty tow truck parked outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Inside Bob's Garage. Moon pushes his glasses up with one finger, squeezing the rubber radiator hose. Bob holds up an open palm, gesturing gently to Mr. Crane.\nNo subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: direct midday sunlight with sharp shadows\nCAMERA: 16:9 widescreen, cinematic, low-angle tracking shot on Victor's confident walk, cutting to Bob's shocked, defensive expression. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: rustic red brick shop on Harbor Road, wooden workbench with organized vintage wrenches, open garage door overlooking warm blue ocean water, Big Betty tow truck parked outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Victor strides across Harbor Road, clapping his hands mockingly in his glossy black jacket. He stands between Crane and Bob, sneering down at Bob's toolbox.\nNo subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: warm natural daylight\nCAMERA: 16:9 widescreen, cinematic, medium two-shot of Victor dominating the conversation while Mr. Crane shrinks with worry. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: rustic red brick shop on Harbor Road, wooden workbench with organized vintage wrenches, open garage door overlooking warm blue ocean water, Big Betty tow truck parked outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Victor gestures wildly at the engine bay with theatrical grimaces. Mr. Crane's eyes widen with alarm as he clutches his car keys nervously.\nNo subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright harsh daylight\nCAMERA: 16:9 widescreen, cinematic, close-up insert of the invoice marked '$4,000 ENGINE REPLACEMENT', tilting up to Crane snatching the keys. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: rustic red brick shop on Harbor Road, wooden workbench with organized vintage wrenches, open garage door overlooking warm blue ocean water, Big Betty tow truck parked outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Victor slaps a crisp paper bill onto the car's fender. Mr. Crane yanks the brass ignition key away from Bob's outstretched hand, glaring sternly at Bob.\nNo subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: soft warm interior shop light with blue ocean reflections\nCAMERA: 16:9 widescreen, cinematic, slow pull-back shot framing Bob and Lina in the garage door frame. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: rustic red brick shop on Harbor Road, wooden workbench with organized vintage wrenches, open garage door overlooking warm blue ocean water, Big Betty tow truck parked outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Bob sits dejectedly on a stack of tires, head down. Lina steps in from The Tide Cup, handing him a red ceramic coffee mug while eyeing Victor's shop suspiciously.\nNo subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: sterile cold neon lighting inside Victor's shop\nCAMERA: 16:9 widescreen, cinematic, over-the-shoulder shot from Moon's perspective across the street, zooming in through Victor's window. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Victor's Speed Shop: glossy modern garage across the street, polished grey concrete floor, chrome toolboxes, bright white overhead LED tubes, large neon sign.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Through the clean glass of Victor's Speed Shop, Moon watches Victor arguing into a smartphone while hurriedly bolting parts onto an engine lift and kicking cardboard boxes aside.\nNo subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: crisp morning sunlight glinting off chrome parts\nCAMERA: 16:9 widescreen, cinematic, low-angle wide shot of Victor boasting with open arms before the crowd. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Victor's Speed Shop: glossy modern garage across the street, polished grey concrete floor, chrome toolboxes, bright white overhead LED tubes, large neon sign.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Victor stands beside the glistening maroon sedan, gunning the throttle with a smug grin. Mr. Crane inspects the gleaming chrome air filter with cautious approval.\nNo subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright morning light with deep shadows on the road\nCAMERA: 16:9 widescreen, cinematic, panning shot from Victor's arrogant pointing hand across to Bob's worried face. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Victor's Speed Shop: glossy modern garage across the street, polished grey concrete floor, chrome toolboxes, bright white overhead LED tubes, large neon sign.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Victor points dramatically toward the steep cobblestone hill. Bob and Lina watch from across the road as Crane slides into the driver's seat and puts the car in gear.\nNo subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright seaside sun contrasting with billowing white vapor\nCAMERA: 16:9 widescreen, cinematic, dynamic side tracking shot that shudders as the car halts, cutting to an insert of the dashboard needle pegged in the RED. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Road: steep cobblestone incline bordered by stone walls, palm trees, colorful seaside houses, and a panoramic view of the harbor below.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Harbor Hill Road. The sedan coughs violently and stutters to a stop. Heavy clouds of boiling steam gush out from the grille as water splashes under the front bumper.\nNo subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: dramatic sunbeams filtering through rising steam\nCAMERA: 16:9 widescreen, cinematic, medium shot of Victor panting and pointing, cutting to Crane's furious scowl. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Road: steep cobblestone incline bordered by stone walls, palm trees, colorful seaside houses, and a panoramic view of the harbor below.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Victor sprints up the hill, his black jacket flapping. Mr. Crane coughs in the steam, red-faced with anger. Victor frantically points his finger downhill toward Bob.\nNo subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: golden late afternoon rim lighting\nCAMERA: 16:9 widescreen, cinematic, wide crowd shot tightening quickly onto Mr. Crane confronting Bob. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Road: steep cobblestone incline bordered by stone walls, palm trees, colorful seaside houses, and a panoramic view of the harbor below.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Townspeople stop on the sidewalks. Mr. Crane aggressively shakes his pocket watch in Bob's face, demanding justice, while Bob holds up his hands in defense.\nNo subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: low warm sunlight reflecting off the circular inspection mirror\nCAMERA: 16:9 widescreen, cinematic, low-angle tracking shot following Moon's calm steps down to a close-up of his hands sliding the mirror into the grille. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Road: steep cobblestone incline bordered by stone walls, palm trees, colorful seaside houses, and a panoramic view of the harbor below.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Moon pushes past Victor without a word. He extends a long silver telescoping wand with a round mirror on the end, kneeling down before the steaming chrome grille.\nNo subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright focused beam of reflected mirror sunlight revealing the engine cavity\nCAMERA: 16:9 widescreen, cinematic, extreme close-up insert shot inside the mirror reflection showing the melted clear film. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Road: steep cobblestone incline bordered by stone walls, palm trees, colorful seaside houses, and a panoramic view of the harbor below.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Through the mirror's angled reflection, the new radiator core is visible: completely sealed off by shriveled, melted clear plastic cling wrap, suffocating airflow.\nNo subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: direct golden afternoon light highlighting the red warning label\nCAMERA: 16:9 widescreen, cinematic, close-up of Moon's steady hand holding up the plastic sheet, pulling back to show the crowd gasping. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Road: steep cobblestone incline bordered by stone walls, palm trees, colorful seaside houses, and a panoramic view of the harbor below.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Moon slides needle-nose pliers through the slats and pulls out a scorched sheet of clear film. The bright red tab dangling from it clearly reads: 'REMOVE BEFORE INSTALL'.\nNo subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: warm golden sunset glow over the harbor street\nCAMERA: 16:9 widescreen, cinematic, tight focus on Victor's shocked expression, cutting to Crane's hands tearing the check in half. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Road: steep cobblestone incline bordered by stone walls, palm trees, colorful seaside houses, and a panoramic view of the harbor below.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Victor's jaw drops as townspeople murmur and shake their heads. Mr. Crane furiously yanks the signed check straight out of Victor's jacket pocket and tears it in two.\nNo subtitles, no on-screen text, no logos.",
+     "3D animated movie style, warm cinematic lighting, detailed textures, expressive faces.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: gorgeous golden-hour sunset reflecting off the harbor water\nCAMERA: 16:9 widescreen, cinematic, slow panning wide shot from Lina and Crane across to Bob hugging Moon beside Big Betty. One continuous shot with gentle camera movement.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: rustic red brick shop on Harbor Road, wooden workbench with organized vintage wrenches, open garage door overlooking warm blue ocean water, Big Betty tow truck parked outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old mechanic, messy dark-brown hair, round black glasses, thin calm face, navy mechanic overalls over grey long-sleeve shirt. BOB: short, round 50-year-old man, big curled black mustache, expressive eyes, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old barista, wavy copper-red hair in a high ponytail, freckles, red zip jacket over white T-shirt and blue jeans. VICTOR: rival mechanic in his late 40s, tall, slicked-back grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord in his 60s, sharp grey three-piece suit, round spectacles, gold pocket watch on a chain.\nKEY PROPS (same look every scene): Moon's telescoping mechanic inspection mirror with a swiveling circular head; Victor's handwritten $4,000 replacement bill; a melted sheet of clear protective packaging plastic bearing a bold red tab reading 'REMOVE BEFORE INSTALL'.\nACTION: Outside Bob's Garage. The repaired sedan idles smoothly. Lina hands Mr. Crane a neat fifty-dollar receipt. Bob dabs a tear with his yellow sleeve, while Moon offers his quiet half-smile.\nNo subtitles, no on-screen text, no logos."
+    ]
+   },
+   "clips": [
+    "BAACAgQAAxkDAAIMhWsw4RgHSGkSwp0_6I7KSgNdbLH1AAKaHQACC1uJUU2EdMDvzLD-PQQ",
+    "BAACAgQAAxkDAAIMm2sw9nIFeta7ZuJy6Vx306C3nPqQAAK6HQACC1uJUVJJGQ398AoMPQQ",
+    "BAACAgQAAxkDAAIM0GsxKDgY2s9dviboDmSLEQABQLGp2QACFR4AAgtbiVEvpSbnIBSGmz0E",
+    "BAACAgQAAxkDAAIM12sxL0dnTtrUtdlL9wKGpP8vTlVSAAIhHgACC1uJUXB7X3AjIJzhPQQ",
+    "BAACAgQAAxkDAAIMfWsw2YqTIMHyaW_AdLh5a3pO6-ZqAAKIHQACC1uJUW1JV0C0m2YhPQQ",
+    "BAACAgQAAxkDAAIM72sxSIQzv5LaBF76iBgg-esGYJL_AALqIQACC1uRUUtcCCsraZYjPQQ",
+    "BAACAgQAAxkDAAIMumsxFYbFqnUqzQzGBeQxKT5LE9-TAALwHQACC1uJUWsvk7boFUz5PQQ",
+    "BAACAgQAAxkDAAIM5WsxPZRjS2qeP-Sso5Crrg6dG0z1AAJeHgACC1uJUUVmfIlvLjZYPQQ",
+    "BAACAgQAAxkDAAIMs2sxEEjAL4Sna-5HX984voG9GlCfAALmHQACC1uJUQQZ4SBOn8pvPQQ",
+    "BAACAgQAAxkDAAIMoWsw_YE4JS_QK68LNWWxGCNYleItAALNHQACC1uJUVrgHmHG5_vOPQQ",
+    "BAACAgQAAxkDAAIMq2sxCFao-wQ5MXUU47sHeQWkTMAMAALdHQACC1uJUR5OQ_UOwqjYPQQ",
+    "BAACAgQAAxkDAAINJGsxcaBQU9q3XuHazUOWrAABV_dzqwACJSIAAgtbkVFaqhTMAkIkiD0E",
+    "BAACAgQAAxkDAAINAWsxWhNe5tPgyPaiooDsB16iSQABCAAC-iEAAgtbkVFQspjFeFiufj0E",
+    "BAACAgQAAxkDAAIM-msxUsImtNTOQ4zOLKiM8Wz4RBgOAALwIQACC1uRUakynaIPqyJUPQQ",
+    "BAACAgQAAxkDAAINLGsxea3DiZ8_yxcoPYzB1YjZ-qrLAAIyIgACC1uRUdNbJT88ttcOPQQ",
+    "BAACAgQAAxkDAAIMjGsw6CrrFtAQLzTwBXsOUyXfB65lAAKhHQACC1uJUS_C-YF9NafVPQQ",
+    "BAACAgQAAxkDAAIMk2sw7xiNfheUcQhbXQ-z2_4Q4-C_AAKsHQACC1uJUeB71Ehjfgl5PQQ",
+    "BAACAgQAAxkDAAIM3msxNlZy2KUb-CypsG6Iyqg2L1CzAAIsHgACC1uJUbQGt9zk4aKEPQQ"
+   ],
+   "made": 1798404526.3301444
+  }
+ ]
 }
