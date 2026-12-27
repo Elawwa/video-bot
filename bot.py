@@ -1,5 +1,5 @@
 """Viral video workflow. Runs every 10 minutes on GitHub Actions, talks to you on Telegram."""
-import base64, hashlib, random, re, json, os, subprocess, sys, tempfile, time, traceback
+import base64, difflib, hashlib, random, re, json, os, subprocess, sys, tempfile, time, traceback
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -688,7 +688,8 @@ def series_done_part(s, idea, assets=None):
         cur["part"] += 1
 
 
-def new_job(s, kind="series"):
+def new_job(s, kind="single"):
+    kind = "single"  # owner: series parts got very low reach, so every video is one complete story now
     used = s.setdefault("used_ideas", [])
     series = None
     if kind == "series":
@@ -1116,10 +1117,33 @@ def post_later(s):
     save(s)
 
 
+def fresh_title(s, idea):
+    """YouTube rejects channels that look like the same video with new names, so no title may look like an old one."""
+    old = [a["title"] for a in s.get("archive", [])] + [r["idea"]["title"] for r in s.get("ready", []) if r["idea"] is not idea]
+    def too_close(t):
+        first = " ".join(t.lower().split()[:2])
+        return any(difflib.SequenceMatcher(None, t.lower(), o.lower()).ratio() > 0.55 or first == " ".join(o.lower().split()[:2]) for o in old)
+    if not too_close(idea["title"]):
+        return
+    for _ in range(3):
+        try:
+            r = gemini(f"""Write a new title for this short cartoon story. Max 60 characters, simple English, curious, and true to the story.
+Story: {json.dumps(idea.get('story') or idea.get('caption') or idea['title'])[:1200]}
+It must NOT look like or start like any of these old titles: {json.dumps(old[-40:])}
+Do not start with "He mocked", "She mocked" or "When". Return JSON: {{"title": "..."}}""")
+            t = str(r.get("title", "")).strip()
+            if t and not too_close(t):
+                idea["title"] = t[:90]
+                return
+        except Exception:
+            traceback.print_exc()
+
+
 def publish(s, item=None):
     """Post one video. item = a finished video from the ready shelf; without it, the current job (/ok)."""
     job = item or s["job"]
     idea = job["idea"]
+    fresh_title(s, idea)
     say("🚀 Publishing...")
     with tempfile.TemporaryDirectory() as d:
         path = Path(d, "video.mp4")
@@ -1130,7 +1154,9 @@ def publish(s, item=None):
             if c["id"] in job["posted"]:
                 continue  # already done on an earlier try: never post twice
             if c["service"] not in allowed:
-                continue  # single videos are for Instagram only
+                continue
+            if c["service"] == "youtube" and not s.get("yt_now"):
+                continue  # YouTube gets only the 21:00 video
             if c["org"] not in assets:
                 assets[c["org"]] = upload(path, c["org"])
             res = post_to(c, assets[c["org"]], idea["title"], idea["caption"])
@@ -1144,6 +1170,8 @@ def publish(s, item=None):
                     continue
                 raise RuntimeError(f"{c['service']}: {res.get('message', res['__typename'])}\nFix it and send /ok to try again.")
             job["posted"].append(c["id"])
+            if c["service"] == "youtube":
+                s["yt_now"] = False
             save(s)
             say(f"✅ Sent to {c['service']} ({c['name']})")
     if job["posted"]:
@@ -1354,6 +1382,19 @@ def main():
         if not env(k):
             sys.exit(f"Missing secret: {k}")
     s = load()
+    if not s.get("v20_singles"):
+        # one time: series parts leave the shelf (low reach), and so does any video that repeats a posted story
+        posted = [x["title"].lower() for x in s.get("archive", [])]
+        keep, parked = [], s.setdefault("parked", [])
+        for r in s.get("ready", []):
+            t = r["idea"]["title"].lower()
+            repeat = any(w in t for w in ("rusty tow truck",)) or any(difflib.SequenceMatcher(None, t, o).ratio() > 0.8 for o in posted)
+            (parked if kind_of(r["idea"]) == "series" or repeat else keep).append(r)
+        s["ready"], s["v20_singles"] = keep, True
+        s["queue"] = [q for q in s.get("queue", []) if q != "series"]
+        s["owed"] = ["single" if o == "series" else o for o in s.get("owed", [])]
+        save(s)
+        say(f"🔄 New plan: every video is one complete story now. {len(parked)} series parts and repeats were put aside, {len(keep)} complete stories are ready to post.")
     try:
         tg("setMyCommands", commands=json.dumps([{"command": c, "description": d} for c, d in MENU_COMMANDS]))
     except Exception:
@@ -1371,7 +1412,7 @@ def main():
     if s["auto"]:
         guarded(tiktok_backfill, s)
     if s.pop("start_now", False) and not s["job"]:
-        guarded(new_job, s, "series")
+        guarded(new_job, s, "single")
         save(s)
     now = datetime.now(ZoneInfo(CFG["timezone"]))
     due = [h for h in CFG["post_hours"] if h <= now.hour]
@@ -1380,7 +1421,9 @@ def main():
         slot = f"{now.date()}-{max(due)}"
         if slot != s["slot"]:
             s["slot"] = slot
-            kind = CFG.get("slots", {}).get(str(max(due)), "series")
+            kind = CFG.get("slots", {}).get(str(max(due)), "single")
+            if str(max(due)) == str(CFG.get("youtube_slot", "21")):
+                s["yt_now"] = True  # this posting time also goes to YouTube (Buffer allows one a day)
             if kind not in owed:
                 owed.append(kind)
             if not any(kind_of(r["idea"]) == kind for r in s.get("ready", [])):

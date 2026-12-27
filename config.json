@@ -38,12 +38,13 @@
   "music_volume": 0.22,
   "slots": {
     "9": "single",
-    "21": "series"
+    "21": "single"
   },
   "platforms": {
     "single": [
       "instagram",
-      "tiktok"
+      "tiktok",
+      "youtube"
     ],
     "series": [
       "instagram",
@@ -53,10 +54,8 @@
   },
   "ahead": {
     "single": 30,
-    "series": 30
+    "series": 0
   },
-  "weekly": {
-    "weekday": 6,
-    "hour": 15
-  }
+  "weekly": {},
+  "youtube_slot": "21"
 }
