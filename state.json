@@ -759,36 +759,21 @@
   "status": "generating",
   "posted": [],
   "gen": [
-   {
-    "id": null,
-    "t": 1798465234.9534883
-   },
+   {},
    {
     "id": "task_xxOfEahxkLzHc85Y1PI1m5ilXLYl6VE9",
     "t": 1798446756.9934397,
     "file": "BAACAgQAAxkDAAIN8GsyI2mGt2WVcLOSTflc6j21DCXoAALvIgACC1uRUUkM34FSVQ74PQQ"
    },
-   {
-    "id": null,
-    "t": 1798465235.2430036
-   },
+   {},
    {
     "id": "task_MmDIdgf3s0EzSoSJArzr2woY3mEEZdAM",
     "t": 1798459199.4196687,
     "file": "BAACAgQAAxkDAAIOHmsyUlTPV8UhS53UkkbYWOTvXXyCAALoHgACC1uZUVPExQcUrsMIPQQ"
    },
-   {
-    "id": null,
-    "t": 1798465235.5234473
-   },
-   {
-    "id": null,
-    "t": 1798465235.8168976
-   },
-   {
-    "id": null,
-    "t": 1798465236.1004083
-   },
+   {},
+   {},
+   {},
    {
     "id": "task_X1UZHLhbErFQhrA515PATjhs0d5PzQTu",
     "t": 1798462961.3968,
@@ -799,14 +784,8 @@
     "t": 1798464824.3677273,
     "file": "BAACAgQAAxkDAAIONmsyZyG7CNjBaSg9E7a-wz6rTl5rAAL0HgACC1uZUdUcPfDcgON2PQQ"
    },
-   {
-    "id": null,
-    "t": 1798465313.9783344
-   },
-   {
-    "id": null,
-    "t": 1798465314.266781
-   },
+   {},
+   {},
    {
     "id": "task_wtHvoVFRtzDJbXcQSQOhiOHj3e7dtjyN",
     "t": 1798423799.6129754,
@@ -818,89 +797,45 @@
     "redo": 1,
     "file": "BAACAgQAAxkDAAINy2sx_arLq8pm_8X_iGBL8Kqy3St-AAKBIgACC1uRUe_UxQen-8R8PQQ"
    },
-   {
-    "id": null,
-    "t": 1798465314.551955
-   },
+   {},
    {
     "id": "task_Afb2qU6sJ8lV09RhXqOGY16psfLqkBFJ",
     "t": 1798444626.970505,
     "file": "BAACAgQAAxkDAAIN52syGbDvyoLRAAGN6zKEVUcaw26CWgAC5iIAAgtbkVHMJK_pqt7sZD0E"
    },
-   {
-    "id": null,
-    "t": 1798465314.8293414
-   },
-   {
-    "id": null,
-    "t": 1798465315.1175191,
-    "redo": 1
-   },
-   {
-    "id": null,
-    "t": 1798465315.4293025
-   },
+   {},
+   {},
+   {},
    {
     "id": "task_q8MTVx16omlpDpIR39xsrIIelX6wf0kT",
     "t": 1798439502.312723,
     "file": "BAACAgQAAxkDAAIN0msyBQZe7PJ8wrMPY_eQ0nzqb53OAAKLIgACC1uRUd1UYuIS0XL4PQQ"
    },
-   {
-    "id": null,
-    "t": 1798465315.7345788
-   },
-   {
-    "id": null,
-    "t": 1798465316.0245185
-   },
-   {
-    "id": null,
-    "t": 1798465316.3272977,
-    "redo": 1
-   },
+   {},
+   {},
+   {},
    {
     "id": "task_I43Pxllf6irheKQlhDgpUmVwuXZUynov",
     "t": 1798457336.0456674,
     "file": "BAACAgQAAxkDAAIOFmsySjSpJIzoUtByo3G6Xju1qJcdAALmHgACC1uZUdHcn6-xWFPWPQQ"
    },
-   {
-    "id": null,
-    "t": 1798465316.6134367
-   },
-   {
-    "id": null,
-    "t": 1798465316.914578
-   },
-   {
-    "id": null,
-    "t": 1798465317.2071004
-   },
-   {
-    "id": null,
-    "t": 1798465317.5071745
-   },
-   {
-    "id": null,
-    "t": 1798465317.7829297
-   },
+   {},
+   {},
+   {},
+   {},
+   {},
    {
     "id": "task_SIbK4bVo1KButbYO9gvRn2CSCUAooSr4",
     "t": 1798455205.925702,
     "file": "BAACAgQAAxkDAAIODmsyQfh2r0XuyhMXS-iE9dfM3MfjAAIXIwACC1uRUSaYMCHZ1kbLPQQ"
    },
-   {
-    "id": null,
-    "t": 1798465318.0832171
-   },
+   {},
    {
     "id": "task_8rODzwF9uU9rRRbWuUBQzM2hrBeWMMXB",
     "t": 1798420108.927775,
     "file": "BAACAgQAAxkDAAINhmsxutse6z-XiiQyKpOUqjgGSDvfAAJYIgACC1uRUTNGtEpeiG0GPQQ"
    },
-   {
-    "id": null,
-    "t": 1798465318.3797543
-   },
+   {},
    {
     "id": "task_xWyqGJfALbselXIlcRWRIlmFaYhq5lgM",
     "t": 1798434016.2925,
@@ -921,32 +856,20 @@
     "t": 1798449015.8205194,
     "file": "BAACAgQAAxkDAAIN92syKydEto6AVqHu3PrXW1ZTiNoaAAL2IgACC1uRUWS09dcTAAEyWD0E"
    },
-   {
-    "id": null,
-    "t": 1798465318.661676
-   },
+   {},
    {
     "id": "task_XDqudPLkcbieoptSakxmsFz9HTcLxf1Y",
     "t": 1798453359.2027779,
     "file": "BAACAgQAAxkDAAIOB2syOsvQOehekibTZhhO1t8VJaTyAAIHIwACC1uRUUxrBqBdNy4xPQQ"
    },
-   {
-    "id": null,
-    "t": 1798465318.9670072
-   },
-   {
-    "id": null,
-    "t": 1798465319.2750018
-   },
+   {},
+   {},
    {
     "id": "task_hS57J1BhBXDg5XJXwvbbtjvzJpC93dRA",
     "t": 1798430254.5243163,
     "file": "BAACAgQAAxkDAAINr2sx4XFCTJDRRxNR39bkdq4z3UY5AAJxIgACC1uRUYShA6WimrlqPQQ"
    },
-   {
-    "id": null,
-    "t": 1798465319.5754457
-   }
+   {}
   ],
   "assets": {
    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_TJka15kqucsfFO5r68vkyauCMWAElHls/output_8c8600533d6a466ba1f0991eb03f7ee7.png",
@@ -957,7 +880,7 @@
     "https://platform-outputs.agnes-ai.space/images/t2i/task_MXg4vnFjq4VafFdFqdMaHfWDohw6XauV/output_e9aff454bda4440a8b13af7410d43258.png"
    ]
   },
-  "auto_retries": 1
+  "auto_retries": 2
  },
  "history": [
   "When you accidentally activate car vengeance mode",
