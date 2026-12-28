@@ -1,7 +1,944 @@
 {
  "offset": 853478306,
  "slot": "2026-12-27-21",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "Why Nobody Laughs at This Rusty Tow Truck Anymore",
+   "description": "A flashy rival brings a computerized super-truck to steal Moonport's towing contract. When a high tide disaster strikes the harbor pier, high-tech sensors fail completely. Old orange Big Betty and Moon's mechanical smarts must save the day.",
+   "tags": [
+    "sea moon",
+    "tow truck",
+    "animated story",
+    "mechanic",
+    "karma",
+    "underdog",
+    "moonport",
+    "storytime"
+   ],
+   "music": "warm cinematic orchestral with playful nautical rhythm and dramatic building brass",
+   "characters": "MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.",
+   "key_props": "Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.",
+   "locations": [
+    {
+     "look": "Bob's Garage on Harbor Road: rustic red brick facade, clutter of polished wrenches, oil drums, harbor sunset light streaming through wide garage doors, Big Betty parked proudly out front."
+    },
+    {
+     "look": "Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon."
+    },
+    {
+     "look": "The Tide Cup: cozy coffee shop adjacent to the garage, polished wooden service counter, warm brass hanging lamps, seaside window overlooking Harbor Road."
+    },
+    {
+     "look": "Harbor Road Overlook: scenic coastal cobblestone street with brick curbs, palm trees swaying in coastal wind, sweeping view of Moonport harbor."
+    }
+   ],
+   "scenes": [
+    {
+     "chapter": "The New King in Town",
+     "narration": "On a rainy afternoon in Moonport, everyone gathers at the harbor dock. A gleaming two-hundred-thousand-dollar truck sits completely frozen, while an old orange machine roars into life.",
+     "action": "Wide view of the stormy pier; Victor's glossy black tow truck flashes red error screens while Bob's vintage orange truck Big Betty rumbles forward through salt spray.",
+     "location": 1,
+     "light": "Dramatic overcast storm light with ocean glare",
+     "camera": "Low angle tracking shot pushing in on Big Betty's iron bumper"
+    },
+    {
+     "chapter": "",
+     "narration": "Three days earlier, Harbor Road is peaceful and warm. Bob polishes the faded orange hood of Big Betty, whistling proudly while Moon quietly tightens a bolt under the front bumper.",
+     "action": "Bob buffs Betty's orange fender with a yellow cloth, smiling broadly. Moon lies on a creeper underneath, adjusting a massive steering knuckle with a wrench.",
+     "location": 0,
+     "light": "Warm golden afternoon sunlight",
+     "camera": "Medium wide shot slowly drifting past the garage door"
+    },
+    {
+     "chapter": "",
+     "narration": "Biscuit sleeps peacefully on the warm fender of Big Betty. Inside the open garage bay, Lina serves two hot mugs of coffee, smiling warmly at her father's endless devotion.",
+     "action": "Biscuit curls up with his bent ear twitching. Lina steps out of The Tide Cup carrying ceramic mugs, shaking her head affectionately at Bob.",
+     "location": 0,
+     "light": "Warm golden sunlight with soft ambient bounce",
+     "camera": "Close-up of Biscuit opening one eye, panning to Lina"
+    },
+    {
+     "chapter": "",
+     "narration": "A deafening horn suddenly shatters the seaside calm. A gigantic, glossy black tow truck rolls down Harbor Road, blasting chrome exhaust pipes and flashing aggressive blue neon side lights.",
+     "action": "A futuristic massive black tow truck rumbles onto Harbor Road, its chrome grill gleaming, blasting dual air horns as exhaust puffs skyward.",
+     "location": 3,
+     "light": "Bright daylight with sharp chrome reflections",
+     "camera": "Low angle wide heroic shot of the massive vehicle approaching"
+    },
+    {
+     "chapter": "",
+     "narration": "Victor steps out wearing polished sunglasses and a slick jacket. He pats the touchscreen panel on his new Apex Titan, chuckling loudly across the road at Bob's beloved vintage truck.",
+     "action": "Victor hops out smugly in his shiny jacket, tapping a digital touch panel on the truck body, pointing mockingly at Big Betty's scratched orange hood.",
+     "location": 0,
+     "light": "Bright daylight",
+     "camera": "Over-the-shoulder shot looking from Victor toward Bob and Moon"
+    },
+    {
+     "chapter": "",
+     "narration": "Mr. Crane steps out from the passenger seat, tapping his shiny gold pocket watch impatiently. He holds the town's exclusive harbor towing contract tightly inside a leather folder.",
+     "action": "Mr. Crane exits the cab, adjusting his grey suit, checking his ticking gold pocket watch with a stern frown while holding a thick navy leather binder.",
+     "location": 0,
+     "light": "Bright daylight",
+     "camera": "Medium close-up focusing on Crane and his leather folder"
+    },
+    {
+     "chapter": "",
+     "narration": "Crane announces that only the fastest, most advanced vehicle will secure the town contract tomorrow. Bob looks anxiously at Big Betty, while Moon calmly wipes grease from his fingers.",
+     "action": "Crane gestures strictly at Harbor Road. Bob clutches his suspenders with wide, panicked eyes, while Moon stands upright, wiping a wrench with an oily rag.",
+     "location": 0,
+     "light": "Warm late afternoon sun",
+     "camera": "Wide shot framing Crane between Bob and Victor"
+    },
+    {
+     "chapter": "The Contract at Stake",
+     "narration": "Victor sneers as he points his remote control toward the Titan. A robotic arm extends smoothly, but Moon quietly notices thin plastic sensor covers resting near the winch cables.",
+     "action": "Victor clicks a smartphone-like remote. A chrome boom unfolds automatically. Moon leans forward, his eyes narrowing as he spots fragile plastic clips on the cable pulleys.",
+     "location": 0,
+     "light": "Late afternoon sun with long shadows",
+     "camera": "Close-up of Moon's eyes behind his glasses, cutting to the plastic pulleys"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob tries to defend Big Betty, patting her solid steel frame. Victor laughs, claiming antique iron belongs in a museum, while Crane writes a dismissive note on his clipboard.",
+     "action": "Bob enthusiastically slaps Betty's steel door. Victor doubles over in patronizing laughter. Crane clicks his pen and jots a note without looking up.",
+     "location": 0,
+     "light": "Late afternoon amber light",
+     "camera": "Medium shot capturing Bob's hurt expression and Victor's mockery"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina steps forward, handing Crane a fresh cup of coffee. She calmly reminds the landlord that Big Betty has pulled thirty fishing boats without ever dropping a single haul.",
+     "action": "Lina offers Crane a steaming coffee cup with a polite, razor-sharp smile, gesturing toward the harbor docks with absolute confidence.",
+     "location": 0,
+     "light": "Warm amber glow",
+     "camera": "Close-up of Lina's confident green eyes and steady posture"
+    },
+    {
+     "chapter": "",
+     "narration": "Crane sips the coffee, admitting Betty has history, but insists that Moonport needs modern technology. Victor smirks, claiming computer microprocessors are simply smarter than human muscle and greasy wrenches.",
+     "action": "Crane takes a careful sip, raising an eyebrow. Victor smugly taps his temple with a ringed finger, pointing an insulting thumb at Moon's greasy coveralls.",
+     "location": 0,
+     "light": "Dusk settling with streetlights turning on",
+     "camera": "Three-shot of Crane, Victor, and Lina"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon pushes his round glasses up with one finger. He looks down at Victor's truck tires, noting the low-profile road tread that has zero grip on wet harbor cobblestones.",
+     "action": "Moon pushes his glasses up with his index finger. The camera pans down to Victor's shiny, shallow-tread racing tires resting on smooth asphalt.",
+     "location": 0,
+     "light": "Dusk with cool blue shadows",
+     "camera": "Insert shot of slick tires, then tilting up to Moon's calm half-smile"
+    },
+    {
+     "chapter": "",
+     "narration": "Victor revs his engine loudly, spraying exhaust across the garage driveway before speeding away. Bob sighs deeply, his curled mustache drooping with sudden worry for their family business.",
+     "action": "The Apex Titan peels out with a high-pitched turbo whine, blowing dust. Bob slumps onto a wooden stool, pulling at his mustache in distress.",
+     "location": 0,
+     "light": "Twilight blue hour",
+     "camera": "Medium shot of Bob slumping, framed by garage tools"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon places a steady hand on Bob's shoulder, smiling quietly. He pulls out a heavy grease gun and begins lubricating Big Betty's mechanical power-take-off gears by hand.",
+     "action": "Moon squeezes Bob's shoulder reassuringly, then kneels beside Betty's undercarriage, pumping fresh grease into heavy cast-iron gear teeth.",
+     "location": 0,
+     "light": "Warm incandescent hanging work lamps",
+     "camera": "Close-up on the heavy iron gears sliding into position"
+    },
+    {
+     "chapter": "High Tide Approaches",
+     "narration": "The following afternoon, dark storm clouds roll in from the sea. Bitter wind whips white sea foam across the stone pier, where Mr. Crane oversees heavy supply deliveries.",
+     "action": "Dark thunderclouds boil over the bay. Heavy waves spray over the stone pier while Crane pulls his coat collar up against the squall.",
+     "location": 1,
+     "light": "Dark stormy grey with flashes of white sea foam",
+     "camera": "Wide establishing pan across the choppy harbor"
+    },
+    {
+     "chapter": "",
+     "narration": "A massive refrigerator truck filled with fresh market seafood backs down the slick boat ramp. Suddenly, the driver loses traction on wet green algae covering the harbor stones.",
+     "action": "A white commercial refrigerated truck slides sideways on the mossy stone slipway, its rear tires spinning uselessly against slick green slime.",
+     "location": 1,
+     "light": "Dim stormy daylight",
+     "camera": "Low angle Dutch tilt showing the steep slippery slope"
+    },
+    {
+     "chapter": "",
+     "narration": "The heavy truck slides backward toward churning seawater. The rear wheels hang precariously over the drop-off ledge, while icy harbor waves crash violently against the stainless steel bumper.",
+     "action": "The supply truck's rear axle drops over the edge of the stone ramp, suspended just above surging dark green ocean water.",
+     "location": 1,
+     "light": "Turbulent storm lighting",
+     "camera": "Dramatic close-up of churning waves splashing against the bumper"
+    },
+    {
+     "chapter": "",
+     "narration": "Crane panics, waving his arms wildly as the sea water rises around the tires. He frantically pulls his phone out, dialling Victor's emergency number while screaming for immediate help.",
+     "action": "Crane sprints along the slick dock, slipping slightly, pressing his phone to his ear with wild, trembling gestures at the rising tide.",
+     "location": 1,
+     "light": "Darkening stormy afternoon",
+     "camera": "Shaky tracking shot moving with Crane's frantic steps"
+    },
+    {
+     "chapter": "",
+     "narration": "Across town at Bob's garage, the emergency radio crackles with frantic dock alerts. Bob drops his wrench in alarm, while Biscuit darts under Betty's passenger seat for cover.",
+     "action": "An emergency CB radio squawks loudly on the workbench. Bob drops a wrench with a clang. Biscuit scurries swiftly into Big Betty's warm cab.",
+     "location": 0,
+     "light": "Dim garage light with rainy exterior window",
+     "camera": "Quick pan from the crackling radio to Bob's shocked face"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina looks out the window, noticing the sky turning purple as storm sirens sound. She grabs Bob's heavy yellow rain jacket and hands Moon his protective mechanic gloves.",
+     "action": "Lina spots flashing sirens through the rain, swiftly grabbing Bob's yellow rain slicker and tossing heavy leather work gloves straight to Moon.",
+     "location": 2,
+     "light": "Moody purple storm light through glass",
+     "camera": "Medium shot of Lina moving with swift, decisive purpose"
+    },
+    {
+     "chapter": "",
+     "narration": "Before Bob can start Betty's engine, Victor's siren wails down Harbor Road. Victor speeds straight toward the pier, shouting through his loudspeaker that modern power will handle everything.",
+     "action": "Victor's black Titan zooms past the garage window at high speed, roof lightbar flashing blinding blue and purple strobes into the rain.",
+     "location": 3,
+     "light": "Harsh flashing emergency strobe light in rain",
+     "camera": "Fast whip pan tracking the black truck racing toward the pier"
+    },
+    {
+     "chapter": "The Digital Failure",
+     "narration": "Victor arrives at the harbor slipway in dramatic fashion, flashing neon strobe lights. He positions the Apex Titan proudly, connecting a sleek braided synthetic winch cable to the sliding van.",
+     "action": "Victor reverses near the ramp with swagger, unspooling a thin blue synthetic line and clipping it to the refrigerated truck's emergency tow eye.",
+     "location": 1,
+     "light": "Cold storm light mixed with blue emergency strobes",
+     "camera": "Wide shot showing the angled slipway and tense positioning"
+    },
+    {
+     "chapter": "",
+     "narration": "Victor taps his touchscreen console, setting the automated winch to maximum pull. Crane watches anxiously, checking his watch as tide water climbs halfway up the stuck truck's rear wheels.",
+     "action": "Victor's gloved fingers swipe a glowing glass console. Behind him, seawater surges halfway up the white truck's rear rims. Crane holds his head.",
+     "location": 1,
+     "light": "Glowing cyan touchscreen light on Victor's face",
+     "camera": "Close-up of Victor's overconfident grin reflected in the screen"
+    },
+    {
+     "chapter": "",
+     "narration": "The electric motor whines loudly, pulling the cable taut. But as salty ocean spray splashes onto the bumper, a bright red error message flashes across Victor's digital display.",
+     "action": "The synthetic line strains tight. A surge of salty foam sprays across the Titan's sensors. The screen flashes bright red: 'SENSOR TILT OVERLOAD - SYSTEM LOCK'.",
+     "location": 1,
+     "light": "Flashing red alarm light",
+     "camera": "Extreme close-up on the red error dialog on the screen"
+    },
+    {
+     "chapter": "",
+     "narration": "The digital safety computer detects tire slippage and saltwater on its optical sensors. The screen blinks emergency shutdown mode, locking the computer winch drums completely in safety limp mode.",
+     "action": "The Titan's electric winch suddenly ceases pulling with a dull electric chime. The winch drum locks tight, refusing any user touch inputs.",
+     "location": 1,
+     "light": "Flickering amber warning lights",
+     "camera": "Insert shot of the locked electric motor housing"
+    },
+    {
+     "chapter": "",
+     "narration": "Victor frantically presses buttons, but the touch panel freezes completely. His smooth street tires spin uselessly on the algae stones, smoking without gaining an inch of useful traction.",
+     "action": "Victor aggressively hammers the frozen touchscreen. In the driver seat, he hits the throttle, but the slick performance tires spin uselessly on wet algae.",
+     "location": 1,
+     "light": "Harsh storm gloom",
+     "camera": "Low angle shot of spinning tires throwing wet green moss"
+    },
+    {
+     "chapter": "",
+     "narration": "A loud creak echoes across the pier as the refrigerated truck tilts further. The saltwater shorts Victor's computerized winch controller, leaving the sinking seafood truck completely unsupported.",
+     "action": "The white delivery truck shifts another foot down into the ocean swell. A small spark pops from Victor's digital junction box, cutting the winch cable power.",
+     "location": 1,
+     "light": "Dark sea spray and sudden blue electrical spark",
+     "camera": "Medium tracking shot as the heavy seafood truck lists dangerously"
+    },
+    {
+     "chapter": "",
+     "narration": "Crane grabs Victor by his jacket, furious and terrified as his precious cargo groans. Victor can only stare blankly at his dead blue screens, utterly powerless against the ocean.",
+     "action": "Crane grabs Victor's lapels, shaking him in sheer desperation. Victor stands paralyzed, staring down at a blank black touch monitor.",
+     "location": 1,
+     "light": "Stormy ocean grey",
+     "camera": "Tight two-shot of Crane's fury and Victor's panic"
+    },
+    {
+     "chapter": "Iron and Grease",
+     "narration": "Through the rain, a deep, rhythmic diesel rumble echoes down Harbor Pier. Big Betty lumbers onto the wet stones, her heavy dual wheels gripping firmly on the slippery incline.",
+     "action": "Big Betty's orange silhouette crests the hill. Her heavy, deep-lugged dual rear tires bite solidly into the wet cobblestones without slipping.",
+     "location": 1,
+     "light": "Moody storm light with Betty's warm round yellow headlamps piercing through",
+     "camera": "Low angle heroic ground-level tracking shot"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob sits tall behind the wheel in his yellow shirt, steering Betty with steady confidence. Lina hops down from the cab, instantly setting heavy iron chocks behind the rear tires.",
+     "action": "Bob steers with both hands, grimly focused. Lina leaps onto the wet stone, planting two heavy triangular iron wheel chocks behind Betty's massive tires.",
+     "location": 1,
+     "light": "Cold coastal storm drizzle",
+     "camera": "Medium shot of Lina's agile movement and Bob's firm stance"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon pushes up his round glasses with one grease-stained finger. He ignores Victor's flashing broken lights, focusing entirely on the angle of the slipping delivery truck's steel frame.",
+     "action": "Moon steps into the rain, pushing his glasses up with his index finger. He squints past Victor, calculating the load angle with calm precision.",
+     "location": 1,
+     "light": "Grey storm sky with rain streaks",
+     "camera": "Close-up on Moon's focused, analytical expression"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon wades directly into the knee-deep saltwater without hesitation. He hooks Betty's thick forged-iron tow chain straight around the delivery truck's solid structural chassis, bypassing fragile plastic bumpers.",
+     "action": "Moon wades into splashing saltwater, ducking under the truck's rear frame to latch a heavy forged iron chain securely around the primary structural beam.",
+     "location": 1,
+     "light": "Dark churning seawater reflections",
+     "camera": "Underwater-level shot tilting up to Moon securing the chain hook"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon signals Bob from the water's edge, giving a firm thumb up. Bob shifts Big Betty's manual transfer case, engaging the mechanical power-take-off lever with a solid, satisfying clunk.",
+     "action": "Moon raises a firm thumb. Inside the cab, Bob grips a long iron floor lever, pulling it firmly backward until heavy mechanical gears engage with an audible snap.",
+     "location": 1,
+     "light": "Interior warm cab glow vs exterior cold storm",
+     "camera": "Close-up on the mechanical shift lever locking into gear"
+    },
+    {
+     "chapter": "",
+     "narration": "Big Betty has no microchips, optical sensors, or delicate screens to confuse. Her cast-iron winch drum connects directly to the diesel engine crankshaft through heavy, indestructible steel gears.",
+     "action": "Close-up of Betty's massive rear winch drum revolving steadily. Solid steel braided cable winds tightly around grease-coated iron grooves.",
+     "location": 1,
+     "light": "Metallic industrial glint in rain",
+     "camera": "Macro shot of mechanical steel cable winding under tension"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob presses the foot throttle smoothly, sending clean diesel smoke into the storm. The heavy steel cable tightens, vibrating like a guitar string under thousands of pounds of pull.",
+     "action": "Bob presses the pedal; Betty's vertical exhaust pipe releases a puff of dark exhaust. The iron cable lifts out of the sea foam, straight as an arrow.",
+     "location": 1,
+     "light": "Cold storm daylight",
+     "camera": "Slow pan following the vibrating steel cable out of the foam"
+    },
+    {
+     "chapter": "True Power",
+     "narration": "With an unstoppable mechanical groan, Big Betty's winch reels in inch by inch. The heavy refrigerator truck rises out of the waves, rolling safely up the algae-covered stone ramp.",
+     "action": "Big Betty stands rooted like a rock. The submerged delivery truck groans, then crawls backward up the slick stones, lifted clean out of the rising tide.",
+     "location": 1,
+     "light": "Storm clouds parting slightly with faint silver light",
+     "camera": "Wide dynamic pull shot showing the entire rescue in motion"
+    },
+    {
+     "chapter": "",
+     "narration": "The tires clear the water line with a loud splash as Betty settles firmly. The crowd of dock workers erupts in relief as the cargo sits safe on dry cobblestone.",
+     "action": "The delivery truck wheels thump safely onto dry harbor pavement. Dock workers on the pier throw their hands up in genuine relief.",
+     "location": 1,
+     "light": "Brightening coastal light",
+     "camera": "Medium shot of the rescued truck resting safe on dry stone"
+    },
+    {
+     "chapter": "",
+     "narration": "Victor sheepishly tries to restart his frozen digital truck, but the battery remains locked. He looks up in embarrassment as Moon calmly unhooks the heavy chain without a word.",
+     "action": "Victor awkwardly taps his dead screens. Moon unhooks Betty's thick iron chain, coiling it over his shoulder, walking past Victor with a calm half-smile.",
+     "location": 1,
+     "light": "Soft post-storm light",
+     "camera": "Over-the-shoulder shot from Moon walking past the shamefaced Victor"
+    },
+    {
+     "chapter": "",
+     "narration": "Mr. Crane inspects his dry seafood crates, breathing a massive sigh of relief. He walks over to Victor, snatching the blank towing contract directly out of his limp hands.",
+     "action": "Crane inspects the undamaged cargo seals, exhales deeply, then turns and firmly yanks the navy contract binder straight from Victor's grip.",
+     "location": 1,
+     "light": "Warm golden break in the clouds",
+     "camera": "Medium close-up of Crane taking the folder from Victor"
+    },
+    {
+     "chapter": "",
+     "narration": "Crane places the contract on Betty's warm orange hood, signing it with his gold pen. He hands the signed document to Bob, warmly thanking him for his dependable iron work.",
+     "action": "Crane leans over Big Betty's hood, scribbling his signature with a gold fountain pen, then extends the signed contract and a firm handshake to Bob.",
+     "location": 1,
+     "light": "Golden sunbeams breaking through grey clouds",
+     "camera": "Close-up on the signature on the warm orange paint"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob's eyes fill with happy tears as he clutches the signed contract. Lina leans against the open driver door, smiling at Victor with her trademark calm, knowing look.",
+     "action": "Bob dabs his rosy cheeks as happy tears well in his eyes. Lina leans against Big Betty's door, giving Victor a cheerful, devastating 'Have a nice day' wave.",
+     "location": 1,
+     "light": "Warm golden late afternoon light",
+     "camera": "Medium shot of Bob holding the paper while Lina waves"
+    },
+    {
+     "chapter": "",
+     "narration": "Biscuit stretches happily on Big Betty's warm engine hood as evening settles over Moonport. Old steel and honest hands had proven once again that real strength never goes out of style.",
+     "action": "Biscuit arches his back, yawning contentedly on the warm orange hood of Big Betty. Moon leans beside Bob, watching the sun sink over the peaceful harbor.",
+     "location": 0,
+     "light": "Breathtaking golden-pink sunset over the blue harbor",
+     "camera": "Slow cinematic pull back from Biscuit to wide shot of the garage family"
+    }
+   ],
+   "kind": "film",
+   "aspect": "16:9",
+   "shots": [
+    {
+     "chapter": "The New King in Town",
+     "narration": "On a rainy afternoon in Moonport, everyone gathers at the harbor dock. A gleaming two-hundred-thousand-dollar truck sits completely frozen, while an old orange machine roars into life.",
+     "action": "Wide view of the stormy pier; Victor's glossy black tow truck flashes red error screens while Bob's vintage orange truck Big Betty rumbles forward through salt spray.",
+     "location": 1,
+     "light": "Dramatic overcast storm light with ocean glare",
+     "camera": "Low angle tracking shot pushing in on Big Betty's iron bumper"
+    },
+    {
+     "chapter": "",
+     "narration": "Three days earlier, Harbor Road is peaceful and warm. Bob polishes the faded orange hood of Big Betty, whistling proudly while Moon quietly tightens a bolt under the front bumper.",
+     "action": "Bob buffs Betty's orange fender with a yellow cloth, smiling broadly. Moon lies on a creeper underneath, adjusting a massive steering knuckle with a wrench.",
+     "location": 0,
+     "light": "Warm golden afternoon sunlight",
+     "camera": "Medium wide shot slowly drifting past the garage door"
+    },
+    {
+     "chapter": "",
+     "narration": "Biscuit sleeps peacefully on the warm fender of Big Betty. Inside the open garage bay, Lina serves two hot mugs of coffee, smiling warmly at her father's endless devotion.",
+     "action": "Biscuit curls up with his bent ear twitching. Lina steps out of The Tide Cup carrying ceramic mugs, shaking her head affectionately at Bob.",
+     "location": 0,
+     "light": "Warm golden sunlight with soft ambient bounce",
+     "camera": "Close-up of Biscuit opening one eye, panning to Lina"
+    },
+    {
+     "chapter": "",
+     "narration": "A deafening horn suddenly shatters the seaside calm. A gigantic, glossy black tow truck rolls down Harbor Road, blasting chrome exhaust pipes and flashing aggressive blue neon side lights.",
+     "action": "A futuristic massive black tow truck rumbles onto Harbor Road, its chrome grill gleaming, blasting dual air horns as exhaust puffs skyward.",
+     "location": 3,
+     "light": "Bright daylight with sharp chrome reflections",
+     "camera": "Low angle wide heroic shot of the massive vehicle approaching"
+    },
+    {
+     "chapter": "",
+     "narration": "Victor steps out wearing polished sunglasses and a slick jacket. He pats the touchscreen panel on his new Apex Titan, chuckling loudly across the road at Bob's beloved vintage truck.",
+     "action": "Victor hops out smugly in his shiny jacket, tapping a digital touch panel on the truck body, pointing mockingly at Big Betty's scratched orange hood.",
+     "location": 0,
+     "light": "Bright daylight",
+     "camera": "Over-the-shoulder shot looking from Victor toward Bob and Moon"
+    },
+    {
+     "chapter": "",
+     "narration": "Mr. Crane steps out from the passenger seat, tapping his shiny gold pocket watch impatiently. He holds the town's exclusive harbor towing contract tightly inside a leather folder.",
+     "action": "Mr. Crane exits the cab, adjusting his grey suit, checking his ticking gold pocket watch with a stern frown while holding a thick navy leather binder.",
+     "location": 0,
+     "light": "Bright daylight",
+     "camera": "Medium close-up focusing on Crane and his leather folder"
+    },
+    {
+     "chapter": "",
+     "narration": "Crane announces that only the fastest, most advanced vehicle will secure the town contract tomorrow. Bob looks anxiously at Big Betty, while Moon calmly wipes grease from his fingers.",
+     "action": "Crane gestures strictly at Harbor Road. Bob clutches his suspenders with wide, panicked eyes, while Moon stands upright, wiping a wrench with an oily rag.",
+     "location": 0,
+     "light": "Warm late afternoon sun",
+     "camera": "Wide shot framing Crane between Bob and Victor"
+    },
+    {
+     "chapter": "The Contract at Stake",
+     "narration": "Victor sneers as he points his remote control toward the Titan. A robotic arm extends smoothly, but Moon quietly notices thin plastic sensor covers resting near the winch cables.",
+     "action": "Victor clicks a smartphone-like remote. A chrome boom unfolds automatically. Moon leans forward, his eyes narrowing as he spots fragile plastic clips on the cable pulleys.",
+     "location": 0,
+     "light": "Late afternoon sun with long shadows",
+     "camera": "Close-up of Moon's eyes behind his glasses, cutting to the plastic pulleys"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob tries to defend Big Betty, patting her solid steel frame. Victor laughs, claiming antique iron belongs in a museum, while Crane writes a dismissive note on his clipboard.",
+     "action": "Bob enthusiastically slaps Betty's steel door. Victor doubles over in patronizing laughter. Crane clicks his pen and jots a note without looking up.",
+     "location": 0,
+     "light": "Late afternoon amber light",
+     "camera": "Medium shot capturing Bob's hurt expression and Victor's mockery"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina steps forward, handing Crane a fresh cup of coffee. She calmly reminds the landlord that Big Betty has pulled thirty fishing boats without ever dropping a single haul.",
+     "action": "Lina offers Crane a steaming coffee cup with a polite, razor-sharp smile, gesturing toward the harbor docks with absolute confidence.",
+     "location": 0,
+     "light": "Warm amber glow",
+     "camera": "Close-up of Lina's confident green eyes and steady posture"
+    },
+    {
+     "chapter": "",
+     "narration": "Crane sips the coffee, admitting Betty has history, but insists that Moonport needs modern technology. Victor smirks, claiming computer microprocessors are simply smarter than human muscle and greasy wrenches.",
+     "action": "Crane takes a careful sip, raising an eyebrow. Victor smugly taps his temple with a ringed finger, pointing an insulting thumb at Moon's greasy coveralls.",
+     "location": 0,
+     "light": "Dusk settling with streetlights turning on",
+     "camera": "Three-shot of Crane, Victor, and Lina"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon pushes his round glasses up with one finger. He looks down at Victor's truck tires, noting the low-profile road tread that has zero grip on wet harbor cobblestones.",
+     "action": "Moon pushes his glasses up with his index finger. The camera pans down to Victor's shiny, shallow-tread racing tires resting on smooth asphalt.",
+     "location": 0,
+     "light": "Dusk with cool blue shadows",
+     "camera": "Insert shot of slick tires, then tilting up to Moon's calm half-smile"
+    },
+    {
+     "chapter": "",
+     "narration": "Victor revs his engine loudly, spraying exhaust across the garage driveway before speeding away. Bob sighs deeply, his curled mustache drooping with sudden worry for their family business.",
+     "action": "The Apex Titan peels out with a high-pitched turbo whine, blowing dust. Bob slumps onto a wooden stool, pulling at his mustache in distress.",
+     "location": 0,
+     "light": "Twilight blue hour",
+     "camera": "Medium shot of Bob slumping, framed by garage tools"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon places a steady hand on Bob's shoulder, smiling quietly. He pulls out a heavy grease gun and begins lubricating Big Betty's mechanical power-take-off gears by hand.",
+     "action": "Moon squeezes Bob's shoulder reassuringly, then kneels beside Betty's undercarriage, pumping fresh grease into heavy cast-iron gear teeth.",
+     "location": 0,
+     "light": "Warm incandescent hanging work lamps",
+     "camera": "Close-up on the heavy iron gears sliding into position"
+    },
+    {
+     "chapter": "High Tide Approaches",
+     "narration": "The following afternoon, dark storm clouds roll in from the sea. Bitter wind whips white sea foam across the stone pier, where Mr. Crane oversees heavy supply deliveries.",
+     "action": "Dark thunderclouds boil over the bay. Heavy waves spray over the stone pier while Crane pulls his coat collar up against the squall.",
+     "location": 1,
+     "light": "Dark stormy grey with flashes of white sea foam",
+     "camera": "Wide establishing pan across the choppy harbor"
+    },
+    {
+     "chapter": "",
+     "narration": "A massive refrigerator truck filled with fresh market seafood backs down the slick boat ramp. Suddenly, the driver loses traction on wet green algae covering the harbor stones.",
+     "action": "A white commercial refrigerated truck slides sideways on the mossy stone slipway, its rear tires spinning uselessly against slick green slime.",
+     "location": 1,
+     "light": "Dim stormy daylight",
+     "camera": "Low angle Dutch tilt showing the steep slippery slope"
+    },
+    {
+     "chapter": "",
+     "narration": "The heavy truck slides backward toward churning seawater. The rear wheels hang precariously over the drop-off ledge, while icy harbor waves crash violently against the stainless steel bumper.",
+     "action": "The supply truck's rear axle drops over the edge of the stone ramp, suspended just above surging dark green ocean water.",
+     "location": 1,
+     "light": "Turbulent storm lighting",
+     "camera": "Dramatic close-up of churning waves splashing against the bumper"
+    },
+    {
+     "chapter": "",
+     "narration": "Crane panics, waving his arms wildly as the sea water rises around the tires. He frantically pulls his phone out, dialling Victor's emergency number while screaming for immediate help.",
+     "action": "Crane sprints along the slick dock, slipping slightly, pressing his phone to his ear with wild, trembling gestures at the rising tide.",
+     "location": 1,
+     "light": "Darkening stormy afternoon",
+     "camera": "Shaky tracking shot moving with Crane's frantic steps"
+    },
+    {
+     "chapter": "",
+     "narration": "Across town at Bob's garage, the emergency radio crackles with frantic dock alerts. Bob drops his wrench in alarm, while Biscuit darts under Betty's passenger seat for cover.",
+     "action": "An emergency CB radio squawks loudly on the workbench. Bob drops a wrench with a clang. Biscuit scurries swiftly into Big Betty's warm cab.",
+     "location": 0,
+     "light": "Dim garage light with rainy exterior window",
+     "camera": "Quick pan from the crackling radio to Bob's shocked face"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina looks out the window, noticing the sky turning purple as storm sirens sound. She grabs Bob's heavy yellow rain jacket and hands Moon his protective mechanic gloves.",
+     "action": "Lina spots flashing sirens through the rain, swiftly grabbing Bob's yellow rain slicker and tossing heavy leather work gloves straight to Moon.",
+     "location": 2,
+     "light": "Moody purple storm light through glass",
+     "camera": "Medium shot of Lina moving with swift, decisive purpose"
+    },
+    {
+     "chapter": "",
+     "narration": "Before Bob can start Betty's engine, Victor's siren wails down Harbor Road. Victor speeds straight toward the pier, shouting through his loudspeaker that modern power will handle everything.",
+     "action": "Victor's black Titan zooms past the garage window at high speed, roof lightbar flashing blinding blue and purple strobes into the rain.",
+     "location": 3,
+     "light": "Harsh flashing emergency strobe light in rain",
+     "camera": "Fast whip pan tracking the black truck racing toward the pier"
+    },
+    {
+     "chapter": "The Digital Failure",
+     "narration": "Victor arrives at the harbor slipway in dramatic fashion, flashing neon strobe lights. He positions the Apex Titan proudly, connecting a sleek braided synthetic winch cable to the sliding van.",
+     "action": "Victor reverses near the ramp with swagger, unspooling a thin blue synthetic line and clipping it to the refrigerated truck's emergency tow eye.",
+     "location": 1,
+     "light": "Cold storm light mixed with blue emergency strobes",
+     "camera": "Wide shot showing the angled slipway and tense positioning"
+    },
+    {
+     "chapter": "",
+     "narration": "Victor taps his touchscreen console, setting the automated winch to maximum pull. Crane watches anxiously, checking his watch as tide water climbs halfway up the stuck truck's rear wheels.",
+     "action": "Victor's gloved fingers swipe a glowing glass console. Behind him, seawater surges halfway up the white truck's rear rims. Crane holds his head.",
+     "location": 1,
+     "light": "Glowing cyan touchscreen light on Victor's face",
+     "camera": "Close-up of Victor's overconfident grin reflected in the screen"
+    },
+    {
+     "chapter": "",
+     "narration": "The electric motor whines loudly, pulling the cable taut. But as salty ocean spray splashes onto the bumper, a bright red error message flashes across Victor's digital display.",
+     "action": "The synthetic line strains tight. A surge of salty foam sprays across the Titan's sensors. The screen flashes bright red: 'SENSOR TILT OVERLOAD - SYSTEM LOCK'.",
+     "location": 1,
+     "light": "Flashing red alarm light",
+     "camera": "Extreme close-up on the red error dialog on the screen"
+    },
+    {
+     "chapter": "",
+     "narration": "The digital safety computer detects tire slippage and saltwater on its optical sensors. The screen blinks emergency shutdown mode, locking the computer winch drums completely in safety limp mode.",
+     "action": "The Titan's electric winch suddenly ceases pulling with a dull electric chime. The winch drum locks tight, refusing any user touch inputs.",
+     "location": 1,
+     "light": "Flickering amber warning lights",
+     "camera": "Insert shot of the locked electric motor housing"
+    },
+    {
+     "chapter": "",
+     "narration": "Victor frantically presses buttons, but the touch panel freezes completely. His smooth street tires spin uselessly on the algae stones, smoking without gaining an inch of useful traction.",
+     "action": "Victor aggressively hammers the frozen touchscreen. In the driver seat, he hits the throttle, but the slick performance tires spin uselessly on wet algae.",
+     "location": 1,
+     "light": "Harsh storm gloom",
+     "camera": "Low angle shot of spinning tires throwing wet green moss"
+    },
+    {
+     "chapter": "",
+     "narration": "A loud creak echoes across the pier as the refrigerated truck tilts further. The saltwater shorts Victor's computerized winch controller, leaving the sinking seafood truck completely unsupported.",
+     "action": "The white delivery truck shifts another foot down into the ocean swell. A small spark pops from Victor's digital junction box, cutting the winch cable power.",
+     "location": 1,
+     "light": "Dark sea spray and sudden blue electrical spark",
+     "camera": "Medium tracking shot as the heavy seafood truck lists dangerously"
+    },
+    {
+     "chapter": "",
+     "narration": "Crane grabs Victor by his jacket, furious and terrified as his precious cargo groans. Victor can only stare blankly at his dead blue screens, utterly powerless against the ocean.",
+     "action": "Crane grabs Victor's lapels, shaking him in sheer desperation. Victor stands paralyzed, staring down at a blank black touch monitor.",
+     "location": 1,
+     "light": "Stormy ocean grey",
+     "camera": "Tight two-shot of Crane's fury and Victor's panic"
+    },
+    {
+     "chapter": "Iron and Grease",
+     "narration": "Through the rain, a deep, rhythmic diesel rumble echoes down Harbor Pier. Big Betty lumbers onto the wet stones, her heavy dual wheels gripping firmly on the slippery incline.",
+     "action": "Big Betty's orange silhouette crests the hill. Her heavy, deep-lugged dual rear tires bite solidly into the wet cobblestones without slipping.",
+     "location": 1,
+     "light": "Moody storm light with Betty's warm round yellow headlamps piercing through",
+     "camera": "Low angle heroic ground-level tracking shot"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob sits tall behind the wheel in his yellow shirt, steering Betty with steady confidence. Lina hops down from the cab, instantly setting heavy iron chocks behind the rear tires.",
+     "action": "Bob steers with both hands, grimly focused. Lina leaps onto the wet stone, planting two heavy triangular iron wheel chocks behind Betty's massive tires.",
+     "location": 1,
+     "light": "Cold coastal storm drizzle",
+     "camera": "Medium shot of Lina's agile movement and Bob's firm stance"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon pushes up his round glasses with one grease-stained finger. He ignores Victor's flashing broken lights, focusing entirely on the angle of the slipping delivery truck's steel frame.",
+     "action": "Moon steps into the rain, pushing his glasses up with his index finger. He squints past Victor, calculating the load angle with calm precision.",
+     "location": 1,
+     "light": "Grey storm sky with rain streaks",
+     "camera": "Close-up on Moon's focused, analytical expression"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon wades directly into the knee-deep saltwater without hesitation. He hooks Betty's thick forged-iron tow chain straight around the delivery truck's solid structural chassis, bypassing fragile plastic bumpers.",
+     "action": "Moon wades into splashing saltwater, ducking under the truck's rear frame to latch a heavy forged iron chain securely around the primary structural beam.",
+     "location": 1,
+     "light": "Dark churning seawater reflections",
+     "camera": "Underwater-level shot tilting up to Moon securing the chain hook"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon signals Bob from the water's edge, giving a firm thumb up. Bob shifts Big Betty's manual transfer case, engaging the mechanical power-take-off lever with a solid, satisfying clunk.",
+     "action": "Moon raises a firm thumb. Inside the cab, Bob grips a long iron floor lever, pulling it firmly backward until heavy mechanical gears engage with an audible snap.",
+     "location": 1,
+     "light": "Interior warm cab glow vs exterior cold storm",
+     "camera": "Close-up on the mechanical shift lever locking into gear"
+    },
+    {
+     "chapter": "",
+     "narration": "Big Betty has no microchips, optical sensors, or delicate screens to confuse. Her cast-iron winch drum connects directly to the diesel engine crankshaft through heavy, indestructible steel gears.",
+     "action": "Close-up of Betty's massive rear winch drum revolving steadily. Solid steel braided cable winds tightly around grease-coated iron grooves.",
+     "location": 1,
+     "light": "Metallic industrial glint in rain",
+     "camera": "Macro shot of mechanical steel cable winding under tension"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob presses the foot throttle smoothly, sending clean diesel smoke into the storm. The heavy steel cable tightens, vibrating like a guitar string under thousands of pounds of pull.",
+     "action": "Bob presses the pedal; Betty's vertical exhaust pipe releases a puff of dark exhaust. The iron cable lifts out of the sea foam, straight as an arrow.",
+     "location": 1,
+     "light": "Cold storm daylight",
+     "camera": "Slow pan following the vibrating steel cable out of the foam"
+    },
+    {
+     "chapter": "True Power",
+     "narration": "With an unstoppable mechanical groan, Big Betty's winch reels in inch by inch. The heavy refrigerator truck rises out of the waves, rolling safely up the algae-covered stone ramp.",
+     "action": "Big Betty stands rooted like a rock. The submerged delivery truck groans, then crawls backward up the slick stones, lifted clean out of the rising tide.",
+     "location": 1,
+     "light": "Storm clouds parting slightly with faint silver light",
+     "camera": "Wide dynamic pull shot showing the entire rescue in motion"
+    },
+    {
+     "chapter": "",
+     "narration": "The tires clear the water line with a loud splash as Betty settles firmly. The crowd of dock workers erupts in relief as the cargo sits safe on dry cobblestone.",
+     "action": "The delivery truck wheels thump safely onto dry harbor pavement. Dock workers on the pier throw their hands up in genuine relief.",
+     "location": 1,
+     "light": "Brightening coastal light",
+     "camera": "Medium shot of the rescued truck resting safe on dry stone"
+    },
+    {
+     "chapter": "",
+     "narration": "Victor sheepishly tries to restart his frozen digital truck, but the battery remains locked. He looks up in embarrassment as Moon calmly unhooks the heavy chain without a word.",
+     "action": "Victor awkwardly taps his dead screens. Moon unhooks Betty's thick iron chain, coiling it over his shoulder, walking past Victor with a calm half-smile.",
+     "location": 1,
+     "light": "Soft post-storm light",
+     "camera": "Over-the-shoulder shot from Moon walking past the shamefaced Victor"
+    },
+    {
+     "chapter": "",
+     "narration": "Mr. Crane inspects his dry seafood crates, breathing a massive sigh of relief. He walks over to Victor, snatching the blank towing contract directly out of his limp hands.",
+     "action": "Crane inspects the undamaged cargo seals, exhales deeply, then turns and firmly yanks the navy contract binder straight from Victor's grip.",
+     "location": 1,
+     "light": "Warm golden break in the clouds",
+     "camera": "Medium close-up of Crane taking the folder from Victor"
+    },
+    {
+     "chapter": "",
+     "narration": "Crane places the contract on Betty's warm orange hood, signing it with his gold pen. He hands the signed document to Bob, warmly thanking him for his dependable iron work.",
+     "action": "Crane leans over Big Betty's hood, scribbling his signature with a gold fountain pen, then extends the signed contract and a firm handshake to Bob.",
+     "location": 1,
+     "light": "Golden sunbeams breaking through grey clouds",
+     "camera": "Close-up on the signature on the warm orange paint"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob's eyes fill with happy tears as he clutches the signed contract. Lina leans against the open driver door, smiling at Victor with her trademark calm, knowing look.",
+     "action": "Bob dabs his rosy cheeks as happy tears well in his eyes. Lina leans against Big Betty's door, giving Victor a cheerful, devastating 'Have a nice day' wave.",
+     "location": 1,
+     "light": "Warm golden late afternoon light",
+     "camera": "Medium shot of Bob holding the paper while Lina waves"
+    },
+    {
+     "chapter": "",
+     "narration": "Biscuit stretches happily on Big Betty's warm engine hood as evening settles over Moonport. Old steel and honest hands had proven once again that real strength never goes out of style.",
+     "action": "Biscuit arches his back, yawning contentedly on the warm orange hood of Big Betty. Moon leans beside Bob, watching the sun sink over the peaceful harbor.",
+     "location": 0,
+     "light": "Breathtaking golden-pink sunset over the blue harbor",
+     "camera": "Slow cinematic pull back from Biscuit to wide shot of the garage family"
+    }
+   ],
+   "clips": [
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Dramatic overcast storm light with ocean glare\nCAMERA: 16:9 widescreen, cinematic, Low angle tracking shot pushing in on Big Betty's iron bumper. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Wide view of the stormy pier; Victor's glossy black tow truck flashes red error screens while Bob's vintage orange truck Big Betty rumbles forward through salt spray.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm golden afternoon sunlight\nCAMERA: 16:9 widescreen, cinematic, Medium wide shot slowly drifting past the garage door. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage on Harbor Road: rustic red brick facade, clutter of polished wrenches, oil drums, harbor sunset light streaming through wide garage doors, Big Betty parked proudly out front.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Bob buffs Betty's orange fender with a yellow cloth, smiling broadly. Moon lies on a creeper underneath, adjusting a massive steering knuckle with a wrench.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm golden sunlight with soft ambient bounce\nCAMERA: 16:9 widescreen, cinematic, Close-up of Biscuit opening one eye, panning to Lina. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage on Harbor Road: rustic red brick facade, clutter of polished wrenches, oil drums, harbor sunset light streaming through wide garage doors, Big Betty parked proudly out front.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Biscuit curls up with his bent ear twitching. Lina steps out of The Tide Cup carrying ceramic mugs, shaking her head affectionately at Bob.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Bright daylight with sharp chrome reflections\nCAMERA: 16:9 widescreen, cinematic, Low angle wide heroic shot of the massive vehicle approaching. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Road Overlook: scenic coastal cobblestone street with brick curbs, palm trees swaying in coastal wind, sweeping view of Moonport harbor.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: A futuristic massive black tow truck rumbles onto Harbor Road, its chrome grill gleaming, blasting dual air horns as exhaust puffs skyward.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Bright daylight\nCAMERA: 16:9 widescreen, cinematic, Over-the-shoulder shot looking from Victor toward Bob and Moon. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage on Harbor Road: rustic red brick facade, clutter of polished wrenches, oil drums, harbor sunset light streaming through wide garage doors, Big Betty parked proudly out front.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Victor hops out smugly in his shiny jacket, tapping a digital touch panel on the truck body, pointing mockingly at Big Betty's scratched orange hood.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Bright daylight\nCAMERA: 16:9 widescreen, cinematic, Medium close-up focusing on Crane and his leather folder. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage on Harbor Road: rustic red brick facade, clutter of polished wrenches, oil drums, harbor sunset light streaming through wide garage doors, Big Betty parked proudly out front.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Mr. Crane exits the cab, adjusting his grey suit, checking his ticking gold pocket watch with a stern frown while holding a thick navy leather binder.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm late afternoon sun\nCAMERA: 16:9 widescreen, cinematic, Wide shot framing Crane between Bob and Victor. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage on Harbor Road: rustic red brick facade, clutter of polished wrenches, oil drums, harbor sunset light streaming through wide garage doors, Big Betty parked proudly out front.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Crane gestures strictly at Harbor Road. Bob clutches his suspenders with wide, panicked eyes, while Moon stands upright, wiping a wrench with an oily rag.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Late afternoon sun with long shadows\nCAMERA: 16:9 widescreen, cinematic, Close-up of Moon's eyes behind his glasses, cutting to the plastic pulleys. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage on Harbor Road: rustic red brick facade, clutter of polished wrenches, oil drums, harbor sunset light streaming through wide garage doors, Big Betty parked proudly out front.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Victor clicks a smartphone-like remote. A chrome boom unfolds automatically. Moon leans forward, his eyes narrowing as he spots fragile plastic clips on the cable pulleys.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Late afternoon amber light\nCAMERA: 16:9 widescreen, cinematic, Medium shot capturing Bob's hurt expression and Victor's mockery. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage on Harbor Road: rustic red brick facade, clutter of polished wrenches, oil drums, harbor sunset light streaming through wide garage doors, Big Betty parked proudly out front.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Bob enthusiastically slaps Betty's steel door. Victor doubles over in patronizing laughter. Crane clicks his pen and jots a note without looking up.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm amber glow\nCAMERA: 16:9 widescreen, cinematic, Close-up of Lina's confident green eyes and steady posture. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage on Harbor Road: rustic red brick facade, clutter of polished wrenches, oil drums, harbor sunset light streaming through wide garage doors, Big Betty parked proudly out front.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Lina offers Crane a steaming coffee cup with a polite, razor-sharp smile, gesturing toward the harbor docks with absolute confidence.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Dusk settling with streetlights turning on\nCAMERA: 16:9 widescreen, cinematic, Three-shot of Crane, Victor, and Lina. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage on Harbor Road: rustic red brick facade, clutter of polished wrenches, oil drums, harbor sunset light streaming through wide garage doors, Big Betty parked proudly out front.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Crane takes a careful sip, raising an eyebrow. Victor smugly taps his temple with a ringed finger, pointing an insulting thumb at Moon's greasy coveralls.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Dusk with cool blue shadows\nCAMERA: 16:9 widescreen, cinematic, Insert shot of slick tires, then tilting up to Moon's calm half-smile. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage on Harbor Road: rustic red brick facade, clutter of polished wrenches, oil drums, harbor sunset light streaming through wide garage doors, Big Betty parked proudly out front.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Moon pushes his glasses up with his index finger. The camera pans down to Victor's shiny, shallow-tread racing tires resting on smooth asphalt.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Twilight blue hour\nCAMERA: 16:9 widescreen, cinematic, Medium shot of Bob slumping, framed by garage tools. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage on Harbor Road: rustic red brick facade, clutter of polished wrenches, oil drums, harbor sunset light streaming through wide garage doors, Big Betty parked proudly out front.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: The Apex Titan peels out with a high-pitched turbo whine, blowing dust. Bob slumps onto a wooden stool, pulling at his mustache in distress.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm incandescent hanging work lamps\nCAMERA: 16:9 widescreen, cinematic, Close-up on the heavy iron gears sliding into position. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage on Harbor Road: rustic red brick facade, clutter of polished wrenches, oil drums, harbor sunset light streaming through wide garage doors, Big Betty parked proudly out front.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Moon squeezes Bob's shoulder reassuringly, then kneels beside Betty's undercarriage, pumping fresh grease into heavy cast-iron gear teeth.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Dark stormy grey with flashes of white sea foam\nCAMERA: 16:9 widescreen, cinematic, Wide establishing pan across the choppy harbor. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Dark thunderclouds boil over the bay. Heavy waves spray over the stone pier while Crane pulls his coat collar up against the squall.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Dim stormy daylight\nCAMERA: 16:9 widescreen, cinematic, Low angle Dutch tilt showing the steep slippery slope. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: A white commercial refrigerated truck slides sideways on the mossy stone slipway, its rear tires spinning uselessly against slick green slime.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Turbulent storm lighting\nCAMERA: 16:9 widescreen, cinematic, Dramatic close-up of churning waves splashing against the bumper. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: The supply truck's rear axle drops over the edge of the stone ramp, suspended just above surging dark green ocean water.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Darkening stormy afternoon\nCAMERA: 16:9 widescreen, cinematic, Shaky tracking shot moving with Crane's frantic steps. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Crane sprints along the slick dock, slipping slightly, pressing his phone to his ear with wild, trembling gestures at the rising tide.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Dim garage light with rainy exterior window\nCAMERA: 16:9 widescreen, cinematic, Quick pan from the crackling radio to Bob's shocked face. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage on Harbor Road: rustic red brick facade, clutter of polished wrenches, oil drums, harbor sunset light streaming through wide garage doors, Big Betty parked proudly out front.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: An emergency CB radio squawks loudly on the workbench. Bob drops a wrench with a clang. Biscuit scurries swiftly into Big Betty's warm cab.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Moody purple storm light through glass\nCAMERA: 16:9 widescreen, cinematic, Medium shot of Lina moving with swift, decisive purpose. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup: cozy coffee shop adjacent to the garage, polished wooden service counter, warm brass hanging lamps, seaside window overlooking Harbor Road.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Lina spots flashing sirens through the rain, swiftly grabbing Bob's yellow rain slicker and tossing heavy leather work gloves straight to Moon.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Harsh flashing emergency strobe light in rain\nCAMERA: 16:9 widescreen, cinematic, Fast whip pan tracking the black truck racing toward the pier. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Road Overlook: scenic coastal cobblestone street with brick curbs, palm trees swaying in coastal wind, sweeping view of Moonport harbor.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Victor's black Titan zooms past the garage window at high speed, roof lightbar flashing blinding blue and purple strobes into the rain.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Cold storm light mixed with blue emergency strobes\nCAMERA: 16:9 widescreen, cinematic, Wide shot showing the angled slipway and tense positioning. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Victor reverses near the ramp with swagger, unspooling a thin blue synthetic line and clipping it to the refrigerated truck's emergency tow eye.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Glowing cyan touchscreen light on Victor's face\nCAMERA: 16:9 widescreen, cinematic, Close-up of Victor's overconfident grin reflected in the screen. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Victor's gloved fingers swipe a glowing glass console. Behind him, seawater surges halfway up the white truck's rear rims. Crane holds his head.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Flashing red alarm light\nCAMERA: 16:9 widescreen, cinematic, Extreme close-up on the red error dialog on the screen. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: The synthetic line strains tight. A surge of salty foam sprays across the Titan's sensors. The screen flashes bright red: 'SENSOR TILT OVERLOAD - SYSTEM LOCK'.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Flickering amber warning lights\nCAMERA: 16:9 widescreen, cinematic, Insert shot of the locked electric motor housing. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: The Titan's electric winch suddenly ceases pulling with a dull electric chime. The winch drum locks tight, refusing any user touch inputs.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Harsh storm gloom\nCAMERA: 16:9 widescreen, cinematic, Low angle shot of spinning tires throwing wet green moss. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Victor aggressively hammers the frozen touchscreen. In the driver seat, he hits the throttle, but the slick performance tires spin uselessly on wet algae.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Dark sea spray and sudden blue electrical spark\nCAMERA: 16:9 widescreen, cinematic, Medium tracking shot as the heavy seafood truck lists dangerously. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: The white delivery truck shifts another foot down into the ocean swell. A small spark pops from Victor's digital junction box, cutting the winch cable power.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Stormy ocean grey\nCAMERA: 16:9 widescreen, cinematic, Tight two-shot of Crane's fury and Victor's panic. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Crane grabs Victor's lapels, shaking him in sheer desperation. Victor stands paralyzed, staring down at a blank black touch monitor.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Moody storm light with Betty's warm round yellow headlamps piercing through\nCAMERA: 16:9 widescreen, cinematic, Low angle heroic ground-level tracking shot. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Big Betty's orange silhouette crests the hill. Her heavy, deep-lugged dual rear tires bite solidly into the wet cobblestones without slipping.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Cold coastal storm drizzle\nCAMERA: 16:9 widescreen, cinematic, Medium shot of Lina's agile movement and Bob's firm stance. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Bob steers with both hands, grimly focused. Lina leaps onto the wet stone, planting two heavy triangular iron wheel chocks behind Betty's massive tires.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Grey storm sky with rain streaks\nCAMERA: 16:9 widescreen, cinematic, Close-up on Moon's focused, analytical expression. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Moon steps into the rain, pushing his glasses up with his index finger. He squints past Victor, calculating the load angle with calm precision.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Dark churning seawater reflections\nCAMERA: 16:9 widescreen, cinematic, Underwater-level shot tilting up to Moon securing the chain hook. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Moon wades into splashing saltwater, ducking under the truck's rear frame to latch a heavy forged iron chain securely around the primary structural beam.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Interior warm cab glow vs exterior cold storm\nCAMERA: 16:9 widescreen, cinematic, Close-up on the mechanical shift lever locking into gear. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Moon raises a firm thumb. Inside the cab, Bob grips a long iron floor lever, pulling it firmly backward until heavy mechanical gears engage with an audible snap.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Metallic industrial glint in rain\nCAMERA: 16:9 widescreen, cinematic, Macro shot of mechanical steel cable winding under tension. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Close-up of Betty's massive rear winch drum revolving steadily. Solid steel braided cable winds tightly around grease-coated iron grooves.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Cold storm daylight\nCAMERA: 16:9 widescreen, cinematic, Slow pan following the vibrating steel cable out of the foam. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Bob presses the pedal; Betty's vertical exhaust pipe releases a puff of dark exhaust. The iron cable lifts out of the sea foam, straight as an arrow.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Storm clouds parting slightly with faint silver light\nCAMERA: 16:9 widescreen, cinematic, Wide dynamic pull shot showing the entire rescue in motion. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Big Betty stands rooted like a rock. The submerged delivery truck groans, then crawls backward up the slick stones, lifted clean out of the rising tide.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Brightening coastal light\nCAMERA: 16:9 widescreen, cinematic, Medium shot of the rescued truck resting safe on dry stone. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: The delivery truck wheels thump safely onto dry harbor pavement. Dock workers on the pier throw their hands up in genuine relief.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Soft post-storm light\nCAMERA: 16:9 widescreen, cinematic, Over-the-shoulder shot from Moon walking past the shamefaced Victor. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Victor awkwardly taps his dead screens. Moon unhooks Betty's thick iron chain, coiling it over his shoulder, walking past Victor with a calm half-smile.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm golden break in the clouds\nCAMERA: 16:9 widescreen, cinematic, Medium close-up of Crane taking the folder from Victor. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Crane inspects the undamaged cargo seals, exhales deeply, then turns and firmly yanks the navy contract binder straight from Victor's grip.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Golden sunbeams breaking through grey clouds\nCAMERA: 16:9 widescreen, cinematic, Close-up on the signature on the warm orange paint. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Crane leans over Big Betty's hood, scribbling his signature with a gold fountain pen, then extends the signed contract and a firm handshake to Bob.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm golden late afternoon light\nCAMERA: 16:9 widescreen, cinematic, Medium shot of Bob holding the paper while Lina waves. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Pier and Slipway: wet stone boat ramp leading into churning ocean water, heavy timber pilings, rusted iron mooring rings, salty ocean spray, and stormy sea horizon.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Bob dabs his rosy cheeks as happy tears well in his eyes. Lina leans against Big Betty's door, giving Victor a cheerful, devastating 'Have a nice day' wave.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Breathtaking golden-pink sunset over the blue harbor\nCAMERA: 16:9 widescreen, cinematic, Slow cinematic pull back from Biscuit to wide shot of the garage family. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage on Harbor Road: rustic red brick facade, clutter of polished wrenches, oil drums, harbor sunset light streaming through wide garage doors, Big Betty parked proudly out front.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over a grey long-sleeve shirt. BOB: short, round man, 50, big curled black mustache, thick eyebrows, yellow short-sleeve shirt with brown suspenders, very expressive emotional face. LINA: young woman, 23, wavy copper-red hair in a high ponytail, light freckles, green eyes, wearing a red zip jacket over a white T-shirt and jeans. BISCUIT: small orange tabby cat with a white chest, green eyes, and one bent left ear. VICTOR: rival garage owner, tall, slick grey hair, shiny black track jacket, arrogant smirk. MR. CRANE: grumpy landlord and dock manager, tall, thin, grey three-piece suit, gold pocket watch, strict expression.\nKEY PROPS (same look every scene): Big Betty (1978 heavy-duty orange tow truck with dual rear wheels and a solid cast-iron PTO winch drum), The Apex Titan (futuristic glossy black tow truck covered in neon lights and touchscreen displays), Mr. Crane's leather harbor contract folder.\nACTION: Biscuit arches his back, yawning contentedly on the warm orange hood of Big Betty. Moon leans beside Bob, watching the sun sink over the peaceful harbor.\nNo subtitles, no on-screen text, no logos."
+   ]
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": null,
+    "t": 1798420487.0442047
+   },
+   {
+    "id": null,
+    "t": 1798420487.2717721
+   },
+   {
+    "id": null,
+    "t": 1798420487.5067024
+   },
+   {
+    "id": null,
+    "t": 1798420487.7331874
+   },
+   {
+    "id": null,
+    "t": 1798420487.9701133
+   },
+   {
+    "id": null,
+    "t": 1798420488.295846
+   },
+   {
+    "id": null,
+    "t": 1798420488.5279586
+   },
+   {
+    "id": null,
+    "t": 1798420488.7582178
+   },
+   {
+    "id": null,
+    "t": 1798420488.9874542
+   },
+   {
+    "id": null,
+    "t": 1798420489.2165287
+   },
+   {
+    "id": null,
+    "t": 1798420489.4436445
+   },
+   {
+    "id": null,
+    "t": 1798420489.6763408
+   },
+   {
+    "id": null,
+    "t": 1798420489.9244719
+   },
+   {
+    "id": null,
+    "t": 1798420490.1592407
+   },
+   {
+    "id": null,
+    "t": 1798420490.390961
+   },
+   {
+    "id": null,
+    "t": 1798420490.7724206
+   },
+   {
+    "id": null,
+    "t": 1798420491.0071213
+   },
+   {
+    "id": null,
+    "t": 1798420491.238845
+   },
+   {
+    "id": null,
+    "t": 1798420491.468185
+   },
+   {
+    "id": null,
+    "t": 1798420491.6926486
+   },
+   {
+    "id": null,
+    "t": 1798420491.9221087
+   },
+   {
+    "id": null,
+    "t": 1798420492.1552656
+   },
+   {
+    "id": null,
+    "t": 1798420492.3824444
+   },
+   {
+    "id": null,
+    "t": 1798420492.6151667
+   },
+   {
+    "id": null,
+    "t": 1798420492.8484738
+   },
+   {
+    "id": null,
+    "t": 1798420493.0884242
+   },
+   {
+    "id": null,
+    "t": 1798420493.3231535
+   },
+   {
+    "id": null,
+    "t": 1798420493.5623343
+   },
+   {
+    "id": null,
+    "t": 1798420493.8172786
+   },
+   {
+    "id": null,
+    "t": 1798420494.0603318
+   },
+   {
+    "id": "task_8rODzwF9uU9rRRbWuUBQzM2hrBeWMMXB",
+    "t": 1798420108.927775
+   },
+   {
+    "id": null,
+    "t": 1798420494.5759947
+   },
+   {
+    "id": null,
+    "t": 1798420494.8129675
+   },
+   {
+    "id": null,
+    "t": 1798420495.050689
+   },
+   {
+    "id": "task_4AUDXCd21HQbjc4lrsUAmMVKSnAF55cB",
+    "t": 1798419409.88778,
+    "file": "BAACAgQAAxkDAAINgWsxtiBtv0TluJiZjuu05J_b8e7eAAJWIgACC1uRUV4v6H-U4fslPQQ"
+   },
+   {
+    "id": null,
+    "t": 1798420495.283428
+   },
+   {
+    "id": null,
+    "t": 1798420495.5145905
+   },
+   {
+    "id": null,
+    "t": 1798420495.740359
+   },
+   {
+    "id": null,
+    "t": 1798420495.9666302
+   },
+   {
+    "id": null,
+    "t": 1798420496.2029755
+   },
+   {
+    "id": null,
+    "t": 1798420496.4254935
+   },
+   {
+    "id": null,
+    "t": 1798420496.672742
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_TJka15kqucsfFO5r68vkyauCMWAElHls/output_8c8600533d6a466ba1f0991eb03f7ee7.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_D8cDWjlBXff50qUpAW8Yx6OhRhq0Ztjl/output_226fcc44a1aa48d7893b4d823c98001b.png",
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_WH840bkRcAp4BJtgPubHfeuGur0QmAs7/output_83b302dd504a4ec78fb0299199a192ae.png",
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_XZuVG6p6r9BNiv6VK1AcjsQsbkOZrMKM/output_6a5027900ef240e09d051769b8d2cf5d.png",
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_MXg4vnFjq4VafFdFqdMaHfWDohw6XauV/output_e9aff454bda4440a8b13af7410d43258.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -4275,6 +5212,10 @@
   {
    "title": "Town Called Him A Dangerous Thief Until Moon Checked Under The Pier",
    "at": 1798404786.0347564
+  },
+  {
+   "title": "Why Nobody Laughs at This Rusty Tow Truck Anymore",
+   "at": 1798419235.3714411
   }
  ],
  "extras_done": [
@@ -4286,7 +5227,7 @@
  "yt_day": "2026-12-28",
  "films_ready": [],
  "topic_i": {
-  "film": 15
+  "film": 0
  },
  "film_last": "2026-12-28"
 }
