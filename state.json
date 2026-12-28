@@ -759,17 +759,50 @@
   "status": "generating",
   "posted": [],
   "gen": [
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
+   {
+    "id": null,
+    "t": 1798443655.6192737
+   },
+   {
+    "id": null,
+    "t": 1798443655.8997214
+   },
+   {
+    "id": null,
+    "t": 1798443656.175162
+   },
+   {
+    "id": null,
+    "t": 1798443656.454496
+   },
+   {
+    "id": null,
+    "t": 1798443656.729039
+   },
+   {
+    "id": null,
+    "t": 1798443657.0173695
+   },
+   {
+    "id": null,
+    "t": 1798443657.299507
+   },
+   {
+    "id": null,
+    "t": 1798443657.5720563
+   },
+   {
+    "id": null,
+    "t": 1798443657.857867
+   },
+   {
+    "id": null,
+    "t": 1798443658.1231582
+   },
+   {
+    "id": null,
+    "t": 1798443658.405927
+   },
    {
     "id": "task_wtHvoVFRtzDJbXcQSQOhiOHj3e7dtjyN",
     "t": 1798423799.6129754,
@@ -781,33 +814,84 @@
     "redo": 1,
     "file": "BAACAgQAAxkDAAINy2sx_arLq8pm_8X_iGBL8Kqy3St-AAKBIgACC1uRUe_UxQen-8R8PQQ"
    },
-   {},
-   {},
-   {},
-   {},
-   {},
+   {
+    "id": null,
+    "t": 1798443658.685324
+   },
+   {
+    "id": null,
+    "t": 1798443658.9585311
+   },
+   {
+    "id": null,
+    "t": 1798443659.2387238
+   },
+   {
+    "id": null,
+    "t": 1798443659.5013463
+   },
+   {
+    "id": null,
+    "t": 1798443659.77179
+   },
    {
     "id": "task_q8MTVx16omlpDpIR39xsrIIelX6wf0kT",
     "t": 1798439502.312723,
     "file": "BAACAgQAAxkDAAIN0msyBQZe7PJ8wrMPY_eQ0nzqb53OAAKLIgACC1uRUd1UYuIS0XL4PQQ"
    },
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
+   {
+    "id": null,
+    "t": 1798443660.0354712
+   },
+   {
+    "id": null,
+    "t": 1798443660.2932467
+   },
+   {
+    "id": null,
+    "t": 1798443660.5687392
+   },
+   {
+    "id": null,
+    "t": 1798443660.876617
+   },
+   {
+    "id": null,
+    "t": 1798443661.1512063
+   },
+   {
+    "id": null,
+    "t": 1798443661.4312823
+   },
+   {
+    "id": null,
+    "t": 1798443661.6969433
+   },
+   {
+    "id": null,
+    "t": 1798443661.968852
+   },
+   {
+    "id": null,
+    "t": 1798443662.2533436
+   },
+   {
+    "id": null,
+    "t": 1798443662.52936
+   },
+   {
+    "id": null,
+    "t": 1798443662.8040192
+   },
    {
     "id": "task_8rODzwF9uU9rRRbWuUBQzM2hrBeWMMXB",
     "t": 1798420108.927775,
     "file": "BAACAgQAAxkDAAINhmsxutse6z-XiiQyKpOUqjgGSDvfAAJYIgACC1uRUTNGtEpeiG0GPQQ"
    },
-   {},
+   {
+    "id": null,
+    "t": 1798443663.0763128
+   },
    {
     "id": "task_xWyqGJfALbselXIlcRWRIlmFaYhq5lgM",
     "t": 1798434016.2925,
@@ -823,17 +907,35 @@
     "t": 1798419409.88778,
     "file": "BAACAgQAAxkDAAINgWsxtiBtv0TluJiZjuu05J_b8e7eAAJWIgACC1uRUV4v6H-U4fslPQQ"
    },
-   {},
-   {},
-   {},
-   {},
-   {},
+   {
+    "id": null,
+    "t": 1798443663.3570871
+   },
+   {
+    "id": null,
+    "t": 1798443663.634798
+   },
+   {
+    "id": null,
+    "t": 1798443663.901176
+   },
+   {
+    "id": null,
+    "t": 1798443664.1785433
+   },
+   {
+    "id": null,
+    "t": 1798443664.4529114
+   },
    {
     "id": "task_hS57J1BhBXDg5XJXwvbbtjvzJpC93dRA",
     "t": 1798430254.5243163,
     "file": "BAACAgQAAxkDAAINr2sx4XFCTJDRRxNR39bkdq4z3UY5AAJxIgACC1uRUYShA6WimrlqPQQ"
    },
-   {}
+   {
+    "id": null,
+    "t": 1798443664.7266028
+   }
   ],
   "assets": {
    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_TJka15kqucsfFO5r68vkyauCMWAElHls/output_8c8600533d6a466ba1f0991eb03f7ee7.png",
