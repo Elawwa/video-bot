@@ -1,7 +1,943 @@
 {
  "offset": 853478306,
  "slot": "2026-12-28-21",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "Why Bob Secretly Gave Away His Most Prized Treasure",
+   "description": "When the coffee shop faces sudden closure, Bob makes a quiet sacrifice no one expected. Moon notices a tiny missing detail that reveals the truth. A heartwarming Moonport story about a father's love.",
+   "tags": [
+    "Moonport",
+    "Sea Moon",
+    "Animated Film",
+    "Emotional Story",
+    "Karma",
+    "Mechanic",
+    "3D Animation",
+    "Heartwarming"
+   ],
+   "music": "warm and emotional",
+   "characters": "MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.",
+   "key_props": "1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.",
+   "locations": [
+    {
+     "look": "The Tide Cup: cozy coastal coffee shop with dark wood counter, brass espresso machine, warm hanging lamps, wide window overlooking white harbor boats and blue water."
+    },
+    {
+     "look": "Bob's Garage: vintage brick mechanic shop with open harbor road doors, tool racks, wooden desk office upstairs, orange tow truck Big Betty outside."
+    },
+    {
+     "look": "Moonport Market Street: narrow cobblestone street with old brick shop fronts, string lights overhead, Mr. Crane's antique pawnshop window displaying vintage clocks."
+    },
+    {
+     "look": "Town Hall Square: open coastal plaza near harbor pier, fountain, festival market stalls, bright palm trees, sea breeze backdrop."
+    }
+   ],
+   "scenes": [
+    {
+     "chapter": "A Hidden Sacrifice",
+     "narration": "Everyone in Moonport wondered how Lina saved her coffee shop overnight. But late that quiet evening, she held an empty velvet box, finally understanding her father's silent sacrifice.",
+     "action": "Close-up of Lina teary-eyed in The Tide Cup, holding an open empty mahogany box next to a shiny new espresso machine under warm evening lamps.",
+     "location": 0,
+     "light": "Soft blue night with warm interior shop lamp light",
+     "camera": "Slow close-up push-in on Lina's expressive face"
+    },
+    {
+     "chapter": "",
+     "narration": "Three days earlier, morning sunlight filled The Tide Cup. Lina served warm roasted coffee with her bright signature smile, completely unaware of the looming crisis approaching her small shop.",
+     "action": "Wide shot of busy Tide Cup cafe. Lina in red jacket smiling while pouring coffee behind counter, Bob eating pastry, Moon fixing door hinge.",
+     "location": 0,
+     "light": "Bright golden morning sunlight through sea-view windows",
+     "camera": "Medium pan shot across the coffee shop counter"
+    },
+    {
+     "chapter": "",
+     "narration": "Without warning, a loud hiss echoed across the wooden counter. Thick white steam erupted from the main espresso machine as internal brass fittings suddenly cracked under extreme heat.",
+     "action": "Over-the-shoulder shot behind Lina as cloud of white steam bursts from chrome machine. Customers jump back in surprise.",
+     "location": 0,
+     "light": "Warm morning light cut by thick white steam clouds",
+     "camera": "Quick tilt up to steam rising toward ceiling beams"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon rushed over from the garage carrying his heavy tool set. He examined the fractured brass boiler valve, shaking his head gently to signal the damage was irreversible.",
+     "action": "Close-up insert of Moon's hands holding cracked brass manifold valve. Moon in navy overalls shakes his head softly with calm sad expression.",
+     "location": 0,
+     "light": "Direct warm workshop spotlight on metal parts",
+     "camera": "Extreme close-up on damaged brass valve, slow zoom"
+    },
+    {
+     "chapter": "",
+     "narration": "Landlord Mr. Crane walked into the steaming cafe holding an official clipboard. He tapped the glass display counter sternly, eyeing the broken coffee machine with cold impatience.",
+     "action": "Medium shot of tall Mr. Crane in grey suit tapping clipboard with silver pen, frowning at Lina across counter.",
+     "location": 0,
+     "light": "Cool morning shadow mixing with interior yellow lamps",
+     "camera": "Low angle shot emphasizing Mr. Crane's stern stance"
+    },
+    {
+     "chapter": "",
+     "narration": "He gave Lina a strict three-day deadline to replace the expensive boiler system or forfeit her lease. Without a working machine, The Tide Cup would close forever.",
+     "action": "Close-up of Mr. Crane pointing index finger at calendar on wall. Lina looks back worried, biting lower lip.",
+     "location": 0,
+     "light": "Sharp bright morning light casting strong shadows",
+     "camera": "Over-the-shoulder shot looking from Mr. Crane to Lina"
+    },
+    {
+     "chapter": "",
+     "narration": "That evening inside Bob's Garage, Lina sat at the wooden desk reviewing commercial equipment costs. The replacement prices far exceeded her modest savings, leaving her wiping silent tears.",
+     "action": "Wide shot of dark garage. Lina sits under desk lamp staring at catalog numbers on paper, wiping single tear off cheek.",
+     "location": 1,
+     "light": "Single moody tungsten desk lamp in dark garage",
+     "camera": "Static medium shot framed through garage doorway"
+    },
+    {
+     "chapter": "The Golden Watch",
+     "narration": "Across the cluttered workshop floor, Bob watched his daughter with deep concern. His expressive face dropped, feeling the heavy burden of her heartbreak weighing on his loving heart.",
+     "action": "Close-up reaction shot of Bob in yellow shirt and suspenders looking from behind Big Betty, eyes wide with deep fatherly emotion.",
+     "location": 1,
+     "light": "Warm orange sunset light fading across workshop floor",
+     "camera": "Slow zoom in on Bob's emotional face and mustache"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob walked upstairs into his small office room above the garage. Biscuit followed quietly behind him, jumping onto the desk as Bob opened a locked drawer inside.",
+     "action": "Medium shot upstairs office. Bob unlocks wooden desk drawer. Biscuit the orange tabby cat leaps onto desktop, watching intently.",
+     "location": 1,
+     "light": "Soft amber twilight through dusty office window",
+     "camera": "Tracking shot following Bob to wooden desk"
+    },
+    {
+     "chapter": "",
+     "narration": "From the bottom drawer, Bob lifted out a polished mahogany display box. He dusted off the smooth wooden lid before carefully opening the brass clasp with trembling fingers.",
+     "action": "Close-up of Bob's hands wiping dust off rich brown mahogany box, unlatching brass lock.",
+     "location": 1,
+     "light": "Focused warm desk lamp highlight on polished wood",
+     "camera": "Top-down insert shot on mahogany box"
+    },
+    {
+     "chapter": "",
+     "narration": "Inside lay a gleaming solid gold pocket watch. Engraved on the back were the words Moonport Racing Champion 1990, the ultimate symbol of his proudest young racing victory.",
+     "action": "Extreme close-up insert of shiny gold pocket watch resting on dark red velvet. Engraving clearly reads: Moonport Racing Champion 1990 - Bob.",
+     "location": 1,
+     "light": "Gleaming golden reflections dancing across polished watch",
+     "camera": "Macro shot detailing fine watch engraving"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob traced the golden letters softly, remembering the roar of the crowd decades ago. It was the only precious treasure he possessed from his golden racing days.",
+     "action": "Close-up of Bob's thumb gently caressing engraved text, his eyes glistening with fond memory and quiet pride.",
+     "location": 1,
+     "light": "Soft golden twilight glow on Bob's face",
+     "camera": "Slow tilt up from gold watch to Bob's eyes"
+    },
+    {
+     "chapter": "",
+     "narration": "Downstairs, the soft sound of Lina crying echoed up the wooden stairwell. Bob looked down at his prized watch, made his decision, and closed the wooden lid firmly.",
+     "action": "Medium shot of Bob turning head toward open office doorway, resolutely snapping box lid shut.",
+     "location": 1,
+     "light": "Dimming evening shadows in room",
+     "camera": "Side profile medium shot of Bob closing box"
+    },
+    {
+     "chapter": "",
+     "narration": "He carefully tucked the mahogany case deep inside his coat pocket. Without telling anyone, Bob slipped out the side garage door into the quiet twilight streets of Moonport.",
+     "action": "Wide shot garage exterior. Bob slides dark jacket over yellow shirt, hiding box in pocket, quietly sneaking down alley.",
+     "location": 1,
+     "light": "Deep indigo sunset sky with warm shop sign lights glowing",
+     "camera": "Wide pan following Bob walking away from garage"
+    },
+    {
+     "chapter": "",
+     "narration": "Biscuit sat on the dusty garage windowsill, watching Bob walk away into the evening light. The loyal cat let out a soft silent breath into the cool harbor breeze.",
+     "action": "Close-up of Biscuit the orange cat sitting on wooden ledge with bent ear, tail flicking gently as he watches Bob vanish.",
+     "location": 1,
+     "light": "Soft blue twilight with streetlamp reflections",
+     "camera": "Static close-up on cat's expressive face"
+    },
+    {
+     "chapter": "Market Street",
+     "narration": "Bob walked briskly along Moonport Market Street as golden sunset light reflected on the brick pavement. Shop lanterns began to glow along the narrow coastal streets near harbor waters.",
+     "action": "Wide shot of cobblestone street lined with brick stores, string lights illuminating palm trees and harbor view.",
+     "location": 2,
+     "light": "Warm golden hour sunset blending into night lights",
+     "camera": "Establishing wide tracking shot along street"
+    },
+    {
+     "chapter": "",
+     "narration": "He stepped into Mr. Crane's Antique Shop on the corner. The room was packed with old pendulum clocks, brass instruments, and vintage collectibles resting under warm yellow lights.",
+     "action": "Medium shot interior antique shop. Bell rings as Bob enters, clutching coat pocket. Mr. Crane looks up from glass counter.",
+     "location": 2,
+     "light": "Rich golden vintage shop lighting with brass reflections",
+     "camera": "Medium shot following Bob up to glass counter"
+    },
+    {
+     "chapter": "",
+     "narration": "Mr. Crane adjusted his eye loupe, inspecting the 18-karat gold casing and immaculate Swiss gears of Bob's championship watch. His greedy eyes widened at its true historical value.",
+     "action": "Over-the-shoulder shot behind Crane holding gold watch to eye loupe, clicking open back gear cover in awe.",
+     "location": 2,
+     "light": "Sharp bright desk magnifying lamp beam",
+     "camera": "Close-up on watch gears and Crane's widening eye"
+    },
+    {
+     "chapter": "",
+     "narration": "He counted out a thick stack of hundred-dollar bills onto the glass counter. The payment was exact, matching the exact cost of a new commercial coffee espresso machine.",
+     "action": "Close-up insert of crisp cash bills slapped onto glass display table beside mahogany box.",
+     "location": 2,
+     "light": "Direct overhead display box lighting",
+     "camera": "High-angle insert shot on money stack"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob hesitated for a long moment, staring at his family watch. Then he signed the sale release form, sliding his prized possession across the counter to Mr. Crane.",
+     "action": "Medium shot of Bob holding pen, hand shaking slightly, signing paper before pushing gold watch forward.",
+     "location": 2,
+     "light": "Warm dim shop lighting casting long dramatic shadows",
+     "camera": "Medium close-up focusing on Bob's sad face and hand"
+    },
+    {
+     "chapter": "",
+     "narration": "Taking the paper cash envelope, Bob stepped outside into the cool night air. He paused outside the display window, looking at his watch resting behind glass one last time.",
+     "action": "Wide shot exterior antique shop window. Bob stands on sidewalk looking in window where gold watch sits under spotlight.",
+     "location": 2,
+     "light": "Soft blue night street illumination with bright window glow",
+     "camera": "Slow backward tracking shot pulling away from Bob"
+    },
+    {
+     "chapter": "",
+     "narration": "Later that night, while Lina was away resting, Bob used his spare key to enter The Tide Cup. Warm harbor moonlight streamed through the wide glass coffee shop windows.",
+     "action": "Medium shot inside dark Tide Cup cafe. Bob unlocks front door, quiet moonlight silvering the wooden counter.",
+     "location": 0,
+     "light": "Cool blue moonlight spilling through sea-view glass",
+     "camera": "Static medium shot from inside shop looking at door"
+    },
+    {
+     "chapter": "",
+     "narration": "He carefully placed the full cash envelope inside the equipment order folder on Lina's desk. Beside it, he left a written order receipt pre-stamped paid in full.",
+     "action": "Close-up insert of Bob's hands laying white envelope into folder marked 'Commercial Espresso Machine Order - Paid'.",
+     "location": 0,
+     "light": "Moonlight ray illuminating desk surface",
+     "camera": "Top-down insert shot on desk documents"
+    },
+    {
+     "chapter": "",
+     "narration": "Across the dark alley, Moon was replacing spark plugs in the garage. He saw Bob walking away softly, noting Bob's left wrist was suddenly bare of his watch.",
+     "action": "Over-the-shoulder shot behind Moon looking through garage window. Moon sees Bob walking by. Moon notices Bob's empty wrist.",
+     "location": 1,
+     "light": "Dark garage with soft streetlamp backlight",
+     "camera": "Medium shot focusing on Moon's observing eyes"
+    },
+    {
+     "chapter": "The Missing Time",
+     "narration": "The next morning, a bright delivery truck pulled up outside the cafe. Two delivery men unloaded a sparkling new stainless-steel commercial espresso machine onto the wooden sidewalk.",
+     "action": "Wide shot outside Tide Cup. Delivery workers wheeling shiny brand-new chrome coffee machine on hand truck into cafe.",
+     "location": 0,
+     "light": "Crisp sunny morning illumination",
+     "camera": "Wide pan following delivery into shop doorway"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina stared in utter disbelief as the workers installed the magnificent machine on her counter. She ran her hands over the polished chrome, her heart pounding with joy.",
+     "action": "Close-up reaction shot of Lina's face glowing with sheer happiness, green eyes bright, touching polished chrome steam wand.",
+     "location": 0,
+     "light": "Bright morning sunlight reflecting off shiny chrome machine",
+     "camera": "Slow close-up orbit around Lina and new machine"
+    },
+    {
+     "chapter": "",
+     "narration": "She picked up the order envelope on her desk, finding the full payment receipt inside. But there was no donor name or note explaining who paid for the machine.",
+     "action": "Close-up insert of Lina's hands holding receipt marked 'Paid Cash - Anonymous'. She looks around puzzled.",
+     "location": 0,
+     "light": "Warm interior cafe morning light",
+     "camera": "Insert shot of receipt paper turning over"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob strolled into the cafe wearing his bright yellow shirt, acting completely surprised. He clapped his hands dramatically and cheered, congratulating Lina on her incredible good fortune.",
+     "action": "Medium shot Bob bursting through door, arms raised high, smiling big and clapping loudly, performing extreme joy.",
+     "location": 0,
+     "light": "Bright morning light filling room",
+     "camera": "Wide shot catching Bob's energetic entrance"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon stepped inside carrying a box of coffee beans. He paused, pushing his black glasses up with one finger while observing Bob’s bare, unadorned wrist very closely.",
+     "action": "Close-up of Moon in navy overalls reaching up finger, pushing round black glasses up bridge of nose, eyes sharply focused on Bob's wrist.",
+     "location": 0,
+     "light": "Clear morning light detailing Moon's face",
+     "camera": "Signature close-up on Moon's glasses-push habit"
+    },
+    {
+     "chapter": "",
+     "narration": "While Bob was busy outside wiping down Big Betty, Moon quietly stepped up into Bob's office. He walked directly to the locked wooden drawer, finding it unlocked today.",
+     "action": "Medium shot office upstairs. Moon opens desk drawer quietly, looking inside.",
+     "location": 1,
+     "light": "Warm morning light through office blinds",
+     "camera": "Low angle shot looking up at Moon's calm face"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon pulled out the mahogany box and opened the cover. Inside sat only the pawnshop transaction receipt signed by Mr. Crane, listing the championship gold pocket watch.",
+     "action": "Close-up insert inside mahogany box: velvet empty slot containing white receipt paper printed 'Crane Antiques - 1990 Champion Gold Watch Sold'.",
+     "location": 1,
+     "light": "Direct window light highlighting receipt text",
+     "camera": "Top-down macro shot of pawn receipt inside box"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon immediately brought the pawn receipt into the coffee shop counter. He placed the paper down in front of Lina without saying a word, letting the receipt speak.",
+     "action": "Medium shot cafe counter. Moon gently lays pawn slip next to cash register, looking at Lina calmly.",
+     "location": 0,
+     "light": "Soft morning interior lighting",
+     "camera": "Over-the-shoulder shot looking past Moon to Lina"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina read the item description and serial number on the paper slip. She gasped softly, realizing her devoted father had sold his prized racing watch to save her cafe.",
+     "action": "Close-up reaction shot of Lina covering mouth with hand, tears instantly welling up in her green eyes as truth lands.",
+     "location": 0,
+     "light": "Warm soft cafe lighting accentuating tears",
+     "camera": "Tight zoom on Lina's emotional reaction"
+    },
+    {
+     "chapter": "Working Together",
+     "narration": "Determined to undo his sacrifice, Lina and Moon sat together at the cafe table. They plotted a plan to earn back the watch before Mr. Crane sold it away.",
+     "action": "Medium shot Lina and Moon leaning over table, calculating numbers on paper, determination written on their faces.",
+     "location": 0,
+     "light": "Evening lamp glow inside cozy coffee shop",
+     "camera": "Two-shot medium angle across wooden table"
+    },
+    {
+     "chapter": "",
+     "narration": "The next morning, the annual Moonport Harbor Festival opened at Town Hall Square. Streamers hung between palm trees while hundreds of locals gathered under the brilliant golden sun.",
+     "action": "Wide shot busy coastal festival plaza full of white tents, banners, crowds, colorful boats in blue water harbor.",
+     "location": 3,
+     "light": "Vibrant golden midday sunlight",
+     "camera": "High angle panning camera overview of plaza"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina operated a portable espresso cart, serving hundreds of festival guests. Meanwhile, Moon worked non-stop at a side stall, repairing boat engines and generator motors for local fishermen.",
+     "action": "Split action sequence: Lina rapidly brewing espresso drinks smiling, Moon turning wrench on boat motor sweating with focused expression.",
+     "location": 3,
+     "light": "Bright warm sun casting active highlights",
+     "camera": "Dynamic panning tracking shot between stalls"
+    },
+    {
+     "chapter": "",
+     "narration": "Biscuit sat proudly atop the coffee cart canopy, attracting curious children and tourists. Lina poured latte art while Moon turned wrenches with swift, expert mechanic precision.",
+     "action": "Medium shot coffee cart. Biscuit with bent ear lounging on cart top. Cash jar fills rapidly with bill tips.",
+     "location": 3,
+     "light": "Sparkling sea reflections and warm sunlight",
+     "camera": "Medium shot capturing crowd around cart"
+    },
+    {
+     "chapter": "",
+     "narration": "As sunset turned the harbor sky to warm orange gold, Lina counted the festival earnings. Together with Moon's repair money, they had collected the exact sum needed.",
+     "action": "Close-up insert of Lina's hands closing cash box filled with bills. Moon smiles quietly beside her in navy overalls.",
+     "location": 3,
+     "light": "Dramatic deep orange sunset illumination over sea",
+     "camera": "Close-up shot of cash box and hands"
+    },
+    {
+     "chapter": "A Father's Tears",
+     "narration": "Lina and Moon hurried down Market Street to Mr. Crane's shop. Lina laid the cash on the glass counter, handing over the pawn ticket to redeem the watch.",
+     "action": "Medium shot inside antique shop. Lina places money stack and pawn ticket on counter. Mr. Crane reluctantly hands over mahogany box.",
+     "location": 2,
+     "light": "Warm evening shop lamps glowing",
+     "camera": "Over-the-shoulder shot looking at Mr. Crane returning watch"
+    },
+    {
+     "chapter": "",
+     "narration": "That night in the warm garage, Lina walked up to Bob holding the mahogany box. Bob looked up from his workbench in surprise as she handed it to him.",
+     "action": "Wide shot warm workshop interior. Lina approaches Bob holding mahogany box out. Bob freezes, wide-eyed in astonishment.",
+     "location": 1,
+     "light": "Cozy warm golden garage interior lamp light",
+     "camera": "Slow tracking shot following Lina walking to Bob"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob opened the polished box to find his championship gold watch resting inside. Big emotional tears rolled down his rosy cheeks as he pulled Lina into a hug.",
+     "action": "Close-up of Bob opening box, eyes wide. Big tear drops roll down his rosy cheeks and mustache as he embraces Lina tightly.",
+     "location": 1,
+     "light": "Soft golden light focusing on Bob's tearful face",
+     "camera": "Tight emotional close-up on father-daughter embrace"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob proudly strapped on his gold watch while sipping warm espresso from Lina’s new machine. Moon smiled quietly, pushing up his glasses as harbor night lights glowed.",
+     "action": "Final scene: Bob beaming wearing gold watch, holding espresso cup. Lina smiling warmly. Moon in background pushing glasses up. Biscuit resting on chair.",
+     "location": 0,
+     "light": "Warm glowing coffee shop windows overlooking soft blue night harbor",
+     "camera": "Wide cinematic shot pulling slowly back out window to reveal full cozy shop"
+    }
+   ],
+   "kind": "film",
+   "aspect": "16:9",
+   "shots": [
+    {
+     "chapter": "A Hidden Sacrifice",
+     "narration": "Everyone in Moonport wondered how Lina saved her coffee shop overnight. But late that quiet evening, she held an empty velvet box, finally understanding her father's silent sacrifice.",
+     "action": "Close-up of Lina teary-eyed in The Tide Cup, holding an open empty mahogany box next to a shiny new espresso machine under warm evening lamps.",
+     "location": 0,
+     "light": "Soft blue night with warm interior shop lamp light",
+     "camera": "Slow close-up push-in on Lina's expressive face"
+    },
+    {
+     "chapter": "",
+     "narration": "Three days earlier, morning sunlight filled The Tide Cup. Lina served warm roasted coffee with her bright signature smile, completely unaware of the looming crisis approaching her small shop.",
+     "action": "Wide shot of busy Tide Cup cafe. Lina in red jacket smiling while pouring coffee behind counter, Bob eating pastry, Moon fixing door hinge.",
+     "location": 0,
+     "light": "Bright golden morning sunlight through sea-view windows",
+     "camera": "Medium pan shot across the coffee shop counter"
+    },
+    {
+     "chapter": "",
+     "narration": "Without warning, a loud hiss echoed across the wooden counter. Thick white steam erupted from the main espresso machine as internal brass fittings suddenly cracked under extreme heat.",
+     "action": "Over-the-shoulder shot behind Lina as cloud of white steam bursts from chrome machine. Customers jump back in surprise.",
+     "location": 0,
+     "light": "Warm morning light cut by thick white steam clouds",
+     "camera": "Quick tilt up to steam rising toward ceiling beams"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon rushed over from the garage carrying his heavy tool set. He examined the fractured brass boiler valve, shaking his head gently to signal the damage was irreversible.",
+     "action": "Close-up insert of Moon's hands holding cracked brass manifold valve. Moon in navy overalls shakes his head softly with calm sad expression.",
+     "location": 0,
+     "light": "Direct warm workshop spotlight on metal parts",
+     "camera": "Extreme close-up on damaged brass valve, slow zoom"
+    },
+    {
+     "chapter": "",
+     "narration": "Landlord Mr. Crane walked into the steaming cafe holding an official clipboard. He tapped the glass display counter sternly, eyeing the broken coffee machine with cold impatience.",
+     "action": "Medium shot of tall Mr. Crane in grey suit tapping clipboard with silver pen, frowning at Lina across counter.",
+     "location": 0,
+     "light": "Cool morning shadow mixing with interior yellow lamps",
+     "camera": "Low angle shot emphasizing Mr. Crane's stern stance"
+    },
+    {
+     "chapter": "",
+     "narration": "He gave Lina a strict three-day deadline to replace the expensive boiler system or forfeit her lease. Without a working machine, The Tide Cup would close forever.",
+     "action": "Close-up of Mr. Crane pointing index finger at calendar on wall. Lina looks back worried, biting lower lip.",
+     "location": 0,
+     "light": "Sharp bright morning light casting strong shadows",
+     "camera": "Over-the-shoulder shot looking from Mr. Crane to Lina"
+    },
+    {
+     "chapter": "",
+     "narration": "That evening inside Bob's Garage, Lina sat at the wooden desk reviewing commercial equipment costs. The replacement prices far exceeded her modest savings, leaving her wiping silent tears.",
+     "action": "Wide shot of dark garage. Lina sits under desk lamp staring at catalog numbers on paper, wiping single tear off cheek.",
+     "location": 1,
+     "light": "Single moody tungsten desk lamp in dark garage",
+     "camera": "Static medium shot framed through garage doorway"
+    },
+    {
+     "chapter": "The Golden Watch",
+     "narration": "Across the cluttered workshop floor, Bob watched his daughter with deep concern. His expressive face dropped, feeling the heavy burden of her heartbreak weighing on his loving heart.",
+     "action": "Close-up reaction shot of Bob in yellow shirt and suspenders looking from behind Big Betty, eyes wide with deep fatherly emotion.",
+     "location": 1,
+     "light": "Warm orange sunset light fading across workshop floor",
+     "camera": "Slow zoom in on Bob's emotional face and mustache"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob walked upstairs into his small office room above the garage. Biscuit followed quietly behind him, jumping onto the desk as Bob opened a locked drawer inside.",
+     "action": "Medium shot upstairs office. Bob unlocks wooden desk drawer. Biscuit the orange tabby cat leaps onto desktop, watching intently.",
+     "location": 1,
+     "light": "Soft amber twilight through dusty office window",
+     "camera": "Tracking shot following Bob to wooden desk"
+    },
+    {
+     "chapter": "",
+     "narration": "From the bottom drawer, Bob lifted out a polished mahogany display box. He dusted off the smooth wooden lid before carefully opening the brass clasp with trembling fingers.",
+     "action": "Close-up of Bob's hands wiping dust off rich brown mahogany box, unlatching brass lock.",
+     "location": 1,
+     "light": "Focused warm desk lamp highlight on polished wood",
+     "camera": "Top-down insert shot on mahogany box"
+    },
+    {
+     "chapter": "",
+     "narration": "Inside lay a gleaming solid gold pocket watch. Engraved on the back were the words Moonport Racing Champion 1990, the ultimate symbol of his proudest young racing victory.",
+     "action": "Extreme close-up insert of shiny gold pocket watch resting on dark red velvet. Engraving clearly reads: Moonport Racing Champion 1990 - Bob.",
+     "location": 1,
+     "light": "Gleaming golden reflections dancing across polished watch",
+     "camera": "Macro shot detailing fine watch engraving"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob traced the golden letters softly, remembering the roar of the crowd decades ago. It was the only precious treasure he possessed from his golden racing days.",
+     "action": "Close-up of Bob's thumb gently caressing engraved text, his eyes glistening with fond memory and quiet pride.",
+     "location": 1,
+     "light": "Soft golden twilight glow on Bob's face",
+     "camera": "Slow tilt up from gold watch to Bob's eyes"
+    },
+    {
+     "chapter": "",
+     "narration": "Downstairs, the soft sound of Lina crying echoed up the wooden stairwell. Bob looked down at his prized watch, made his decision, and closed the wooden lid firmly.",
+     "action": "Medium shot of Bob turning head toward open office doorway, resolutely snapping box lid shut.",
+     "location": 1,
+     "light": "Dimming evening shadows in room",
+     "camera": "Side profile medium shot of Bob closing box"
+    },
+    {
+     "chapter": "",
+     "narration": "He carefully tucked the mahogany case deep inside his coat pocket. Without telling anyone, Bob slipped out the side garage door into the quiet twilight streets of Moonport.",
+     "action": "Wide shot garage exterior. Bob slides dark jacket over yellow shirt, hiding box in pocket, quietly sneaking down alley.",
+     "location": 1,
+     "light": "Deep indigo sunset sky with warm shop sign lights glowing",
+     "camera": "Wide pan following Bob walking away from garage"
+    },
+    {
+     "chapter": "",
+     "narration": "Biscuit sat on the dusty garage windowsill, watching Bob walk away into the evening light. The loyal cat let out a soft silent breath into the cool harbor breeze.",
+     "action": "Close-up of Biscuit the orange cat sitting on wooden ledge with bent ear, tail flicking gently as he watches Bob vanish.",
+     "location": 1,
+     "light": "Soft blue twilight with streetlamp reflections",
+     "camera": "Static close-up on cat's expressive face"
+    },
+    {
+     "chapter": "Market Street",
+     "narration": "Bob walked briskly along Moonport Market Street as golden sunset light reflected on the brick pavement. Shop lanterns began to glow along the narrow coastal streets near harbor waters.",
+     "action": "Wide shot of cobblestone street lined with brick stores, string lights illuminating palm trees and harbor view.",
+     "location": 2,
+     "light": "Warm golden hour sunset blending into night lights",
+     "camera": "Establishing wide tracking shot along street"
+    },
+    {
+     "chapter": "",
+     "narration": "He stepped into Mr. Crane's Antique Shop on the corner. The room was packed with old pendulum clocks, brass instruments, and vintage collectibles resting under warm yellow lights.",
+     "action": "Medium shot interior antique shop. Bell rings as Bob enters, clutching coat pocket. Mr. Crane looks up from glass counter.",
+     "location": 2,
+     "light": "Rich golden vintage shop lighting with brass reflections",
+     "camera": "Medium shot following Bob up to glass counter"
+    },
+    {
+     "chapter": "",
+     "narration": "Mr. Crane adjusted his eye loupe, inspecting the 18-karat gold casing and immaculate Swiss gears of Bob's championship watch. His greedy eyes widened at its true historical value.",
+     "action": "Over-the-shoulder shot behind Crane holding gold watch to eye loupe, clicking open back gear cover in awe.",
+     "location": 2,
+     "light": "Sharp bright desk magnifying lamp beam",
+     "camera": "Close-up on watch gears and Crane's widening eye"
+    },
+    {
+     "chapter": "",
+     "narration": "He counted out a thick stack of hundred-dollar bills onto the glass counter. The payment was exact, matching the exact cost of a new commercial coffee espresso machine.",
+     "action": "Close-up insert of crisp cash bills slapped onto glass display table beside mahogany box.",
+     "location": 2,
+     "light": "Direct overhead display box lighting",
+     "camera": "High-angle insert shot on money stack"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob hesitated for a long moment, staring at his family watch. Then he signed the sale release form, sliding his prized possession across the counter to Mr. Crane.",
+     "action": "Medium shot of Bob holding pen, hand shaking slightly, signing paper before pushing gold watch forward.",
+     "location": 2,
+     "light": "Warm dim shop lighting casting long dramatic shadows",
+     "camera": "Medium close-up focusing on Bob's sad face and hand"
+    },
+    {
+     "chapter": "",
+     "narration": "Taking the paper cash envelope, Bob stepped outside into the cool night air. He paused outside the display window, looking at his watch resting behind glass one last time.",
+     "action": "Wide shot exterior antique shop window. Bob stands on sidewalk looking in window where gold watch sits under spotlight.",
+     "location": 2,
+     "light": "Soft blue night street illumination with bright window glow",
+     "camera": "Slow backward tracking shot pulling away from Bob"
+    },
+    {
+     "chapter": "",
+     "narration": "Later that night, while Lina was away resting, Bob used his spare key to enter The Tide Cup. Warm harbor moonlight streamed through the wide glass coffee shop windows.",
+     "action": "Medium shot inside dark Tide Cup cafe. Bob unlocks front door, quiet moonlight silvering the wooden counter.",
+     "location": 0,
+     "light": "Cool blue moonlight spilling through sea-view glass",
+     "camera": "Static medium shot from inside shop looking at door"
+    },
+    {
+     "chapter": "",
+     "narration": "He carefully placed the full cash envelope inside the equipment order folder on Lina's desk. Beside it, he left a written order receipt pre-stamped paid in full.",
+     "action": "Close-up insert of Bob's hands laying white envelope into folder marked 'Commercial Espresso Machine Order - Paid'.",
+     "location": 0,
+     "light": "Moonlight ray illuminating desk surface",
+     "camera": "Top-down insert shot on desk documents"
+    },
+    {
+     "chapter": "",
+     "narration": "Across the dark alley, Moon was replacing spark plugs in the garage. He saw Bob walking away softly, noting Bob's left wrist was suddenly bare of his watch.",
+     "action": "Over-the-shoulder shot behind Moon looking through garage window. Moon sees Bob walking by. Moon notices Bob's empty wrist.",
+     "location": 1,
+     "light": "Dark garage with soft streetlamp backlight",
+     "camera": "Medium shot focusing on Moon's observing eyes"
+    },
+    {
+     "chapter": "The Missing Time",
+     "narration": "The next morning, a bright delivery truck pulled up outside the cafe. Two delivery men unloaded a sparkling new stainless-steel commercial espresso machine onto the wooden sidewalk.",
+     "action": "Wide shot outside Tide Cup. Delivery workers wheeling shiny brand-new chrome coffee machine on hand truck into cafe.",
+     "location": 0,
+     "light": "Crisp sunny morning illumination",
+     "camera": "Wide pan following delivery into shop doorway"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina stared in utter disbelief as the workers installed the magnificent machine on her counter. She ran her hands over the polished chrome, her heart pounding with joy.",
+     "action": "Close-up reaction shot of Lina's face glowing with sheer happiness, green eyes bright, touching polished chrome steam wand.",
+     "location": 0,
+     "light": "Bright morning sunlight reflecting off shiny chrome machine",
+     "camera": "Slow close-up orbit around Lina and new machine"
+    },
+    {
+     "chapter": "",
+     "narration": "She picked up the order envelope on her desk, finding the full payment receipt inside. But there was no donor name or note explaining who paid for the machine.",
+     "action": "Close-up insert of Lina's hands holding receipt marked 'Paid Cash - Anonymous'. She looks around puzzled.",
+     "location": 0,
+     "light": "Warm interior cafe morning light",
+     "camera": "Insert shot of receipt paper turning over"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob strolled into the cafe wearing his bright yellow shirt, acting completely surprised. He clapped his hands dramatically and cheered, congratulating Lina on her incredible good fortune.",
+     "action": "Medium shot Bob bursting through door, arms raised high, smiling big and clapping loudly, performing extreme joy.",
+     "location": 0,
+     "light": "Bright morning light filling room",
+     "camera": "Wide shot catching Bob's energetic entrance"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon stepped inside carrying a box of coffee beans. He paused, pushing his black glasses up with one finger while observing Bob’s bare, unadorned wrist very closely.",
+     "action": "Close-up of Moon in navy overalls reaching up finger, pushing round black glasses up bridge of nose, eyes sharply focused on Bob's wrist.",
+     "location": 0,
+     "light": "Clear morning light detailing Moon's face",
+     "camera": "Signature close-up on Moon's glasses-push habit"
+    },
+    {
+     "chapter": "",
+     "narration": "While Bob was busy outside wiping down Big Betty, Moon quietly stepped up into Bob's office. He walked directly to the locked wooden drawer, finding it unlocked today.",
+     "action": "Medium shot office upstairs. Moon opens desk drawer quietly, looking inside.",
+     "location": 1,
+     "light": "Warm morning light through office blinds",
+     "camera": "Low angle shot looking up at Moon's calm face"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon pulled out the mahogany box and opened the cover. Inside sat only the pawnshop transaction receipt signed by Mr. Crane, listing the championship gold pocket watch.",
+     "action": "Close-up insert inside mahogany box: velvet empty slot containing white receipt paper printed 'Crane Antiques - 1990 Champion Gold Watch Sold'.",
+     "location": 1,
+     "light": "Direct window light highlighting receipt text",
+     "camera": "Top-down macro shot of pawn receipt inside box"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon immediately brought the pawn receipt into the coffee shop counter. He placed the paper down in front of Lina without saying a word, letting the receipt speak.",
+     "action": "Medium shot cafe counter. Moon gently lays pawn slip next to cash register, looking at Lina calmly.",
+     "location": 0,
+     "light": "Soft morning interior lighting",
+     "camera": "Over-the-shoulder shot looking past Moon to Lina"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina read the item description and serial number on the paper slip. She gasped softly, realizing her devoted father had sold his prized racing watch to save her cafe.",
+     "action": "Close-up reaction shot of Lina covering mouth with hand, tears instantly welling up in her green eyes as truth lands.",
+     "location": 0,
+     "light": "Warm soft cafe lighting accentuating tears",
+     "camera": "Tight zoom on Lina's emotional reaction"
+    },
+    {
+     "chapter": "Working Together",
+     "narration": "Determined to undo his sacrifice, Lina and Moon sat together at the cafe table. They plotted a plan to earn back the watch before Mr. Crane sold it away.",
+     "action": "Medium shot Lina and Moon leaning over table, calculating numbers on paper, determination written on their faces.",
+     "location": 0,
+     "light": "Evening lamp glow inside cozy coffee shop",
+     "camera": "Two-shot medium angle across wooden table"
+    },
+    {
+     "chapter": "",
+     "narration": "The next morning, the annual Moonport Harbor Festival opened at Town Hall Square. Streamers hung between palm trees while hundreds of locals gathered under the brilliant golden sun.",
+     "action": "Wide shot busy coastal festival plaza full of white tents, banners, crowds, colorful boats in blue water harbor.",
+     "location": 3,
+     "light": "Vibrant golden midday sunlight",
+     "camera": "High angle panning camera overview of plaza"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina operated a portable espresso cart, serving hundreds of festival guests. Meanwhile, Moon worked non-stop at a side stall, repairing boat engines and generator motors for local fishermen.",
+     "action": "Split action sequence: Lina rapidly brewing espresso drinks smiling, Moon turning wrench on boat motor sweating with focused expression.",
+     "location": 3,
+     "light": "Bright warm sun casting active highlights",
+     "camera": "Dynamic panning tracking shot between stalls"
+    },
+    {
+     "chapter": "",
+     "narration": "Biscuit sat proudly atop the coffee cart canopy, attracting curious children and tourists. Lina poured latte art while Moon turned wrenches with swift, expert mechanic precision.",
+     "action": "Medium shot coffee cart. Biscuit with bent ear lounging on cart top. Cash jar fills rapidly with bill tips.",
+     "location": 3,
+     "light": "Sparkling sea reflections and warm sunlight",
+     "camera": "Medium shot capturing crowd around cart"
+    },
+    {
+     "chapter": "",
+     "narration": "As sunset turned the harbor sky to warm orange gold, Lina counted the festival earnings. Together with Moon's repair money, they had collected the exact sum needed.",
+     "action": "Close-up insert of Lina's hands closing cash box filled with bills. Moon smiles quietly beside her in navy overalls.",
+     "location": 3,
+     "light": "Dramatic deep orange sunset illumination over sea",
+     "camera": "Close-up shot of cash box and hands"
+    },
+    {
+     "chapter": "A Father's Tears",
+     "narration": "Lina and Moon hurried down Market Street to Mr. Crane's shop. Lina laid the cash on the glass counter, handing over the pawn ticket to redeem the watch.",
+     "action": "Medium shot inside antique shop. Lina places money stack and pawn ticket on counter. Mr. Crane reluctantly hands over mahogany box.",
+     "location": 2,
+     "light": "Warm evening shop lamps glowing",
+     "camera": "Over-the-shoulder shot looking at Mr. Crane returning watch"
+    },
+    {
+     "chapter": "",
+     "narration": "That night in the warm garage, Lina walked up to Bob holding the mahogany box. Bob looked up from his workbench in surprise as she handed it to him.",
+     "action": "Wide shot warm workshop interior. Lina approaches Bob holding mahogany box out. Bob freezes, wide-eyed in astonishment.",
+     "location": 1,
+     "light": "Cozy warm golden garage interior lamp light",
+     "camera": "Slow tracking shot following Lina walking to Bob"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob opened the polished box to find his championship gold watch resting inside. Big emotional tears rolled down his rosy cheeks as he pulled Lina into a hug.",
+     "action": "Close-up of Bob opening box, eyes wide. Big tear drops roll down his rosy cheeks and mustache as he embraces Lina tightly.",
+     "location": 1,
+     "light": "Soft golden light focusing on Bob's tearful face",
+     "camera": "Tight emotional close-up on father-daughter embrace"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob proudly strapped on his gold watch while sipping warm espresso from Lina’s new machine. Moon smiled quietly, pushing up his glasses as harbor night lights glowed.",
+     "action": "Final scene: Bob beaming wearing gold watch, holding espresso cup. Lina smiling warmly. Moon in background pushing glasses up. Biscuit resting on chair.",
+     "location": 0,
+     "light": "Warm glowing coffee shop windows overlooking soft blue night harbor",
+     "camera": "Wide cinematic shot pulling slowly back out window to reveal full cozy shop"
+    }
+   ],
+   "clips": [
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Soft blue night with warm interior shop lamp light\nCAMERA: 16:9 widescreen, cinematic, Slow close-up push-in on Lina's expressive face. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup: cozy coastal coffee shop with dark wood counter, brass espresso machine, warm hanging lamps, wide window overlooking white harbor boats and blue water.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Close-up of Lina teary-eyed in The Tide Cup, holding an open empty mahogany box next to a shiny new espresso machine under warm evening lamps.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Bright golden morning sunlight through sea-view windows\nCAMERA: 16:9 widescreen, cinematic, Medium pan shot across the coffee shop counter. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup: cozy coastal coffee shop with dark wood counter, brass espresso machine, warm hanging lamps, wide window overlooking white harbor boats and blue water.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Wide shot of busy Tide Cup cafe. Lina in red jacket smiling while pouring coffee behind counter, Bob eating pastry, Moon fixing door hinge.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm morning light cut by thick white steam clouds\nCAMERA: 16:9 widescreen, cinematic, Quick tilt up to steam rising toward ceiling beams. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup: cozy coastal coffee shop with dark wood counter, brass espresso machine, warm hanging lamps, wide window overlooking white harbor boats and blue water.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Over-the-shoulder shot behind Lina as cloud of white steam bursts from chrome machine. Customers jump back in surprise.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Direct warm workshop spotlight on metal parts\nCAMERA: 16:9 widescreen, cinematic, Extreme close-up on damaged brass valve, slow zoom. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup: cozy coastal coffee shop with dark wood counter, brass espresso machine, warm hanging lamps, wide window overlooking white harbor boats and blue water.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Close-up insert of Moon's hands holding cracked brass manifold valve. Moon in navy overalls shakes his head softly with calm sad expression.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Cool morning shadow mixing with interior yellow lamps\nCAMERA: 16:9 widescreen, cinematic, Low angle shot emphasizing Mr. Crane's stern stance. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup: cozy coastal coffee shop with dark wood counter, brass espresso machine, warm hanging lamps, wide window overlooking white harbor boats and blue water.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Medium shot of tall Mr. Crane in grey suit tapping clipboard with silver pen, frowning at Lina across counter.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Sharp bright morning light casting strong shadows\nCAMERA: 16:9 widescreen, cinematic, Over-the-shoulder shot looking from Mr. Crane to Lina. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup: cozy coastal coffee shop with dark wood counter, brass espresso machine, warm hanging lamps, wide window overlooking white harbor boats and blue water.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Close-up of Mr. Crane pointing index finger at calendar on wall. Lina looks back worried, biting lower lip.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Single moody tungsten desk lamp in dark garage\nCAMERA: 16:9 widescreen, cinematic, Static medium shot framed through garage doorway. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: vintage brick mechanic shop with open harbor road doors, tool racks, wooden desk office upstairs, orange tow truck Big Betty outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Wide shot of dark garage. Lina sits under desk lamp staring at catalog numbers on paper, wiping single tear off cheek.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm orange sunset light fading across workshop floor\nCAMERA: 16:9 widescreen, cinematic, Slow zoom in on Bob's emotional face and mustache. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: vintage brick mechanic shop with open harbor road doors, tool racks, wooden desk office upstairs, orange tow truck Big Betty outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Close-up reaction shot of Bob in yellow shirt and suspenders looking from behind Big Betty, eyes wide with deep fatherly emotion.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Soft amber twilight through dusty office window\nCAMERA: 16:9 widescreen, cinematic, Tracking shot following Bob to wooden desk. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: vintage brick mechanic shop with open harbor road doors, tool racks, wooden desk office upstairs, orange tow truck Big Betty outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Medium shot upstairs office. Bob unlocks wooden desk drawer. Biscuit the orange tabby cat leaps onto desktop, watching intently.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Focused warm desk lamp highlight on polished wood\nCAMERA: 16:9 widescreen, cinematic, Top-down insert shot on mahogany box. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: vintage brick mechanic shop with open harbor road doors, tool racks, wooden desk office upstairs, orange tow truck Big Betty outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Close-up of Bob's hands wiping dust off rich brown mahogany box, unlatching brass lock.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Gleaming golden reflections dancing across polished watch\nCAMERA: 16:9 widescreen, cinematic, Macro shot detailing fine watch engraving. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: vintage brick mechanic shop with open harbor road doors, tool racks, wooden desk office upstairs, orange tow truck Big Betty outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Extreme close-up insert of shiny gold pocket watch resting on dark red velvet. Engraving clearly reads: Moonport Racing Champion 1990 - Bob.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Soft golden twilight glow on Bob's face\nCAMERA: 16:9 widescreen, cinematic, Slow tilt up from gold watch to Bob's eyes. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: vintage brick mechanic shop with open harbor road doors, tool racks, wooden desk office upstairs, orange tow truck Big Betty outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Close-up of Bob's thumb gently caressing engraved text, his eyes glistening with fond memory and quiet pride.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Dimming evening shadows in room\nCAMERA: 16:9 widescreen, cinematic, Side profile medium shot of Bob closing box. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: vintage brick mechanic shop with open harbor road doors, tool racks, wooden desk office upstairs, orange tow truck Big Betty outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Medium shot of Bob turning head toward open office doorway, resolutely snapping box lid shut.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Deep indigo sunset sky with warm shop sign lights glowing\nCAMERA: 16:9 widescreen, cinematic, Wide pan following Bob walking away from garage. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: vintage brick mechanic shop with open harbor road doors, tool racks, wooden desk office upstairs, orange tow truck Big Betty outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Wide shot garage exterior. Bob slides dark jacket over yellow shirt, hiding box in pocket, quietly sneaking down alley.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Soft blue twilight with streetlamp reflections\nCAMERA: 16:9 widescreen, cinematic, Static close-up on cat's expressive face. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: vintage brick mechanic shop with open harbor road doors, tool racks, wooden desk office upstairs, orange tow truck Big Betty outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Close-up of Biscuit the orange cat sitting on wooden ledge with bent ear, tail flicking gently as he watches Bob vanish.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm golden hour sunset blending into night lights\nCAMERA: 16:9 widescreen, cinematic, Establishing wide tracking shot along street. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Moonport Market Street: narrow cobblestone street with old brick shop fronts, string lights overhead, Mr. Crane's antique pawnshop window displaying vintage clocks.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Wide shot of cobblestone street lined with brick stores, string lights illuminating palm trees and harbor view.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Rich golden vintage shop lighting with brass reflections\nCAMERA: 16:9 widescreen, cinematic, Medium shot following Bob up to glass counter. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Moonport Market Street: narrow cobblestone street with old brick shop fronts, string lights overhead, Mr. Crane's antique pawnshop window displaying vintage clocks.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Medium shot interior antique shop. Bell rings as Bob enters, clutching coat pocket. Mr. Crane looks up from glass counter.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Sharp bright desk magnifying lamp beam\nCAMERA: 16:9 widescreen, cinematic, Close-up on watch gears and Crane's widening eye. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Moonport Market Street: narrow cobblestone street with old brick shop fronts, string lights overhead, Mr. Crane's antique pawnshop window displaying vintage clocks.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Over-the-shoulder shot behind Crane holding gold watch to eye loupe, clicking open back gear cover in awe.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Direct overhead display box lighting\nCAMERA: 16:9 widescreen, cinematic, High-angle insert shot on money stack. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Moonport Market Street: narrow cobblestone street with old brick shop fronts, string lights overhead, Mr. Crane's antique pawnshop window displaying vintage clocks.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Close-up insert of crisp cash bills slapped onto glass display table beside mahogany box.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm dim shop lighting casting long dramatic shadows\nCAMERA: 16:9 widescreen, cinematic, Medium close-up focusing on Bob's sad face and hand. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Moonport Market Street: narrow cobblestone street with old brick shop fronts, string lights overhead, Mr. Crane's antique pawnshop window displaying vintage clocks.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Medium shot of Bob holding pen, hand shaking slightly, signing paper before pushing gold watch forward.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Soft blue night street illumination with bright window glow\nCAMERA: 16:9 widescreen, cinematic, Slow backward tracking shot pulling away from Bob. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Moonport Market Street: narrow cobblestone street with old brick shop fronts, string lights overhead, Mr. Crane's antique pawnshop window displaying vintage clocks.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Wide shot exterior antique shop window. Bob stands on sidewalk looking in window where gold watch sits under spotlight.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Cool blue moonlight spilling through sea-view glass\nCAMERA: 16:9 widescreen, cinematic, Static medium shot from inside shop looking at door. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup: cozy coastal coffee shop with dark wood counter, brass espresso machine, warm hanging lamps, wide window overlooking white harbor boats and blue water.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Medium shot inside dark Tide Cup cafe. Bob unlocks front door, quiet moonlight silvering the wooden counter.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Moonlight ray illuminating desk surface\nCAMERA: 16:9 widescreen, cinematic, Top-down insert shot on desk documents. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup: cozy coastal coffee shop with dark wood counter, brass espresso machine, warm hanging lamps, wide window overlooking white harbor boats and blue water.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Close-up insert of Bob's hands laying white envelope into folder marked 'Commercial Espresso Machine Order - Paid'.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Dark garage with soft streetlamp backlight\nCAMERA: 16:9 widescreen, cinematic, Medium shot focusing on Moon's observing eyes. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: vintage brick mechanic shop with open harbor road doors, tool racks, wooden desk office upstairs, orange tow truck Big Betty outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Over-the-shoulder shot behind Moon looking through garage window. Moon sees Bob walking by. Moon notices Bob's empty wrist.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Crisp sunny morning illumination\nCAMERA: 16:9 widescreen, cinematic, Wide pan following delivery into shop doorway. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup: cozy coastal coffee shop with dark wood counter, brass espresso machine, warm hanging lamps, wide window overlooking white harbor boats and blue water.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Wide shot outside Tide Cup. Delivery workers wheeling shiny brand-new chrome coffee machine on hand truck into cafe.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Bright morning sunlight reflecting off shiny chrome machine\nCAMERA: 16:9 widescreen, cinematic, Slow close-up orbit around Lina and new machine. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup: cozy coastal coffee shop with dark wood counter, brass espresso machine, warm hanging lamps, wide window overlooking white harbor boats and blue water.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Close-up reaction shot of Lina's face glowing with sheer happiness, green eyes bright, touching polished chrome steam wand.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm interior cafe morning light\nCAMERA: 16:9 widescreen, cinematic, Insert shot of receipt paper turning over. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup: cozy coastal coffee shop with dark wood counter, brass espresso machine, warm hanging lamps, wide window overlooking white harbor boats and blue water.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Close-up insert of Lina's hands holding receipt marked 'Paid Cash - Anonymous'. She looks around puzzled.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Bright morning light filling room\nCAMERA: 16:9 widescreen, cinematic, Wide shot catching Bob's energetic entrance. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup: cozy coastal coffee shop with dark wood counter, brass espresso machine, warm hanging lamps, wide window overlooking white harbor boats and blue water.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Medium shot Bob bursting through door, arms raised high, smiling big and clapping loudly, performing extreme joy.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Clear morning light detailing Moon's face\nCAMERA: 16:9 widescreen, cinematic, Signature close-up on Moon's glasses-push habit. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup: cozy coastal coffee shop with dark wood counter, brass espresso machine, warm hanging lamps, wide window overlooking white harbor boats and blue water.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Close-up of Moon in navy overalls reaching up finger, pushing round black glasses up bridge of nose, eyes sharply focused on Bob's wrist.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm morning light through office blinds\nCAMERA: 16:9 widescreen, cinematic, Low angle shot looking up at Moon's calm face. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: vintage brick mechanic shop with open harbor road doors, tool racks, wooden desk office upstairs, orange tow truck Big Betty outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Medium shot office upstairs. Moon opens desk drawer quietly, looking inside.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Direct window light highlighting receipt text\nCAMERA: 16:9 widescreen, cinematic, Top-down macro shot of pawn receipt inside box. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: vintage brick mechanic shop with open harbor road doors, tool racks, wooden desk office upstairs, orange tow truck Big Betty outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Close-up insert inside mahogany box: velvet empty slot containing white receipt paper printed 'Crane Antiques - 1990 Champion Gold Watch Sold'.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Soft morning interior lighting\nCAMERA: 16:9 widescreen, cinematic, Over-the-shoulder shot looking past Moon to Lina. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup: cozy coastal coffee shop with dark wood counter, brass espresso machine, warm hanging lamps, wide window overlooking white harbor boats and blue water.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Medium shot cafe counter. Moon gently lays pawn slip next to cash register, looking at Lina calmly.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm soft cafe lighting accentuating tears\nCAMERA: 16:9 widescreen, cinematic, Tight zoom on Lina's emotional reaction. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup: cozy coastal coffee shop with dark wood counter, brass espresso machine, warm hanging lamps, wide window overlooking white harbor boats and blue water.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Close-up reaction shot of Lina covering mouth with hand, tears instantly welling up in her green eyes as truth lands.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Evening lamp glow inside cozy coffee shop\nCAMERA: 16:9 widescreen, cinematic, Two-shot medium angle across wooden table. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup: cozy coastal coffee shop with dark wood counter, brass espresso machine, warm hanging lamps, wide window overlooking white harbor boats and blue water.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Medium shot Lina and Moon leaning over table, calculating numbers on paper, determination written on their faces.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Vibrant golden midday sunlight\nCAMERA: 16:9 widescreen, cinematic, High angle panning camera overview of plaza. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Town Hall Square: open coastal plaza near harbor pier, fountain, festival market stalls, bright palm trees, sea breeze backdrop.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Wide shot busy coastal festival plaza full of white tents, banners, crowds, colorful boats in blue water harbor.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Bright warm sun casting active highlights\nCAMERA: 16:9 widescreen, cinematic, Dynamic panning tracking shot between stalls. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Town Hall Square: open coastal plaza near harbor pier, fountain, festival market stalls, bright palm trees, sea breeze backdrop.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Split action sequence: Lina rapidly brewing espresso drinks smiling, Moon turning wrench on boat motor sweating with focused expression.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Sparkling sea reflections and warm sunlight\nCAMERA: 16:9 widescreen, cinematic, Medium shot capturing crowd around cart. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Town Hall Square: open coastal plaza near harbor pier, fountain, festival market stalls, bright palm trees, sea breeze backdrop.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Medium shot coffee cart. Biscuit with bent ear lounging on cart top. Cash jar fills rapidly with bill tips.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Dramatic deep orange sunset illumination over sea\nCAMERA: 16:9 widescreen, cinematic, Close-up shot of cash box and hands. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Town Hall Square: open coastal plaza near harbor pier, fountain, festival market stalls, bright palm trees, sea breeze backdrop.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Close-up insert of Lina's hands closing cash box filled with bills. Moon smiles quietly beside her in navy overalls.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm evening shop lamps glowing\nCAMERA: 16:9 widescreen, cinematic, Over-the-shoulder shot looking at Mr. Crane returning watch. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Moonport Market Street: narrow cobblestone street with old brick shop fronts, string lights overhead, Mr. Crane's antique pawnshop window displaying vintage clocks.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Medium shot inside antique shop. Lina places money stack and pawn ticket on counter. Mr. Crane reluctantly hands over mahogany box.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Cozy warm golden garage interior lamp light\nCAMERA: 16:9 widescreen, cinematic, Slow tracking shot following Lina walking to Bob. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: vintage brick mechanic shop with open harbor road doors, tool racks, wooden desk office upstairs, orange tow truck Big Betty outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Wide shot warm workshop interior. Lina approaches Bob holding mahogany box out. Bob freezes, wide-eyed in astonishment.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Soft golden light focusing on Bob's tearful face\nCAMERA: 16:9 widescreen, cinematic, Tight emotional close-up on father-daughter embrace. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: vintage brick mechanic shop with open harbor road doors, tool racks, wooden desk office upstairs, orange tow truck Big Betty outside.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Close-up of Bob opening box, eyes wide. Big tear drops roll down his rosy cheeks and mustache as he embraces Lina tightly.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm glowing coffee shop windows overlooking soft blue night harbor\nCAMERA: 16:9 widescreen, cinematic, Wide cinematic shot pulling slowly back out window to reveal full cozy shop. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup: cozy coastal coffee shop with dark wood counter, brass espresso machine, warm hanging lamps, wide window overlooking white harbor boats and blue water.\nCHARACTERS (same outfits all film): MOON: slim 22-year-old young man, messy dark-brown hair, round black glasses, thin face, navy mechanic overalls over grey long-sleeve shirt. BOB: short round 50-year-old man, curled black mustache, thick eyebrows, dark hair, rosy cheeks, yellow short-sleeve shirt with brown suspenders. LINA: 23-year-old woman, copper-red ponytail, freckles, green eyes, red zip jacket over white T-shirt and jeans. BISCUIT: small orange tabby cat with white chest, green eyes, bent left ear. MR. CRANE: tall thin grumpy man in sharp grey suit with gold watch chain.\nKEY PROPS (same look every scene): 1. 1990 Championship solid gold pocket watch in a polished mahogany velvet box. 2. Cracked brass boiler manifold valve from the espresso machine. 3. Signed pawnshop buyback receipt slip.\nACTION: Final scene: Bob beaming wearing gold watch, holding espresso cup. Lina smiling warmly. Moon in background pushing glasses up. Biscuit resting on chair.\nNo subtitles, no on-screen text, no logos."
+   ]
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": null,
+    "t": 1798490029.4087822
+   },
+   {
+    "id": null,
+    "t": 1798490029.6389263
+   },
+   {
+    "id": null,
+    "t": 1798490029.8617632
+   },
+   {
+    "id": null,
+    "t": 1798490030.085486
+   },
+   {
+    "id": null,
+    "t": 1798490030.3088036
+   },
+   {
+    "id": null,
+    "t": 1798490030.5327852
+   },
+   {
+    "id": null,
+    "t": 1798490030.7619686
+   },
+   {
+    "id": null,
+    "t": 1798490030.9884923
+   },
+   {
+    "id": null,
+    "t": 1798490031.2172377
+   },
+   {
+    "id": null,
+    "t": 1798490031.4438622
+   },
+   {
+    "id": null,
+    "t": 1798490031.6663463
+   },
+   {
+    "id": null,
+    "t": 1798490031.8964112
+   },
+   {
+    "id": null,
+    "t": 1798490032.6308308
+   },
+   {
+    "id": null,
+    "t": 1798490032.8580542
+   },
+   {
+    "id": null,
+    "t": 1798490033.0830472
+   },
+   {
+    "id": null,
+    "t": 1798490033.3116615
+   },
+   {
+    "id": null,
+    "t": 1798490033.5362654
+   },
+   {
+    "id": null,
+    "t": 1798490033.761362
+   },
+   {
+    "id": null,
+    "t": 1798490033.9860299
+   },
+   {
+    "id": null,
+    "t": 1798490034.2133944
+   },
+   {
+    "id": null,
+    "t": 1798490034.4385023
+   },
+   {
+    "id": null,
+    "t": 1798490034.6677876
+   },
+   {
+    "id": null,
+    "t": 1798490034.8912733
+   },
+   {
+    "id": null,
+    "t": 1798490035.1279247
+   },
+   {
+    "id": null,
+    "t": 1798490035.353145
+   },
+   {
+    "id": null,
+    "t": 1798490035.600939
+   },
+   {
+    "id": null,
+    "t": 1798490035.8263702
+   },
+   {
+    "id": null,
+    "t": 1798490036.0728407
+   },
+   {
+    "id": null,
+    "t": 1798490036.296136
+   },
+   {
+    "id": null,
+    "t": 1798490036.5200186
+   },
+   {
+    "id": null,
+    "t": 1798490036.742739
+   },
+   {
+    "id": null,
+    "t": 1798490036.9673045
+   },
+   {
+    "id": "task_7G5knsh1AiGVekiV4pdudv4LAw1aaXas",
+    "t": 1798489962.1836805
+   },
+   {
+    "id": null,
+    "t": 1798490037.4801369
+   },
+   {
+    "id": null,
+    "t": 1798490037.7023895
+   },
+   {
+    "id": null,
+    "t": 1798490037.932044
+   },
+   {
+    "id": null,
+    "t": 1798490038.1592224
+   },
+   {
+    "id": null,
+    "t": 1798490038.389042
+   },
+   {
+    "id": null,
+    "t": 1798490038.614244
+   },
+   {
+    "id": null,
+    "t": 1798490038.8397236
+   },
+   {
+    "id": null,
+    "t": 1798490039.0629542
+   },
+   {
+    "id": null,
+    "t": 1798490039.2851956
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_5xZspt9O9VAYNv1IQi2BnaiB2yh8UgmK/output_73c63934da6f4e448ba5e4ace7fc72e8.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_J9JDXGRMcm7vCm4MiC1v1AQUGV9ok2Kb/output_7a1d737dd67e4a30bbdc1dcea8875431.png",
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_KlOVv1GH6MB8Wf9rw5Q0duDAb0x0eqB1/output_ced35262025a4fcfa4932dfd439938de.png",
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_U86tRtkJ2dp1X3A3lGU4jtF0tXrxrTLY/output_d469dc380ae541a7a9fe7d08daa359a1.png",
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_NTHBo2iUlgUMDVdiiv3ZnSpXgINOCChn/output_0e75013372f940ba85d6966d469357bc.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -4129,19 +5065,24 @@
   {
    "title": "Why Nobody Laughs at This Rusty Tow Truck Anymore",
    "at": 1798419235.3714411
+  },
+  {
+   "title": "Why Bob Secretly Gave Away His Most Prized Treasure",
+   "at": 1798488774.9275842
   }
  ],
  "extras_done": [
   "2026-12-27-post",
   "2026-12-27-story",
-  "2026-12-28-post"
+  "2026-12-28-post",
+  "2026-12-28-story"
  ],
  "film_slot": "2026-12-27",
  "film_owed": false,
  "yt_day": "2026-12-28",
  "films_ready": [],
  "topic_i": {
-  "film": 0
+  "film": 1
  },
  "film_last": "2026-12-28"
 }
