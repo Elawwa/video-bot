@@ -1,6 +1,6 @@
 {
  "offset": 853478306,
- "slot": "2026-12-28-21",
+ "slot": "2026-12-29-21",
  "job": {
   "idea": {
    "title": "The Forgotten Signature That Saved Moonport's Best Mechanic",
@@ -759,56 +759,177 @@
   "status": "generating",
   "posted": [],
   "gen": [
-   {},
-   {},
-   {},
-   {},
-   {},
+   {
+    "id": null,
+    "t": 1798572591.9981964
+   },
+   {
+    "id": null,
+    "t": 1798572592.3010137
+   },
+   {
+    "id": null,
+    "t": 1798572592.5877182
+   },
+   {
+    "id": null,
+    "t": 1798572592.8856618
+   },
+   {
+    "id": null,
+    "t": 1798572593.1749141
+   },
    {
     "id": "task_XjKZ4yQgmjVWX9LWs0kKwW9EK8xNLXx1",
     "t": 1798569000.802936,
     "file": "BAACAgQAAxkDAAIP4ms0AWbADtexgzU1Kw4DBRYJUx1gAAKzHwACe-qgUVPzp4DbowEiPQQ"
    },
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
+   {
+    "id": null,
+    "t": 1798572593.4446368
+   },
+   {
+    "id": null,
+    "t": 1798572593.72861
+   },
+   {
+    "id": null,
+    "t": 1798572594.001416
+   },
+   {
+    "id": null,
+    "t": 1798572594.2908423
+   },
+   {
+    "id": null,
+    "t": 1798572594.5737407
+   },
+   {
+    "id": null,
+    "t": 1798572594.8558493
+   },
+   {
+    "id": null,
+    "t": 1798572595.138387
+   },
+   {
+    "id": null,
+    "t": 1798572595.4266663
+   },
+   {
+    "id": null,
+    "t": 1798572595.715195
+   },
    {
     "id": "task_wO0AsZRR8CxOG8DY8CmrHT1y5VNnepnK",
     "t": 1798563255.2547848,
     "file": "BAACAgQAAxkDAAIPymsz55Cp1zFF4EJJeluMwlFC75JnAAJ2HwACe-qgUUPmo14cDbxRPQQ"
    },
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {},
-   {}
+   {
+    "id": null,
+    "t": 1798572595.9974377
+   },
+   {
+    "id": "task_nDkK9nYXZcjf7jO9PtL4b0XUOVeexNP6",
+    "t": 1798571953.9604356,
+    "file": "BAACAgQAAxkDAAIP8ms0CytRUy1j5CTb_Uvm0xyHm_7nAALCHwACe-qgUa-eju27_fyOPQQ"
+   },
+   {
+    "id": null,
+    "t": 1798572844.662267
+   },
+   {
+    "id": null,
+    "t": 1798572844.9523392
+   },
+   {
+    "id": null,
+    "t": 1798572845.2389991
+   },
+   {
+    "id": null,
+    "t": 1798572845.5303848
+   },
+   {
+    "id": null,
+    "t": 1798572845.8303146
+   },
+   {
+    "id": null,
+    "t": 1798572846.095813
+   },
+   {
+    "id": null,
+    "t": 1798572846.3789685
+   },
+   {
+    "id": null,
+    "t": 1798572846.6457167
+   },
+   {
+    "id": null,
+    "t": 1798572846.93698
+   },
+   {
+    "id": null,
+    "t": 1798572847.2218256
+   },
+   {
+    "id": null,
+    "t": 1798572847.4893327
+   },
+   {
+    "id": null,
+    "t": 1798572847.783623
+   },
+   {
+    "id": null,
+    "t": 1798572848.0534523
+   },
+   {
+    "id": null,
+    "t": 1798572848.3496344
+   },
+   {
+    "id": null,
+    "t": 1798572848.6369083
+   },
+   {
+    "id": null,
+    "t": 1798572848.921286
+   },
+   {
+    "id": null,
+    "t": 1798572849.193939
+   },
+   {
+    "id": null,
+    "t": 1798572849.4778209
+   },
+   {
+    "id": null,
+    "t": 1798572849.7675278
+   },
+   {
+    "id": null,
+    "t": 1798572850.0479841
+   },
+   {
+    "id": null,
+    "t": 1798572850.345004
+   },
+   {
+    "id": null,
+    "t": 1798572850.6309476
+   },
+   {
+    "id": null,
+    "t": 1798572850.9029386
+   },
+   {
+    "id": null,
+    "t": 1798572851.2013638
+   }
   ],
   "assets": {
    "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_IsrPXzxY028DnKEkpV7cyVV56aGVnD3T/output_fbf948acb4ca4032ae7cc032bec89d90.png",
@@ -905,11 +1026,13 @@
   24
  ],
  "queue": [],
- "owed": [],
+ "owed": [
+  "single"
+ ],
  "ready": [
   {
    "idea": {
-    "title": "He tried to fake a free meal... karma caught him",
+    "title": "The diner voucher had one embarrassing secret",
     "why": "Remixes the fake voucher scam with classic Moonport diner karma and an embarrassing backfire.",
     "story": {
      "shape": "1",
@@ -1053,7 +1176,10 @@
     "source_title": null
    },
    "video": "BAACAgQAAxkDAAIIQmst3t5PL77TYgRIo7fUjWKsa4ZdAAIDIwACuAZxUTyUBv51HO8SPQQ",
-   "posted": [],
+   "posted": [
+    "6b28aff801be4a856c94f730",
+    "6b244ac9b77058c04001f0fc"
+   ],
    "assets": {
     "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_LR61AZS2eA9mLZCTjj8PrqUADEedzqqW/output_1ec7efb7b6dd4052974635aa4c4df7b1.png",
     "locs": [
