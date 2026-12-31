@@ -1,7 +1,944 @@
 {
  "offset": 853478306,
  "slot": "2026-12-30-21",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "They Laughed at the Boy's Wooden Kart Until the Steep Hill Race",
+   "description": "A young boy builds a wooden soapbox racer and faces mockery from Moonport's richest racer. With smart mechanical advice from Moon, simple physics takes center stage on the dangerous downhill cobblestones. Real skills and quiet preparation prove that money cannot buy victory.",
+   "tags": [
+    "soapbox race",
+    "underdog cartoon",
+    "moonport animation",
+    "sea moon",
+    "downhill racer",
+    "animated short film",
+    "smart karma",
+    "kids cartoon"
+   ],
+   "music": "warm or fun",
+   "characters": "MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.",
+   "key_props": "1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.",
+   "locations": [
+    {
+     "look": "Town Hall Square: broad historic cobblestone plaza flanked by old brick facades, a tall stone clock tower, wooden benches, and an elevated wooden starting ramp overlooking the sea."
+    },
+    {
+     "look": "The Tide Cup Patio: cozy seaside wooden deck beside Lina's coffee shop, with round cast-iron tables, flower planters, and a scenic panorama of Harbor Road dropping to the ocean."
+    },
+    {
+     "look": "Harbor Hill Curve: a treacherous downhill road paved with rounded seaside cobblestones, bordered by an old stone retaining wall, blooming coastal pines, and a hairpin bend called Devil's Elbow."
+    },
+    {
+     "look": "Moonport Pier & Finish Line: weathered wooden dock extending over sparkling blue water, decorated with colorful checkered bunting, finish banners, and spectator barriers by the harbor."
+    }
+   ],
+   "scenes": [
+    {
+     "chapter": "The Wooden Challenger",
+     "narration": "Everyone in Moonport laughed when little Toby pushed his wooden cart toward the steep hill. But three days later, nobody was laughing at the boy in number seven.",
+     "action": "Toby in his blue jersey pushes a wooden soapbox cart past smiling townsfolk; Moon stands calmly near the clock tower watching the boy with a quiet half-smile.",
+     "location": 0,
+     "light": "Bright morning sunlight casting long crisp shadows across cobblestones",
+     "camera": "Wide establishing pan that pushes in slowly to a medium shot of Toby"
+    },
+    {
+     "chapter": "",
+     "narration": "It all started on Tuesday morning in Town Hall Square. Toby stood beside his homemade soapbox racer, proudly showing Bob and Lina his sanded cedar planks.",
+     "action": "Toby taps the side of his hand-built wooden cart; Bob leans down with wide admiring eyes while Lina beams and ruffles Toby's messy hair.",
+     "location": 0,
+     "light": "Warm golden morning light bouncing off pale brick walls",
+     "camera": "Medium shot framing Toby between Bob and Lina"
+    },
+    {
+     "chapter": "",
+     "narration": "Rex arrived in his roaring red convertible, unloading a gleaming custom carbon racer. Its polished fiberglass shell shone like glass under the morning coastal sun.",
+     "action": "Rex unlatches a trailer hitch, sliding out a glossy red bullet-shaped soapbox racer with chrome accents and ultra-thin racing slicks onto the square.",
+     "location": 0,
+     "light": "Blinding specular glints off polished red fiberglass",
+     "camera": "Low angle tracking shot following the sleek red racer onto the stones"
+    },
+    {
+     "chapter": "",
+     "narration": "Rex pointed a golden finger at Toby's wooden cart and burst into loud laughter. He told the gathered crowd that firewood belonged inside an old winter stove.",
+     "action": "Rex pushes up his gold sunglasses and laughs arrogantly, tapping Toby's cedar wheel with the polished tip of his designer sneaker.",
+     "location": 0,
+     "light": "High morning sun, crisp directional shadows",
+     "camera": "Over-the-shoulder shot from behind Toby looking up at Rex's sneering face"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob stepped forward with his curled mustache bristling, his hands on his hips. He told Rex that real racing came from heart, not an expensive catalog.",
+     "action": "Bob puffs out his chest in his yellow shirt, shaking an indignant finger at Rex while his mustache quivers dramatically.",
+     "location": 0,
+     "light": "Direct warm sunlight accentuating Bob's flushed cheeks",
+     "camera": "Medium close-up on Bob's animated face"
+    },
+    {
+     "chapter": "",
+     "narration": "Rex smirked, pulling out the golden derby trophy form. He promised to donate five hundred dollars to Toby's school if the wooden box even crossed the finish line.",
+     "action": "Rex flashes an official registration sheet and points disdainfully down Harbor Hill toward the distant harbor pier.",
+     "location": 0,
+     "light": "Bright coastal daylight with sea reflections in the background",
+     "camera": "Two-shot of Rex waving the paper while Toby watches silently"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby looked down at his worn sneakers, his shoulders slumping under his oversized jersey. The mocking laughter of the older boys stung far worse than scraped knees.",
+     "action": "Toby grips his steering rope tightly, looking down at his scuffed shoes while bystanders chuckle in the background.",
+     "location": 0,
+     "light": "Soft diffused shadow falling over Toby's face",
+     "camera": "Close-up of Toby's crestfallen face and trembling hands"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon stepped out from the crowd and pushed his round glasses up with one quiet finger. He looked at Toby's cart and nodded with a gentle smile.",
+     "action": "Moon steps into frame, pushes his black spectacles up his nose with his right index finger, kneeling beside Toby and tapping the wooden frame reassuringly.",
+     "location": 0,
+     "light": "Warm edge light rimming Moon's dark hair",
+     "camera": "Close-up of Moon's glasses push transitioning into a medium two-shot"
+    },
+    {
+     "chapter": "The Harbor Hill Secret",
+     "narration": "Later that afternoon, the team gathered outside The Tide Cup. Lina set down warm cinnamon rolls while Moon examined every single bolt on Toby's humble cedar racer.",
+     "action": "On the wooden deck overlooking the harbor, Lina places a tray of pastries down; Moon sits cross-legged inspecting the axle mounts of the wooden cart.",
+     "location": 1,
+     "light": "Golden afternoon sea light warming the wooden deck",
+     "camera": "Wide establishing shot pushing into the work area"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon lifted the wooden cart onto two crates to spin the spoked wheels. The rusty iron hubs ground loudly, stopping after only three sluggish rotations.",
+     "action": "Moon spins a front wheel by hand; the wheel squeals with a harsh metallic scrape and halts abruptly.",
+     "location": 1,
+     "light": "Warm side light highlighting rusty iron bearings",
+     "camera": "Tight close-up insert of the stiff wheel grinding to a sudden stop"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob reached for a greasy tub of heavy axle grease, ready to slather it on. But Moon gently caught Bob's wrist and shook his head.",
+     "action": "Bob holds a wooden spatula dripping with black thick axle grease; Moon gently reaches out, stops Bob's arm, and shakes his head calmly.",
+     "location": 1,
+     "light": "Golden hour glow catching the sticky black grease",
+     "camera": "Medium shot of Moon stopping Bob's dramatic motion"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon walked to the harbor railing, pointing toward the steep descent of Harbor Hill. Coastal pine trees shed yellow dust, while sea salt blew across the stones.",
+     "action": "Moon points toward the winding downhill road below; yellow pine pollen clouds drift in the sea breeze over the distant stone road.",
+     "location": 1,
+     "light": "Late afternoon sun illuminating airborne dust particles over the bay",
+     "camera": "Over-the-shoulder shot from behind Moon pointing down at Harbor Hill"
+    },
+    {
+     "chapter": "",
+     "narration": "He explained that sticky grease would trap the blowing sand and lock the wheel bearings. Instead, Moon pulled a small brass tin of powdered dry graphite.",
+     "action": "Moon pulls an antique pocket tin from his overalls pocket, opening the lid to reveal dark, slippery metallic powder.",
+     "location": 1,
+     "light": "Warm sunset light catching the dark sheen of dry graphite powder",
+     "camera": "Extreme close-up insert of Moon's fingers tapping the graphite tin"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby watched wide-eyed as Moon coated the polished steel axles with dark silvery powder. When Toby spun the wheel, it whirled silently for two whole minutes.",
+     "action": "Toby leans in with bright eyes; Moon puffs the dry graphite into the cleaned hub and spins the wheel, which spins like a blur without sound.",
+     "location": 1,
+     "light": "Rich golden hour light reflecting off the whirling wheel spokes",
+     "camera": "Medium close-up showing Toby's amazed reaction beside the spinning wheel"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina knelt beside Toby, using red paint to touch up his lucky number seven. She told him that clever hands always beat heavy pockets in Moonport.",
+     "action": "Lina dabs bright red paint onto the front cowl of the wooden cart, outlining the bold blue number seven while smiling warmly at Toby.",
+     "location": 1,
+     "light": "Deep amber sunset illuminating Lina's copper hair and red jacket",
+     "camera": "Close-up on the wooden cart cowl as the paintbrush finishes the number 7"
+    },
+    {
+     "chapter": "",
+     "narration": "Biscuit hopped into the cart, testing the balanced wooden seat. Moon adjusted the rear lead weights lower, ensuring the racer would stay glued to sharp turns.",
+     "action": "Biscuit leaps lightly onto the burlap seat cushion; Moon secures two flat lead ballast plates underneath the rear axle beneath the center of gravity.",
+     "location": 1,
+     "light": "Dusk creeping in with warm porch lanterns turning on",
+     "camera": "Low angle showing Moon bolting the ballast beneath the cedar floor"
+    },
+    {
+     "chapter": "The Steep Descent",
+     "narration": "Next morning, Moon and Toby walked the race course down Harbor Hill. The steep road curved sharply above the ocean before ending at the wooden fishing pier.",
+     "action": "Moon and Toby walk down the empty cobblestone road side by side, looking at the steep decline dropping toward the sparkling blue water.",
+     "location": 2,
+     "light": "Crisp morning coastal light with cool blue sea tones",
+     "camera": "Wide tracking shot descending alongside Moon and Toby"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon knelt at the notorious Devil's Elbow turn, running his fingers across smooth cobblestones. The surface was slick with pine pollen and morning ocean mist.",
+     "action": "Moon kneels at the apex of the sharp hairpin bend, rubbing his fingertips across the slick stones, showing yellow pollen residue on his skin.",
+     "location": 2,
+     "light": "Dappled morning light filtering through seaside pine branches",
+     "camera": "Close-up of Moon's hand dusting pollen off smooth rounded stones"
+    },
+    {
+     "chapter": "",
+     "narration": "Rex cruised past in his golf cart, sneering at Moon and Toby examining rocks. Rex shouted that aerodynamics were all that mattered on a downhill track.",
+     "action": "Rex drives past in a white electric cart towing his shiny red racer, tossing a hand dismissively out the side with an arrogant grin.",
+     "location": 2,
+     "light": "Bright morning light reflecting off Rex's polished red shell",
+     "camera": "Medium pan following Rex zooming past while Moon stays motionless"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon ignored the boast and took out a small hand file. He showed Toby how to cut crisscross grooves into the smooth solid rubber tire bands.",
+     "action": "Moon hands a triangular metal file to Toby, demonstrating how to score diagonal notches into the black solid rubber perimeter of the cart wheel.",
+     "location": 2,
+     "light": "Clear morning daylight casting sharp shadows on the tire rubber",
+     "camera": "Close-up insert of the file biting into the dense rubber tire"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby eagerly took the file, carefully carving deep diamond treads into each wheel. Those grooves would channel away loose dust and grip the slippery stone road.",
+     "action": "Toby works diligently on his knees, carving clean diamond crosshatches into the rubber while Moon watches with an approving nod.",
+     "location": 2,
+     "light": "Bright coastal sunshine highlighting tiny rubber shavings falling",
+     "camera": "Medium shot of Toby concentrating with tongue tucked in his cheek"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob arrived carrying an oversized yellow racing helmet that wobbled on Toby's head. Lina laughed warmly, tightening the chin strap until it sat perfectly snug.",
+     "action": "Bob proudly drops a vintage yellow motorcycle helmet onto Toby's head, which drops over his eyes; Lina chuckles and adjusts the padded straps properly.",
+     "location": 2,
+     "light": "Vibrant morning sun brightening Bob's yellow shirt and Lina's jacket",
+     "camera": "Medium three-shot capturing the warm comedic family moment"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon checked the rope-and-pulley steering one final time, tightening the brass turnbuckles. Everything was simple, lightweight, and balanced to absolute perfection for the hill.",
+     "action": "Moon tests the steering ropes, pulling both sides firmly to verify the responsive snap of the front wooden axle pivot.",
+     "location": 2,
+     "light": "Sharp clean morning sunlight glinting off brass turnbuckles",
+     "camera": "Tight close-up of the wooden pivot and taut braided steering ropes"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby gripped his wooden steering bar and took a deep breath. For the first time all week, the nine-year-old boy felt completely ready to race.",
+     "action": "Toby sits in the racer, grips the crossbar firmly, and looks up with calm determination replacing all his earlier doubt.",
+     "location": 2,
+     "light": "Warm morning glow illuminating Toby's focused green eyes through the visor",
+     "camera": "Close-up of Toby's confident expression beneath his yellow helmet"
+    },
+    {
+     "chapter": "The Green Flag Drops",
+     "narration": "Race day arrived under brilliant sunshine as half the town filled Town Hall Square. Six colorful soapbox racers lined up on the steep wooden starting ramp.",
+     "action": "Bunting flutters in the ocean breeze; a cheering crowd lines the plaza railings as racers rest on the elevated wooden launch ramp.",
+     "location": 0,
+     "light": "Brilliant midday coastal sunlight over the bustling town square",
+     "camera": "High-angle wide crane shot showing the crowded start ramp"
+    },
+    {
+     "chapter": "",
+     "narration": "Rex sat inside his gleaming red pod wearing designer racing gloves and mirrored sunglasses. He tapped his shiny steering wheel, smirking condescendingly across at Toby.",
+     "action": "Rex reclines in his sleek cockpit, flexing black leather gloves and flashing a smug smirk across the lane at Toby's cedar cart.",
+     "location": 0,
+     "light": "Harsh bright sunlight reflecting off Rex's mirrored sunglasses",
+     "camera": "Close-up on Rex's cocky face inside the aerodynamic cockpit"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby sat upright in his blue cedar crate, his hands steady on the ropes. Moon gave him a quiet nod, pointing his finger toward the apex.",
+     "action": "Toby holds the ropes with steady posture; Moon catches Toby's eye from the sideline and makes a subtle pointing gesture toward the inner curve.",
+     "location": 0,
+     "light": "Direct overhead sunlight with sharp shadows under the carts",
+     "camera": "Two-shot cutting between Moon's calm gesture and Toby's nod"
+    },
+    {
+     "chapter": "",
+     "narration": "The starter raised the green flag high above the ramp as the crowd went quiet. With a loud wooden clack, the release gate dropped forward instantly.",
+     "action": "The race official drops the green checkered flag; the wooden retaining chocks swing down simultaneously with a sharp thud.",
+     "location": 0,
+     "light": "High noon bright light freezing the falling flag in mid-motion",
+     "camera": "Low angle shot focused on the release gate dropping flat"
+    },
+    {
+     "chapter": "",
+     "narration": "Gravity seized all six racers as they plunged down the opening grade. Rex's heavy carbon shell rocketed ahead, taking an early ten-meter lead on the straightaway.",
+     "action": "The carts shoot down the ramp; Rex's aerodynamic red racer accelerates rapidly on the smooth straight section, pulling away out front.",
+     "location": 0,
+     "light": "Bright flashes of sun reflecting off the speeding vehicles",
+     "camera": "Tracking shot following the pack surging down from the square"
+    },
+    {
+     "chapter": "",
+     "narration": "The crowd cheered wildly as Rex vanished around the first wide bend. Toby trailed closely in second place, his wooden cart humming smoothly along the stones.",
+     "action": "Rex's red racer leans into the sweeping curve; Toby's wooden cart glides smoothly right behind, wheels humming with a clean spinning whir.",
+     "location": 2,
+     "light": "Sunlight broken by roadside palm and pine shadows",
+     "camera": "Wide tracking shot chasing the two lead racers down Harbor Hill"
+    },
+    {
+     "chapter": "",
+     "narration": "While other carts rattled and wobbled violently on the uneven paving, Toby's racer rolled straight. Moon's low center of gravity kept all four wheels planted firmly.",
+     "action": "Behind Toby, two competing carts wobble violently over bumpy stones; Toby's weighted wooden cart stays level and stable on the track.",
+     "location": 2,
+     "light": "Harsh side sunlight exposing bumpy stone contours",
+     "camera": "Low ground-level tracking shot showing Toby's stable wheels"
+    },
+    {
+     "chapter": "",
+     "narration": "Rex looked in his rearview mirror and scowled to see the cedar box still chasing. Determined to pull away, Rex leaned forward and gathered maximum speed.",
+     "action": "Rex glances at his tiny chrome mirror, scowling at Toby's #7 cart right behind him, tucking his head lower to gain speed.",
+     "location": 2,
+     "light": "Reflections of blue sky flashing over Rex's helmet visor",
+     "camera": "Close-up on Rex's mirror showing Toby closing the gap"
+    },
+    {
+     "chapter": "",
+     "narration": "Ahead loomed the dangerous Devil's Elbow, where coastal pine dust coated the stones. Down by the barrier, Bob gripped his suspenders in pure nail-biting suspense.",
+     "action": "The road curves sharply toward the sea cliff; at the barrier, Bob clutches his suspenders in terror while Lina leans forward watching intently.",
+     "location": 2,
+     "light": "Golden noon light illuminating the yellow pollen sheen on the curve",
+     "camera": "Medium shot of Bob and Lina tensing behind the safety rope"
+    },
+    {
+     "chapter": "",
+     "narration": "Rex slammed into the sharp curve at full speed without braking early. But his bald racing slicks found zero traction on the slick, dusty morning cobblestones.",
+     "action": "Rex turns his wheel hard to cut the hairpin; his smooth bald rubber tires lose grip instantly, sliding sideways across yellow pine pollen.",
+     "location": 2,
+     "light": "High contrast sunlight highlighting dust swirling off Rex's tires",
+     "camera": "Tight dynamic shot of Rex's bald front tires sliding laterally"
+    },
+    {
+     "chapter": "Devil's Elbow Turn",
+     "narration": "Rex's red racer spun sideways with a terrible screech, sliding toward the safety hay bales. He fought the steering wheel, completely helpless against the laws of physics.",
+     "action": "Rex's carbon racer spins 180 degrees backwards in a slow uncontrolled skid toward the roadside straw barricade.",
+     "location": 2,
+     "light": "Dust cloud catching bright midday sun",
+     "camera": "Wide dynamic orbit shot tracking Rex's spinning slide"
+    },
+    {
+     "chapter": "",
+     "narration": "His glossy red nose buried softly into three hay bales, spraying dried grass everywhere. Rex sat unhurt but completely trapped, his spinning tires caked in slick grit.",
+     "action": "The red racer thuds harmlessly into hay bales; Rex sits frozen in shock with straw on his helmet as his rear wheels spin uselessly in loose sand.",
+     "location": 2,
+     "light": "Golden straw particles floating through bright air",
+     "camera": "Close-up on Rex's stunned, embarrassed face through his visor"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby approached the turn with calm focus, just as Moon had instructed him. He held the tight inside line where the sea breeze cleared the stones.",
+     "action": "Toby pulls his left steering rope steadily, hugging the clean stone gutter along the inner curb where no pine dust settled.",
+     "location": 2,
+     "light": "Crisp clear light glinting off Toby's yellow helmet",
+     "camera": "Over-the-shoulder shot from behind Toby steering smoothly through the apex"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby's grooved rubber tires bit hard into the cobblestones, tracking the arc perfectly. The dry graphite bearings spun freely without a single grain of sand sticking.",
+     "action": "The diamond treads on Toby's tires grip the cobblestones firmly without slipping; the dry graphite hubs spin with flawless frictionless speed.",
+     "location": 2,
+     "light": "Direct sunlight showing the clean tire tracks on the road",
+     "camera": "Extreme close-up insert of Toby's grooved tire biting into the stone"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby shot out of the hairpin turn and rocketed down toward the harbor. The ocean air roared past his helmet as the wooden pier appeared ahead.",
+     "action": "Toby accelerates down the final hill slope; the wooden pier and the cheering crowd wave banners by the open water.",
+     "location": 3,
+     "light": "Sparkling afternoon sunlight dancing off the harbor waves",
+     "camera": "Wide tracking shot from the front showing Toby racing toward the camera"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby crossed the finish line banner to the roaring cheers of Moonport. Bob broke into happy tears, waving his yellow cap wildly in the salty air.",
+     "action": "The front of the wooden #7 cart snaps the red checkered ribbon; Bob weeps joyfully on the pier, waving his cap while Lina claps proudly.",
+     "location": 3,
+     "light": "Bright festive coastal daylight with fluttering confetti",
+     "camera": "Medium slow-motion shot of Toby crossing the line and Bob crying with joy"
+    },
+    {
+     "chapter": "",
+     "narration": "Rex trudged down the hill covered in yellow straw, holding his checkbook. Lina smiled warmly as she handed him the youth fund donation form to sign.",
+     "action": "Rex walks down dragging his helmet, straw clinging to his designer jacket; Lina offers a clipboard and pen with a sharp, victorious smile.",
+     "location": 3,
+     "light": "Clear afternoon sunlight showing Rex's sheepish blush",
+     "camera": "Two-shot of Lina presenting the clipboard to an embarrassed Rex"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby hoisted the golden compass trophy beside Moon, Bob, and Biscuit. In Moonport, real knowledge and quiet care will always outrun arrogant pride.",
+     "action": "Toby raises the small brass compass trophy; Moon pushes his glasses up with his trademark half-smile while Biscuit purrs atop the winning cedar cart.",
+     "location": 3,
+     "light": "Warm golden late-afternoon sun glowing over the harbor and pier",
+     "camera": "Medium family portrait shot slowly pulling back toward the sparkling sea"
+    }
+   ],
+   "kind": "film",
+   "aspect": "16:9",
+   "shots": [
+    {
+     "chapter": "The Wooden Challenger",
+     "narration": "Everyone in Moonport laughed when little Toby pushed his wooden cart toward the steep hill. But three days later, nobody was laughing at the boy in number seven.",
+     "action": "Toby in his blue jersey pushes a wooden soapbox cart past smiling townsfolk; Moon stands calmly near the clock tower watching the boy with a quiet half-smile.",
+     "location": 0,
+     "light": "Bright morning sunlight casting long crisp shadows across cobblestones",
+     "camera": "Wide establishing pan that pushes in slowly to a medium shot of Toby"
+    },
+    {
+     "chapter": "",
+     "narration": "It all started on Tuesday morning in Town Hall Square. Toby stood beside his homemade soapbox racer, proudly showing Bob and Lina his sanded cedar planks.",
+     "action": "Toby taps the side of his hand-built wooden cart; Bob leans down with wide admiring eyes while Lina beams and ruffles Toby's messy hair.",
+     "location": 0,
+     "light": "Warm golden morning light bouncing off pale brick walls",
+     "camera": "Medium shot framing Toby between Bob and Lina"
+    },
+    {
+     "chapter": "",
+     "narration": "Rex arrived in his roaring red convertible, unloading a gleaming custom carbon racer. Its polished fiberglass shell shone like glass under the morning coastal sun.",
+     "action": "Rex unlatches a trailer hitch, sliding out a glossy red bullet-shaped soapbox racer with chrome accents and ultra-thin racing slicks onto the square.",
+     "location": 0,
+     "light": "Blinding specular glints off polished red fiberglass",
+     "camera": "Low angle tracking shot following the sleek red racer onto the stones"
+    },
+    {
+     "chapter": "",
+     "narration": "Rex pointed a golden finger at Toby's wooden cart and burst into loud laughter. He told the gathered crowd that firewood belonged inside an old winter stove.",
+     "action": "Rex pushes up his gold sunglasses and laughs arrogantly, tapping Toby's cedar wheel with the polished tip of his designer sneaker.",
+     "location": 0,
+     "light": "High morning sun, crisp directional shadows",
+     "camera": "Over-the-shoulder shot from behind Toby looking up at Rex's sneering face"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob stepped forward with his curled mustache bristling, his hands on his hips. He told Rex that real racing came from heart, not an expensive catalog.",
+     "action": "Bob puffs out his chest in his yellow shirt, shaking an indignant finger at Rex while his mustache quivers dramatically.",
+     "location": 0,
+     "light": "Direct warm sunlight accentuating Bob's flushed cheeks",
+     "camera": "Medium close-up on Bob's animated face"
+    },
+    {
+     "chapter": "",
+     "narration": "Rex smirked, pulling out the golden derby trophy form. He promised to donate five hundred dollars to Toby's school if the wooden box even crossed the finish line.",
+     "action": "Rex flashes an official registration sheet and points disdainfully down Harbor Hill toward the distant harbor pier.",
+     "location": 0,
+     "light": "Bright coastal daylight with sea reflections in the background",
+     "camera": "Two-shot of Rex waving the paper while Toby watches silently"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby looked down at his worn sneakers, his shoulders slumping under his oversized jersey. The mocking laughter of the older boys stung far worse than scraped knees.",
+     "action": "Toby grips his steering rope tightly, looking down at his scuffed shoes while bystanders chuckle in the background.",
+     "location": 0,
+     "light": "Soft diffused shadow falling over Toby's face",
+     "camera": "Close-up of Toby's crestfallen face and trembling hands"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon stepped out from the crowd and pushed his round glasses up with one quiet finger. He looked at Toby's cart and nodded with a gentle smile.",
+     "action": "Moon steps into frame, pushes his black spectacles up his nose with his right index finger, kneeling beside Toby and tapping the wooden frame reassuringly.",
+     "location": 0,
+     "light": "Warm edge light rimming Moon's dark hair",
+     "camera": "Close-up of Moon's glasses push transitioning into a medium two-shot"
+    },
+    {
+     "chapter": "The Harbor Hill Secret",
+     "narration": "Later that afternoon, the team gathered outside The Tide Cup. Lina set down warm cinnamon rolls while Moon examined every single bolt on Toby's humble cedar racer.",
+     "action": "On the wooden deck overlooking the harbor, Lina places a tray of pastries down; Moon sits cross-legged inspecting the axle mounts of the wooden cart.",
+     "location": 1,
+     "light": "Golden afternoon sea light warming the wooden deck",
+     "camera": "Wide establishing shot pushing into the work area"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon lifted the wooden cart onto two crates to spin the spoked wheels. The rusty iron hubs ground loudly, stopping after only three sluggish rotations.",
+     "action": "Moon spins a front wheel by hand; the wheel squeals with a harsh metallic scrape and halts abruptly.",
+     "location": 1,
+     "light": "Warm side light highlighting rusty iron bearings",
+     "camera": "Tight close-up insert of the stiff wheel grinding to a sudden stop"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob reached for a greasy tub of heavy axle grease, ready to slather it on. But Moon gently caught Bob's wrist and shook his head.",
+     "action": "Bob holds a wooden spatula dripping with black thick axle grease; Moon gently reaches out, stops Bob's arm, and shakes his head calmly.",
+     "location": 1,
+     "light": "Golden hour glow catching the sticky black grease",
+     "camera": "Medium shot of Moon stopping Bob's dramatic motion"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon walked to the harbor railing, pointing toward the steep descent of Harbor Hill. Coastal pine trees shed yellow dust, while sea salt blew across the stones.",
+     "action": "Moon points toward the winding downhill road below; yellow pine pollen clouds drift in the sea breeze over the distant stone road.",
+     "location": 1,
+     "light": "Late afternoon sun illuminating airborne dust particles over the bay",
+     "camera": "Over-the-shoulder shot from behind Moon pointing down at Harbor Hill"
+    },
+    {
+     "chapter": "",
+     "narration": "He explained that sticky grease would trap the blowing sand and lock the wheel bearings. Instead, Moon pulled a small brass tin of powdered dry graphite.",
+     "action": "Moon pulls an antique pocket tin from his overalls pocket, opening the lid to reveal dark, slippery metallic powder.",
+     "location": 1,
+     "light": "Warm sunset light catching the dark sheen of dry graphite powder",
+     "camera": "Extreme close-up insert of Moon's fingers tapping the graphite tin"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby watched wide-eyed as Moon coated the polished steel axles with dark silvery powder. When Toby spun the wheel, it whirled silently for two whole minutes.",
+     "action": "Toby leans in with bright eyes; Moon puffs the dry graphite into the cleaned hub and spins the wheel, which spins like a blur without sound.",
+     "location": 1,
+     "light": "Rich golden hour light reflecting off the whirling wheel spokes",
+     "camera": "Medium close-up showing Toby's amazed reaction beside the spinning wheel"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina knelt beside Toby, using red paint to touch up his lucky number seven. She told him that clever hands always beat heavy pockets in Moonport.",
+     "action": "Lina dabs bright red paint onto the front cowl of the wooden cart, outlining the bold blue number seven while smiling warmly at Toby.",
+     "location": 1,
+     "light": "Deep amber sunset illuminating Lina's copper hair and red jacket",
+     "camera": "Close-up on the wooden cart cowl as the paintbrush finishes the number 7"
+    },
+    {
+     "chapter": "",
+     "narration": "Biscuit hopped into the cart, testing the balanced wooden seat. Moon adjusted the rear lead weights lower, ensuring the racer would stay glued to sharp turns.",
+     "action": "Biscuit leaps lightly onto the burlap seat cushion; Moon secures two flat lead ballast plates underneath the rear axle beneath the center of gravity.",
+     "location": 1,
+     "light": "Dusk creeping in with warm porch lanterns turning on",
+     "camera": "Low angle showing Moon bolting the ballast beneath the cedar floor"
+    },
+    {
+     "chapter": "The Steep Descent",
+     "narration": "Next morning, Moon and Toby walked the race course down Harbor Hill. The steep road curved sharply above the ocean before ending at the wooden fishing pier.",
+     "action": "Moon and Toby walk down the empty cobblestone road side by side, looking at the steep decline dropping toward the sparkling blue water.",
+     "location": 2,
+     "light": "Crisp morning coastal light with cool blue sea tones",
+     "camera": "Wide tracking shot descending alongside Moon and Toby"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon knelt at the notorious Devil's Elbow turn, running his fingers across smooth cobblestones. The surface was slick with pine pollen and morning ocean mist.",
+     "action": "Moon kneels at the apex of the sharp hairpin bend, rubbing his fingertips across the slick stones, showing yellow pollen residue on his skin.",
+     "location": 2,
+     "light": "Dappled morning light filtering through seaside pine branches",
+     "camera": "Close-up of Moon's hand dusting pollen off smooth rounded stones"
+    },
+    {
+     "chapter": "",
+     "narration": "Rex cruised past in his golf cart, sneering at Moon and Toby examining rocks. Rex shouted that aerodynamics were all that mattered on a downhill track.",
+     "action": "Rex drives past in a white electric cart towing his shiny red racer, tossing a hand dismissively out the side with an arrogant grin.",
+     "location": 2,
+     "light": "Bright morning light reflecting off Rex's polished red shell",
+     "camera": "Medium pan following Rex zooming past while Moon stays motionless"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon ignored the boast and took out a small hand file. He showed Toby how to cut crisscross grooves into the smooth solid rubber tire bands.",
+     "action": "Moon hands a triangular metal file to Toby, demonstrating how to score diagonal notches into the black solid rubber perimeter of the cart wheel.",
+     "location": 2,
+     "light": "Clear morning daylight casting sharp shadows on the tire rubber",
+     "camera": "Close-up insert of the file biting into the dense rubber tire"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby eagerly took the file, carefully carving deep diamond treads into each wheel. Those grooves would channel away loose dust and grip the slippery stone road.",
+     "action": "Toby works diligently on his knees, carving clean diamond crosshatches into the rubber while Moon watches with an approving nod.",
+     "location": 2,
+     "light": "Bright coastal sunshine highlighting tiny rubber shavings falling",
+     "camera": "Medium shot of Toby concentrating with tongue tucked in his cheek"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob arrived carrying an oversized yellow racing helmet that wobbled on Toby's head. Lina laughed warmly, tightening the chin strap until it sat perfectly snug.",
+     "action": "Bob proudly drops a vintage yellow motorcycle helmet onto Toby's head, which drops over his eyes; Lina chuckles and adjusts the padded straps properly.",
+     "location": 2,
+     "light": "Vibrant morning sun brightening Bob's yellow shirt and Lina's jacket",
+     "camera": "Medium three-shot capturing the warm comedic family moment"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon checked the rope-and-pulley steering one final time, tightening the brass turnbuckles. Everything was simple, lightweight, and balanced to absolute perfection for the hill.",
+     "action": "Moon tests the steering ropes, pulling both sides firmly to verify the responsive snap of the front wooden axle pivot.",
+     "location": 2,
+     "light": "Sharp clean morning sunlight glinting off brass turnbuckles",
+     "camera": "Tight close-up of the wooden pivot and taut braided steering ropes"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby gripped his wooden steering bar and took a deep breath. For the first time all week, the nine-year-old boy felt completely ready to race.",
+     "action": "Toby sits in the racer, grips the crossbar firmly, and looks up with calm determination replacing all his earlier doubt.",
+     "location": 2,
+     "light": "Warm morning glow illuminating Toby's focused green eyes through the visor",
+     "camera": "Close-up of Toby's confident expression beneath his yellow helmet"
+    },
+    {
+     "chapter": "The Green Flag Drops",
+     "narration": "Race day arrived under brilliant sunshine as half the town filled Town Hall Square. Six colorful soapbox racers lined up on the steep wooden starting ramp.",
+     "action": "Bunting flutters in the ocean breeze; a cheering crowd lines the plaza railings as racers rest on the elevated wooden launch ramp.",
+     "location": 0,
+     "light": "Brilliant midday coastal sunlight over the bustling town square",
+     "camera": "High-angle wide crane shot showing the crowded start ramp"
+    },
+    {
+     "chapter": "",
+     "narration": "Rex sat inside his gleaming red pod wearing designer racing gloves and mirrored sunglasses. He tapped his shiny steering wheel, smirking condescendingly across at Toby.",
+     "action": "Rex reclines in his sleek cockpit, flexing black leather gloves and flashing a smug smirk across the lane at Toby's cedar cart.",
+     "location": 0,
+     "light": "Harsh bright sunlight reflecting off Rex's mirrored sunglasses",
+     "camera": "Close-up on Rex's cocky face inside the aerodynamic cockpit"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby sat upright in his blue cedar crate, his hands steady on the ropes. Moon gave him a quiet nod, pointing his finger toward the apex.",
+     "action": "Toby holds the ropes with steady posture; Moon catches Toby's eye from the sideline and makes a subtle pointing gesture toward the inner curve.",
+     "location": 0,
+     "light": "Direct overhead sunlight with sharp shadows under the carts",
+     "camera": "Two-shot cutting between Moon's calm gesture and Toby's nod"
+    },
+    {
+     "chapter": "",
+     "narration": "The starter raised the green flag high above the ramp as the crowd went quiet. With a loud wooden clack, the release gate dropped forward instantly.",
+     "action": "The race official drops the green checkered flag; the wooden retaining chocks swing down simultaneously with a sharp thud.",
+     "location": 0,
+     "light": "High noon bright light freezing the falling flag in mid-motion",
+     "camera": "Low angle shot focused on the release gate dropping flat"
+    },
+    {
+     "chapter": "",
+     "narration": "Gravity seized all six racers as they plunged down the opening grade. Rex's heavy carbon shell rocketed ahead, taking an early ten-meter lead on the straightaway.",
+     "action": "The carts shoot down the ramp; Rex's aerodynamic red racer accelerates rapidly on the smooth straight section, pulling away out front.",
+     "location": 0,
+     "light": "Bright flashes of sun reflecting off the speeding vehicles",
+     "camera": "Tracking shot following the pack surging down from the square"
+    },
+    {
+     "chapter": "",
+     "narration": "The crowd cheered wildly as Rex vanished around the first wide bend. Toby trailed closely in second place, his wooden cart humming smoothly along the stones.",
+     "action": "Rex's red racer leans into the sweeping curve; Toby's wooden cart glides smoothly right behind, wheels humming with a clean spinning whir.",
+     "location": 2,
+     "light": "Sunlight broken by roadside palm and pine shadows",
+     "camera": "Wide tracking shot chasing the two lead racers down Harbor Hill"
+    },
+    {
+     "chapter": "",
+     "narration": "While other carts rattled and wobbled violently on the uneven paving, Toby's racer rolled straight. Moon's low center of gravity kept all four wheels planted firmly.",
+     "action": "Behind Toby, two competing carts wobble violently over bumpy stones; Toby's weighted wooden cart stays level and stable on the track.",
+     "location": 2,
+     "light": "Harsh side sunlight exposing bumpy stone contours",
+     "camera": "Low ground-level tracking shot showing Toby's stable wheels"
+    },
+    {
+     "chapter": "",
+     "narration": "Rex looked in his rearview mirror and scowled to see the cedar box still chasing. Determined to pull away, Rex leaned forward and gathered maximum speed.",
+     "action": "Rex glances at his tiny chrome mirror, scowling at Toby's #7 cart right behind him, tucking his head lower to gain speed.",
+     "location": 2,
+     "light": "Reflections of blue sky flashing over Rex's helmet visor",
+     "camera": "Close-up on Rex's mirror showing Toby closing the gap"
+    },
+    {
+     "chapter": "",
+     "narration": "Ahead loomed the dangerous Devil's Elbow, where coastal pine dust coated the stones. Down by the barrier, Bob gripped his suspenders in pure nail-biting suspense.",
+     "action": "The road curves sharply toward the sea cliff; at the barrier, Bob clutches his suspenders in terror while Lina leans forward watching intently.",
+     "location": 2,
+     "light": "Golden noon light illuminating the yellow pollen sheen on the curve",
+     "camera": "Medium shot of Bob and Lina tensing behind the safety rope"
+    },
+    {
+     "chapter": "",
+     "narration": "Rex slammed into the sharp curve at full speed without braking early. But his bald racing slicks found zero traction on the slick, dusty morning cobblestones.",
+     "action": "Rex turns his wheel hard to cut the hairpin; his smooth bald rubber tires lose grip instantly, sliding sideways across yellow pine pollen.",
+     "location": 2,
+     "light": "High contrast sunlight highlighting dust swirling off Rex's tires",
+     "camera": "Tight dynamic shot of Rex's bald front tires sliding laterally"
+    },
+    {
+     "chapter": "Devil's Elbow Turn",
+     "narration": "Rex's red racer spun sideways with a terrible screech, sliding toward the safety hay bales. He fought the steering wheel, completely helpless against the laws of physics.",
+     "action": "Rex's carbon racer spins 180 degrees backwards in a slow uncontrolled skid toward the roadside straw barricade.",
+     "location": 2,
+     "light": "Dust cloud catching bright midday sun",
+     "camera": "Wide dynamic orbit shot tracking Rex's spinning slide"
+    },
+    {
+     "chapter": "",
+     "narration": "His glossy red nose buried softly into three hay bales, spraying dried grass everywhere. Rex sat unhurt but completely trapped, his spinning tires caked in slick grit.",
+     "action": "The red racer thuds harmlessly into hay bales; Rex sits frozen in shock with straw on his helmet as his rear wheels spin uselessly in loose sand.",
+     "location": 2,
+     "light": "Golden straw particles floating through bright air",
+     "camera": "Close-up on Rex's stunned, embarrassed face through his visor"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby approached the turn with calm focus, just as Moon had instructed him. He held the tight inside line where the sea breeze cleared the stones.",
+     "action": "Toby pulls his left steering rope steadily, hugging the clean stone gutter along the inner curb where no pine dust settled.",
+     "location": 2,
+     "light": "Crisp clear light glinting off Toby's yellow helmet",
+     "camera": "Over-the-shoulder shot from behind Toby steering smoothly through the apex"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby's grooved rubber tires bit hard into the cobblestones, tracking the arc perfectly. The dry graphite bearings spun freely without a single grain of sand sticking.",
+     "action": "The diamond treads on Toby's tires grip the cobblestones firmly without slipping; the dry graphite hubs spin with flawless frictionless speed.",
+     "location": 2,
+     "light": "Direct sunlight showing the clean tire tracks on the road",
+     "camera": "Extreme close-up insert of Toby's grooved tire biting into the stone"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby shot out of the hairpin turn and rocketed down toward the harbor. The ocean air roared past his helmet as the wooden pier appeared ahead.",
+     "action": "Toby accelerates down the final hill slope; the wooden pier and the cheering crowd wave banners by the open water.",
+     "location": 3,
+     "light": "Sparkling afternoon sunlight dancing off the harbor waves",
+     "camera": "Wide tracking shot from the front showing Toby racing toward the camera"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby crossed the finish line banner to the roaring cheers of Moonport. Bob broke into happy tears, waving his yellow cap wildly in the salty air.",
+     "action": "The front of the wooden #7 cart snaps the red checkered ribbon; Bob weeps joyfully on the pier, waving his cap while Lina claps proudly.",
+     "location": 3,
+     "light": "Bright festive coastal daylight with fluttering confetti",
+     "camera": "Medium slow-motion shot of Toby crossing the line and Bob crying with joy"
+    },
+    {
+     "chapter": "",
+     "narration": "Rex trudged down the hill covered in yellow straw, holding his checkbook. Lina smiled warmly as she handed him the youth fund donation form to sign.",
+     "action": "Rex walks down dragging his helmet, straw clinging to his designer jacket; Lina offers a clipboard and pen with a sharp, victorious smile.",
+     "location": 3,
+     "light": "Clear afternoon sunlight showing Rex's sheepish blush",
+     "camera": "Two-shot of Lina presenting the clipboard to an embarrassed Rex"
+    },
+    {
+     "chapter": "",
+     "narration": "Toby hoisted the golden compass trophy beside Moon, Bob, and Biscuit. In Moonport, real knowledge and quiet care will always outrun arrogant pride.",
+     "action": "Toby raises the small brass compass trophy; Moon pushes his glasses up with his trademark half-smile while Biscuit purrs atop the winning cedar cart.",
+     "location": 3,
+     "light": "Warm golden late-afternoon sun glowing over the harbor and pier",
+     "camera": "Medium family portrait shot slowly pulling back toward the sparkling sea"
+    }
+   ],
+   "clips": [
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Bright morning sunlight casting long crisp shadows across cobblestones\nCAMERA: 16:9 widescreen, cinematic, Wide establishing pan that pushes in slowly to a medium shot of Toby. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Town Hall Square: broad historic cobblestone plaza flanked by old brick facades, a tall stone clock tower, wooden benches, and an elevated wooden starting ramp overlooking the sea.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Toby in his blue jersey pushes a wooden soapbox cart past smiling townsfolk; Moon stands calmly near the clock tower watching the boy with a quiet half-smile.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm golden morning light bouncing off pale brick walls\nCAMERA: 16:9 widescreen, cinematic, Medium shot framing Toby between Bob and Lina. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Town Hall Square: broad historic cobblestone plaza flanked by old brick facades, a tall stone clock tower, wooden benches, and an elevated wooden starting ramp overlooking the sea.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Toby taps the side of his hand-built wooden cart; Bob leans down with wide admiring eyes while Lina beams and ruffles Toby's messy hair.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Blinding specular glints off polished red fiberglass\nCAMERA: 16:9 widescreen, cinematic, Low angle tracking shot following the sleek red racer onto the stones. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Town Hall Square: broad historic cobblestone plaza flanked by old brick facades, a tall stone clock tower, wooden benches, and an elevated wooden starting ramp overlooking the sea.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Rex unlatches a trailer hitch, sliding out a glossy red bullet-shaped soapbox racer with chrome accents and ultra-thin racing slicks onto the square.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: High morning sun, crisp directional shadows\nCAMERA: 16:9 widescreen, cinematic, Over-the-shoulder shot from behind Toby looking up at Rex's sneering face. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Town Hall Square: broad historic cobblestone plaza flanked by old brick facades, a tall stone clock tower, wooden benches, and an elevated wooden starting ramp overlooking the sea.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Rex pushes up his gold sunglasses and laughs arrogantly, tapping Toby's cedar wheel with the polished tip of his designer sneaker.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Direct warm sunlight accentuating Bob's flushed cheeks\nCAMERA: 16:9 widescreen, cinematic, Medium close-up on Bob's animated face. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Town Hall Square: broad historic cobblestone plaza flanked by old brick facades, a tall stone clock tower, wooden benches, and an elevated wooden starting ramp overlooking the sea.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Bob puffs out his chest in his yellow shirt, shaking an indignant finger at Rex while his mustache quivers dramatically.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Bright coastal daylight with sea reflections in the background\nCAMERA: 16:9 widescreen, cinematic, Two-shot of Rex waving the paper while Toby watches silently. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Town Hall Square: broad historic cobblestone plaza flanked by old brick facades, a tall stone clock tower, wooden benches, and an elevated wooden starting ramp overlooking the sea.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Rex flashes an official registration sheet and points disdainfully down Harbor Hill toward the distant harbor pier.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Soft diffused shadow falling over Toby's face\nCAMERA: 16:9 widescreen, cinematic, Close-up of Toby's crestfallen face and trembling hands. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Town Hall Square: broad historic cobblestone plaza flanked by old brick facades, a tall stone clock tower, wooden benches, and an elevated wooden starting ramp overlooking the sea.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Toby grips his steering rope tightly, looking down at his scuffed shoes while bystanders chuckle in the background.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm edge light rimming Moon's dark hair\nCAMERA: 16:9 widescreen, cinematic, Close-up of Moon's glasses push transitioning into a medium two-shot. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Town Hall Square: broad historic cobblestone plaza flanked by old brick facades, a tall stone clock tower, wooden benches, and an elevated wooden starting ramp overlooking the sea.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Moon steps into frame, pushes his black spectacles up his nose with his right index finger, kneeling beside Toby and tapping the wooden frame reassuringly.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Golden afternoon sea light warming the wooden deck\nCAMERA: 16:9 widescreen, cinematic, Wide establishing shot pushing into the work area. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup Patio: cozy seaside wooden deck beside Lina's coffee shop, with round cast-iron tables, flower planters, and a scenic panorama of Harbor Road dropping to the ocean.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: On the wooden deck overlooking the harbor, Lina places a tray of pastries down; Moon sits cross-legged inspecting the axle mounts of the wooden cart.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm side light highlighting rusty iron bearings\nCAMERA: 16:9 widescreen, cinematic, Tight close-up insert of the stiff wheel grinding to a sudden stop. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup Patio: cozy seaside wooden deck beside Lina's coffee shop, with round cast-iron tables, flower planters, and a scenic panorama of Harbor Road dropping to the ocean.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Moon spins a front wheel by hand; the wheel squeals with a harsh metallic scrape and halts abruptly.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Golden hour glow catching the sticky black grease\nCAMERA: 16:9 widescreen, cinematic, Medium shot of Moon stopping Bob's dramatic motion. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup Patio: cozy seaside wooden deck beside Lina's coffee shop, with round cast-iron tables, flower planters, and a scenic panorama of Harbor Road dropping to the ocean.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Bob holds a wooden spatula dripping with black thick axle grease; Moon gently reaches out, stops Bob's arm, and shakes his head calmly.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Late afternoon sun illuminating airborne dust particles over the bay\nCAMERA: 16:9 widescreen, cinematic, Over-the-shoulder shot from behind Moon pointing down at Harbor Hill. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup Patio: cozy seaside wooden deck beside Lina's coffee shop, with round cast-iron tables, flower planters, and a scenic panorama of Harbor Road dropping to the ocean.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Moon points toward the winding downhill road below; yellow pine pollen clouds drift in the sea breeze over the distant stone road.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm sunset light catching the dark sheen of dry graphite powder\nCAMERA: 16:9 widescreen, cinematic, Extreme close-up insert of Moon's fingers tapping the graphite tin. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup Patio: cozy seaside wooden deck beside Lina's coffee shop, with round cast-iron tables, flower planters, and a scenic panorama of Harbor Road dropping to the ocean.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Moon pulls an antique pocket tin from his overalls pocket, opening the lid to reveal dark, slippery metallic powder.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Rich golden hour light reflecting off the whirling wheel spokes\nCAMERA: 16:9 widescreen, cinematic, Medium close-up showing Toby's amazed reaction beside the spinning wheel. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup Patio: cozy seaside wooden deck beside Lina's coffee shop, with round cast-iron tables, flower planters, and a scenic panorama of Harbor Road dropping to the ocean.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Toby leans in with bright eyes; Moon puffs the dry graphite into the cleaned hub and spins the wheel, which spins like a blur without sound.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Deep amber sunset illuminating Lina's copper hair and red jacket\nCAMERA: 16:9 widescreen, cinematic, Close-up on the wooden cart cowl as the paintbrush finishes the number 7. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup Patio: cozy seaside wooden deck beside Lina's coffee shop, with round cast-iron tables, flower planters, and a scenic panorama of Harbor Road dropping to the ocean.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Lina dabs bright red paint onto the front cowl of the wooden cart, outlining the bold blue number seven while smiling warmly at Toby.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Dusk creeping in with warm porch lanterns turning on\nCAMERA: 16:9 widescreen, cinematic, Low angle showing Moon bolting the ballast beneath the cedar floor. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup Patio: cozy seaside wooden deck beside Lina's coffee shop, with round cast-iron tables, flower planters, and a scenic panorama of Harbor Road dropping to the ocean.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Biscuit leaps lightly onto the burlap seat cushion; Moon secures two flat lead ballast plates underneath the rear axle beneath the center of gravity.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Crisp morning coastal light with cool blue sea tones\nCAMERA: 16:9 widescreen, cinematic, Wide tracking shot descending alongside Moon and Toby. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Curve: a treacherous downhill road paved with rounded seaside cobblestones, bordered by an old stone retaining wall, blooming coastal pines, and a hairpin bend called Devil's Elbow.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Moon and Toby walk down the empty cobblestone road side by side, looking at the steep decline dropping toward the sparkling blue water.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Dappled morning light filtering through seaside pine branches\nCAMERA: 16:9 widescreen, cinematic, Close-up of Moon's hand dusting pollen off smooth rounded stones. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Curve: a treacherous downhill road paved with rounded seaside cobblestones, bordered by an old stone retaining wall, blooming coastal pines, and a hairpin bend called Devil's Elbow.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Moon kneels at the apex of the sharp hairpin bend, rubbing his fingertips across the slick stones, showing yellow pollen residue on his skin.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Bright morning light reflecting off Rex's polished red shell\nCAMERA: 16:9 widescreen, cinematic, Medium pan following Rex zooming past while Moon stays motionless. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Curve: a treacherous downhill road paved with rounded seaside cobblestones, bordered by an old stone retaining wall, blooming coastal pines, and a hairpin bend called Devil's Elbow.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Rex drives past in a white electric cart towing his shiny red racer, tossing a hand dismissively out the side with an arrogant grin.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Clear morning daylight casting sharp shadows on the tire rubber\nCAMERA: 16:9 widescreen, cinematic, Close-up insert of the file biting into the dense rubber tire. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Curve: a treacherous downhill road paved with rounded seaside cobblestones, bordered by an old stone retaining wall, blooming coastal pines, and a hairpin bend called Devil's Elbow.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Moon hands a triangular metal file to Toby, demonstrating how to score diagonal notches into the black solid rubber perimeter of the cart wheel.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Bright coastal sunshine highlighting tiny rubber shavings falling\nCAMERA: 16:9 widescreen, cinematic, Medium shot of Toby concentrating with tongue tucked in his cheek. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Curve: a treacherous downhill road paved with rounded seaside cobblestones, bordered by an old stone retaining wall, blooming coastal pines, and a hairpin bend called Devil's Elbow.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Toby works diligently on his knees, carving clean diamond crosshatches into the rubber while Moon watches with an approving nod.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Vibrant morning sun brightening Bob's yellow shirt and Lina's jacket\nCAMERA: 16:9 widescreen, cinematic, Medium three-shot capturing the warm comedic family moment. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Curve: a treacherous downhill road paved with rounded seaside cobblestones, bordered by an old stone retaining wall, blooming coastal pines, and a hairpin bend called Devil's Elbow.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Bob proudly drops a vintage yellow motorcycle helmet onto Toby's head, which drops over his eyes; Lina chuckles and adjusts the padded straps properly.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Sharp clean morning sunlight glinting off brass turnbuckles\nCAMERA: 16:9 widescreen, cinematic, Tight close-up of the wooden pivot and taut braided steering ropes. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Curve: a treacherous downhill road paved with rounded seaside cobblestones, bordered by an old stone retaining wall, blooming coastal pines, and a hairpin bend called Devil's Elbow.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Moon tests the steering ropes, pulling both sides firmly to verify the responsive snap of the front wooden axle pivot.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm morning glow illuminating Toby's focused green eyes through the visor\nCAMERA: 16:9 widescreen, cinematic, Close-up of Toby's confident expression beneath his yellow helmet. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Curve: a treacherous downhill road paved with rounded seaside cobblestones, bordered by an old stone retaining wall, blooming coastal pines, and a hairpin bend called Devil's Elbow.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Toby sits in the racer, grips the crossbar firmly, and looks up with calm determination replacing all his earlier doubt.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Brilliant midday coastal sunlight over the bustling town square\nCAMERA: 16:9 widescreen, cinematic, High-angle wide crane shot showing the crowded start ramp. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Town Hall Square: broad historic cobblestone plaza flanked by old brick facades, a tall stone clock tower, wooden benches, and an elevated wooden starting ramp overlooking the sea.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Bunting flutters in the ocean breeze; a cheering crowd lines the plaza railings as racers rest on the elevated wooden launch ramp.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Harsh bright sunlight reflecting off Rex's mirrored sunglasses\nCAMERA: 16:9 widescreen, cinematic, Close-up on Rex's cocky face inside the aerodynamic cockpit. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Town Hall Square: broad historic cobblestone plaza flanked by old brick facades, a tall stone clock tower, wooden benches, and an elevated wooden starting ramp overlooking the sea.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Rex reclines in his sleek cockpit, flexing black leather gloves and flashing a smug smirk across the lane at Toby's cedar cart.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Direct overhead sunlight with sharp shadows under the carts\nCAMERA: 16:9 widescreen, cinematic, Two-shot cutting between Moon's calm gesture and Toby's nod. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Town Hall Square: broad historic cobblestone plaza flanked by old brick facades, a tall stone clock tower, wooden benches, and an elevated wooden starting ramp overlooking the sea.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Toby holds the ropes with steady posture; Moon catches Toby's eye from the sideline and makes a subtle pointing gesture toward the inner curve.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: High noon bright light freezing the falling flag in mid-motion\nCAMERA: 16:9 widescreen, cinematic, Low angle shot focused on the release gate dropping flat. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Town Hall Square: broad historic cobblestone plaza flanked by old brick facades, a tall stone clock tower, wooden benches, and an elevated wooden starting ramp overlooking the sea.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: The race official drops the green checkered flag; the wooden retaining chocks swing down simultaneously with a sharp thud.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Bright flashes of sun reflecting off the speeding vehicles\nCAMERA: 16:9 widescreen, cinematic, Tracking shot following the pack surging down from the square. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Town Hall Square: broad historic cobblestone plaza flanked by old brick facades, a tall stone clock tower, wooden benches, and an elevated wooden starting ramp overlooking the sea.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: The carts shoot down the ramp; Rex's aerodynamic red racer accelerates rapidly on the smooth straight section, pulling away out front.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Sunlight broken by roadside palm and pine shadows\nCAMERA: 16:9 widescreen, cinematic, Wide tracking shot chasing the two lead racers down Harbor Hill. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Curve: a treacherous downhill road paved with rounded seaside cobblestones, bordered by an old stone retaining wall, blooming coastal pines, and a hairpin bend called Devil's Elbow.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Rex's red racer leans into the sweeping curve; Toby's wooden cart glides smoothly right behind, wheels humming with a clean spinning whir.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Harsh side sunlight exposing bumpy stone contours\nCAMERA: 16:9 widescreen, cinematic, Low ground-level tracking shot showing Toby's stable wheels. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Curve: a treacherous downhill road paved with rounded seaside cobblestones, bordered by an old stone retaining wall, blooming coastal pines, and a hairpin bend called Devil's Elbow.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Behind Toby, two competing carts wobble violently over bumpy stones; Toby's weighted wooden cart stays level and stable on the track.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Reflections of blue sky flashing over Rex's helmet visor\nCAMERA: 16:9 widescreen, cinematic, Close-up on Rex's mirror showing Toby closing the gap. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Curve: a treacherous downhill road paved with rounded seaside cobblestones, bordered by an old stone retaining wall, blooming coastal pines, and a hairpin bend called Devil's Elbow.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Rex glances at his tiny chrome mirror, scowling at Toby's #7 cart right behind him, tucking his head lower to gain speed.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Golden noon light illuminating the yellow pollen sheen on the curve\nCAMERA: 16:9 widescreen, cinematic, Medium shot of Bob and Lina tensing behind the safety rope. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Curve: a treacherous downhill road paved with rounded seaside cobblestones, bordered by an old stone retaining wall, blooming coastal pines, and a hairpin bend called Devil's Elbow.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: The road curves sharply toward the sea cliff; at the barrier, Bob clutches his suspenders in terror while Lina leans forward watching intently.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: High contrast sunlight highlighting dust swirling off Rex's tires\nCAMERA: 16:9 widescreen, cinematic, Tight dynamic shot of Rex's bald front tires sliding laterally. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Curve: a treacherous downhill road paved with rounded seaside cobblestones, bordered by an old stone retaining wall, blooming coastal pines, and a hairpin bend called Devil's Elbow.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Rex turns his wheel hard to cut the hairpin; his smooth bald rubber tires lose grip instantly, sliding sideways across yellow pine pollen.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Dust cloud catching bright midday sun\nCAMERA: 16:9 widescreen, cinematic, Wide dynamic orbit shot tracking Rex's spinning slide. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Curve: a treacherous downhill road paved with rounded seaside cobblestones, bordered by an old stone retaining wall, blooming coastal pines, and a hairpin bend called Devil's Elbow.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Rex's carbon racer spins 180 degrees backwards in a slow uncontrolled skid toward the roadside straw barricade.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Golden straw particles floating through bright air\nCAMERA: 16:9 widescreen, cinematic, Close-up on Rex's stunned, embarrassed face through his visor. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Curve: a treacherous downhill road paved with rounded seaside cobblestones, bordered by an old stone retaining wall, blooming coastal pines, and a hairpin bend called Devil's Elbow.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: The red racer thuds harmlessly into hay bales; Rex sits frozen in shock with straw on his helmet as his rear wheels spin uselessly in loose sand.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Crisp clear light glinting off Toby's yellow helmet\nCAMERA: 16:9 widescreen, cinematic, Over-the-shoulder shot from behind Toby steering smoothly through the apex. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Curve: a treacherous downhill road paved with rounded seaside cobblestones, bordered by an old stone retaining wall, blooming coastal pines, and a hairpin bend called Devil's Elbow.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Toby pulls his left steering rope steadily, hugging the clean stone gutter along the inner curb where no pine dust settled.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Direct sunlight showing the clean tire tracks on the road\nCAMERA: 16:9 widescreen, cinematic, Extreme close-up insert of Toby's grooved tire biting into the stone. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Harbor Hill Curve: a treacherous downhill road paved with rounded seaside cobblestones, bordered by an old stone retaining wall, blooming coastal pines, and a hairpin bend called Devil's Elbow.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: The diamond treads on Toby's tires grip the cobblestones firmly without slipping; the dry graphite hubs spin with flawless frictionless speed.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Sparkling afternoon sunlight dancing off the harbor waves\nCAMERA: 16:9 widescreen, cinematic, Wide tracking shot from the front showing Toby racing toward the camera. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Moonport Pier & Finish Line: weathered wooden dock extending over sparkling blue water, decorated with colorful checkered bunting, finish banners, and spectator barriers by the harbor.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Toby accelerates down the final hill slope; the wooden pier and the cheering crowd wave banners by the open water.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Bright festive coastal daylight with fluttering confetti\nCAMERA: 16:9 widescreen, cinematic, Medium slow-motion shot of Toby crossing the line and Bob crying with joy. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Moonport Pier & Finish Line: weathered wooden dock extending over sparkling blue water, decorated with colorful checkered bunting, finish banners, and spectator barriers by the harbor.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: The front of the wooden #7 cart snaps the red checkered ribbon; Bob weeps joyfully on the pier, waving his cap while Lina claps proudly.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Clear afternoon sunlight showing Rex's sheepish blush\nCAMERA: 16:9 widescreen, cinematic, Two-shot of Lina presenting the clipboard to an embarrassed Rex. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Moonport Pier & Finish Line: weathered wooden dock extending over sparkling blue water, decorated with colorful checkered bunting, finish banners, and spectator barriers by the harbor.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Rex walks down dragging his helmet, straw clinging to his designer jacket; Lina offers a clipboard and pen with a sharp, victorious smile.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: Warm golden late-afternoon sun glowing over the harbor and pier\nCAMERA: 16:9 widescreen, cinematic, Medium family portrait shot slowly pulling back toward the sparkling sea. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Moonport Pier & Finish Line: weathered wooden dock extending over sparkling blue water, decorated with colorful checkered bunting, finish banners, and spectator barriers by the harbor.\nCHARACTERS (same outfits all film): MOON: slim young man, 22, messy dark-brown hair over forehead, round black glasses, thin face, calm half-smile, wearing navy mechanic overalls over grey long-sleeve shirt. BOB: round man, 50, big curled black mustache, yellow short-sleeve shirt, brown suspenders, highly expressive. LINA: young woman, 23, copper-red high ponytail, light freckles, red zip jacket over white T-shirt, blue jeans. BISCUIT: small orange tabby cat with white chest and one bent left ear. TOBY: 9-year-old boy, scruffy brown hair, oversized blue football jersey number 7, worn sneakers. REX: flashy blond young man, gold sunglasses, white designer racing jacket with crimson trim, boastful smirk.\nKEY PROPS (same look every scene): 1. Toby's wooden soapbox racer 'The Blue Wave' made of sanded cedar fish crates with spoked pram wheels. 2. Rex's carbon-fiber racer 'The Crimson Comet' with ultra-slick bald racing rubber. 3. A pocket tin of dark powdered graphite lubricant and a metal triangular file.\nACTION: Toby raises the small brass compass trophy; Moon pushes his glasses up with his trademark half-smile while Biscuit purrs atop the winning cedar cart.\nNo subtitles, no on-screen text, no logos."
+   ]
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": null,
+    "t": 1798735400.605643
+   },
+   {
+    "id": null,
+    "t": 1798735400.8941004
+   },
+   {
+    "id": null,
+    "t": 1798735401.1844578
+   },
+   {
+    "id": null,
+    "t": 1798735401.471077
+   },
+   {
+    "id": null,
+    "t": 1798735401.7603238
+   },
+   {
+    "id": null,
+    "t": 1798735402.0611124
+   },
+   {
+    "id": null,
+    "t": 1798735402.3449104
+   },
+   {
+    "id": null,
+    "t": 1798735402.6264384
+   },
+   {
+    "id": null,
+    "t": 1798735402.9308732
+   },
+   {
+    "id": null,
+    "t": 1798735403.2089674
+   },
+   {
+    "id": null,
+    "t": 1798735403.485613
+   },
+   {
+    "id": null,
+    "t": 1798735403.762855
+   },
+   {
+    "id": null,
+    "t": 1798735404.043589
+   },
+   {
+    "id": null,
+    "t": 1798735404.3281772
+   },
+   {
+    "id": null,
+    "t": 1798735404.6339636
+   },
+   {
+    "id": null,
+    "t": 1798735404.9084067
+   },
+   {
+    "id": "task_OdMFgYsdmthmFlmRrdpeM8T0BecpzA6O",
+    "t": 1798734430.5669239,
+    "file": "BAACAgQAAxkDAAITkWs2haWWFS5asOVnhLtAog34WjI3AAKaIQAC4gS4UWuNd-HYPj4_PQQ"
+   },
+   {
+    "id": null,
+    "t": 1798735405.1968951
+   },
+   {
+    "id": null,
+    "t": 1798735405.4891264
+   },
+   {
+    "id": null,
+    "t": 1798735405.773042
+   },
+   {
+    "id": null,
+    "t": 1798735406.0684247
+   },
+   {
+    "id": null,
+    "t": 1798735406.3533273
+   },
+   {
+    "id": null,
+    "t": 1798735406.6537094
+   },
+   {
+    "id": null,
+    "t": 1798735406.9355989
+   },
+   {
+    "id": null,
+    "t": 1798735407.2388098
+   },
+   {
+    "id": null,
+    "t": 1798735407.5255082
+   },
+   {
+    "id": null,
+    "t": 1798735407.8062677
+   },
+   {
+    "id": null,
+    "t": 1798735408.0960245
+   },
+   {
+    "id": null,
+    "t": 1798735408.3876088
+   },
+   {
+    "id": null,
+    "t": 1798735408.6765213
+   },
+   {
+    "id": null,
+    "t": 1798735408.9610653
+   },
+   {
+    "id": null,
+    "t": 1798735409.2589443
+   },
+   {
+    "id": null,
+    "t": 1798735409.597985
+   },
+   {
+    "id": null,
+    "t": 1798735409.900309
+   },
+   {
+    "id": null,
+    "t": 1798735410.1735334
+   },
+   {
+    "id": null,
+    "t": 1798735410.4639223
+   },
+   {
+    "id": null,
+    "t": 1798735410.7450268
+   },
+   {
+    "id": null,
+    "t": 1798735411.0286586
+   },
+   {
+    "id": null,
+    "t": 1798735411.3155015
+   },
+   {
+    "id": null,
+    "t": 1798735411.5952916
+   },
+   {
+    "id": null,
+    "t": 1798735411.881989
+   },
+   {
+    "id": null,
+    "t": 1798735412.1645038
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_0nzxtbxmoluNZM3xeodQNlNq8IdM1HY1/output_d07c26305ad7454c99712698cf17b09a.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_wMzfXwsdi9A0klZcY6dtfHPQJzLL46AX/output_391aa6b43712433ca28f167fcc23ffad.png",
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_UcGkvwEuxKHttFanwcGj3W4EyZRCJ0dz/output_2d8701f1e0654cb4a8715b4f5384921c.png",
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_NaZQw0Aj31H1BB2SyIh6uNrr0IWMlKYj/output_deccfb803fb24071b5995541db041fee.png",
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_lyWK7oAjwoK6XlqhElghkR6N8HXt32OK/output_32eb406aaf0a42e4bc07590516dbc45c.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -4146,6 +5083,10 @@
   {
    "title": "Why Grandma Pearl Carried A Rusty Brass Key For Fifty Years",
    "at": 1798604702.035976
+  },
+  {
+   "title": "They Laughed at the Boy's Wooden Kart Until the Steep Hill Race",
+   "at": 1798734149.5181875
   }
  ],
  "extras_done": [
@@ -4164,7 +5105,7 @@
  "yt_day": "2026-12-28",
  "films_ready": [],
  "topic_i": {
-  "film": 6
+  "film": 7
  },
  "film_last": "2026-12-28"
 }
