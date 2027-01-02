@@ -1,7 +1,944 @@
 {
  "offset": 853478306,
  "slot": "2027-01-01-21",
- "job": null,
+ "job": {
+  "idea": {
+   "title": "The Rusted Brass Lantern That Saved Moonport Pier",
+   "description": "Moon fixes an old stranger's rusted harbor lantern for free on a cold night. Days later, Mr. Crane threatens to demolish the historic dock unless Bob finds an impossible missing part. The stranger returns with a surprise that changes everything.",
+   "tags": [
+    "Moonport",
+    "Sea Moon",
+    "Animated Story",
+    "3D Animation",
+    "Kindness Rewarded",
+    "Karma Story",
+    "Harbor Pier",
+    "Heartwarming Cartoon"
+   ],
+   "music": "warm cinematic orchestral with gentle acoustic guitar",
+   "characters": "MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.",
+   "key_props": "1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.",
+   "locations": [
+    {
+     "look": "The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water."
+    },
+    {
+     "look": "Bob's Garage: old brick garage on harbor road, wooden workbench filled with wrenches and oil cans, Big Betty orange tow truck outside."
+    },
+    {
+     "look": "Moonport Market Street: narrow cobblestone street, historic brick shops, wet ground reflecting warm string lights, wooden public benches."
+    },
+    {
+     "look": "Town Hall Square: ancient stone fountain, historic brick clock tower, official notice board, surrounding cypress trees."
+    }
+   ],
+   "scenes": [
+    {
+     "chapter": "The Forgotten Stranger",
+     "narration": "Mr. Crane thought he could buy the whole Moonport pier for a song. But he forgot that a tiny gear fixed in silence can move an entire town.",
+     "action": "Wide shot of Moonport pier at sunset; Mr. Crane stands arrogantly holding a leather folder while Moon pushes his glasses up beside Bob.",
+     "location": 0,
+     "light": "golden sunset over blue water",
+     "camera": "wide slow pan left"
+    },
+    {
+     "chapter": "",
+     "narration": "Three days earlier, cold ocean rain sweeps across Moonport Market Street. Shopkeepers slam their doors shut, rushing home before the golden evening lights dim completely.",
+     "action": "Market street with heavy rain falling, streetlamps glowing yellow, people running with umbrellas.",
+     "location": 2,
+     "light": "dark rainy twilight with glowing lights",
+     "camera": "medium tracking shot down street"
+    },
+    {
+     "chapter": "",
+     "narration": "On a wet wooden bench, an elderly stranger huddled in a worn brown coat sits shivering. He clutches a tarnished brass harbor lantern with trembling hands.",
+     "action": "Arthur sitting on bench shivering, holding a rusty brass lantern tightly against his damp coat.",
+     "location": 2,
+     "light": "soft blue rain light with street lamp highlight",
+     "camera": "close-up static shot on Arthur"
+    },
+    {
+     "chapter": "",
+     "narration": "Mr. Crane walks past under a sleek black umbrella. He glares at the old man, tapping his gold pocket watch with a sharp, dismissive wave.",
+     "action": "Mr. Crane in sharp grey suit walking past, gesturing rudely at Arthur to leave the bench.",
+     "location": 2,
+     "light": "cold rainy ambient light",
+     "camera": "over-the-shoulder shot past Crane"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina steps out of The Tide Cup carrying a steaming mug of cocoa. She notices the stranger shaking and immediately calls Moon over to the window.",
+     "action": "Lina in red jacket looking through coffee shop window, pointing outside to Moon who turns around.",
+     "location": 0,
+     "light": "warm interior lamp light",
+     "camera": "medium shot inside coffee shop"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon comes outside in his navy mechanic overalls. He sits quietly beside the stranger while Biscuit the cat curls up beside the old man's boots.",
+     "action": "Moon sitting next to Arthur on bench, Biscuit snuggling near Arthur's shoes, looking up.",
+     "location": 2,
+     "light": "soft warm dusk street light",
+     "camera": "wide low-angle shot"
+    },
+    {
+     "chapter": "",
+     "narration": "The old man gently shows them the lantern. Its internal gear is jammed tight with saltwater rust, preventing the small oil wick from lighting properly.",
+     "action": "Close-up of Arthur opening the lantern housing; insert shot of rusted brass gears stuck together.",
+     "location": 2,
+     "light": "warm glowing street lamp reflection",
+     "camera": "extreme close-up on lantern gears"
+    },
+    {
+     "chapter": "A Quiet Cup of Tea",
+     "narration": "Moon takes out a small metal precision tool from his pocket. He pushes his round black glasses up with one finger and studies the gear.",
+     "action": "Moon pushing glasses up with index finger, inspecting brass teeth under lamplight with intense focus.",
+     "location": 2,
+     "light": "warm directional light on Moon's face",
+     "camera": "tight close-up reaction shot"
+    },
+    {
+     "chapter": "",
+     "narration": "Inside Bob's garage, Moon carefully cleans the calcified salt away using vinegar and a soft copper brush. He crafts a tiny custom wire spring.",
+     "action": "Moon at garage workbench brushing rust away, twisting small metal wire into a replacement coil.",
+     "location": 1,
+     "light": "warm workshop golden interior light",
+     "camera": "close-up on hands working"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob watches from his wooden desk in his yellow shirt, wiping a tear from his eye as Moon gently tests the smooth spinning mechanism.",
+     "action": "Bob leaning over workbench teary-eyed, mustache trembling happily as gears spin cleanly.",
+     "location": 1,
+     "light": "cozy indoor lighting",
+     "camera": "medium over-the-shoulder behind Moon"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina hands the old stranger a warm bowl of thick soup and hot buttered bread, smiling warmly without asking for a single cent in return.",
+     "action": "Lina offering red mug and soup bowl to Arthur at garage table, smiling kindly.",
+     "location": 1,
+     "light": "warm ambient glow",
+     "camera": "medium eye-level shot"
+    },
+    {
+     "chapter": "",
+     "narration": "The stranger's brass lantern suddenly sparks to life, casting a bright, golden flame across the dark workbench. His tired eyes fill with quiet gratitude.",
+     "action": "Insert shot of lantern lit brightly, illumination spreading across workbench and Arthur's smiling face.",
+     "location": 1,
+     "light": "bright golden lantern firelight",
+     "camera": "close-up insert shot on lantern"
+    },
+    {
+     "chapter": "",
+     "narration": "The old man reaches into his pocket, offering his last silver coin. Moon gently pushes the coin back and closes the old man's hand over it.",
+     "action": "Arthur holding out silver coin; Moon gently closing Arthur's fingers over the coin with a smile.",
+     "location": 1,
+     "light": "warm amber workbench light",
+     "camera": "close-up on touching hands"
+    },
+    {
+     "chapter": "",
+     "narration": "The stranger nods softly, holding his restored lantern close to his chest as he disappears down the misty harbor road into the blue evening.",
+     "action": "Arthur walking out into blue night carrying lit lantern, waving gently to Moon and Lina.",
+     "location": 0,
+     "light": "soft blue night with glowing shop signs",
+     "camera": "wide shot trailing Arthur walking away"
+    },
+    {
+     "chapter": "The Eviction Threat",
+     "narration": "Two bright sunny mornings later, heavy grey trucks rumble down Harbor Road. Mr. Crane steps out onto the wooden pier holding a clipboard.",
+     "action": "Bright morning harbor; construction trucks parked, Mr. Crane walking down dock holding clipboard.",
+     "location": 0,
+     "light": "bright morning sunlight",
+     "camera": "wide low-angle tracking shot"
+    },
+    {
+     "chapter": "",
+     "narration": "He marches straight up to Bob's garage and slaps a red legal notice onto the main wooden door. Bob gasps, dropping his heavy wrench.",
+     "action": "Mr. Crane slapping bright red paper on wooden door; wrench falling from Bob's hand with metallic bounce.",
+     "location": 1,
+     "light": "harsh morning sunlight",
+     "camera": "medium shot side angle"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina rushes out from the coffee shop in her red jacket. She snatches the red paper, reading the bold black letters with rising anger.",
+     "action": "Lina grabbing paper from door frame, reading intently, eyes narrowing at Crane.",
+     "location": 0,
+     "light": "crisp morning light",
+     "camera": "close-up on Lina reading paper"
+    },
+    {
+     "chapter": "",
+     "narration": "Mr. Crane smiles coldly, explaining that the entire historic pier will be demolished unless they can prove the historic dock safety valve is certified.",
+     "action": "Mr. Crane tapping paper with gold pen, smirking arrogance while pointing toward pier docks.",
+     "location": 0,
+     "light": "direct morning sunshine",
+     "camera": "over-the-shoulder shot over Lina's shoulder"
+    },
+    {
+     "chapter": "",
+     "narration": "The city rules state every pier light requires an original 1920 brass inspection seal. Without it, the pier is condemned by tomorrow at noon.",
+     "action": "Insert close-up shot of red notice showing bold printed text: '1920 Brass Inspection Seal Required'.",
+     "location": 0,
+     "light": "bright daylight",
+     "camera": "extreme close-up insert on document"
+    },
+    {
+     "chapter": "",
+     "narration": "Mr. Crane knows the original seal was lost forty years ago during a storm. He taps his watch, giving them less than twenty-four hours.",
+     "action": "Crane tapping pocket watch face with finger, grinning wickedly at panicked Bob.",
+     "location": 0,
+     "light": "bright sunny harbor day",
+     "camera": "tight close-up on Crane"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob panics dramatically, clutching his cheeks and pacing around Big Betty. Moon stands calmly in his navy overalls, staring closely at the notice.",
+     "action": "Bob pacing nervously beside tow truck; Moon standing still, hands in pockets, thinking.",
+     "location": 1,
+     "light": "warm daytime ambient",
+     "camera": "wide shot showing garage front"
+    },
+    {
+     "chapter": "Searching the Records",
+     "narration": "Moon, Lina, and Bob spend the entire afternoon searching through dusty wooden crates inside the old pier storage shed behind the local diner.",
+     "action": "Dusty storage room with sunbeams; Moon opening old wooden crates while Lina sifts through papers.",
+     "location": 0,
+     "light": "dusty afternoon sunbeams",
+     "camera": "wide interior shot"
+    },
+    {
+     "chapter": "",
+     "narration": "Biscuit the orange cat jumps onto a tall stack of yellowed papers, knocking down a faded blue schematic map of Moonport's original pier.",
+     "action": "Biscuit landing on stack of maps; rolled blueprint falling onto floor near Moon's feet.",
+     "location": 0,
+     "light": "golden afternoon light",
+     "camera": "medium low-angle tracking Biscuit"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina examines the map under the lamp. The diagram shows where the original brass seal was installed inside the old harbor lamp housing.",
+     "action": "Lina spreading blueprint on table, finger highlighting brass housing diagram marked '1920'.",
+     "location": 0,
+     "light": "warm table lamp light",
+     "camera": "close-up on map diagram"
+    },
+    {
+     "chapter": "",
+     "narration": "They hurry down to the end of the wooden pier, where an ancient iron lamppost sits rusted shut beneath decades of thick salt crust.",
+     "action": "Moon and Bob standing at end of wooden dock before rusty iron lamppost surrounded by blue water.",
+     "location": 0,
+     "light": "late afternoon golden hour",
+     "camera": "wide landscape shot"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon uses his heavy wrench to loosen the iron panel. Inside, the brass valve housing is empty; the original seal is completely gone.",
+     "action": "Moon unbolting rusty cover; opening panel to reveal empty brass cavity, pushing glasses up.",
+     "location": 0,
+     "light": "warm orange sunset glow",
+     "camera": "close-up insert inside panel"
+    },
+    {
+     "chapter": "",
+     "narration": "Sunlight begins to fade over the ocean water. Mr. Crane watches from his luxury sports car across the street, smirking behind dark sunglasses.",
+     "action": "Mr. Crane leaning against red sports car across street, sipping coffee and smiling smugly.",
+     "location": 0,
+     "light": "deep sunset orange and purple sky",
+     "camera": "medium shot past Crane's car"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob sits on the wooden pier steps, resting his face in his hands. Lina wraps her arm around her father's shoulders to comfort him.",
+     "action": "Bob looking heartbroken on pier steps; Lina sitting next to him, patting his shoulder gently.",
+     "location": 0,
+     "light": "dusk blue light with orange horizon",
+     "camera": "medium static shot"
+    },
+    {
+     "chapter": "The Unseen Inspector",
+     "narration": "The next morning, crowd gathers at the harbor pier as Mr. Crane arrives with a city bulldozer and two official building inspectors.",
+     "action": "Morning harbor crowd; yellow bulldozer idling near pier, Mr. Crane standing with inspectors.",
+     "location": 0,
+     "light": "bright morning sunshine",
+     "camera": "wide establishing shot"
+    },
+    {
+     "chapter": "",
+     "narration": "Mr. Crane demands the pier keys, claiming no one in town possesses the rare 1920 brass seal required by the municipal harbor bylaws.",
+     "action": "Mr. Crane holding hand out demanding key from Bob; Bob looking stressed and helpless.",
+     "location": 0,
+     "light": "harsh daylight",
+     "camera": "medium shot over Bob's shoulder"
+    },
+    {
+     "chapter": "",
+     "narration": "Suddenly, footsteps echo across the cobblestones. The elderly stranger walks forward, carrying his polished brass lantern and a black leather case.",
+     "action": "Arthur walking calmly through crowd in neat coat, holding restored lantern in one hand, satchel in other.",
+     "location": 0,
+     "light": "glowing morning sun",
+     "camera": "low-angle slow tracking shot"
+    },
+    {
+     "chapter": "",
+     "narration": "The city inspectors immediately bow their heads in deep respect. The stranger opens his coat, revealing an official master harbourmaster gold badge.",
+     "action": "Inspectors looking surprised, bowing slightly; Arthur flashing shiny gold badge pinned inside coat.",
+     "location": 0,
+     "light": "bright sunlight catching badge glitter",
+     "camera": "close-up insert on gold badge"
+    },
+    {
+     "chapter": "",
+     "narration": "His name is Arthur, the retired Chief Historic Inspector of Moonport. He opens his leather case, revealing a gleaming brass 1920 seal.",
+     "action": "Arthur opening leather case; shiny stamped brass seal resting on dark velvet cushion.",
+     "location": 0,
+     "light": "sparkling morning daylight",
+     "camera": "close-up insert of brass seal"
+    },
+    {
+     "chapter": "",
+     "narration": "Arthur explains that when Moon fixed his lantern, he recognized the rare craftsmanship that only true harbor stewards possess and preserve.",
+     "action": "Arthur smiling warmly at Moon; Moon nodding modestly with calm half-smile.",
+     "location": 0,
+     "light": "warm natural sunlight",
+     "camera": "medium shot of Arthur and Moon"
+    },
+    {
+     "chapter": "",
+     "narration": "Mr. Crane's face turns pale as Arthur steps up to the old iron lamppost, holding the precise historic brass seal in his hand.",
+     "action": "Mr. Crane eyes wide in shock, jaw dropping; Arthur approaching lamppost calmly.",
+     "location": 0,
+     "light": "bright morning daylight",
+     "camera": "close-up reaction shot of Crane"
+    },
+    {
+     "chapter": "The Final Seal",
+     "narration": "Moon takes his precision screwdriver and carefully secures Arthur's historic brass seal into the lamppost housing with three firm turns.",
+     "action": "Moon tightening screw into brass seal; close-up insert of stamped leaf detail on seal.",
+     "location": 0,
+     "light": "bright direct sunlight",
+     "camera": "extreme close-up on tool and seal"
+    },
+    {
+     "chapter": "",
+     "narration": "With a sharp click, the ancient seal locks into place, activating the internal mechanism. Golden light blooms across the entire wooden pier.",
+     "action": "Lamppost mechanism clicking shut; beacon light at pier top flashing brightly with warm beam.",
+     "location": 0,
+     "light": "brilliant golden lamppost illumination",
+     "camera": "wide shot looking up at light tower"
+    },
+    {
+     "chapter": "",
+     "narration": "Arthur signs the official green preservation certificate, handing it directly to Lina with a warm, approving smile under the morning sun.",
+     "action": "Arthur handing official green paper to Lina; Lina smiling brightly, freckles highlighted by sun.",
+     "location": 0,
+     "light": "bright warm sunshine",
+     "camera": "medium shot of Lina receiving paper"
+    },
+    {
+     "chapter": "",
+     "narration": "The city inspectors order the bulldozer away immediately. Mr. Crane tries to argue, but Arthur sternly points to the printed legal seal.",
+     "action": "Inspectors waving bulldozer away; Arthur holding up official document right in front of Crane's nose.",
+     "location": 0,
+     "light": "clear morning sun",
+     "camera": "over-the-shoulder shot at Crane"
+    },
+    {
+     "chapter": "",
+     "narration": "Mr. Crane drops his clipboard in total embarrassment, stepping backward right into a wet bucket of harbor dock cleaning soap.",
+     "action": "Mr. Crane stepping back, foot splashing into soap bucket, slipping onto dock with comical shock.",
+     "location": 0,
+     "light": "bright morning sun",
+     "camera": "medium low-angle shot on splash"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob wipes happy tears from his mustache, while Lina serves Arthur a fresh cup of tea in a shiny red Tide Cup mug.",
+     "action": "Bob crying happy tears into handkerchief; Lina handing Arthur red mug outside coffee shop.",
+     "location": 0,
+     "light": "warm sunny atmosphere",
+     "camera": "medium shot of group"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon pushes his glasses up with one finger, leaning against Big Betty while Biscuit purrs softly on the warm, saved wooden dock.",
+     "action": "Moon pushing glasses up with single finger, half-smiling; Biscuit purring on dock next to Big Betty.",
+     "location": 0,
+     "light": "warm golden morning sunshine",
+     "camera": "slow pull-back wide hero shot"
+    }
+   ],
+   "kind": "film",
+   "aspect": "16:9",
+   "shots": [
+    {
+     "chapter": "The Forgotten Stranger",
+     "narration": "Mr. Crane thought he could buy the whole Moonport pier for a song. But he forgot that a tiny gear fixed in silence can move an entire town.",
+     "action": "Wide shot of Moonport pier at sunset; Mr. Crane stands arrogantly holding a leather folder while Moon pushes his glasses up beside Bob.",
+     "location": 0,
+     "light": "golden sunset over blue water",
+     "camera": "wide slow pan left"
+    },
+    {
+     "chapter": "",
+     "narration": "Three days earlier, cold ocean rain sweeps across Moonport Market Street. Shopkeepers slam their doors shut, rushing home before the golden evening lights dim completely.",
+     "action": "Market street with heavy rain falling, streetlamps glowing yellow, people running with umbrellas.",
+     "location": 2,
+     "light": "dark rainy twilight with glowing lights",
+     "camera": "medium tracking shot down street"
+    },
+    {
+     "chapter": "",
+     "narration": "On a wet wooden bench, an elderly stranger huddled in a worn brown coat sits shivering. He clutches a tarnished brass harbor lantern with trembling hands.",
+     "action": "Arthur sitting on bench shivering, holding a rusty brass lantern tightly against his damp coat.",
+     "location": 2,
+     "light": "soft blue rain light with street lamp highlight",
+     "camera": "close-up static shot on Arthur"
+    },
+    {
+     "chapter": "",
+     "narration": "Mr. Crane walks past under a sleek black umbrella. He glares at the old man, tapping his gold pocket watch with a sharp, dismissive wave.",
+     "action": "Mr. Crane in sharp grey suit walking past, gesturing rudely at Arthur to leave the bench.",
+     "location": 2,
+     "light": "cold rainy ambient light",
+     "camera": "over-the-shoulder shot past Crane"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina steps out of The Tide Cup carrying a steaming mug of cocoa. She notices the stranger shaking and immediately calls Moon over to the window.",
+     "action": "Lina in red jacket looking through coffee shop window, pointing outside to Moon who turns around.",
+     "location": 0,
+     "light": "warm interior lamp light",
+     "camera": "medium shot inside coffee shop"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon comes outside in his navy mechanic overalls. He sits quietly beside the stranger while Biscuit the cat curls up beside the old man's boots.",
+     "action": "Moon sitting next to Arthur on bench, Biscuit snuggling near Arthur's shoes, looking up.",
+     "location": 2,
+     "light": "soft warm dusk street light",
+     "camera": "wide low-angle shot"
+    },
+    {
+     "chapter": "",
+     "narration": "The old man gently shows them the lantern. Its internal gear is jammed tight with saltwater rust, preventing the small oil wick from lighting properly.",
+     "action": "Close-up of Arthur opening the lantern housing; insert shot of rusted brass gears stuck together.",
+     "location": 2,
+     "light": "warm glowing street lamp reflection",
+     "camera": "extreme close-up on lantern gears"
+    },
+    {
+     "chapter": "A Quiet Cup of Tea",
+     "narration": "Moon takes out a small metal precision tool from his pocket. He pushes his round black glasses up with one finger and studies the gear.",
+     "action": "Moon pushing glasses up with index finger, inspecting brass teeth under lamplight with intense focus.",
+     "location": 2,
+     "light": "warm directional light on Moon's face",
+     "camera": "tight close-up reaction shot"
+    },
+    {
+     "chapter": "",
+     "narration": "Inside Bob's garage, Moon carefully cleans the calcified salt away using vinegar and a soft copper brush. He crafts a tiny custom wire spring.",
+     "action": "Moon at garage workbench brushing rust away, twisting small metal wire into a replacement coil.",
+     "location": 1,
+     "light": "warm workshop golden interior light",
+     "camera": "close-up on hands working"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob watches from his wooden desk in his yellow shirt, wiping a tear from his eye as Moon gently tests the smooth spinning mechanism.",
+     "action": "Bob leaning over workbench teary-eyed, mustache trembling happily as gears spin cleanly.",
+     "location": 1,
+     "light": "cozy indoor lighting",
+     "camera": "medium over-the-shoulder behind Moon"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina hands the old stranger a warm bowl of thick soup and hot buttered bread, smiling warmly without asking for a single cent in return.",
+     "action": "Lina offering red mug and soup bowl to Arthur at garage table, smiling kindly.",
+     "location": 1,
+     "light": "warm ambient glow",
+     "camera": "medium eye-level shot"
+    },
+    {
+     "chapter": "",
+     "narration": "The stranger's brass lantern suddenly sparks to life, casting a bright, golden flame across the dark workbench. His tired eyes fill with quiet gratitude.",
+     "action": "Insert shot of lantern lit brightly, illumination spreading across workbench and Arthur's smiling face.",
+     "location": 1,
+     "light": "bright golden lantern firelight",
+     "camera": "close-up insert shot on lantern"
+    },
+    {
+     "chapter": "",
+     "narration": "The old man reaches into his pocket, offering his last silver coin. Moon gently pushes the coin back and closes the old man's hand over it.",
+     "action": "Arthur holding out silver coin; Moon gently closing Arthur's fingers over the coin with a smile.",
+     "location": 1,
+     "light": "warm amber workbench light",
+     "camera": "close-up on touching hands"
+    },
+    {
+     "chapter": "",
+     "narration": "The stranger nods softly, holding his restored lantern close to his chest as he disappears down the misty harbor road into the blue evening.",
+     "action": "Arthur walking out into blue night carrying lit lantern, waving gently to Moon and Lina.",
+     "location": 0,
+     "light": "soft blue night with glowing shop signs",
+     "camera": "wide shot trailing Arthur walking away"
+    },
+    {
+     "chapter": "The Eviction Threat",
+     "narration": "Two bright sunny mornings later, heavy grey trucks rumble down Harbor Road. Mr. Crane steps out onto the wooden pier holding a clipboard.",
+     "action": "Bright morning harbor; construction trucks parked, Mr. Crane walking down dock holding clipboard.",
+     "location": 0,
+     "light": "bright morning sunlight",
+     "camera": "wide low-angle tracking shot"
+    },
+    {
+     "chapter": "",
+     "narration": "He marches straight up to Bob's garage and slaps a red legal notice onto the main wooden door. Bob gasps, dropping his heavy wrench.",
+     "action": "Mr. Crane slapping bright red paper on wooden door; wrench falling from Bob's hand with metallic bounce.",
+     "location": 1,
+     "light": "harsh morning sunlight",
+     "camera": "medium shot side angle"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina rushes out from the coffee shop in her red jacket. She snatches the red paper, reading the bold black letters with rising anger.",
+     "action": "Lina grabbing paper from door frame, reading intently, eyes narrowing at Crane.",
+     "location": 0,
+     "light": "crisp morning light",
+     "camera": "close-up on Lina reading paper"
+    },
+    {
+     "chapter": "",
+     "narration": "Mr. Crane smiles coldly, explaining that the entire historic pier will be demolished unless they can prove the historic dock safety valve is certified.",
+     "action": "Mr. Crane tapping paper with gold pen, smirking arrogance while pointing toward pier docks.",
+     "location": 0,
+     "light": "direct morning sunshine",
+     "camera": "over-the-shoulder shot over Lina's shoulder"
+    },
+    {
+     "chapter": "",
+     "narration": "The city rules state every pier light requires an original 1920 brass inspection seal. Without it, the pier is condemned by tomorrow at noon.",
+     "action": "Insert close-up shot of red notice showing bold printed text: '1920 Brass Inspection Seal Required'.",
+     "location": 0,
+     "light": "bright daylight",
+     "camera": "extreme close-up insert on document"
+    },
+    {
+     "chapter": "",
+     "narration": "Mr. Crane knows the original seal was lost forty years ago during a storm. He taps his watch, giving them less than twenty-four hours.",
+     "action": "Crane tapping pocket watch face with finger, grinning wickedly at panicked Bob.",
+     "location": 0,
+     "light": "bright sunny harbor day",
+     "camera": "tight close-up on Crane"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob panics dramatically, clutching his cheeks and pacing around Big Betty. Moon stands calmly in his navy overalls, staring closely at the notice.",
+     "action": "Bob pacing nervously beside tow truck; Moon standing still, hands in pockets, thinking.",
+     "location": 1,
+     "light": "warm daytime ambient",
+     "camera": "wide shot showing garage front"
+    },
+    {
+     "chapter": "Searching the Records",
+     "narration": "Moon, Lina, and Bob spend the entire afternoon searching through dusty wooden crates inside the old pier storage shed behind the local diner.",
+     "action": "Dusty storage room with sunbeams; Moon opening old wooden crates while Lina sifts through papers.",
+     "location": 0,
+     "light": "dusty afternoon sunbeams",
+     "camera": "wide interior shot"
+    },
+    {
+     "chapter": "",
+     "narration": "Biscuit the orange cat jumps onto a tall stack of yellowed papers, knocking down a faded blue schematic map of Moonport's original pier.",
+     "action": "Biscuit landing on stack of maps; rolled blueprint falling onto floor near Moon's feet.",
+     "location": 0,
+     "light": "golden afternoon light",
+     "camera": "medium low-angle tracking Biscuit"
+    },
+    {
+     "chapter": "",
+     "narration": "Lina examines the map under the lamp. The diagram shows where the original brass seal was installed inside the old harbor lamp housing.",
+     "action": "Lina spreading blueprint on table, finger highlighting brass housing diagram marked '1920'.",
+     "location": 0,
+     "light": "warm table lamp light",
+     "camera": "close-up on map diagram"
+    },
+    {
+     "chapter": "",
+     "narration": "They hurry down to the end of the wooden pier, where an ancient iron lamppost sits rusted shut beneath decades of thick salt crust.",
+     "action": "Moon and Bob standing at end of wooden dock before rusty iron lamppost surrounded by blue water.",
+     "location": 0,
+     "light": "late afternoon golden hour",
+     "camera": "wide landscape shot"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon uses his heavy wrench to loosen the iron panel. Inside, the brass valve housing is empty; the original seal is completely gone.",
+     "action": "Moon unbolting rusty cover; opening panel to reveal empty brass cavity, pushing glasses up.",
+     "location": 0,
+     "light": "warm orange sunset glow",
+     "camera": "close-up insert inside panel"
+    },
+    {
+     "chapter": "",
+     "narration": "Sunlight begins to fade over the ocean water. Mr. Crane watches from his luxury sports car across the street, smirking behind dark sunglasses.",
+     "action": "Mr. Crane leaning against red sports car across street, sipping coffee and smiling smugly.",
+     "location": 0,
+     "light": "deep sunset orange and purple sky",
+     "camera": "medium shot past Crane's car"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob sits on the wooden pier steps, resting his face in his hands. Lina wraps her arm around her father's shoulders to comfort him.",
+     "action": "Bob looking heartbroken on pier steps; Lina sitting next to him, patting his shoulder gently.",
+     "location": 0,
+     "light": "dusk blue light with orange horizon",
+     "camera": "medium static shot"
+    },
+    {
+     "chapter": "The Unseen Inspector",
+     "narration": "The next morning, crowd gathers at the harbor pier as Mr. Crane arrives with a city bulldozer and two official building inspectors.",
+     "action": "Morning harbor crowd; yellow bulldozer idling near pier, Mr. Crane standing with inspectors.",
+     "location": 0,
+     "light": "bright morning sunshine",
+     "camera": "wide establishing shot"
+    },
+    {
+     "chapter": "",
+     "narration": "Mr. Crane demands the pier keys, claiming no one in town possesses the rare 1920 brass seal required by the municipal harbor bylaws.",
+     "action": "Mr. Crane holding hand out demanding key from Bob; Bob looking stressed and helpless.",
+     "location": 0,
+     "light": "harsh daylight",
+     "camera": "medium shot over Bob's shoulder"
+    },
+    {
+     "chapter": "",
+     "narration": "Suddenly, footsteps echo across the cobblestones. The elderly stranger walks forward, carrying his polished brass lantern and a black leather case.",
+     "action": "Arthur walking calmly through crowd in neat coat, holding restored lantern in one hand, satchel in other.",
+     "location": 0,
+     "light": "glowing morning sun",
+     "camera": "low-angle slow tracking shot"
+    },
+    {
+     "chapter": "",
+     "narration": "The city inspectors immediately bow their heads in deep respect. The stranger opens his coat, revealing an official master harbourmaster gold badge.",
+     "action": "Inspectors looking surprised, bowing slightly; Arthur flashing shiny gold badge pinned inside coat.",
+     "location": 0,
+     "light": "bright sunlight catching badge glitter",
+     "camera": "close-up insert on gold badge"
+    },
+    {
+     "chapter": "",
+     "narration": "His name is Arthur, the retired Chief Historic Inspector of Moonport. He opens his leather case, revealing a gleaming brass 1920 seal.",
+     "action": "Arthur opening leather case; shiny stamped brass seal resting on dark velvet cushion.",
+     "location": 0,
+     "light": "sparkling morning daylight",
+     "camera": "close-up insert of brass seal"
+    },
+    {
+     "chapter": "",
+     "narration": "Arthur explains that when Moon fixed his lantern, he recognized the rare craftsmanship that only true harbor stewards possess and preserve.",
+     "action": "Arthur smiling warmly at Moon; Moon nodding modestly with calm half-smile.",
+     "location": 0,
+     "light": "warm natural sunlight",
+     "camera": "medium shot of Arthur and Moon"
+    },
+    {
+     "chapter": "",
+     "narration": "Mr. Crane's face turns pale as Arthur steps up to the old iron lamppost, holding the precise historic brass seal in his hand.",
+     "action": "Mr. Crane eyes wide in shock, jaw dropping; Arthur approaching lamppost calmly.",
+     "location": 0,
+     "light": "bright morning daylight",
+     "camera": "close-up reaction shot of Crane"
+    },
+    {
+     "chapter": "The Final Seal",
+     "narration": "Moon takes his precision screwdriver and carefully secures Arthur's historic brass seal into the lamppost housing with three firm turns.",
+     "action": "Moon tightening screw into brass seal; close-up insert of stamped leaf detail on seal.",
+     "location": 0,
+     "light": "bright direct sunlight",
+     "camera": "extreme close-up on tool and seal"
+    },
+    {
+     "chapter": "",
+     "narration": "With a sharp click, the ancient seal locks into place, activating the internal mechanism. Golden light blooms across the entire wooden pier.",
+     "action": "Lamppost mechanism clicking shut; beacon light at pier top flashing brightly with warm beam.",
+     "location": 0,
+     "light": "brilliant golden lamppost illumination",
+     "camera": "wide shot looking up at light tower"
+    },
+    {
+     "chapter": "",
+     "narration": "Arthur signs the official green preservation certificate, handing it directly to Lina with a warm, approving smile under the morning sun.",
+     "action": "Arthur handing official green paper to Lina; Lina smiling brightly, freckles highlighted by sun.",
+     "location": 0,
+     "light": "bright warm sunshine",
+     "camera": "medium shot of Lina receiving paper"
+    },
+    {
+     "chapter": "",
+     "narration": "The city inspectors order the bulldozer away immediately. Mr. Crane tries to argue, but Arthur sternly points to the printed legal seal.",
+     "action": "Inspectors waving bulldozer away; Arthur holding up official document right in front of Crane's nose.",
+     "location": 0,
+     "light": "clear morning sun",
+     "camera": "over-the-shoulder shot at Crane"
+    },
+    {
+     "chapter": "",
+     "narration": "Mr. Crane drops his clipboard in total embarrassment, stepping backward right into a wet bucket of harbor dock cleaning soap.",
+     "action": "Mr. Crane stepping back, foot splashing into soap bucket, slipping onto dock with comical shock.",
+     "location": 0,
+     "light": "bright morning sun",
+     "camera": "medium low-angle shot on splash"
+    },
+    {
+     "chapter": "",
+     "narration": "Bob wipes happy tears from his mustache, while Lina serves Arthur a fresh cup of tea in a shiny red Tide Cup mug.",
+     "action": "Bob crying happy tears into handkerchief; Lina handing Arthur red mug outside coffee shop.",
+     "location": 0,
+     "light": "warm sunny atmosphere",
+     "camera": "medium shot of group"
+    },
+    {
+     "chapter": "",
+     "narration": "Moon pushes his glasses up with one finger, leaning against Big Betty while Biscuit purrs softly on the warm, saved wooden dock.",
+     "action": "Moon pushing glasses up with single finger, half-smiling; Biscuit purring on dock next to Big Betty.",
+     "location": 0,
+     "light": "warm golden morning sunshine",
+     "camera": "slow pull-back wide hero shot"
+    }
+   ],
+   "clips": [
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: golden sunset over blue water\nCAMERA: 16:9 widescreen, cinematic, wide slow pan left. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Wide shot of Moonport pier at sunset; Mr. Crane stands arrogantly holding a leather folder while Moon pushes his glasses up beside Bob.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: dark rainy twilight with glowing lights\nCAMERA: 16:9 widescreen, cinematic, medium tracking shot down street. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Moonport Market Street: narrow cobblestone street, historic brick shops, wet ground reflecting warm string lights, wooden public benches.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Market street with heavy rain falling, streetlamps glowing yellow, people running with umbrellas.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: soft blue rain light with street lamp highlight\nCAMERA: 16:9 widescreen, cinematic, close-up static shot on Arthur. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Moonport Market Street: narrow cobblestone street, historic brick shops, wet ground reflecting warm string lights, wooden public benches.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Arthur sitting on bench shivering, holding a rusty brass lantern tightly against his damp coat.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: cold rainy ambient light\nCAMERA: 16:9 widescreen, cinematic, over-the-shoulder shot past Crane. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Moonport Market Street: narrow cobblestone street, historic brick shops, wet ground reflecting warm string lights, wooden public benches.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Mr. Crane in sharp grey suit walking past, gesturing rudely at Arthur to leave the bench.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: warm interior lamp light\nCAMERA: 16:9 widescreen, cinematic, medium shot inside coffee shop. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Lina in red jacket looking through coffee shop window, pointing outside to Moon who turns around.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: soft warm dusk street light\nCAMERA: 16:9 widescreen, cinematic, wide low-angle shot. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Moonport Market Street: narrow cobblestone street, historic brick shops, wet ground reflecting warm string lights, wooden public benches.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Moon sitting next to Arthur on bench, Biscuit snuggling near Arthur's shoes, looking up.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: warm glowing street lamp reflection\nCAMERA: 16:9 widescreen, cinematic, extreme close-up on lantern gears. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Moonport Market Street: narrow cobblestone street, historic brick shops, wet ground reflecting warm string lights, wooden public benches.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Close-up of Arthur opening the lantern housing; insert shot of rusted brass gears stuck together.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: warm directional light on Moon's face\nCAMERA: 16:9 widescreen, cinematic, tight close-up reaction shot. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Moonport Market Street: narrow cobblestone street, historic brick shops, wet ground reflecting warm string lights, wooden public benches.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Moon pushing glasses up with index finger, inspecting brass teeth under lamplight with intense focus.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: warm workshop golden interior light\nCAMERA: 16:9 widescreen, cinematic, close-up on hands working. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: old brick garage on harbor road, wooden workbench filled with wrenches and oil cans, Big Betty orange tow truck outside.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Moon at garage workbench brushing rust away, twisting small metal wire into a replacement coil.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: cozy indoor lighting\nCAMERA: 16:9 widescreen, cinematic, medium over-the-shoulder behind Moon. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: old brick garage on harbor road, wooden workbench filled with wrenches and oil cans, Big Betty orange tow truck outside.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Bob leaning over workbench teary-eyed, mustache trembling happily as gears spin cleanly.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: warm ambient glow\nCAMERA: 16:9 widescreen, cinematic, medium eye-level shot. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: old brick garage on harbor road, wooden workbench filled with wrenches and oil cans, Big Betty orange tow truck outside.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Lina offering red mug and soup bowl to Arthur at garage table, smiling kindly.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright golden lantern firelight\nCAMERA: 16:9 widescreen, cinematic, close-up insert shot on lantern. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: old brick garage on harbor road, wooden workbench filled with wrenches and oil cans, Big Betty orange tow truck outside.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Insert shot of lantern lit brightly, illumination spreading across workbench and Arthur's smiling face.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: warm amber workbench light\nCAMERA: 16:9 widescreen, cinematic, close-up on touching hands. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: old brick garage on harbor road, wooden workbench filled with wrenches and oil cans, Big Betty orange tow truck outside.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Arthur holding out silver coin; Moon gently closing Arthur's fingers over the coin with a smile.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: soft blue night with glowing shop signs\nCAMERA: 16:9 widescreen, cinematic, wide shot trailing Arthur walking away. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Arthur walking out into blue night carrying lit lantern, waving gently to Moon and Lina.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright morning sunlight\nCAMERA: 16:9 widescreen, cinematic, wide low-angle tracking shot. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Bright morning harbor; construction trucks parked, Mr. Crane walking down dock holding clipboard.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: harsh morning sunlight\nCAMERA: 16:9 widescreen, cinematic, medium shot side angle. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: old brick garage on harbor road, wooden workbench filled with wrenches and oil cans, Big Betty orange tow truck outside.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Mr. Crane slapping bright red paper on wooden door; wrench falling from Bob's hand with metallic bounce.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: crisp morning light\nCAMERA: 16:9 widescreen, cinematic, close-up on Lina reading paper. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Lina grabbing paper from door frame, reading intently, eyes narrowing at Crane.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: direct morning sunshine\nCAMERA: 16:9 widescreen, cinematic, over-the-shoulder shot over Lina's shoulder. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Mr. Crane tapping paper with gold pen, smirking arrogance while pointing toward pier docks.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright daylight\nCAMERA: 16:9 widescreen, cinematic, extreme close-up insert on document. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Insert close-up shot of red notice showing bold printed text: '1920 Brass Inspection Seal Required'.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright sunny harbor day\nCAMERA: 16:9 widescreen, cinematic, tight close-up on Crane. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Crane tapping pocket watch face with finger, grinning wickedly at panicked Bob.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: warm daytime ambient\nCAMERA: 16:9 widescreen, cinematic, wide shot showing garage front. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: Bob's Garage: old brick garage on harbor road, wooden workbench filled with wrenches and oil cans, Big Betty orange tow truck outside.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Bob pacing nervously beside tow truck; Moon standing still, hands in pockets, thinking.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: dusty afternoon sunbeams\nCAMERA: 16:9 widescreen, cinematic, wide interior shot. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Dusty storage room with sunbeams; Moon opening old wooden crates while Lina sifts through papers.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: golden afternoon light\nCAMERA: 16:9 widescreen, cinematic, medium low-angle tracking Biscuit. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Biscuit landing on stack of maps; rolled blueprint falling onto floor near Moon's feet.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: warm table lamp light\nCAMERA: 16:9 widescreen, cinematic, close-up on map diagram. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Lina spreading blueprint on table, finger highlighting brass housing diagram marked '1920'.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: late afternoon golden hour\nCAMERA: 16:9 widescreen, cinematic, wide landscape shot. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Moon and Bob standing at end of wooden dock before rusty iron lamppost surrounded by blue water.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: warm orange sunset glow\nCAMERA: 16:9 widescreen, cinematic, close-up insert inside panel. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Moon unbolting rusty cover; opening panel to reveal empty brass cavity, pushing glasses up.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: deep sunset orange and purple sky\nCAMERA: 16:9 widescreen, cinematic, medium shot past Crane's car. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Mr. Crane leaning against red sports car across street, sipping coffee and smiling smugly.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: dusk blue light with orange horizon\nCAMERA: 16:9 widescreen, cinematic, medium static shot. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Bob looking heartbroken on pier steps; Lina sitting next to him, patting his shoulder gently.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright morning sunshine\nCAMERA: 16:9 widescreen, cinematic, wide establishing shot. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Morning harbor crowd; yellow bulldozer idling near pier, Mr. Crane standing with inspectors.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: harsh daylight\nCAMERA: 16:9 widescreen, cinematic, medium shot over Bob's shoulder. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Mr. Crane holding hand out demanding key from Bob; Bob looking stressed and helpless.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: glowing morning sun\nCAMERA: 16:9 widescreen, cinematic, low-angle slow tracking shot. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Arthur walking calmly through crowd in neat coat, holding restored lantern in one hand, satchel in other.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright sunlight catching badge glitter\nCAMERA: 16:9 widescreen, cinematic, close-up insert on gold badge. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Inspectors looking surprised, bowing slightly; Arthur flashing shiny gold badge pinned inside coat.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: sparkling morning daylight\nCAMERA: 16:9 widescreen, cinematic, close-up insert of brass seal. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Arthur opening leather case; shiny stamped brass seal resting on dark velvet cushion.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: warm natural sunlight\nCAMERA: 16:9 widescreen, cinematic, medium shot of Arthur and Moon. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Arthur smiling warmly at Moon; Moon nodding modestly with calm half-smile.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright morning daylight\nCAMERA: 16:9 widescreen, cinematic, close-up reaction shot of Crane. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Mr. Crane eyes wide in shock, jaw dropping; Arthur approaching lamppost calmly.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright direct sunlight\nCAMERA: 16:9 widescreen, cinematic, extreme close-up on tool and seal. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Moon tightening screw into brass seal; close-up insert of stamped leaf detail on seal.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: brilliant golden lamppost illumination\nCAMERA: 16:9 widescreen, cinematic, wide shot looking up at light tower. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Lamppost mechanism clicking shut; beacon light at pier top flashing brightly with warm beam.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright warm sunshine\nCAMERA: 16:9 widescreen, cinematic, medium shot of Lina receiving paper. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Arthur handing official green paper to Lina; Lina smiling brightly, freckles highlighted by sun.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: clear morning sun\nCAMERA: 16:9 widescreen, cinematic, over-the-shoulder shot at Crane. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Inspectors waving bulldozer away; Arthur holding up official document right in front of Crane's nose.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: bright morning sun\nCAMERA: 16:9 widescreen, cinematic, medium low-angle shot on splash. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Mr. Crane stepping back, foot splashing into soap bucket, slipping onto dock with comical shock.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: warm sunny atmosphere\nCAMERA: 16:9 widescreen, cinematic, medium shot of group. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Bob crying happy tears into handkerchief; Lina handing Arthur red mug outside coffee shop.\nNo subtitles, no on-screen text, no logos.",
+    "3D animated feature-film style like a big studio movie, warm cinematic lighting, detailed textures, very expressive faces.\nLOOK: 3D animated feature film (not live action, not photorealistic), soft global illumination, subsurface scattering on skin, shallow depth of field, warm cinematic colour grade, smooth 24fps motion, stable faces and hands, no flicker, no morphing.\nAUDIO: natural sound effects only. No speech, no talking, no lip movement, no music.\nLIGHTING: warm golden morning sunshine\nCAMERA: 16:9 widescreen, cinematic, slow pull-back wide hero shot. One continuous shot, one gentle camera move, faces in medium close-up when people matter.\nASSETS: <Picture 1> = the location, 100% match. <Picture 2> = the character sheet, 100% match.\nLOCATION: The Tide Cup & Harbor Pier: cozy coffee shop next to wooden dock, wooden counters, warm glowing brass lamps, clear sea view window, blue harbor water.\nCHARACTERS (same outfits all film): MOON: 22, slim, dark-brown messy hair, round black glasses, navy mechanic overalls over grey long-sleeve shirt. BOB: 50, short, round, big curled black mustache, yellow short-sleeve shirt with brown suspenders. LINA: 23, copper-red high ponytail, freckles, red zip jacket over white T-shirt. BISCUIT: small orange tabby cat with white chest and bent left ear. MR. CRANE: tall, thin, grey suit, gold pocket watch, arrogant. ARTHUR: 70, gentle eyes, worn brown wool coat, grey flat cap, master harbourmaster badge under lapel.\nKEY PROPS (same look every scene): 1. Antique brass harbor lantern with stuck gear. 2. Stamped 1920 brass historic harbor seal. 3. Red legal eviction notice clipboard.\nACTION: Moon pushing glasses up with single finger, half-smiling; Biscuit purring on dock next to Big Betty.\nNo subtitles, no on-screen text, no logos."
+   ]
+  },
+  "clips": [],
+  "status": "generating",
+  "posted": [],
+  "gen": [
+   {
+    "id": null,
+    "t": 1798896441.5619383
+   },
+   {
+    "id": null,
+    "t": 1798896441.8359632
+   },
+   {
+    "id": null,
+    "t": 1798896442.1207716
+   },
+   {
+    "id": null,
+    "t": 1798896442.4084823
+   },
+   {
+    "id": null,
+    "t": 1798896442.697707
+   },
+   {
+    "id": null,
+    "t": 1798896442.9774866
+   },
+   {
+    "id": null,
+    "t": 1798896443.2503462
+   },
+   {
+    "id": null,
+    "t": 1798896443.4993727
+   },
+   {
+    "id": null,
+    "t": 1798896443.769012
+   },
+   {
+    "id": null,
+    "t": 1798896444.0432904
+   },
+   {
+    "id": null,
+    "t": 1798896444.339079
+   },
+   {
+    "id": null,
+    "t": 1798896444.7026324
+   },
+   {
+    "id": null,
+    "t": 1798896444.9849043
+   },
+   {
+    "id": null,
+    "t": 1798896445.269718
+   },
+   {
+    "id": null,
+    "t": 1798896445.5530636
+   },
+   {
+    "id": null,
+    "t": 1798896445.8325932
+   },
+   {
+    "id": null,
+    "t": 1798896446.0869324
+   },
+   {
+    "id": null,
+    "t": 1798896446.4126866
+   },
+   {
+    "id": null,
+    "t": 1798896446.6865249
+   },
+   {
+    "id": null,
+    "t": 1798896446.978365
+   },
+   {
+    "id": null,
+    "t": 1798896447.2515175
+   },
+   {
+    "id": null,
+    "t": 1798896447.5090919
+   },
+   {
+    "id": null,
+    "t": 1798896447.79418
+   },
+   {
+    "id": null,
+    "t": 1798896448.072953
+   },
+   {
+    "id": null,
+    "t": 1798896448.3412485
+   },
+   {
+    "id": null,
+    "t": 1798896448.600499
+   },
+   {
+    "id": null,
+    "t": 1798896448.895626
+   },
+   {
+    "id": null,
+    "t": 1798896449.1791165
+   },
+   {
+    "id": null,
+    "t": 1798896449.462744,
+    "redo": 1
+   },
+   {
+    "id": null,
+    "t": 1798896449.7408135
+   },
+   {
+    "id": null,
+    "t": 1798896450.017146
+   },
+   {
+    "id": null,
+    "t": 1798896450.285024
+   },
+   {
+    "id": null,
+    "t": 1798896450.5628011
+   },
+   {
+    "id": null,
+    "t": 1798896450.824978
+   },
+   {
+    "id": null,
+    "t": 1798896451.0954053
+   },
+   {
+    "id": null,
+    "t": 1798896451.3788917
+   },
+   {
+    "id": null,
+    "t": 1798896451.656888
+   },
+   {
+    "id": null,
+    "t": 1798896451.9368541
+   },
+   {
+    "id": null,
+    "t": 1798896452.222286
+   },
+   {
+    "id": null,
+    "t": 1798896452.4910512
+   },
+   {
+    "id": null,
+    "t": 1798896452.749553
+   },
+   {
+    "id": null,
+    "t": 1798896453.032277
+   }
+  ],
+  "assets": {
+   "char": "https://platform-outputs.agnes-ai.space/images/t2i/task_ulIuxV5qinCDvhPxTkLdBX5JHdcNUfvh/output_c132ace8f1444efabbae605c1de8d1a6.png",
+   "locs": [
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_c97cCL3uNiSNgk7sTqCQMahzgz6waA7y/output_6e02967f9d91468397e8796c9df4d644.png",
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_ZTU3SUGtiIzW2R08kcDQnco6XhF5qWKi/output_0ab6995c8c7d48fd916b173aea8e09ee.png",
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_TqJShcKgBpWrbcWuSj9i2froUteN8YDV/output_1968907e31e14808b382cf20ec4a2720.png",
+    "https://platform-outputs.agnes-ai.space/images/t2i/task_lHQydZ5Sa8v4LEBQBkgqyn3CUQdkbZtz/output_374e4c72daba426ca28b7c200089f68f.png"
+   ]
+  }
+ },
  "history": [
   "When you accidentally activate car vengeance mode",
   "Why You Never Argue With the Shop Grandma",
@@ -3996,6 +4933,10 @@
   {
    "title": "They Laughed at the Boy's Wooden Kart Until the Steep Hill Race",
    "at": 1798734149.5181875
+  },
+  {
+   "title": "The Rusted Brass Lantern That Saved Moonport Pier",
+   "at": 1798895171.6190639
   }
  ],
  "extras_done": [
@@ -4010,14 +4951,15 @@
   "2026-12-31-post",
   "2026-12-31-story",
   "2027-01-01-post",
-  "2027-01-01-story"
+  "2027-01-01-story",
+  "2027-01-02-post"
  ],
  "film_slot": "2027-01-01",
  "film_owed": false,
  "yt_day": "2026-12-28",
  "films_ready": [],
  "topic_i": {
-  "film": 8
+  "film": 9
  },
  "film_last": "2026-12-28"
 }
