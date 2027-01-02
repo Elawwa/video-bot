@@ -881,10 +881,7 @@
     "t": 1798849182.0274358,
     "file": "BAACAgQAAxkDAAIWA2s4Rb64m2VuG0ox_JRbUeNwBZAQAALyIQACGMLAUdRYEaHzy18KPQQ"
    },
-   {
-    "id": null,
-    "t": 1798873870.6494339
-   },
+   {},
    {
     "id": "task_kqeBBfSZty3mZg4oQTRgqlcBI0J1ro3q",
     "t": 1798743119.5537064,
@@ -982,7 +979,7 @@
     "https://platform-outputs.agnes-ai.space/images/t2i/task_lyWK7oAjwoK6XlqhElghkR6N8HXt32OK/output_32eb406aaf0a42e4bc07590516dbc45c.png"
    ]
   },
-  "auto_retries": 1
+  "auto_retries": 2
  },
  "history": [
   "When you accidentally activate car vengeance mode",
